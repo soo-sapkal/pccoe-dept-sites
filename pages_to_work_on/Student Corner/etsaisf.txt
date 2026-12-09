@@ -1,0 +1,1993 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ETSA ISF Activities PCCOE Pune | Student Innovation</title>
+    <meta name="description"
+        content="Explore ETSA ISF student activities at PCCOE Pune featuring technical events, workshops, innovation programs, and engineering engagement.">
+    <meta name="keywords"
+        content="ETSA ISF PCCOE, student activities Pune, PCCOE ENTC events, engineering workshops Pune, technical activities PCCOE, ISF student chapter, electronics engineering Pune, engineering innovation events, student technical programs, PCCOE ENTC department, IEEE activities Pune, engineering seminars, student development programs, Pune engineering college events, technical student forums">
+
+    <link rel="shortcut icon" href="images/pccoe-logo.png" type="image/png">
+
+
+    <style>
+        /* Navigation */
+        .navigation {
+            background-color: #3dc3db;
+        }
+
+        /* Page Titles */
+        .sdw-title {
+            background: #13278a;
+            color: #fff;
+            padding: 8px;
+            font-size: 30px;
+            margin-bottom: 20px;
+        }
+
+        .sdw-subtitle {
+            background: #189e71;
+            color: #fff;
+            padding: 8px;
+            margin-top: 40px;
+        }
+
+        /* Text */
+        .sdw-text {
+            font-size: 16px;
+            line-height: 1.7;
+            text-align: justify;
+        }
+
+        /* SDW Desk */
+        .sdw-desk {
+            display: flex;
+            gap: 20px;
+            margin-top: 25px;
+            align-items: flex-start;
+        }
+
+        .sdw-photo img {
+            max-width: 180px;
+            border-radius: 16px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .sdw-name {
+            text-align: center;
+            font-weight: 700;
+            color: #233b6b;
+            margin-top: 8px;
+        }
+
+        /* SDW Cells Cards (FIXED HEIGHT & ALIGNMENT) */
+        .sdw-card {
+            background: #fff;
+            border-radius: 12px;
+            border: 1px solid #e0e0e0;
+            padding: 18px;
+            min-height: 90px;
+            /* KEY FIX */
+            display: flex;
+            /* KEY FIX */
+            align-items: center;
+            /* vertical center */
+            justify-content: center;
+            /* horizontal center */
+            text-align: center;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .sdw-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+        }
+
+        .sdw-card h4 {
+            margin: 0;
+            font-size: 18px;
+            font-weight: 700;
+            color: #233b6b;
+            line-height: 1.3;
+        }
+
+        /* Tables */
+        .custom-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        .custom-table th,
+        .custom-table td {
+            border: 1px solid #000;
+            padding: 10px;
+            vertical-align: top;
+        }
+
+        .custom-table th {
+            background: #23518c;
+            color: #fff;
+        }
+
+        /* Bullet Fix */
+        ul.sdw-list li {
+            list-style-type: disc;
+            margin-left: 20px;
+        }
+
+        /* R&D / SDW Cards */
+        .rnd-card {
+            background: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-radius: 12px;
+            padding: 18px;
+            text-align: center;
+            transition: transform 0.15s ease, box-shadow 0.15s ease;
+        }
+
+        .rnd-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+        }
+
+        .rnd-card img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 12px;
+            border: 4px solid #f1f1f1;
+        }
+
+        .rnd-name {
+            font-weight: 700;
+            color: #233b6b;
+        }
+
+        .rnd-pos {
+            font-size: 0.95rem;
+            color: #4a4a4a;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .sdw-desk {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-8YX3VDHV2J"></script>
+    <script> window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments); } gtag('js', new Date()); gtag('config', 'G-8YX3VDHV2J'); </script>
+</head>
+
+<body>
+
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!--====== Header CSS ======-->
+        <link rel="stylesheet" href="css/pccoe-header.css">
+
+        <!--====== Favicon Icon ======-->
+        <link rel="shortcut icon" href="images/pccoe-logo.png" type="image/png">
+
+        <!--====== Slick css ======-->
+        <link rel="stylesheet" href="css/slick.css">
+
+        <!--====== Animate css ======-->
+        <link rel="stylesheet" href="css/header.css">
+
+        <!--====== Animate css ======-->
+        <link rel="stylesheet" href="css/animate.css">
+
+        <!--====== Nice Select css ======-->
+        <link rel="stylesheet" href="css/nice-select.css">
+
+        <!--====== Nice Number css ======-->
+        <link rel="stylesheet" href="css/jquery.nice-number.min.css">
+
+        <!--====== Magnific Popup css ======-->
+        <link rel="stylesheet" href="css/magnific-popup.css">
+
+        <!--====== Bootstrap css ======-->
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+
+        <!--====== Fontawesome css ======-->
+        <link rel="stylesheet" href="css/font-awesome.min.css">
+
+        <!--====== Default css ======-->
+        <link rel="stylesheet" href="css/default.css">
+
+        <!--====== Style css ======-->
+        <link rel="stylesheet" href="css/style.css">
+
+        <!--====== Responsive css ======-->
+        <link rel="stylesheet" href="css/responsive.css">
+
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+            integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    </head>
+
+    </html><!-- <div class="preloader">
+    <div class="loader rubix-cube">
+        <div class="layer layer-1"></div>
+        <div class="layer layer-2"></div>
+        <div class="layer layer-3 color-1"></div>
+        <div class="layer layer-4"></div>
+        <div class="layer layer-5"></div>
+        <div class="layer layer-6"></div>
+        <div class="layer layer-7"></div>
+        <div class="layer layer-8"></div>
+    </div>
+</div> -->
+    <header>
+
+        <!-- ================= TOP STRIP ================= -->
+        <div class="wmh-top-strip">
+            <div class="container">
+                <div class="row">
+
+                    <div class="col-xs-12 col-sm-4 col-md-4 col-lg-4 px-15">
+                        <i class="fa fa-phone fa-rotate-90"></i>
+                        <a href="tel:+91-8087174347">+91 - 8087174347</a> |
+                        <i class="fa fa-envelope"></i>
+                        <a href="mailto:pccoeadmin@gmail.com">pccoeadmin@gmail.com</a>
+                    </div>
+
+                    <div class="col-xs-12 col-sm-8 col-md-8 col-lg-8 px-15">
+                        <div class="tright">
+                            <a class="button ia-enq-btn blink"
+                                href="http://www.pccoepune.com/international-admissions.php"
+                                target="_blank">International Admission Enquiry</a> |
+                            <a class="button enq-btn blink"
+                                href="https://forms.zohopublic.in/dmteampcco1/form/PCETForm/formperma/tYvqjs2MVyQV3phz1vyaomCABN2zsmOV12BKDcKD3ck"
+                                target="_blank">Admission Enquiry</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- ================= LOGO ================= -->
+        <div class="container">
+            <div class="row pt-10">
+
+                <div class="col-sm-2 px-15 wmh-logo">
+                    <a href="index.php">
+                        <img src="images/pccoe-logo/pccoe-logo.webp" width="100px">
+                    </a>
+                </div>
+
+                <div class="col-sm-8 px-15 text-center">
+                    <div class="wmh_header1">PIMPRI CHINCHWAD EDUCATION TRUST's</div>
+                    <div class="wmh_header2">PIMPRI CHINCHWAD COLLEGE OF ENGINEERING</div>
+                    <div class="wmh_para">
+                        <i>
+                            <span><strong>NBA</strong> Accredited</span> |
+                            <span><strong>NAAC</strong> A Grade</span> |
+                            <span>Autonomous Institute</span> |
+                            <span>AICTE Approved</span>
+                        </i>
+                    </div>
+                    <h2 style="color:#005bab;">Department of Electronics and Telecommunication</h2>
+                </div>
+
+                <div class="col-sm-2 px-15 text-end">
+                    <a href="http://pcet.org.in/" target="_blank">
+                        <img src="images/pccoe-logo/pcet-trust-logo.webp" width="100px">
+                    </a>
+                </div>
+
+            </div>
+        </div>
+
+
+        <!-- ================= NAVIGATION ================= -->
+        <div style="z-index:5999;" class="navigation">
+            <div class="container">
+                <div class="row">
+                    <div style="padding-left:5px;" class="col-md-12 col-md-10 col-sm-9 col">
+
+                        <nav class="navbar navbar-expand-lg">
+
+                            <!-- Mobile Toggle -->
+                            <button class="navbar-toggler" type="button" data-toggle="collapse"
+                                data-target="#navbarSupportedContent">
+                                <span class="icon-bar"></span>
+                                <span class="icon-bar"></span>
+                                <span class="icon-bar"></span>
+                            </button>
+
+                            <!-- Menu -->
+                            <div class="collapse navbar-collapse sub-menu-bar" id="navbarSupportedContent">
+                                <ul class="navbar-nav mr-auto">
+
+                                    <li class="nav-item">
+                                        <a href="index.php">Home</a>
+                                    </li>
+
+                                    <li class="nav-item">
+                                        <a>About us</a>
+                                        <ul class="sub-menu">
+                                            <li><a href="about.php">About Department</a></li>
+                                            <li><a href="hod.php">HOD Desk</a></li>
+                                            <li><a href="infra.php">Infrastructure</a></li>
+                                            <li><a href="bos.php">Board of Studies</a></li>
+                                        </ul>
+                                    </li>
+
+                                    <li class="nav-item">
+                                        <a>People</a>
+                                        <ul class="sub-menu">
+                                            <li><a href="faculty.php">Faculty Profile</a></li>
+                                            <li><a href="adminfaculty.php">Admin Staff Profile</a></li>
+                                            <li><a href="achievements.php">Faculty & Staff Achievements</a></li>
+                                            <li><a href="ssindex-staff.php">Staff Satisfaction</a></li>
+                                        </ul>
+                                    </li>
+
+                                    <li class="nav-item">
+                                        <a>Academics</a>
+                                        <ul class="sub-menu">
+                                            <li><a href="academics.php">B. Tech E&TC Engineering</a></li>
+                                            <li><a href="mtechabout.php">M. Tech E&TC Engineering</a></li>
+                                            <li><a href="phd-home.php">Ph.D E&TC Engineering</a></li>
+                                            <li><a href="syllabi.php">Syllabi</a></li>
+                                        </ul>
+                                    </li>
+
+                                    <li class="nav-item">
+                                        <a>Research</a>
+                                        <ul class="sub-menu">
+                                            <li><a href="researchdev.php">Research and Innovation</a></li>
+                                            <li><a href="publication.php">Publications and Patents</a></li>
+                                            <li><a href="workshop.php">Workshops</a></li>
+                                            <li><a href="proposal-funding.php">Proposals and Funding</a></li>
+                                        </ul>
+                                    </li>
+
+                                    <li class="nav-item">
+                                        <a href="ipr.php">IPR</a>
+                                    </li>
+
+                                    <li class="nav-item">
+                                        <a href="industry.php">Industry Interaction</a>
+                                    </li>
+
+                                    <li class="nav-item">
+                                        <a>Student Corner</a>
+                                        <ul class="sub-menu">
+                                            <li><a href="stdev.php">Student Development and Welfare</a></li>
+                                            <li><a href="stachievements.php">Student Achievements</a></li>
+                                            <li><a href="etsa.php">ETSA</a></li>
+                                            <li><a href="artcircle.php">Art Circle</a></li>
+                                            <li><a href="ssindex.php">Student Satisfaction Index</a></li>
+                                            <li><a href="sps-student-branch-chapter.php">IEEE SPS Student Branch
+                                                    Chapter</a></li>
+                                            <li><a href="etsa-isf-student-activities.php">ETSA ISF Student
+                                                    Activities</a></li>
+                                        </ul>
+                                    </li>
+
+                                    <li class="nav-item">
+                                        <a href="download.php">Downloads</a>
+                                    </li>
+
+                                    <li class="nav-item">
+                                        <a href="contact.php">Contact</a>
+                                    </li>
+
+                                </ul>
+                            </div>
+                        </nav>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </header>
+
+
+    <!-- ================= CSS ================= -->
+    <style>
+        .enq-btn {
+            background-color: rgb(254, 103, 25);
+            border: none;
+            color: #fff !important;
+            font-weight: bold;
+            font-size: 15px !important;
+            padding: 2px 10px;
+        }
+
+        @-webkit-keyframes blinker {
+            from {
+                opacity: 1.0;
+            }
+
+            to {
+                opacity: 0.0;
+            }
+        }
+
+        .blink {
+            -webkit-animation: blinker 0.6s infinite alternate;
+        }
+    </style>
+    <!-- PAGE BANNER -->
+    <section id="page-banner" class="pt-105 pb-110 bg_cover" data-overlay="8"
+        style="background-image:url(images/student-development.jpg)">
+        <div class="container">
+            <div class="page-banner-cont">
+                <h2>Student Development & Welfare</h2>
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="#">Home</a></li>
+                    <li class="breadcrumb-item active">Student's Corner</li>
+                    <li class="breadcrumb-item active">ETSA ISF Student Activities</li>
+                </ol>
+            </div>
+        </div>
+    </section>
+
+    <div class="row1" style="width:100%">
+        <div class="col1">
+            <div id="sticky-anchor"></div>
+            <nav class="sidebar1" style="display:block;">
+                <div class="sidebar-container">
+                    <a class="sidebar-head" style="color:white;">E&TC Department</a>
+
+                    <div class="accordion accordion-flush" id="accordionFlushExample">
+
+
+                        <!-- HOME TAB -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingZero">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseZero" aria-expanded="true" aria-controls="collapseZero"
+                                    onclick="window.open('index.php');">
+                                    <strong>Home</strong>
+                                </button>
+                            </h2>
+                        </div>
+
+
+
+                        <!-- ABOUT TAB -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                    <strong>About us</strong>
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne"
+                                data-bs-parent="#accordianExample">
+                                <div class="accordion-body">
+                                    <ul>
+                                        <li class="sidenav-item text-info"><a class=" text-info sidenav-link"
+                                                href="about.php">About Department</a></li>
+                                        <li class="sidenav-item text-info"><a class=" text-info" href="hod.php">HOD
+                                                Desk</a>
+                                        </li>
+                                        <li class="sidenav-item text-info"><a class=" text-info sidenav-link"
+                                                href="infra.php">Infrastructure</a></li>
+                                        <li class="sidenav-item text-info"><a class=" text-info sidenav-link"
+                                                href="bos.php">Board of Studies</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <!-- PEOPLE TAB -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingThree">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseThree" aria-expanded="true" aria-controls="collapseThree">
+                                    <strong>People</strong>
+                                </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <ul>
+                                        <li class="sidenav-item text-info"><a class=" text-info sidenav-link"
+                                                href="faculty.php">Faculty Profile</a></li>
+                                        <li class="sidenav-item text-info"><a class=" text-info"
+                                                href="adminfaculty.php">Admin Staff Profile</a></li>
+                                        <li class="sidenav-item text-info"><a class=" text-info"
+                                                href="achievements.php">Faculty & Staff Achievements</a></li>
+                                        <li class="sidenav-item text-info"><a class=" text-info sidenav-link"
+                                                href="ssindex-staff.php"> Staff Satisfaction Index</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- ACADAMIC TAB -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingFour">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseFour" aria-expanded="true" aria-controls="collapseFour">
+                                    <strong>Academics</strong>
+                                </button>
+                            </h2>
+                            <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <ul>
+                                        <li class="sidenav-item text-info"><a class=" text-info sidenav-link"
+                                                href="academics.php">B. Tech E&TC Engineering</a></li>
+                                        <li class="sidenav-item text-info"><a class=" text-info sidenav-link"
+                                                href="mtechacademics.php">M. Tech E&TC Engineering</a></li>
+                                        <li class="sidenav-item text-info"><a class=" text-info sidenav-link"
+                                                href="phd/index.php">Ph. D E&TC Engineering</a></li>
+                                        <li class="sidenav-item text-info"><a class=" text-info sidenav-link"
+                                                href="syllabi.php">Syllabi</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- RESEARCH TAB -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="flush-headingFive">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseFive" aria-expanded="true" aria-controls="collapseFive">
+                                    <strong>Research</strong>
+                                </button>
+                            </h2>
+                            <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <ul>
+                                        <li class="text-info">
+                                            <a class="sidenav-item text-info" href="researchdev.php">Research and
+                                                Innovation</a>
+                                        </li>
+                                        <li class="text-info">
+                                            <a class="sidenav-item text-info" href="publication.php">Publications and
+                                                Patents</a>
+                                        </li>
+                                        <li class="text-info">
+                                            <a class="sidenav-item text-info" href="workshop.php">Workshops</a>
+                                        </li>
+                                        <li class="text-info">
+                                            <a class="sidenav-item text-info" href="proposal-funding.php">Proposals and
+                                                Funding</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Industry Interactions -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingSeven">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseSeven" aria-expanded="true" aria-controls="collapseSeven"
+                                    onclick="window.open('industry.php');">
+                                    <strong>Industry Interaction</strong>
+                                </button>
+                            </h2>
+                        </div>
+                        <!-- STUDENT CORNER -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingSix">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseSix" aria-expanded="true" aria-controls="collapseSix">
+                                    <strong>Student Corner</strong>
+                                </button>
+                            </h2>
+                            <div id="collapseSix" class="accordion-collapse collapse" aria-labelledby="headingSix"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <ul>
+                                        <li class="sidenav-item text-info"><a class=" text-info"
+                                                href="stdev.php">Student Development and Welfare</a></li>
+                                        <li class="sidenav-item text-info"><a class=" text-info"
+                                                href="stachievements.php">Student Achievements</a></li>
+                                        <!--   <li class="sidenav-item text-info"><a class=" text-info" href="contact">Student  Professional Body Student Development Cells</li>-->
+                                        <li class="sidenav-item text-info"><a class=" text-info" href="artcircle.php">
+                                                Art Circle</a></li>
+                                        <li class="sidenav-item text-info"><a class=" text-info"
+                                                href="ssindex.php">Student Satisfaction Index</a></li>
+                                        <li class="sidenav-item text-info"><a class=" text-info"
+                                                href="sps-student-branch-chapter.php">IEEE SPS Student Branch
+                                                Chapter</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- downloads -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingEight">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseEight" aria-expanded="true" aria-controls="collapseEight"
+                                    onclick="window.open('download.php');">
+                                    <strong>Downloads</strong>
+                                </button>
+                            </h2>
+                        </div>
+                        <!-- Contact -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingNine">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="collapseNine" aria-expanded="true" aria-controls="collapseNine"
+                                    onclick="window.open('contact.php');">
+                                    <strong>Contact</strong>
+                                </button>
+                            </h2>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+
+        <div class="col2">
+            <section class="pt-70 pb-110">
+                <div class="container">
+
+                    <h2 class="sdw-title">E&TC Student Association (ETSA)-ISF Student Forum (ISF), PCCoE Student
+                        Activities A.Y. 2024-25</h2>
+
+                    <div class="table-responsive">
+                        <table class="custom-table">
+                            <thead>
+                                <tr>
+                                    <td>
+                                        <p><strong><span>Sr No.</span></strong></p>
+                                    </td>
+                                    <td>
+                                        <p><strong><span>Activity</span></strong></p>
+                                    </td>
+                                    <td>
+                                        <p><strong><span>Date</span></strong></p>
+                                    </td>
+                                    <td>
+                                        <p><strong><span>No. of Students Benefited</span></strong></p>
+                                    </td>
+                                    <td>
+                                        <p><strong><span>Organization and Name of Resource Person</span></strong></p>
+                                    </td>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <p><span>1</span></p>
+                                    </td>
+                                    <td>
+                                        <p><span>Induction of ETSA, ISF, IEEE SPS Student Chapter</span></p>
+                                    </td>
+                                    <td>
+                                        <p><span>31/08/2024</span></p>
+                                    </td>
+                                    <td>
+                                        <p><span>152</span></p>
+                                    </td>
+                                    <td>
+                                        <p><span>Mr. Yogiraj Deokar</span></p>
+                                        <p><span>Motivational Speaker</span></p>
+                                        <p><span>&nbsp;</span></p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <p><span>2</span></p>
+                                    </td>
+                                    <td>
+                                        <p><span>ML model deployment on Raspberry Pi</span></p>
+                                    </td>
+                                    <td>
+                                        <p><span>22/10/2024</span></p>
+                                    </td>
+                                    <td>
+                                        <p><span>179</span></p>
+                                    </td>
+                                    <td>
+                                        <p><span>Dr. Manish Narkhede</span></p>
+                                        <p><span>Asst. Prof.</span></p>
+                                        <p><span>(E&amp;TC Dept. PCCoE)</span></p>
+                                        <p><span>&nbsp;</span></p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <p><span>3</span></p>
+                                    </td>
+                                    <td>
+                                        <p><span>Shivkalarang: Poster Competition&nbsp;</span></p>
+                                    </td>
+                                    <td>
+                                        <p><span>16/02/2025</span></p>
+                                    </td>
+                                    <td>
+                                        <p><span>170+</span></p>
+                                    </td>
+                                    <td>
+                                        <p><span>Dr. G. N. Kulkarni</span></p>
+                                        <p><span>Dr. K.S. Kinage</span></p>
+                                        <p><span>Judge of</span></p>
+                                        <p><span>Poster Competition</span></p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <p><span>4</span></p>
+                                    </td>
+                                    <td>
+                                        <p><span>Nexus 2025-</span></p>
+                                        <p><span>PCCOE TechFest 2025</span></p>
+                                        <p><span>(E&amp;TC Dept)</span></p>
+                                    </td>
+                                    <td>
+                                        <p><span>&nbsp;7/3/2025 and 8/3/2025</span></p>
+                                    </td>
+                                    <td>
+                                        <p><span>276</span></p>
+                                    </td>
+                                    <td>
+                                        <p><span>Dr. Varsha Degaonkar,</span></p>
+                                        <p><span>Associate Professor, I2IT, Pune</span></p>
+                                        <p><span>Mr. Vaibhav Pathrikar</span></p>
+                                        <p><span>Industry Expert</span></p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <p><span>5</span></p>
+                                    </td>
+                                    <td>
+                                        <p><span>Abhiyantrix 2025: Student Led Conference</span></p>
+                                    </td>
+                                    <td>
+                                        <p><span>21/03/2025 and 22/03/2025</span></p>
+                                    </td>
+                                    <td>
+                                        <p><span>240+</span></p>
+                                    </td>
+                                    <td>
+                                        <p><span>Dr. Anik Kumar Samantha, DS and ML Engineer,&nbsp;</span></p>
+                                        <p><span>Danfoss India Innovation Centre, IEEE SPS Industry
+                                                Representative</span></p>
+                                        <p><span>External Session Chair:</span></p>
+                                        <p><span>Dr. Rishil Chtrala, I2IT Pune</span></p>
+                                        <p><span>&nbsp;</span></p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <p><span>6</span></p>
+                                    </td>
+                                    <td>
+                                        <p><span>Euphoria 2025</span></p>
+                                        <p><span>(Farewell Batch 24-25)</span></p>
+                                    </td>
+                                    <td>
+                                        <p><span>18/04/2025&nbsp;</span></p>
+                                    </td>
+                                    <td>
+                                        <p><span>250+</span></p>
+                                    </td>
+                                    <td>
+                                        <p><span>NA</span></p>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <p>&nbsp;</p>
+                    <h4><strong>Induction of ETSA, ISF, IEEE SPS Student Chapter (31 August 2024)</strong></h4>
+
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/induction-of-etsa-1.png" style="width:300px; height:200px"
+                                    alt="2025-26 Activities">
+                                <br>
+                                <span align="center">Address by Mr. Yogiraj Deokar</span>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/induction-of-etsa-2.png" style="width:300px; height:200px"
+                                    alt="2025-26 Activities">
+                                <br>
+                                <span align="center">Felicitation</span>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/induction-of-etsa-3.png" style="width:300px; height:200px"
+                                    alt="2025-26 Activities">
+                                <br>
+                                <span align="center">Oath Ceremony</span>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/induction-of-etsa-4.png" style="width:300px; height:200px"
+                                    alt="2025-26 Activities">
+                                <br>
+                                <span align="center">New Office Bearers</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p>&nbsp;</p>
+                    <h4><strong>Nexus 2025- PCCoE TechFest 2025 by E&TC Dept (7th and 8th March 2025)</strong></h4>
+
+                    <ul>
+                        <li>RotorX – Two-days drone workshop conducted in collaboration with Team Maverick India,
+                            providing students with hands-on experience in drone technology and aerodynamics.</li>
+                        <li>12- Hour’s Hardware Hackathon – Organized in partnership with Yorbot, this competition
+                            encouraged participants to develop innovative hardware solutions to real-world problems.
+                        </li>
+                        <li>Solo Not Solo – A team-based challenge where participants registered individually and were
+                            later grouped into teams. The event consisted of three rounds designed to test
+                            problem-solving, communication, and teamwork.</li>
+                        <li>Raw and Unfiltered – An electrifying talent showcases where students displayed their hidden
+                            talents, including singing, dancing, magic, comedy, poetry, beatboxing and more.</li>
+                    </ul>
+
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/nexus-2025-1.jpg" style="width:400px; height:300px"
+                                    alt="2025-26 Activities">
+                                <br>
+                                <span align="center">Nexus-2025 Inauguration</span>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/nexus-2025-2.jpg" style="width:400px; height:300px"
+                                    alt="2025-26 Activities">
+                                <br>
+                                <span align="center">Nexus-2025 Events</span>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/nexus-2025-3.jpeg" style="width:400px; height:300px"
+                                    alt="2025-26 Activities">
+                                <br>
+                                <span align="center">RotorX- Two-days drone workshop</span>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/nexus-2025-4.jpeg" style="width:400px; height:300px"
+                                    alt="2025-26 Activities">
+                                <br>
+                                <span align="center">12- Hour’s Hardware Hackathon</span>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/nexus-2025-5.jpeg" style="width:400px; height:300px"
+                                    alt="2025-26 Activities">
+                                <br>
+                                <span align="center">Guest Speaker’s Address</span>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/nexus-2025-6.jpeg" style="width:400px; height:300px"
+                                    alt="2025-26 Activities">
+                                <br>
+                                <span align="center">HOD’s Address</span>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/nexus-2025-7.jpg" style="width:400px; height:300px"
+                                    alt="2025-26 Activities">
+                                <br>
+                                <span align="center">12-Hour’s Hackethon Winners</span>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/nexus-2025-8.jpeg" style="width:400px; height:300px"
+                                    alt="2025-26 Activities">
+                                <br>
+                                <span align="center">Nexus- 2025:Validictory Ceremony</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p>&nbsp;</p>
+                    <h4><strong>Euphoria 2025: Farewell for Batch 24-25(18 th April 2025)</strong></h4>
+
+                    <p>In Euphoria 2025, Mr. Tejas Bhonde and Mr. Tushar Sadanad Alande grabbed the Best Outgoing
+                        student Award of 24_25 batch of E&TC Department.</p>
+
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/euphoria-2025-1.jpeg" style="height:350px"
+                                    alt="2025-26 Activities">
+                                <span align="center">Euphoria 2025:Lamp Lightining</span>
+                                <br>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/euphoria-2025-2.jpeg" style="height:350px"
+                                    alt="2025-26 Activities">
+                                <span align="center">Farewell Performance</span>
+                                <br>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/euphoria-2025-3.jpeg" style="height:350px"
+                                    alt="2025-26 Activities">
+                                <span align="center">Winner’s of Abhiyantrix-2025</span>
+                                <br>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/euphoria-2025-4.jpeg" style="height:350px"
+                                    alt="2025-26 Activities">
+                                <span align="center">Best Student of the Year Award</span>
+                                <br>
+                            </div>
+                        </div>
+                    </div>
+
+                    <br>
+
+                    <h2 class="sdw-title">E&TC Student Association (ETSA) - ISF Student Forum (ISF), PCCoE Events A.Y.
+                        2023-24</h2>
+
+                    <div class="table-responsive">
+                        <table class="custom-table">
+                            <thead>
+                                <tr>
+                                    <td width="53">
+                                        <p><strong>Sr. No.</strong></p>
+                                    </td>
+                                    <td width="136">
+                                        <p><strong>Activity</strong></p>
+                                    </td>
+                                    <td width="94">
+                                        <p><strong>Date</strong></p>
+                                    </td>
+                                    <td width="113">
+                                        <p><strong>No. of Students Benefited</strong></p>
+                                    </td>
+                                    <td width="170">
+                                        <p><strong>Organization and Name of Resource Person</strong></p>
+                                    </td>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td width="53">
+                                        <p>1</p>
+                                    </td>
+                                    <td width="136">
+                                        <p>ETSA-ISF and IEEE-SPS Induction Program</p>
+                                    </td>
+                                    <td width="94">
+                                        <p>13/09/2023</p>
+                                    </td>
+                                    <td width="113">
+                                        <p>228</p>
+                                    </td>
+                                    <td width="170">
+                                        <p>Mr. Sahil Hemnani (Full stack Software Developer &amp; machine learning
+                                            enthusiasts)</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td width="53">
+                                        <p>2.</p>
+                                    </td>
+                                    <td width="136">
+                                        <p>Insights into Jetson Xavier Nx and its Applications</p>
+                                    </td>
+                                    <td width="94">
+                                        <p>22/08/2023</p>
+                                    </td>
+                                    <td width="113">
+                                        <p>12</p>
+                                    </td>
+                                    <td width="170">
+                                        <p>Mr. Aditya Yadav, Software Development Engineer at Josh Software Inc</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td width="53">
+                                        <p>3</p>
+                                    </td>
+                                    <td width="136">
+                                        <p>Auto Expo (Publicity event FestX 3.0</p>
+                                    </td>
+                                    <td width="94">
+                                        <p>12/01/2024</p>
+                                    </td>
+                                    <td width="113">
+                                        <p>2000+</p>
+                                    </td>
+                                    <td width="170">
+                                        <p>-</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td width="53">
+                                        <p>4</p>
+                                    </td>
+                                    <td width="136">
+                                        <p>FestX 3.0: Embedded AI Poster Competition</p>
+                                    </td>
+                                    <td width="94">
+                                        <p>18/01/2024 and 19/01/2024</p>
+                                    </td>
+                                    <td width="113">
+                                        <p>200+</p>
+                                    </td>
+                                    <td width="170">
+                                        <p>Dr. Usha Mehta, Nirama University, Gandhinagar</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td width="53">
+                                        <p>5.</p>
+                                    </td>
+                                    <td width="136">
+                                        <p>Hardware integration with Matlab for Deep learning</p>
+                                    </td>
+                                    <td width="94">
+                                        <p>20/01/2024</p>
+                                    </td>
+                                    <td width="113">
+                                        <p>75</p>
+                                        <p>&nbsp;</p>
+                                    </td>
+                                    <td width="170">
+                                        <p>Mr. Kunal Khandelwal (Application Engineer MathWorks, DesignTech Systems Pvt.
+                                            Ltd)</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td width="53">
+                                        <p>6</p>
+                                    </td>
+                                    <td width="136">
+                                        <p>Abhiyantrix 2024:</p>
+                                        <p>Student Led Conference</p>
+                                    </td>
+                                    <td width="94">
+                                        <p>16/04/2024</p>
+                                    </td>
+                                    <td width="113">
+                                        <p>213</p>
+                                    </td>
+                                    <td width="170">
+                                        <p>-</p>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <p>&nbsp;</p>
+
+                    <p>ETSA-ISF-IEEE-SPS Induction, Address by Mr. Sahil Hemnani, Full stack Software Developer &
+                        machine learning enthusiasts (13th September 2023)</p>
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/sps-induction-1.jpg" class="img-fluid" alt="2025-26 Activities">
+                                <br>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/sps-induction-2.jpg" class="img-fluid" alt="2025-26 Activities">
+                                <br>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p>&nbsp;</p>
+
+                    <p>Session on “Insights into Jetson Xavier Nx and its Applications by Mr. Aditya Yadav, Software
+                        Development Engineer at Josh Software(12th August 2023)</p>
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/josh-software-1.jpg" class="img-fluid" alt="2025-26 Activities">
+                                <br>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/josh-software-2.jpg" class="img-fluid" alt="2025-26 Activities">
+                                <br>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p>&nbsp;</p>
+
+                    <p>Two Day’s Technical Symposium FestX 3.0: Poster Competition on Embedded AI (18th-19th January
+                        2024)</p>
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/technical-symposium-festx-3-1.jpg"
+                                    style="width:400px; height:550px" alt="2025-26 Activities">
+                                <br>
+                                <span align="center">1st prize winning poster</span>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/technical-symposium-festx-3-2.jpg"
+                                    style="width:400px; height:550px" alt="2025-26 Activities">
+                                <br>
+                                <span align="center">2nd prize winning poster</span>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/technical-symposium-festx-3-3.jpg"
+                                    style="width:400px; height:550px" alt="2025-26 Activities">
+                                <br>
+                                <span align="center">3rd prize winning poster</span>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/technical-symposium-festx-3-4.jpeg"
+                                    style="width:400px; height:550px" alt="2025-26 Activities">
+                                <br>
+                                <span align="center">Embedded AI: Poster Competition</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p>&nbsp;</p>
+
+                    <p>Online session on Demonstration on Deep Learning Model Deployment on Raspberry Pi by Mr. Kunal
+                        Khandelwal, Application Engineer MathWorks, DesignTech Systems Pvt. Ltd. (14th October 2023)</p>
+
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/deep-learning-model-deployment-1.jpg" class="img-fluid"
+                                    alt="2025-26 Activities">
+                                <br>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/deep-learning-model-deployment-2.jpg" class="img-fluid"
+                                    alt="2025-26 Activities">
+                                <br>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/deep-learning-model-deployment-3.jpg" class="img-fluid"
+                                    alt="2025-26 Activities">
+                                <br>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/deep-learning-model-deployment-4.jpg" class="img-fluid"
+                                    alt="2025-26 Activities">
+                                <br>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p>&nbsp;</p>
+
+                    <h2 class="sdw-title">E&TC Student Association (ETSA)-ISF Student Forum(ISF), PCCoE Events A.Y.
+                        2022-23</h2>
+
+                    <div class="table-responsive">
+                        <table class="custom-table">
+                            <thead>
+                                <tr>
+                                    <td width="47">
+                                        <p><strong>Sr. No.</strong></p>
+                                    </td>
+                                    <td width="256">
+                                        <p><strong>Activity</strong></p>
+                                    </td>
+                                    <td width="151">
+                                        <p><strong>Date</strong></p>
+                                    </td>
+                                    <td width="76">
+                                        <p><strong>No. of Students Benefited</strong></p>
+                                    </td>
+                                    <td width="132">
+                                        <p><strong>Organization and Name of Resource Person</strong></p>
+                                    </td>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td width="47">
+                                        <p>1.</p>
+                                    </td>
+                                    <td width="256">
+                                        <p>ISF Membership Drive and ETSA Induction Program</p>
+                                    </td>
+                                    <td width="151">
+                                        <p>20<sup>th</sup> August 2022.</p>
+                                        <p>&nbsp;</p>
+                                    </td>
+                                    <td width="76">
+                                        <p>80</p>
+                                    </td>
+                                    <td width="132">
+                                        <p>Dr. D.G. Bhalke</p>
+                                        <p>Hon. Secretary, ISF Pune Centre</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td width="47">
+                                        <p>2.</p>
+                                    </td>
+                                    <td width="256">
+                                        <p>Teacher&rsquo;s Day</p>
+                                    </td>
+                                    <td width="151">
+                                        <p>08th Sept 2022</p>
+                                    </td>
+                                    <td width="76">
+                                        <p>45</p>
+                                    </td>
+                                    <td width="132">
+                                        <p>-</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td width="47">
+                                        <p>3.</p>
+                                    </td>
+                                    <td width="256">
+                                        <p>Engineer&rsquo;s Day Event: Kahoot Quiz</p>
+                                    </td>
+                                    <td width="151">
+                                        <p>14<sup>th</sup> Sept 2022</p>
+                                    </td>
+                                    <td width="76">
+                                        <p>28</p>
+                                    </td>
+                                    <td width="132">
+                                        <p>-</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td width="47">
+                                        <p>4.</p>
+                                    </td>
+                                    <td width="256">
+                                        <p>Engineer&rsquo;s Day Event- Hackerrank&nbsp;</p>
+                                    </td>
+                                    <td width="151">
+                                        <p>14<sup>th</sup> Sept 2022</p>
+                                    </td>
+                                    <td width="76">
+                                        <p>23</p>
+                                    </td>
+                                    <td width="132">
+                                        <p>-</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td width="47">
+                                        <p>5.</p>
+                                    </td>
+                                    <td width="256">
+                                        <p>Engineer&rsquo;s Day Event- E-poster/poster</p>
+                                        <p>presentation</p>
+                                    </td>
+                                    <td width="151">
+                                        <p>15<sup>th</sup> Sept 2022</p>
+                                    </td>
+                                    <td width="76">
+                                        <p>45</p>
+                                    </td>
+                                    <td width="132">
+                                        <p>-</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td width="47">
+                                        <p>6.</p>
+                                    </td>
+                                    <td width="256">
+                                        <p>Engineer&rsquo;s Day Event Valedictory and Guest Lecture on
+                                            &ldquo;Opportunities in Semiconductor Industry&rdquo;</p>
+                                    </td>
+                                    <td width="151">
+                                        <p>16<sup>th</sup> Sept 2022</p>
+                                    </td>
+                                    <td width="76">
+                                        <p>69</p>
+                                    </td>
+                                    <td width="132">
+                                        <p>Mr. Sunil Kharate sir (Seagate pvt Ltd.)</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td width="47">
+                                        <p>7.</p>
+                                    </td>
+                                    <td width="256">
+                                        <p>&nbsp;</p>
+                                        <p>Posterator</p>
+                                    </td>
+                                    <td width="151">
+                                        <p>1<sup>st</sup>&amp; 2<sup>nd</sup> March 2023</p>
+                                    </td>
+                                    <td width="76">
+                                        <p>35</p>
+                                    </td>
+                                    <td width="132">
+                                        <p>-</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td width="47">
+                                        <p>8</p>
+                                    </td>
+                                    <td width="256">
+                                        <p>E-Crossword</p>
+                                    </td>
+                                    <td width="151">
+                                        <p>2nd March 2023</p>
+                                    </td>
+                                    <td width="76">
+                                        <p>86</p>
+                                    </td>
+                                    <td width="132">
+                                        <p>-</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td width="47">
+                                        <p>9</p>
+                                    </td>
+                                    <td width="256">
+                                        <p>Abhiyantrix 23</p>
+                                        <p>Guest lecture on &ldquo;Who will survive in the world of AI? &rdquo;</p>
+                                    </td>
+                                    <td width="151">
+                                        <p>10th April 2023</p>
+                                    </td>
+                                    <td width="76">
+                                        <p>185</p>
+                                    </td>
+                                    <td width="132">
+                                        <p>Mr. Vinayak Pachlag, CEO Vedbiz technologies</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td width="47">
+                                        <p>10</p>
+                                    </td>
+                                    <td width="256">
+                                        <p>Abhiyantrix 23</p>
+                                        <p>Student Led Conference</p>
+                                        <p>Paper Presentation</p>
+                                    </td>
+                                    <td width="151">
+                                        <p>10<sup>th</sup>, 11<sup>th</sup>&nbsp; April 2023</p>
+                                    </td>
+                                    <td width="76">
+                                        <p>165</p>
+                                    </td>
+                                    <td width="132">
+                                        <p>All Session Chairs</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td width="47">
+                                        <p>11</p>
+                                    </td>
+                                    <td width="256">
+                                        <p>Abhiyantrix 23</p>
+                                        <p>Session on &ldquo;Industry Use Cases of Data Analytics&rdquo;</p>
+                                    </td>
+                                    <td width="151">
+                                        <p>11<sup>th</sup> April 2023</p>
+                                    </td>
+                                    <td width="76">
+                                        <p>118</p>
+                                    </td>
+                                    <td width="132">
+                                        <p>Mr. Vishal Jain, Deputy General Manager, VOIS</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td width="47">
+                                        <p>12</p>
+                                    </td>
+                                    <td width="256">
+                                        <p>Farewell 2023</p>
+                                    </td>
+                                    <td width="151">
+                                        <p>26<sup>th</sup> May 2023</p>
+                                    </td>
+                                    <td width="76">
+                                        <p>210</p>
+                                    </td>
+                                    <td width="132">
+                                        <p>-</p>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <p>&nbsp;</p>
+                    <p>&nbsp;</p>
+
+                    <p>1. ETSA Induction Program, ISF Membership Drive followed by address by Dr.D.G.Bhalke (20th August
+                        2022)</p>
+
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/induction-program-1.jpeg" alt="2025-26 Activities">
+                                <br>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/induction-program-2.jpeg" alt="2025-26 Activities">
+                                <br>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p>&nbsp;</p>
+
+                    <p> 2. Teachers Day Celebration (08th Sept, 2022)</p>
+
+                    <div class="row">
+                        <div class="col-lg-12">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/teachers-day-celebration.png" alt="2025-26 Activities">
+                                <br>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p>&nbsp;</p>
+
+                    <p>3. Engineer’s Day Celebration (14th and 15th September 2022) <br>
+                        Organised online quiz (kahoot) competition, E-poster/ poster presentation competition, Hacker
+                        rank(online), Project Prototype/Idea etc. These competitions conducted on <br>
+                        On 16th September 2022 ETSA-ISF organised the Prize distribution ceremony followed by guest
+                        lecture delivered by Mr. Sunil Kharate, Seagate pvt Ltd.
+                    </p>
+
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/engineers-day-celebration-1.jpeg" alt="2025-26 Activities">
+                                <br>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/engineers-day-celebration-2.jpg" alt="2025-26 Activities">
+                                <br>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p>&nbsp;</p>
+
+                    <p><strong>Abhiyantrix’23 (10th April 2023 and 11th April 2023)</strong></p>
+
+                    <p>First two days student led Conference, “Abhiyantrix’23,” organized by Electronics and
+                        Telecommunication Student Association (ETSA) in association with IETE-PCCOE Student Forum and
+                        Technically sponsored by IEEE SPS Chapter on 10th April 2023 and 11th April 2023.</p>
+
+                    <ul>
+                        <li>Inauguration and a session on “Who will survive in the world of AI?” by Mr. Vinayak Pachlag
+                            (CEO of Vedbiz Technologies, YouTube Channel Think Bank).</li>
+                        <li>In this conference, there were 6 tracks; VLSI and Embedded systems, Communication, and
+                            Signal Processing, AIML and Cloud Computing, Energy and Automation</li>
+                        <li>Valedictory Keynote session was there by Mr. Vishal Jain, Deputy General Manager of VoIS, on
+                            “Industry use cases of Data Analytics.”</li>
+                    </ul>
+
+                    <p><strong>Glimpses of the Event:</strong></p>
+
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/abhiyantrix-23-1.jpeg" style="width:450px; height:400px"
+                                    alt="2025-26 Activities">
+                                <br>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/abhiyantrix-23-2.jpeg" style="width:450px; height:400px"
+                                    alt="2025-26 Activities">
+                                <br>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/abhiyantrix-23-3.jpg" style="width:450px; height:400px"
+                                    alt="2025-26 Activities">
+                                <br>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/abhiyantrix-23-4.jpeg" style="width:450px; height:400px"
+                                    alt="2025-26 Activities">
+                                <br>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/abhiyantrix-23-5.jpeg" style="width:450px; height:400px"
+                                    alt="2025-26 Activities">
+                                <br>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="singel-patnar text-center mt-40">
+                                <img src="images/etsa/abhiyantrix-23-6.jpg" style="width:450px; height:400px"
+                                    alt="2025-26 Activities">
+                                <br>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="table-responsive">
+                        <table class="custom-table">
+                            <thead>
+                                <tr>
+                                    <td width="40">
+                                        <p><strong>Sr No.</strong></p>
+                                    </td>
+                                    <td width="76">
+                                        <p><strong>Group Id</strong></p>
+                                    </td>
+                                    <td width="132">
+                                        <p><strong>Name of Participants</strong></p>
+                                    </td>
+                                    <td width="104">
+                                        <p><strong>Track Name</strong></p>
+                                    </td>
+                                    <td width="94">
+                                        <p><strong>Position</strong></p>
+                                    </td>
+                                    <td width="122">
+                                        <p><strong>Guide Name</strong></p>
+                                    </td>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td rowspan="2" width="40">
+                                        <p>1.</p>
+                                    </td>
+                                    <td width="76">
+                                        <p>VES1</p>
+                                    </td>
+                                    <td width="132">
+                                        <p>Tushar Alase, Riddhi</p>
+                                        <p>Jagtap, Rushikesh Patil.</p>
+                                    </td>
+                                    <td rowspan="2" width="104">
+                                        <p>VlSI And Embedded System</p>
+                                    </td>
+                                    <td width="94">
+                                        <p>Winner</p>
+                                    </td>
+                                    <td width="122">
+                                        <p>Mr. M M Narkhede</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td width="76">
+                                        <p>VES5</p>
+                                    </td>
+                                    <td width="132">
+                                        <p>Om Sarulkar</p>
+                                    </td>
+                                    <td width="94">
+                                        <p>Runner Up</p>
+                                    </td>
+                                    <td width="122">
+                                        <p>Mrs. Mrunalini</p>
+                                        <p>Bhandarkar</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td rowspan="2" width="40">
+                                        <p>2</p>
+                                    </td>
+                                    <td width="76">
+                                        <p>CSP5</p>
+                                    </td>
+                                    <td width="132">
+                                        <p>Shruti Bhavsar, Rugved Futane,</p>
+                                        <p>Khusendra Patil</p>
+                                    </td>
+                                    <td rowspan="2" width="104">
+                                        <p>Communication And Signal Processing</p>
+                                    </td>
+                                    <td width="94">
+                                        <p>Winner</p>
+                                    </td>
+                                    <td width="122">
+                                        <p>A S Pawar</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td width="76">
+                                        <p>CSP2</p>
+                                    </td>
+                                    <td width="132">
+                                        <p>Uday Badhe, Snehal</p>
+                                        <p>Pande, Atharva Lele</p>
+                                    </td>
+                                    <td width="94">
+                                        <p>Runner Up</p>
+                                    </td>
+                                    <td width="122">
+                                        <p>S Y Sawant</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td rowspan="2" width="40">
+                                        <p>3</p>
+                                    </td>
+                                    <td width="76">
+                                        <p>AM4</p>
+                                    </td>
+                                    <td width="132">
+                                        <p>Vaishnavi Mali, Pushkar Mahajan,</p>
+                                        <p>Darshan Khope</p>
+                                    </td>
+                                    <td rowspan="2" width="104">
+                                        <p>Aiml And Cloud Computing</p>
+                                    </td>
+                                    <td width="94">
+                                        <p>Winner</p>
+                                    </td>
+                                    <td width="122">
+                                        <p>Dr Rajani P K</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td width="76">
+                                        <p>AM5</p>
+                                    </td>
+                                    <td width="132">
+                                        <p>Guruprasad</p>
+                                        <p>Deshpande, Jayesh Kolhe, Vishal</p>
+                                    </td>
+                                    <td width="94">
+                                        <p>Runner Up</p>
+                                    </td>
+                                    <td width="122">
+                                        <p>Dr Rajani P K</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td rowspan="3" width="40">
+                                        <p>4</p>
+                                    </td>
+                                    <td width="76">
+                                        <p>EA17</p>
+                                    </td>
+                                    <td width="132">
+                                        <p>Vaishnavi Patil, Sejal Rathod, Mukund</p>
+                                        <p>Suravase</p>
+                                    </td>
+                                    <td rowspan="3" width="104">
+                                        <p>Energy And Automation</p>
+                                    </td>
+                                    <td width="94">
+                                        <p>Winner</p>
+                                    </td>
+                                    <td width="122">
+                                        <p>Dr D S Khurge</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td width="76">
+                                        <p>EA20</p>
+                                    </td>
+                                    <td width="132">
+                                        <p>Vaishnavi Patil, Sejal Rathod, Mukund</p>
+                                        <p>Suravase</p>
+                                    </td>
+                                    <td width="94">
+                                        <p>1st Runner Up</p>
+                                    </td>
+                                    <td width="122">
+                                        <p>P R Sonawane</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td width="76">
+                                        <p>EA7</p>
+                                    </td>
+                                    <td width="132">
+                                        <p>Pratik Shetti,</p>
+                                        <p>Rudresh Shrirao, Madhav Pujari</p>
+                                    </td>
+                                    <td width="94">
+                                        <p>2nd Runner Up</p>
+                                    </td>
+                                    <td width="122">
+                                        <p>P V Sontakke</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td width="40">
+                                        <p>5</p>
+                                    </td>
+                                    <td width="76">
+                                        <p>RS1</p>
+                                    </td>
+                                    <td width="132">
+                                        <p>Aishwarya Dhol,</p>
+                                        <p>Vaishnavi Avhad, Pravin Choure</p>
+                                    </td>
+                                    <td width="104">
+                                        <p>Research Case Study</p>
+                                    </td>
+                                    <td width="94">
+                                        <p>Winner</p>
+                                    </td>
+                                    <td width="122">
+                                        <p>Mr G R. Rahate</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td rowspan="2" width="40">
+                                        <p>6</p>
+                                    </td>
+                                    <td width="76">
+                                        <p>ET8</p>
+                                    </td>
+                                    <td width="132">
+                                        <p>Arnav Kulkarni,</p>
+                                        <p>Shubham Joshi</p>
+                                    </td>
+                                    <td rowspan="2" width="104">
+                                        <p>Emerging Technology</p>
+                                    </td>
+                                    <td width="94">
+                                        <p>Winner</p>
+                                    </td>
+                                    <td width="122">
+                                        <p>Dr M T Kolte</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td width="76">
+                                        <p>ET7</p>
+                                    </td>
+                                    <td width="132">
+                                        <p>Disha Kolte,</p>
+                                        <p>Vaishnavi Nikam And Vaishnavi Dube.</p>
+                                    </td>
+                                    <td width="94">
+                                        <p>Runner Up</p>
+                                    </td>
+                                    <td width="122">
+                                        <p>A. S. Gadhe</p>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- font awesome link -->
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+
+
+            <footer id="footer-part">
+                <div class="footer-top">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-lg-3 col-md-3 col-sm-6">
+                                <div class="footer-link mt-20">
+                                    <div class="footer-title pb-10">
+                                        <h6>Quicklinks</h6>
+                                    </div>
+                                    <ul>
+                                        <li><a href="index.php"><i class="fa fa-angle-right"></i>Home</a></li>
+                                        <li><a href="http://www.pccoepune.com/best-engineering-college-in-akurdi.php"><i
+                                                    class="fa fa-angle-right"></i>About PCCOE</a></li>
+                                        <li><a href="about.php"><i class="fa fa-angle-right"></i>About Us</a></li>
+                                        <li><a href="https://entc.pccoepune.com/contact.php"><i
+                                                    class="fa fa-angle-right"></i>Contact Us</a></li>
+                                    </ul>
+                                </div> <!-- footer link -->
+                            </div>
+                            <div class="col-lg-4 col-md-3">
+                                <div class="footer-link support mt-20">
+                                    <div class="footer-title pb-15">
+                                        <h6><i class="fa fa-map-marker"></i> Location</h6>
+                                    </div>
+                                    <div class="map">
+                                        <iframe
+                                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3780.2732828065427!2d73.75945111484475!3d18.651728787332683!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2b9e76c8fa205%3A0x1b210131915734fd!2sPCCOE%20-%20Pimpri%20Chinchwad%20College%20Of%20Engineering!5e0!3m2!1sen!2sin!4v1633337820818!5m2!1sen!2sin"
+                                            style="border:0;height:200px;width:100%;" allowfullscreen=""
+                                            loading="lazy"></iframe>
+                                    </div>
+                                </div> <!-- support -->
+                            </div>
+                            <div class="col-lg-5 col-md-3">
+                                <div class="footer-address mt-20">
+                                    <div class="footer-title pb-25">
+                                        <h6>Contact Us</h6>
+                                    </div>
+                                    <ul>
+                                        <li>
+                                            <div class="icon">
+                                                <i class="fa fa-home"></i>
+                                            </div>
+                                            <div class="cont">
+                                                <p>Pimpri Chinchwad College Of Engineering, Sector -26, Pradhikaran,
+                                                    Nigdi, Near
+                                                    Akurdi Railway Station, Pune - 411 044.</p>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="icon">
+                                                <i class="fa fa-phone"></i>
+                                            </div>
+                                            <div class="cont">
+                                                <p>+91 9960984347</p>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="icon">
+                                                <i class="fa fa-envelope"></i>
+                                            </div>
+                                            <div class="cont">
+                                                <p>pccoeadmin@gmail.com</p>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </div> <!-- footer address -->
+                            </div>
+                        </div> <!-- row -->
+                    </div> <!-- container -->
+                </div> <!-- footer top -->
+
+                <div style="background-color: #07294d;">
+                    <div class="social-media">
+                        <div class="footer-about mt-20">
+                            <center>
+                                <div class="logo">
+                                </div>
+                            </center>
+                            <h5 style="color:#fff;" "="">Do visit our social media handles </h5>
+            <ul class=" mt-20">
+                                <li><a href="https://www.facebook.com/pages/PCCOE/725095680876531" target="_blank"><i
+                                            class="fab fa-facebook"></i></a></li>
+                                <li><a href="https://twitter.com/pccoe_pune" target="_blank"> <i
+                                            class="fab fa-twitter"></i></a></li>
+                                <li><a href="https://www.youtube.com/channel/UCQiPDETOiteTLmAvvPk1WjA"
+                                        target="_blank"><i class="fab fa-youtube"></i></a></li>
+                                <li><a href="https://www.instagram.com/pccoepune/" target="_blank"><i
+                                            class="fab fa-instagram"></i></a></li>
+                                </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="background-color: #07294d;">
+                    <div class="container">
+                        <div class="row">
+                            <br><br>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="wmh-footer">
+                    <div class="wmh-mlr-90">
+                        <div class="wmh-row">
+                            <div class="wmh-wdt-50">
+                                <div class="wmh-plr-15">
+                                    <span align="left">Copyright @2026 Pimpri Chinchwad College of Engineering
+                                        <b>(PCCOE)</b></span>
+                                </div>
+                            </div>
+                            <div class="wmh-wdt-50">
+                                <div class="wmh-plr-15">
+                                    <div class="tright">
+                                        <span>Designed &amp; Developed by <b>Digital Marketing Team, PCET</b></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="wmh-cleardiv"></div>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+
+            <!--====== FOOTER PART ENDS ======-->
+
+            <!--====== BACK TO TP PART START ======-->
+
+            <a href="#" class="back-to-top"><i class="fa fa-angle-up"></i></a>
+
+            <!--====== BACK TO TP PART ENDS ======--><!--====== jquery js ======-->
+            <script src="js/vendor/modernizr-3.6.0.min.js"></script>
+            <script src="js/vendor/jquery-1.12.4.min.js"></script>
+
+            <!--====== Bootstrap js ======-->
+            <script src="js/bootstrap.min.js"></script>
+
+            <!--====== Slick js ======-->
+            <script src="js/slick.min.js"></script>
+
+            <!--====== Magnific Popup js ======-->
+            <script src="js/jquery.magnific-popup.min.js"></script>
+
+            <!--====== Counter Up js ======-->
+            <script src="js/waypoints.min.js"></script>
+            <script src="js/jquery.counterup.min.js"></script>
+
+            <!--====== Nice Select js ======-->
+            <script src="js/jquery.nice-select.min.js"></script>
+
+            <!--====== Nice Number js ======-->
+            <script src="js/jquery.nice-number.min.js"></script>
+
+            <!--====== Count Down js ======-->
+            <script src="js/jquery.countdown.min.js"></script>
+
+            <!--====== Validator js ======-->
+            <script src="js/validator.min.js"></script>
+
+            <!--====== Ajax Contact js ======-->
+            <script src="js/ajax-contact.js"></script>
+
+            <!--====== Main js ======-->
+            <script src="js/main.js"></script>
+
+            <!--====== Map js ======-->
+            <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDC3Ip9iVC0nIxC6V14CKLQ1HZNF_65qEQ"></script>
+            <script src="js/map-script.js"></script>
+
+</body>
+
+</html>

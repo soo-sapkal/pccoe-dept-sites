@@ -1,0 +1,668 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+    <!--====== Required meta tags ======-->
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="description" content="">
+
+    <!--====== Animate css ======-->
+    <link rel="stylesheet" href="css/header.css">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!--====== Title ======-->
+    <title>Ph.D in E&TC Engineering - Admissions & Research | PCCoE</title>
+    <meta name="description" content="Join PCCoE's NAAC A-grade Ph.D in Electronics & Telecommunication. Explore guides, coursework, labs & apply online for 2025 admissions.">
+    <meta name="keywords" content="Ph.D E&TC Engineering, PCCoE PhD admission, PhD guides Electronics Pune, NAAC A grade research, AICTE approved PhD program, autonomous institute PhD, SPPU affiliated PhD, research infrastructure PCCoE, PhD coursework details, apply online PhD 2025">
+
+    <!--====== Favicon Icon ======-->
+    <link rel="shortcut icon" href="images/pccoe-logo.png" type="image/png">
+
+    <!--====== Slick css ======-->
+    <link rel="stylesheet" href="css/slick.css">
+
+    <!--====== Animate css ======-->
+    <link rel="stylesheet" href="css/animate.css">
+
+    <!--====== Nice Select css ======-->
+    <link rel="stylesheet" href="css/nice-select.css">
+
+    <!--====== Nice Number css ======-->
+    <link rel="stylesheet" href="css/jquery.nice-number.min.css">
+
+    <!--====== Magnific Popup css ======-->
+    <link rel="stylesheet" href="css/magnific-popup.css">
+
+    <!--====== Bootstrap css ======-->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+    <!--====== Fontawesome css ======-->
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+
+    <!--====== Default css ======-->
+    <link rel="stylesheet" href="css/default.css">
+
+    <!--====== Style css ======-->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!--====== Responsive css ======-->
+    <link rel="stylesheet" href="css/responsive.css">
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous">
+    </script>
+
+    <style>
+        .back-to-top {
+            position: fixed;
+            left: 20px;
+        }
+
+        table,
+        th,
+        td {
+            border: 2px solid black;
+        }
+
+        td {
+            text-align: left !important;
+        }
+
+        .container table,
+        th,
+        td {
+            text-align: center;
+            padding: 0px;
+            border: 0px solid #313138;
+        }
+
+        /* .table-bordered td, .table-bordered th {
+            border: 1px solid #07294d;
+        } */
+
+        span {
+            text-align: right;
+        }
+
+        .navigation {
+            background-color: #3dc3db
+        }
+    </style>
+	<!-- Google tag (gtag.js) --> <script async src="https://www.googletagmanager.com/gtag/js?id=G-8YX3VDHV2J"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-8YX3VDHV2J'); </script></head>
+
+<body>
+
+
+    <!--====== HEADER PART ENDS ======-->
+
+    
+<header>
+
+<!-- ================= TOP STRIP ================= -->
+<div class="wmh-top-strip">
+    <div class="container">		 
+        <div class="row">
+        
+            <div class="col-xs-12 col-sm-4 col-md-4 col-lg-4 px-15">
+                <i class="fa fa-phone fa-rotate-90"></i>
+                <a href="tel:+91-8087174347">+91 - 8087174347</a> |
+                <i class="fa fa-envelope"></i>
+                <a href="mailto:pccoeadmin@gmail.com">pccoeadmin@gmail.com</a>
+            </div>
+
+            <div class="col-xs-12 col-sm-8 col-md-8 col-lg-8 px-15">
+                <div class="tright">
+                    <a class="button ia-enq-btn blink" href="http://www.pccoepune.com/international-admissions.php" target="_blank">International Admission Enquiry</a> |
+                    <a class="button enq-btn blink" href="https://forms.zohopublic.in/dmteampcco1/form/PCETForm/formperma/tYvqjs2MVyQV3phz1vyaomCABN2zsmOV12BKDcKD3ck" target="_blank">Admission Enquiry</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- ================= LOGO ================= -->
+<div class="container">		 
+    <div class="row pt-10">
+    
+        <div class="col-sm-2 px-15 wmh-logo">
+            <a href="index.php">
+                <img src="images/pccoe-logo/pccoe-logo.webp" width="100px">
+            </a>
+        </div>
+
+        <div class="col-sm-8 px-15 text-center">
+            <div class="wmh_header1">PIMPRI CHINCHWAD EDUCATION TRUST's</div>
+            <div class="wmh_header2">PIMPRI CHINCHWAD COLLEGE OF ENGINEERING</div>                				
+            <div class="wmh_para">
+                <i>
+                    <span><strong>NBA</strong> Accredited</span> |
+                    <span><strong>NAAC</strong> A Grade</span> |
+                    <span>Autonomous Institute</span> |
+                    <span>AICTE Approved</span>
+                </i>
+            </div> 
+            <h2 style="color:#005bab;">Department of Electronics and Telecommunication</h2>
+        </div>
+
+        <div class="col-sm-2 px-15 text-end">
+            <a href="http://pcet.org.in/" target="_blank">
+                <img src="images/pccoe-logo/pcet-trust-logo.webp" width="100px">
+            </a>
+        </div>
+
+    </div>
+</div>
+
+
+<!-- ================= NAVIGATION ================= -->
+<div style="z-index:5999;" class="navigation">
+    <div class="container">
+        <div class="row">
+            <div style="padding-left:5px;" class="col-md-12 col-md-10 col-sm-9 col">
+                
+                <nav class="navbar navbar-expand-lg">
+                    
+                    <!-- Mobile Toggle -->
+                    <button class="navbar-toggler" type="button" data-toggle="collapse" 
+                        data-target="#navbarSupportedContent">
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+
+                    <!-- Menu -->
+                    <div class="collapse navbar-collapse sub-menu-bar" id="navbarSupportedContent">
+                        <ul class="navbar-nav mr-auto">
+
+                            <li class="nav-item">
+                                <a href="index.php">Home</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a>About us</a>
+                                <ul class="sub-menu">
+                                    <li><a href="about.php">About Department</a></li>
+                                    <li><a href="hod.php">HOD Desk</a></li>
+                                    <li><a href="infra.php">Infrastructure</a></li>
+                                    <li><a href="bos.php">Board of Studies</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="nav-item">
+                                <a>People</a>
+                                <ul class="sub-menu">
+                                    <li><a href="faculty.php">Faculty Profile</a></li>
+                                    <li><a href="adminfaculty.php">Admin Staff Profile</a></li>
+                                    <li><a href="achievements.php">Faculty & Staff Achievements</a></li>
+                                    <li><a href="ssindex-staff.php">Staff Satisfaction</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="nav-item">
+                                <a>Academics</a>
+                                <ul class="sub-menu">
+                                    <li><a href="academics.php">B. Tech E&TC Engineering</a></li>
+                                    <li><a href="mtechabout.php">M. Tech E&TC Engineering</a></li>
+                                    <li><a href="phd-home.php">Ph.D E&TC Engineering</a></li>
+                                    <li><a href="syllabi.php">Syllabi</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="nav-item">
+                                <a>Research</a>
+                                <ul class="sub-menu">
+                                    <li><a href="researchdev.php">Research and Innovation</a></li>
+                                    <li><a href="publication.php">Publications and Patents</a></li>
+                                    <li><a href="workshop.php">Workshops</a></li>
+                                    <li><a href="proposal-funding.php">Proposals and Funding</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="nav-item">
+                                <a href="ipr.php">IPR</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a href="industry.php">Industry Interaction</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a>Student Corner</a>
+                                <ul class="sub-menu">
+                                    <li><a href="stdev.php">Student Development and Welfare</a></li>
+                                    <li><a href="stachievements.php">Student Achievements</a></li>
+                                    <li><a href="etsa.php">ETSA</a></li>
+                                    <li><a href="artcircle.php">Art Circle</a></li>
+                                    <li><a href="ssindex.php">Student Satisfaction Index</a></li>
+                                    <li><a href="sps-student-branch-chapter.php">IEEE SPS Student Branch Chapter</a></li>
+                                    <li><a href="etsa-isf-student-activities.php">ETSA ISF Student Activities</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="nav-item">
+                                <a href="download.php">Downloads</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a href="contact.php">Contact</a>
+                            </li>
+
+                        </ul>
+                    </div>
+                </nav>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+</header>
+
+
+<!-- ================= CSS ================= -->
+<style>
+.enq-btn {
+    background-color: rgb(254, 103, 25);
+    border: none;
+    color: #fff !important;
+    font-weight: bold;
+    font-size: 15px !important;
+    padding: 2px 10px;
+}
+
+@-webkit-keyframes blinker {
+    from { opacity: 1.0; }
+    to { opacity: 0.0; }
+}
+
+.blink {
+    -webkit-animation: blinker 0.6s infinite alternate;
+}
+</style>    <!--====== PAGE BANNER PART START ======-->
+
+
+    <section id="page-banner" class="pt-105 pb-110 bg_cover" data-overlay="8" style="background-attachment: fixed;background-image: url(../images/infra1.jpg)">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="page-banner-cont">
+                        <h2>E&TC Engineering Ph.D</h2>
+                        <nav aria-label="breadcrumb">
+                            <ol class="breadcrumb">
+                                <li class="breadcrumb-item"><a href="#">Home</a></li>
+                                <li class="breadcrumb-item"><a href="#">Ph.D</a></li>
+                                <li class="breadcrumb-item active" aria-current="page">E&TC Engineering Ph.D</li>
+                            </ol>
+                        </nav>
+                    </div> <!-- page banner cont -->
+                </div>
+            </div> <!-- row -->
+        </div> <!-- container -->
+    </section>
+
+    <!--====== PAGE BANNER PART ENDS ======-->
+
+    <div class="row1" style="width:100%">
+    <div class="col1">
+        <div id="sticky-anchor"></div>
+        <nav class="sidebar1 " style="display:block;">
+            <style>
+                #accordionPhd .accordion-button::after {
+                    display: none !important;
+                }
+                #accordionPhd .accordion-button {
+                    padding: 15px 20px;
+                }
+            </style>
+            <div style="background-color: #07294d; color: white; padding: 15px 20px; font-weight: bold; font-size: 16px; border-bottom: 1px solid #06213f; margin-top: 50px;">
+                Ph.D. E&TC Department
+            </div>
+
+
+            <!--                 
+            <div class="col-md-3" >
+                <div class="row">
+                    <div class="col-md-12">
+                    <div class="card"> -->
+
+            <div class="accordion accordion-flush" id="accordionPhd">
+                <!-- Ph.D. HOME -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" onclick="location.href='phd-home.php';">
+                            <strong>Ph.D. Home</strong>
+                        </button>
+                    </h2>
+                </div>
+
+                <!-- E&TC Ph.D. -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" onclick="location.href='phd.php';">
+                            <strong>E&TC Engineering Ph.D.</strong>
+                        </button>
+                    </h2>
+                </div>
+
+                <!-- Coordinator Desk -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" onclick="location.href='co-ordinator_desk.php';">
+                            <strong>Coordinator Desk</strong>
+                        </button>
+                    </h2>
+                </div>
+
+                <!-- Guides & Vacancy -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" onclick="location.href='phd_guides.php';">
+                            <strong>Ph.D. Guides & Vacancy</strong>
+                        </button>
+                    </h2>
+                </div>
+
+                <!-- Coursework Details -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" onclick="location.href='coursework_details.php';">
+                            <strong>Coursework Details</strong>
+                        </button>
+                    </h2>
+                </div>
+
+                <!-- Infrastructure & Facilities -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" onclick="location.href='infrastructure.php';">
+                            <strong>Infrastructure & Facilities</strong>
+                        </button>
+                    </h2>
+                </div>
+
+                <!-- Downloads & Notices -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" onclick="location.href='download.php';">
+                            <strong>Downloads & Notices</strong>
+                        </button>
+                    </h2>
+                </div>
+            </div>
+
+            </div>
+            <!-- </div>
+   </div>
+   </div>
+</div> -->
+
+
+        </nav>
+    </div>
+
+    <div class="col2">
+        <div>
+            <div>
+                <div>
+    <!--====== ABOUT PART START ======-->
+
+
+    <div class="container" style="padding-top:50px; padding-bottom: 50px;">
+        <div class="container mb-4">
+            <center>
+                <h2 style="color: #07294d;">Ph.D. Research at the Department of E&TC Engineering</h2>
+            </center>
+        </div>
+
+        <div class="row g-4 mb-5">
+            <!-- Feature Card 1 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100" style="border: 1px solid #ddd; border-top: 3px solid #07294d;">
+                    <div class="card-body p-4 text-center">
+                        <i class="fa fa-graduation-cap mb-3" style="font-size: 24px; color: #07294d;"></i>
+                        <h5 class="mb-3" style="color: #07294d;">Academic Excellence</h5>
+                        <p class="para1" style="font-size: 0.95rem;">Encouraging motivated scholars to pursue advanced studies and solve complex technological challenges through a strong research culture.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feature Card 2 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100" style="border: 1px solid #ddd; border-top: 3px solid #07294d;">
+                    <div class="card-body p-4 text-center">
+                        <i class="fa fa-microchip mb-3" style="font-size: 24px; color: #07294d;"></i>
+                        <h5 class="mb-3" style="color: #07294d;">Emerging Domains</h5>
+                        <p class="para1" style="font-size: 0.95rem;">Specialized research in Communication, VLSI, Embedded Systems, IoT, AI, and Next-Gen Wireless technologies.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feature Card 3 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100" style="border: 1px solid #ddd; border-top: 3px solid #07294d;">
+                    <div class="card-body p-4 text-center">
+                        <i class="fa fa-handshake-o mb-3" style="font-size: 24px; color: #07294d;"></i>
+                        <h5 class="mb-3" style="color: #07294d;">Professional Support</h5>
+                        <p class="para1" style="font-size: 0.95rem;">Comprehensive guidance in research proposal writing, scientific publications, and patent filing via our R&D Centre.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feature Card 4 -->
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100" style="border: 1px solid #ddd; border-top: 3px solid #07294d;">
+                    <div class="card-body p-4 text-center">
+                        <i class="fa fa-cogs mb-3" style="font-size: 24px; color: #07294d;"></i>
+                        <h5 class="mb-3" style="color: #07294d;">Global Ecosystem</h5>
+                        <p class="para1" style="font-size: 0.95rem;">Access to state-of-the-art labs, advanced software, digital libraries, and collaboration with top industry organizations.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row pt-40">
+            <div class="col-lg-6">
+                <div class="p-4" style="border: 1px solid #eee; background-color: #fcfcfc;">
+                    <h4 class="mb-4" style="color: #07294d;">Highlights of the Ph.D. Programme</h4>
+                    <ul class="para1">
+                        <li class="mb-2">Experienced domain experts & research supervisors</li>
+                        <li class="mb-2">Dedicated research laboratories (VLSI, IoT, etc.)</li>
+                        <li class="mb-2">Access to modern infrastructure and instruments</li>
+                        <li class="mb-2">Funded and industry-sponsored research projects</li>
+                        <li class="mb-2">Support for patent filing and publications</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="p-4">
+                    <p class="para1 text-justify">
+                        The Research and Development Centre regularly conducts progress review meetings for Ph.D. scholars. We ensure that our scholars disseminate their research outcomes through high-quality journals and international conferences, building a legacy of innovation.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Shared Quick Links Section -->
+            </div>
+        <!--====== FOOTER PART START ======-->
+
+
+        <!-- font awesome link -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+
+
+<footer id="footer-part">
+    <div class="footer-top">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-3 col-sm-6">
+                    <div class="footer-link mt-20">
+                        <div class="footer-title pb-10">
+                            <h6>Quicklinks</h6>
+                        </div>
+                        <ul>
+                            <li><a href="index.php"><i class="fa fa-angle-right"></i>Home</a></li>
+                            <li><a href="http://www.pccoepune.com/best-engineering-college-in-akurdi.php"><i class="fa fa-angle-right"></i>About PCCOE</a></li>
+                            <li><a href="about.php"><i class="fa fa-angle-right"></i>About Us</a></li>
+                            <li><a href="https://entc.pccoepune.com/contact.php"><i class="fa fa-angle-right"></i>Contact Us</a></li>
+                        </ul>
+                    </div> <!-- footer link -->
+                </div>
+                <div class="col-lg-4 col-md-3">
+                    <div class="footer-link support mt-20">
+                        <div class="footer-title pb-15">
+                            <h6><i class="fa fa-map-marker"></i> Location</h6>
+                        </div>
+                        <div class="map">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3780.2732828065427!2d73.75945111484475!3d18.651728787332683!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2b9e76c8fa205%3A0x1b210131915734fd!2sPCCOE%20-%20Pimpri%20Chinchwad%20College%20Of%20Engineering!5e0!3m2!1sen!2sin!4v1633337820818!5m2!1sen!2sin" style="border:0;height:200px;width:100%;" allowfullscreen="" loading="lazy"></iframe>
+                        </div>
+                    </div> <!-- support -->
+                </div>
+                <div class="col-lg-5 col-md-3">
+                    <div class="footer-address mt-20">
+                        <div class="footer-title pb-25">
+                            <h6>Contact Us</h6>
+                        </div>
+                        <ul>
+                            <li>
+                                <div class="icon">
+                                    <i class="fa fa-home"></i>
+                                </div>
+                                <div class="cont">
+                                    <p>Pimpri Chinchwad College Of Engineering, Sector -26, Pradhikaran, Nigdi, Near
+                                        Akurdi Railway Station, Pune - 411 044.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="icon">
+                                    <i class="fa fa-phone"></i>
+                                </div>
+                                <div class="cont">
+                                    <p>+91 9960984347</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="icon">
+                                    <i class="fa fa-envelope"></i>
+                                </div>
+                                <div class="cont">
+                                    <p>pccoeadmin@gmail.com</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div> <!-- footer address -->
+                </div>
+            </div> <!-- row -->
+        </div> <!-- container -->
+    </div> <!-- footer top -->
+
+<div style="background-color: #07294d;">
+<div class="social-media">
+    <div class="footer-about mt-20">
+        <center>
+            <div class="logo">
+            </div>
+        </center>
+            <h5 style="color:#fff;" "="">Do visit our social media handles </h5>
+            <ul class="mt-20">
+                <li><a href="https://www.facebook.com/pages/PCCOE/725095680876531" target="_blank"><i class="fab fa-facebook"></i></a></li>
+                <li><a href="https://twitter.com/pccoe_pune" target="_blank"> <i class="fab fa-twitter"></i></a></li>
+                <li><a href="https://www.youtube.com/channel/UCQiPDETOiteTLmAvvPk1WjA" target="_blank"><i class="fab fa-youtube"></i></a></li>
+                <li><a href="https://www.instagram.com/pccoepune/" target="_blank"><i class="fab fa-instagram"></i></a></li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<div style="background-color: #07294d;">
+        <div class="container">
+            <div class="row">
+               <br><br>
+            </div>
+        </div>
+    </div>
+    
+    
+    <div class="wmh-footer">
+        <div class="wmh-mlr-90">
+            <div class="wmh-row">
+                <div class="wmh-wdt-50">
+                    <div class="wmh-plr-15">
+                        <span align="left">Copyright @2026 Pimpri Chinchwad College of Engineering
+                            <b>(PCCOE)</b></span>
+                    </div>
+                </div>
+                <div class="wmh-wdt-50">
+                    <div class="wmh-plr-15">
+                        <div class="tright">
+                            <span>Designed &amp; Developed by <b>Digital Marketing Team, PCET</b></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="wmh-cleardiv"></div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!--====== FOOTER PART ENDS ======-->
+
+<!--====== BACK TO TP PART START ======-->
+
+<a href="#" class="back-to-top"><i class="fa fa-angle-up"></i></a>
+
+<!--====== BACK TO TP PART ENDS ======-->
+
+
+
+
+
+        <!--====== jquery js ======-->
+        <script src="../js/vendor/modernizr-3.6.0.min.js"></script>
+        <script src="../js/vendor/jquery-1.12.4.min.js"></script>
+
+        <!--====== Bootstrap js ======-->
+        <script src="../js/bootstrap.min.js"></script>
+
+        <!--====== Slick js ======-->
+        <script src="../js/slick.min.js"></script>
+
+        <!--====== Magnific Popup js ======-->
+        <script src="../js/jquery.magnific-popup.min.js"></script>
+
+        <!--====== Counter Up js ======-->
+        <script src="../js/waypoints.min.js"></script>
+        <script src="../js/jquery.counterup.min.js"></script>
+
+        <!--====== Nice Select js ======-->
+        <script src="../js/jquery.nice-select.min.js"></script>
+
+        <!--====== Nice Number js ======-->
+        <script src="../js/jquery.nice-number.min.js"></script>
+
+        <!--====== Count Down js ======-->
+        <script src="../js/jquery.countdown.min.js"></script>
+
+        <!--====== Validator js ======-->
+        <script src="../js/validator.min.js"></script>
+
+        <!--====== Ajax Contact js ======-->
+        <script src="../js/ajax-contact.js"></script>
+
+        <!--====== Main js ======-->
+        <script src="../js/main.js"></script>
+
+        <!--====== Map js ======-->
+        <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDC3Ip9iVC0nIxC6V14CKLQ1HZNF_65qEQ"></script>
+        <script src="../js/map-script.js"></script>
+
+</body>
+
+</html>
