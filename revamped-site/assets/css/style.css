@@ -101,7 +101,8 @@ body.high-contrast .coe-card,
 body.high-contrast .sdw-cell-card,
 body.high-contrast .glance-nav-item,
 body.high-contrast .glance-stage,
-body.high-contrast .portal-callout-card {
+body.high-contrast .portal-callout-card,
+body.high-contrast .about-action-card {
   background-color: #0a0a0a !important;
   color: #f8fafc !important;
   border-color: #fbbf24 !important;
@@ -2436,13 +2437,23 @@ body.high-contrast h6 {
   border: 1px solid var(--border-light);
   border-radius: var(--radius-md);
   padding: 16px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.highlights-feed-wrap {
+  flex: 1 1 auto;
+  position: relative;
+  min-height: 190px;
 }
 
 .highlights-feed {
+  position: absolute;
+  inset: 0;
   display: flex;
   flex-direction: column;
   gap: 10px;
-  max-height: 320px;
   overflow-y: auto;
   padding-right: 4px;
   scrollbar-width: thin;
@@ -2496,6 +2507,78 @@ body.high-contrast h6 {
   font-weight: 600;
   color: var(--pccoe-navy-darkest);
   line-height: 1.4;
+}
+
+/* Home: About Us Full-Width Action Cards */
+.about-action-card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 14px 16px;
+  height: 100%;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-light);
+  background: var(--pccoe-navy-wash);
+  color: var(--pccoe-navy-darkest);
+  text-decoration: none !important;
+  transition: all var(--transition-normal);
+  box-shadow: var(--shadow-xs);
+}
+
+.about-action-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--pccoe-gold-primary);
+  background: #ffffff;
+  box-shadow: var(--shadow-md);
+  color: var(--pccoe-navy-darkest);
+}
+
+.about-action-card.primary-cta {
+  background: linear-gradient(135deg, var(--pccoe-navy-darkest) 0%, var(--pccoe-navy) 100%);
+  border-color: var(--pccoe-navy);
+  color: #ffffff;
+}
+
+.about-action-card.primary-cta:hover {
+  background: linear-gradient(135deg, var(--pccoe-navy) 0%, var(--pccoe-navy-mid) 100%);
+  border-color: var(--pccoe-gold-primary);
+  color: #ffffff;
+}
+
+.about-action-main {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.about-action-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  color: var(--pccoe-navy);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.95rem;
+  flex-shrink: 0;
+}
+
+.about-action-card.primary-cta .about-action-icon {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.2);
+  color: var(--pccoe-gold-bright);
+}
+
+.about-action-title {
+  font-family: var(--font-display);
+  font-size: 0.94rem;
+  font-weight: 800;
+  margin: 0;
 }
 
 /* Home: FESTX & Institute Horizontal Callout Cards */
@@ -2889,6 +2972,13 @@ body.high-contrast h6 {
   .glance-showcase,
   .glance-stage {
     grid-template-columns: 1fr;
+  }
+  .highlights-feed-wrap {
+    min-height: 0;
+  }
+  .highlights-feed {
+    position: static;
+    max-height: 360px;
   }
   .mobile-menu-toggle {
     display: block;

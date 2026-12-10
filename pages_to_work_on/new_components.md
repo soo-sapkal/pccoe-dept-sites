@@ -25,7 +25,8 @@ While the revamp reuses all 7 core component suites from `elements/` (`01-header
 
 ---
 
-## 4. Home Highlights Feed, Horizontal Callout Banners & Interactive Department Showcase
+## 4. Home About Action Grid, Highlights Feed, Horizontal Callout Banners & Interactive Department Showcase
+- **About Us Action Cards (`.about-action-card`):** Full-width 3-column quick-action card grid (`Read More`, `HOD Desk`, `Explore Labs`) aligned cleanly at the base of the About Us column (`index.html`).
 - **Department Highlights Feed (`.highlights-panel`, `.highlights-feed`, `.highlight-item`):** Clean stacked announcement cards with top category tags and non-clipping hover states (`index.html`).
 - **Horizontal Feature Callouts (`.portal-callout-card`):** Structured icon + metadata banners for `FESTX` and `PCCOE Institute Website` (`index.html`).
 - **Interactive "Department at a Glance" Spotlight (`.glance-showcase`, `.glance-nav-item`, `.glance-stage`):** Interactive 5-item selector panel paired with a live featured spotlight stage controlled by `initGlanceShowcase()` in `main.js` (`index.html`).
