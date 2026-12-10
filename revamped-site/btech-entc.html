@@ -229,58 +229,108 @@
     <div class="sidebar-header">
       <i class="fa-solid fa-compass"></i> E&amp;TC Department Portal
     </div>
-    <ul class="sidebar-nav-list">
-      <li class="sidebar-nav-item"><a href="index.html"><span><i class="fa-solid fa-house-chimney me-2 text-warning"></i>Home</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
 
-      <li class="sidebar-group-label">About Us</li>
-      <li class="sidebar-nav-item"><a href="about.html"><span>About Department</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="hod-desk.html"><span>HOD Desk</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="infrastructure.html"><span>Infrastructure</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="board-of-studies.html"><span>Board of Studies</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
+    <div class="sidebar-accordion" id="sidebarAccordion">
+      <a href="index.html" class="sidebar-top-link">
+        <span><i class="fa-solid fa-house-chimney me-2 text-warning"></i>Home</span>
+        <i class="fa-solid fa-chevron-right fa-xs"></i>
+      </a>
 
-      <li class="sidebar-group-label">People</li>
-      <li class="sidebar-nav-item"><a href="faculty-profile.html"><span>Faculty Profile</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="admin-staff.html"><span>Admin Staff Profile</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="staff-achievements.html"><span>Faculty &amp; Staff Achievements</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="staff-satisfaction.html"><span>Staff Satisfaction</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
+      <div class="sidebar-acc-group">
+        <button class="sidebar-acc-trigger" type="button" aria-expanded="false">
+          <span><i class="fa-solid fa-building-columns me-2 text-warning"></i>About Us</span>
+          <i class="fa-solid fa-chevron-down acc-arrow fa-xs"></i>
+        </button>
+        <ul class="sidebar-acc-menu">
+          <li class="sidebar-nav-item"><a href="about.html">About Department</a></li>
+          <li class="sidebar-nav-item"><a href="hod-desk.html">HOD Desk</a></li>
+          <li class="sidebar-nav-item"><a href="infrastructure.html">Infrastructure</a></li>
+          <li class="sidebar-nav-item"><a href="board-of-studies.html">Board of Studies</a></li>
+        </ul>
+      </div>
 
-      <li class="sidebar-group-label">Academics</li>
-      <li class="sidebar-nav-item"><a href="btech-entc.html"><span>B. Tech E&amp;TC Engineering</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="mtech-entc.html"><span>M. Tech E&amp;TC Engineering</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="phd-entc.html"><span>Ph.D E&amp;TC Engineering</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="syllabi.html"><span>Syllabi</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
+      <div class="sidebar-acc-group">
+        <button class="sidebar-acc-trigger" type="button" aria-expanded="false">
+          <span><i class="fa-solid fa-users me-2 text-warning"></i>People</span>
+          <i class="fa-solid fa-chevron-down acc-arrow fa-xs"></i>
+        </button>
+        <ul class="sidebar-acc-menu">
+          <li class="sidebar-nav-item"><a href="faculty-profile.html">Faculty Profile</a></li>
+          <li class="sidebar-nav-item"><a href="admin-staff.html">Admin Staff Profile</a></li>
+          <li class="sidebar-nav-item"><a href="staff-achievements.html">Faculty &amp; Staff Achievements</a></li>
+          <li class="sidebar-nav-item"><a href="staff-satisfaction.html">Staff Satisfaction</a></li>
+        </ul>
+      </div>
 
-      <li class="sidebar-group-label">Research &amp; Innovation</li>
-      <li class="sidebar-nav-item"><a href="research-innovation.html"><span>Research and Innovation</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="publications-patents.html"><span>Publications and Patents</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="workshops.html"><span>Workshops</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="proposals-funding.html"><span>Proposals and Funding</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="ipr.html"><span>IPR Cell</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="industry-interaction.html"><span>Industry Interaction</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
+      <div class="sidebar-acc-group">
+        <button class="sidebar-acc-trigger" type="button" aria-expanded="false">
+          <span><i class="fa-solid fa-graduation-cap me-2 text-warning"></i>Academics</span>
+          <i class="fa-solid fa-chevron-down acc-arrow fa-xs"></i>
+        </button>
+        <ul class="sidebar-acc-menu">
+          <li class="sidebar-nav-item"><a href="btech-entc.html">B. Tech E&amp;TC Engineering</a></li>
+          <li class="sidebar-nav-item"><a href="mtech-entc.html">M. Tech E&amp;TC Engineering</a></li>
+          <li class="sidebar-nav-item"><a href="phd-entc.html">Ph.D E&amp;TC Engineering</a></li>
+          <li class="sidebar-nav-item"><a href="syllabi.html">Syllabi</a></li>
+        </ul>
+      </div>
 
-      <li class="sidebar-group-label">Student Corner</li>
-      <li class="sidebar-nav-item"><a href="student-development-welfare.html"><span>Student Development &amp; Welfare</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="student-achievements.html"><span>Student Achievements</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="etsa.html"><span>ETSA</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="art-circle.html"><span>Art Circle</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="student-satisfaction-index.html"><span>Student Satisfaction Index</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="ieee-sps-chapter.html"><span>IEEE SPS Student Branch</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="etsa-isf-activities.html"><span>ETSA ISF Activities</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
+      <div class="sidebar-acc-group">
+        <button class="sidebar-acc-trigger" type="button" aria-expanded="false">
+          <span><i class="fa-solid fa-microscope me-2 text-warning"></i>Research</span>
+          <i class="fa-solid fa-chevron-down acc-arrow fa-xs"></i>
+        </button>
+        <ul class="sidebar-acc-menu">
+          <li class="sidebar-nav-item"><a href="research-innovation.html">Research and Innovation</a></li>
+          <li class="sidebar-nav-item"><a href="publications-patents.html">Publications and Patents</a></li>
+          <li class="sidebar-nav-item"><a href="workshops.html">Workshops</a></li>
+          <li class="sidebar-nav-item"><a href="proposals-funding.html">Proposals and Funding</a></li>
+        </ul>
+      </div>
 
-      <li class="sidebar-group-label">Resources</li>
-      <li class="sidebar-nav-item"><a href="downloads.html"><span>Downloads</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="contact.html"><span>Contact Us</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-    </ul>
-  </div>
+      <a href="ipr.html" class="sidebar-top-link">
+        <span><i class="fa-solid fa-shield-halved me-2 text-warning"></i>IPR Cell</span>
+        <i class="fa-solid fa-chevron-right fa-xs"></i>
+      </a>
 
-  <div class="sidebar-card">
-    <div class="sidebar-header accent">
-      <i class="fa-solid fa-headset"></i> Department Helpdesk
+      <a href="industry-interaction.html" class="sidebar-top-link">
+        <span><i class="fa-solid fa-industry me-2 text-warning"></i>Industry Interaction</span>
+        <i class="fa-solid fa-chevron-right fa-xs"></i>
+      </a>
+
+      <div class="sidebar-acc-group">
+        <button class="sidebar-acc-trigger" type="button" aria-expanded="false">
+          <span><i class="fa-solid fa-user-graduate me-2 text-warning"></i>Student Corner</span>
+          <i class="fa-solid fa-chevron-down acc-arrow fa-xs"></i>
+        </button>
+        <ul class="sidebar-acc-menu">
+          <li class="sidebar-nav-item"><a href="student-development-welfare.html">Student Development &amp; Welfare</a></li>
+          <li class="sidebar-nav-item"><a href="student-achievements.html">Student Achievements</a></li>
+          <li class="sidebar-nav-item"><a href="etsa.html">ETSA</a></li>
+          <li class="sidebar-nav-item"><a href="art-circle.html">Art Circle</a></li>
+          <li class="sidebar-nav-item"><a href="student-satisfaction-index.html">Student Satisfaction Index</a></li>
+          <li class="sidebar-nav-item"><a href="ieee-sps-chapter.html">IEEE SPS Student Branch</a></li>
+          <li class="sidebar-nav-item"><a href="etsa-isf-activities.html">ETSA ISF Activities</a></li>
+        </ul>
+      </div>
+
+      <a href="downloads.html" class="sidebar-top-link">
+        <span><i class="fa-solid fa-download me-2 text-warning"></i>Downloads</span>
+        <i class="fa-solid fa-chevron-right fa-xs"></i>
+      </a>
+
+      <a href="contact.html" class="sidebar-top-link">
+        <span><i class="fa-solid fa-envelope me-2 text-warning"></i>Contact Us</span>
+        <i class="fa-solid fa-chevron-right fa-xs"></i>
+      </a>
     </div>
-    <div class="p-3 small">
-      <p class="mb-2 text-secondary"><strong>HoD Office:</strong> 020-27600000-2101</p>
-      <p class="mb-2 text-secondary"><strong>Email:</strong> <a href="mailto:hod.entc@pccoepune.org">hod.entc@pccoepune.org</a></p>
-      <a href="contact.html" class="glance-btn w-100 mt-1">Reach Department <i class="fa-solid fa-arrow-right"></i></a>
+
+    <div class="sidebar-helpdesk-mini">
+      <div class="d-flex justify-content-between align-items-center mb-1">
+        <span class="fw-bold" style="color: var(--pccoe-navy);"><i class="fa-solid fa-headset text-warning me-1"></i> HoD Office</span>
+        <span class="text-muted">020-27600000-2101</span>
+      </div>
+      <a href="mailto:hod.entc@pccoepune.org" class="small text-decoration-none d-block text-truncate">hod.entc@pccoepune.org</a>
     </div>
   </div>
 </aside>
@@ -357,13 +407,13 @@
         </ul>
         <div class="tab-content">
           <div class="tab-pane fade show active" id="toppers-fy">
-            <div class="entc-table-card"><table class="table entc-table"><thead><tr><th>Sr. No</th><th>PRN</th><th>Name of the Student</th><th>AGPA</th></tr></thead><tbody><tr><td>1</td><td><code>122B2E212</code></td><td class='fw-semibold'>Joshi Rucha Vivekanand</td><td><span class='badge bg-primary'>9.57</span></td></tr><tr><td>2</td><td><code>121B1E081</code></td><td class='fw-semibold'>Joshi Mandar Pradip</td><td><span class='badge bg-primary'>9.51</span></td></tr><tr><td>3</td><td><code>121B1E021</code></td><td class='fw-semibold'>Bhonde Tejas Sandeep</td><td><span class='badge bg-primary'>9.46</span></td></tr><tr><td>4</td><td><code>121B1E025</code></td><td class='fw-semibold'>Jaideep Hushan Bisen</td><td><span class='badge bg-primary'>9.41</span></td></tr><tr><td>5</td><td><code>121B1E078</code></td><td class='fw-semibold'>Arin Ashish Jain</td><td><span class='badge bg-primary'>9.35</span></td></tr></tbody></table></div>
+            <div class="entc-table-card"><table class="table entc-table"><thead><tr><th>Sr. No</th><th>PRN</th><th>Name of the Student</th><th>AGPA</th></tr></thead><tbody><tr><td>1</td><td><code>122B2E212</code></td><td class='fw-semibold'>Joshi Rucha Vivekanand</td><td class='text-center'><span class="agpa-pill top-rank"><i class="fa-solid fa-medal"></i> 9.57</span></td></tr><tr><td>2</td><td><code>121B1E081</code></td><td class='fw-semibold'>Joshi Mandar Pradip</td><td class='text-center'><span class="agpa-pill">9.51</span></td></tr><tr><td>3</td><td><code>121B1E021</code></td><td class='fw-semibold'>Bhonde Tejas Sandeep</td><td class='text-center'><span class="agpa-pill">9.46</span></td></tr><tr><td>4</td><td><code>121B1E025</code></td><td class='fw-semibold'>Jaideep Hushan Bisen</td><td class='text-center'><span class="agpa-pill">9.41</span></td></tr><tr><td>5</td><td><code>121B1E078</code></td><td class='fw-semibold'>Arin Ashish Jain</td><td class='text-center'><span class="agpa-pill">9.35</span></td></tr></tbody></table></div>
           </div>
           <div class="tab-pane fade" id="toppers-ty">
-            <div class="entc-table-card"><table class="table entc-table"><thead><tr><th>Sr. No.</th><th>PRN No.</th><th>Name of the Student</th><th>AGPA</th></tr></thead><tbody><tr><td>1</td><td><code>122B1E087</code></td><td class='fw-semibold'>SHREYA R KHADSE</td><td><span class='badge bg-primary'>9.49</span></td></tr><tr><td>2</td><td><code>122B1E148</code></td><td class='fw-semibold'>PHADKE ADVAIT AMIT</td><td><span class='badge bg-primary'>9.41</span></td></tr><tr><td>3</td><td><code>122B1E054</code></td><td class='fw-semibold'>GHADAGE SUYASH SANDESH</td><td><span class='badge bg-primary'>9.29</span></td></tr><tr><td>4</td><td><code>122B1E093</code></td><td class='fw-semibold'>KSHIRSAGAR ABHIJIT JAYESH</td><td><span class='badge bg-primary'>9.05</span></td></tr><tr><td>5</td><td><code>122B1E076</code></td><td class='fw-semibold'>JAYSWAL VAISHNAVI SANTOSHKUMAR</td><td><span class='badge bg-primary'>8.93</span></td></tr></tbody></table></div>
+            <div class="entc-table-card"><table class="table entc-table"><thead><tr><th>Sr. No.</th><th>PRN No.</th><th>Name of the Student</th><th>AGPA</th></tr></thead><tbody><tr><td>1</td><td><code>122B1E087</code></td><td class='fw-semibold'>SHREYA R KHADSE</td><td class='text-center'><span class="agpa-pill top-rank"><i class="fa-solid fa-medal"></i> 9.49</span></td></tr><tr><td>2</td><td><code>122B1E148</code></td><td class='fw-semibold'>PHADKE ADVAIT AMIT</td><td class='text-center'><span class="agpa-pill">9.41</span></td></tr><tr><td>3</td><td><code>122B1E054</code></td><td class='fw-semibold'>GHADAGE SUYASH SANDESH</td><td class='text-center'><span class="agpa-pill">9.29</span></td></tr><tr><td>4</td><td><code>122B1E093</code></td><td class='fw-semibold'>KSHIRSAGAR ABHIJIT JAYESH</td><td class='text-center'><span class="agpa-pill">9.05</span></td></tr><tr><td>5</td><td><code>122B1E076</code></td><td class='fw-semibold'>JAYSWAL VAISHNAVI SANTOSHKUMAR</td><td class='text-center'><span class="agpa-pill">8.93</span></td></tr></tbody></table></div>
           </div>
           <div class="tab-pane fade" id="toppers-sy">
-            <div class="entc-table-card"><table class="table entc-table"><thead><tr><th>Sr. No.</th><th>PRN No.</th><th>Name of the Student</th><th>AGPA</th></tr></thead><tbody><tr><td>1</td><td><code>123B1E123</code></td><td class='fw-semibold'>ESHAL MEHBOOB SHAIKH</td><td><span class='badge bg-primary'>9.6</span></td></tr><tr><td>2</td><td><code>123B1E104</code></td><td class='fw-semibold'>SHUBHANG SHRIKANT GANDHI</td><td><span class='badge bg-primary'>9.3</span></td></tr><tr><td>3</td><td><code>123B1E111</code></td><td class='fw-semibold'>VIDHATE SHRADDHA DIPAK</td><td><span class='badge bg-primary'>9.22</span></td></tr><tr><td>4</td><td><code>123B1E130</code></td><td class='fw-semibold'>PATIL HARSHAL MANOJ</td><td><span class='badge bg-primary'>9.18</span></td></tr><tr><td>5</td><td><code>123B1E052</code></td><td class='fw-semibold'>KALE SAKSHI KIRAN</td><td><span class='badge bg-primary'>9.15</span></td></tr></tbody></table></div>
+            <div class="entc-table-card"><table class="table entc-table"><thead><tr><th>Sr. No.</th><th>PRN No.</th><th>Name of the Student</th><th>AGPA</th></tr></thead><tbody><tr><td>1</td><td><code>123B1E123</code></td><td class='fw-semibold'>ESHAL MEHBOOB SHAIKH</td><td class='text-center'><span class="agpa-pill top-rank"><i class="fa-solid fa-medal"></i> 9.6</span></td></tr><tr><td>2</td><td><code>123B1E104</code></td><td class='fw-semibold'>SHUBHANG SHRIKANT GANDHI</td><td class='text-center'><span class="agpa-pill">9.3</span></td></tr><tr><td>3</td><td><code>123B1E111</code></td><td class='fw-semibold'>VIDHATE SHRADDHA DIPAK</td><td class='text-center'><span class="agpa-pill">9.22</span></td></tr><tr><td>4</td><td><code>123B1E130</code></td><td class='fw-semibold'>PATIL HARSHAL MANOJ</td><td class='text-center'><span class="agpa-pill">9.18</span></td></tr><tr><td>5</td><td><code>123B1E052</code></td><td class='fw-semibold'>KALE SAKSHI KIRAN</td><td class='text-center'><span class="agpa-pill">9.15</span></td></tr></tbody></table></div>
           </div>
         </div>
       </section>
@@ -414,17 +464,17 @@
           <h3 class="block-header-title"><i class="fa-solid fa-handshake"></i> Industry Co-Teaching</h3>
         </div>
         <p class="text-secondary small mb-3">To strengthen practical exposure, PCCOE adopts a Co-Teaching approach, where industry experts jointly deliver courses along with faculty members, providing students with practical insights enabling students to connect classroom concepts with contemporary industry practices.</p>
-        <div class="entc-table-card">
+        <div class="entc-table-card table-responsive">
           <table class="table entc-table">
-            <thead><tr><th>Sr. No.</th><th>Name of the Course</th><th>Academic Year</th><th>Resource Persons from Industry</th></tr></thead>
+            <thead><tr><th>Sr. No.</th><th>Name of the Course</th><th>Academic Year</th><th>Resource Persons from Industry</th><th class="text-center">Profile</th></tr></thead>
             <tbody>
-              <tr><td>1</td><td>Energy Storage System for Electric Vehicles</td><td>2025-26</td><td>Mr. Kunal Khandelwal, Application Engineer, Design Tech Systems <a href="https://www.linkedin.com/in/kunal-subhas-khandelwal-56579034/" target="_blank" rel="noopener" class="ms-2 badge bg-primary text-decoration-none"><i class="fa-brands fa-linkedin"></i> LinkedIn</a></td></tr>
-              <tr><td>2</td><td>System Verilog for Verification</td><td>2025-26</td><td>Mr. Sandip Sharma, Mixed Signal Verification Engineer, Meta platforms</td></tr>
-              <tr><td>3</td><td>MDM (Sem III- Principles of IoT, Sem V- IoT System Design)</td><td>2025-26</td><td>Mr. Vaibhav Patrikar, Velous Solution Enterprises, Pune</td></tr>
-              <tr><td>4</td><td>Energy Storage System for Electric Vehicles</td><td>2024-25</td><td>Mr. Kunal Khandelwal, Application Engineer, Design Tech Systems <a href="https://www.linkedin.com/in/kunal-subhas-khandelwal-56579034/" target="_blank" rel="noopener" class="ms-2 badge bg-primary text-decoration-none"><i class="fa-brands fa-linkedin"></i> LinkedIn</a></td></tr>
-              <tr><td>5</td><td>Digital Design with Verilog HDL</td><td>2024-25</td><td>Prasanna Shah, Director – Engineering ASIC – eInfochips (An Arrow Company) <a href="https://www.linkedin.com/in/prasanna-shah-3p1415" target="_blank" rel="noopener" class="ms-2 badge bg-primary text-decoration-none"><i class="fa-brands fa-linkedin"></i> LinkedIn</a></td></tr>
-              <tr><td>6</td><td>EV Motor Drives and Controllers for Electrical Vehicles</td><td>2024-25</td><td>Mr. Kunal Khandelwal, Application Engineer, Design Tech Systems <a href="https://www.linkedin.com/in/kunal-subhas-khandelwal-56579034/" target="_blank" rel="noopener" class="ms-2 badge bg-primary text-decoration-none"><i class="fa-brands fa-linkedin"></i> LinkedIn</a></td></tr>
-              <tr><td>7</td><td>Energy Storage System for Electric Vehicles</td><td>2023-24</td><td>Mr. Rajendra Suryawanshi, Director Single Source Electronics Pune</td></tr>
+              <tr><td>1</td><td>Energy Storage System for Electric Vehicles</td><td class="text-nowrap">2025-26</td><td>Mr. Kunal Khandelwal, Application Engineer, Design Tech Systems</td><td class="text-center"><a href="https://www.linkedin.com/in/kunal-subhas-khandelwal-56579034/" target="_blank" rel="noopener" class="linkedin-btn"><i class="fa-brands fa-linkedin"></i> LinkedIn</a></td></tr>
+              <tr><td>2</td><td>System Verilog for Verification</td><td class="text-nowrap">2025-26</td><td>Mr. Sandip Sharma, Mixed Signal Verification Engineer, Meta platforms</td><td class="text-center text-muted">&mdash;</td></tr>
+              <tr><td>3</td><td>MDM (Sem III- Principles of IoT, Sem V- IoT System Design)</td><td class="text-nowrap">2025-26</td><td>Mr. Vaibhav Patrikar, Velous Solution Enterprises, Pune</td><td class="text-center text-muted">&mdash;</td></tr>
+              <tr><td>4</td><td>Energy Storage System for Electric Vehicles</td><td class="text-nowrap">2024-25</td><td>Mr. Kunal Khandelwal, Application Engineer, Design Tech Systems</td><td class="text-center"><a href="https://www.linkedin.com/in/kunal-subhas-khandelwal-56579034/" target="_blank" rel="noopener" class="linkedin-btn"><i class="fa-brands fa-linkedin"></i> LinkedIn</a></td></tr>
+              <tr><td>5</td><td>Digital Design with Verilog HDL</td><td class="text-nowrap">2024-25</td><td>Prasanna Shah, Director – Engineering ASIC – eInfochips (An Arrow Company)</td><td class="text-center"><a href="https://www.linkedin.com/in/prasanna-shah-3p1415" target="_blank" rel="noopener" class="linkedin-btn"><i class="fa-brands fa-linkedin"></i> LinkedIn</a></td></tr>
+              <tr><td>6</td><td>EV Motor Drives and Controllers for Electrical Vehicles</td><td class="text-nowrap">2024-25</td><td>Mr. Kunal Khandelwal, Application Engineer, Design Tech Systems</td><td class="text-center"><a href="https://www.linkedin.com/in/kunal-subhas-khandelwal-56579034/" target="_blank" rel="noopener" class="linkedin-btn"><i class="fa-brands fa-linkedin"></i> LinkedIn</a></td></tr>
+              <tr><td>7</td><td>Energy Storage System for Electric Vehicles</td><td class="text-nowrap">2023-24</td><td>Mr. Rajendra Suryawanshi, Director Single Source Electronics Pune</td><td class="text-center text-muted">&mdash;</td></tr>
             </tbody>
           </table>
         </div>

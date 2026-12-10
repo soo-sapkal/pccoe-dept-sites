@@ -317,7 +317,7 @@ This file catalogs all images, PDFs, embedded videos/maps, external URLs, icon l
 - View Profile: `https://www.linkedin.com/in/samrat-latane-885970319/`
 
 ## `index.html` — E&TC Department - PCCOE Pune | NBA & NAAC Accredited
-### Images (21)
+### Images (17)
 - `https://entc.pccoepune.com/images/clg2.png` *(alt: PCCOE Campus)*
 - `https://entc.pccoepune.com/images/new3.JPG` *(alt: Excellence at its Best)*
 - `https://entc.pccoepune.com/images/values/ranking.webp` *(alt: Project-based Learning)*
@@ -325,11 +325,7 @@ This file catalogs all images, PDFs, embedded videos/maps, external URLs, icon l
 - `https://entc.pccoepune.com/images/values/research.webp` *(alt: Research Orientation)*
 - `https://entc.pccoepune.com/images/values/bulding.webp` *(alt: Good Infrastructure)*
 - `https://entc.pccoepune.com/images/values/graduated.webp` *(alt: Top Placements)*
-- `https://entc.pccoepune.com/images/faculty.webp` *(alt: Meet our team)*
-- `https://entc.pccoepune.com/images/entcevents1.webp` *(alt: Student Activities)*
-- `https://entc.pccoepune.com/images/ABP-homepage.webp` *(alt: From HOD's Desk)*
-- `https://entc.pccoepune.com/images/research.webp` *(alt: Research)*
-- `https://entc.pccoepune.com/images/achievements.webp` *(alt: Student Achievements)*
+- `https://entc.pccoepune.com/images/faculty.webp` *(alt: Meet Our Team)*
 - `https://entc.pccoepune.com/images/testimonial/1.webp` *(alt: Hiral Bhuptani)*
 - `https://entc.pccoepune.com/images/testimonial/2.webp` *(alt: Darshan Khope)*
 - `https://entc.pccoepune.com/images/testimonial/3.webp` *(alt: Madhav Pujari)*

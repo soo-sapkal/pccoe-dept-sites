@@ -229,58 +229,108 @@
     <div class="sidebar-header">
       <i class="fa-solid fa-compass"></i> E&amp;TC Department Portal
     </div>
-    <ul class="sidebar-nav-list">
-      <li class="sidebar-nav-item"><a href="index.html"><span><i class="fa-solid fa-house-chimney me-2 text-warning"></i>Home</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
 
-      <li class="sidebar-group-label">About Us</li>
-      <li class="sidebar-nav-item"><a href="about.html"><span>About Department</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="hod-desk.html"><span>HOD Desk</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="infrastructure.html"><span>Infrastructure</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="board-of-studies.html"><span>Board of Studies</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
+    <div class="sidebar-accordion" id="sidebarAccordion">
+      <a href="index.html" class="sidebar-top-link">
+        <span><i class="fa-solid fa-house-chimney me-2 text-warning"></i>Home</span>
+        <i class="fa-solid fa-chevron-right fa-xs"></i>
+      </a>
 
-      <li class="sidebar-group-label">People</li>
-      <li class="sidebar-nav-item"><a href="faculty-profile.html"><span>Faculty Profile</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="admin-staff.html"><span>Admin Staff Profile</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="staff-achievements.html"><span>Faculty &amp; Staff Achievements</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="staff-satisfaction.html"><span>Staff Satisfaction</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
+      <div class="sidebar-acc-group">
+        <button class="sidebar-acc-trigger" type="button" aria-expanded="false">
+          <span><i class="fa-solid fa-building-columns me-2 text-warning"></i>About Us</span>
+          <i class="fa-solid fa-chevron-down acc-arrow fa-xs"></i>
+        </button>
+        <ul class="sidebar-acc-menu">
+          <li class="sidebar-nav-item"><a href="about.html">About Department</a></li>
+          <li class="sidebar-nav-item"><a href="hod-desk.html">HOD Desk</a></li>
+          <li class="sidebar-nav-item"><a href="infrastructure.html">Infrastructure</a></li>
+          <li class="sidebar-nav-item"><a href="board-of-studies.html">Board of Studies</a></li>
+        </ul>
+      </div>
 
-      <li class="sidebar-group-label">Academics</li>
-      <li class="sidebar-nav-item"><a href="btech-entc.html"><span>B. Tech E&amp;TC Engineering</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="mtech-entc.html"><span>M. Tech E&amp;TC Engineering</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="phd-entc.html"><span>Ph.D E&amp;TC Engineering</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="syllabi.html"><span>Syllabi</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
+      <div class="sidebar-acc-group">
+        <button class="sidebar-acc-trigger" type="button" aria-expanded="false">
+          <span><i class="fa-solid fa-users me-2 text-warning"></i>People</span>
+          <i class="fa-solid fa-chevron-down acc-arrow fa-xs"></i>
+        </button>
+        <ul class="sidebar-acc-menu">
+          <li class="sidebar-nav-item"><a href="faculty-profile.html">Faculty Profile</a></li>
+          <li class="sidebar-nav-item"><a href="admin-staff.html">Admin Staff Profile</a></li>
+          <li class="sidebar-nav-item"><a href="staff-achievements.html">Faculty &amp; Staff Achievements</a></li>
+          <li class="sidebar-nav-item"><a href="staff-satisfaction.html">Staff Satisfaction</a></li>
+        </ul>
+      </div>
 
-      <li class="sidebar-group-label">Research &amp; Innovation</li>
-      <li class="sidebar-nav-item"><a href="research-innovation.html"><span>Research and Innovation</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="publications-patents.html"><span>Publications and Patents</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="workshops.html"><span>Workshops</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="proposals-funding.html"><span>Proposals and Funding</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="ipr.html"><span>IPR Cell</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="industry-interaction.html"><span>Industry Interaction</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
+      <div class="sidebar-acc-group">
+        <button class="sidebar-acc-trigger" type="button" aria-expanded="false">
+          <span><i class="fa-solid fa-graduation-cap me-2 text-warning"></i>Academics</span>
+          <i class="fa-solid fa-chevron-down acc-arrow fa-xs"></i>
+        </button>
+        <ul class="sidebar-acc-menu">
+          <li class="sidebar-nav-item"><a href="btech-entc.html">B. Tech E&amp;TC Engineering</a></li>
+          <li class="sidebar-nav-item"><a href="mtech-entc.html">M. Tech E&amp;TC Engineering</a></li>
+          <li class="sidebar-nav-item"><a href="phd-entc.html">Ph.D E&amp;TC Engineering</a></li>
+          <li class="sidebar-nav-item"><a href="syllabi.html">Syllabi</a></li>
+        </ul>
+      </div>
 
-      <li class="sidebar-group-label">Student Corner</li>
-      <li class="sidebar-nav-item"><a href="student-development-welfare.html"><span>Student Development &amp; Welfare</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="student-achievements.html"><span>Student Achievements</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="etsa.html"><span>ETSA</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="art-circle.html"><span>Art Circle</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="student-satisfaction-index.html"><span>Student Satisfaction Index</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="ieee-sps-chapter.html"><span>IEEE SPS Student Branch</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="etsa-isf-activities.html"><span>ETSA ISF Activities</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
+      <div class="sidebar-acc-group">
+        <button class="sidebar-acc-trigger" type="button" aria-expanded="false">
+          <span><i class="fa-solid fa-microscope me-2 text-warning"></i>Research</span>
+          <i class="fa-solid fa-chevron-down acc-arrow fa-xs"></i>
+        </button>
+        <ul class="sidebar-acc-menu">
+          <li class="sidebar-nav-item"><a href="research-innovation.html">Research and Innovation</a></li>
+          <li class="sidebar-nav-item"><a href="publications-patents.html">Publications and Patents</a></li>
+          <li class="sidebar-nav-item"><a href="workshops.html">Workshops</a></li>
+          <li class="sidebar-nav-item"><a href="proposals-funding.html">Proposals and Funding</a></li>
+        </ul>
+      </div>
 
-      <li class="sidebar-group-label">Resources</li>
-      <li class="sidebar-nav-item"><a href="downloads.html"><span>Downloads</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="contact.html"><span>Contact Us</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-    </ul>
-  </div>
+      <a href="ipr.html" class="sidebar-top-link">
+        <span><i class="fa-solid fa-shield-halved me-2 text-warning"></i>IPR Cell</span>
+        <i class="fa-solid fa-chevron-right fa-xs"></i>
+      </a>
 
-  <div class="sidebar-card">
-    <div class="sidebar-header accent">
-      <i class="fa-solid fa-headset"></i> Department Helpdesk
+      <a href="industry-interaction.html" class="sidebar-top-link">
+        <span><i class="fa-solid fa-industry me-2 text-warning"></i>Industry Interaction</span>
+        <i class="fa-solid fa-chevron-right fa-xs"></i>
+      </a>
+
+      <div class="sidebar-acc-group">
+        <button class="sidebar-acc-trigger" type="button" aria-expanded="false">
+          <span><i class="fa-solid fa-user-graduate me-2 text-warning"></i>Student Corner</span>
+          <i class="fa-solid fa-chevron-down acc-arrow fa-xs"></i>
+        </button>
+        <ul class="sidebar-acc-menu">
+          <li class="sidebar-nav-item"><a href="student-development-welfare.html">Student Development &amp; Welfare</a></li>
+          <li class="sidebar-nav-item"><a href="student-achievements.html">Student Achievements</a></li>
+          <li class="sidebar-nav-item"><a href="etsa.html">ETSA</a></li>
+          <li class="sidebar-nav-item"><a href="art-circle.html">Art Circle</a></li>
+          <li class="sidebar-nav-item"><a href="student-satisfaction-index.html">Student Satisfaction Index</a></li>
+          <li class="sidebar-nav-item"><a href="ieee-sps-chapter.html">IEEE SPS Student Branch</a></li>
+          <li class="sidebar-nav-item"><a href="etsa-isf-activities.html">ETSA ISF Activities</a></li>
+        </ul>
+      </div>
+
+      <a href="downloads.html" class="sidebar-top-link">
+        <span><i class="fa-solid fa-download me-2 text-warning"></i>Downloads</span>
+        <i class="fa-solid fa-chevron-right fa-xs"></i>
+      </a>
+
+      <a href="contact.html" class="sidebar-top-link">
+        <span><i class="fa-solid fa-envelope me-2 text-warning"></i>Contact Us</span>
+        <i class="fa-solid fa-chevron-right fa-xs"></i>
+      </a>
     </div>
-    <div class="p-3 small">
-      <p class="mb-2 text-secondary"><strong>HoD Office:</strong> 020-27600000-2101</p>
-      <p class="mb-2 text-secondary"><strong>Email:</strong> <a href="mailto:hod.entc@pccoepune.org">hod.entc@pccoepune.org</a></p>
-      <a href="contact.html" class="glance-btn w-100 mt-1">Reach Department <i class="fa-solid fa-arrow-right"></i></a>
+
+    <div class="sidebar-helpdesk-mini">
+      <div class="d-flex justify-content-between align-items-center mb-1">
+        <span class="fw-bold" style="color: var(--pccoe-navy);"><i class="fa-solid fa-headset text-warning me-1"></i> HoD Office</span>
+        <span class="text-muted">020-27600000-2101</span>
+      </div>
+      <a href="mailto:hod.entc@pccoepune.org" class="small text-decoration-none d-block text-truncate">hod.entc@pccoepune.org</a>
     </div>
   </div>
 </aside>
@@ -318,19 +368,19 @@
           <div class="outcome-row"><span class="outcome-code-tag">4</span><div class="outcome-desc-text">Promote student welfare, mental well-being and inclusivity</div></div>
           <div class="outcome-row"><span class="outcome-code-tag">5</span><div class="outcome-desc-text">Encourage ethical values, leadership and social responsibility</div></div>
         </div>
-        <div class="d-flex flex-wrap gap-2">
-          <span class="badge bg-primary p-2">Student Welfare</span>
-          <span class="badge bg-primary p-2">ETSA</span>
-          <span class="badge bg-primary p-2">Professional Chapter</span>
-          <span class="badge bg-primary p-2">Art Circle</span>
-          <span class="badge bg-primary p-2">NSS</span>
-          <span class="badge bg-primary p-2">ISR</span>
-          <span class="badge bg-primary p-2">HSC</span>
-          <span class="badge bg-primary p-2">Sports</span>
+        <div class="row row-cols-2 row-cols-md-4 g-3">
+          <div class="col"><a href="#sdwCoordinators" class="sdw-cell-card"><span class="sdw-cell-icon"><i class="fa-solid fa-heart-pulse"></i></span><span class="fw-bold small">Student Welfare</span></a></div>
+          <div class="col"><a href="etsa.html" class="sdw-cell-card"><span class="sdw-cell-icon"><i class="fa-solid fa-microchip"></i></span><span class="fw-bold small">ETSA</span></a></div>
+          <div class="col"><a href="ieee-sps-chapter.html" class="sdw-cell-card"><span class="sdw-cell-icon"><i class="fa-solid fa-award"></i></span><span class="fw-bold small">Professional Chapter</span></a></div>
+          <div class="col"><a href="art-circle.html" class="sdw-cell-card"><span class="sdw-cell-icon"><i class="fa-solid fa-palette"></i></span><span class="fw-bold small">Art Circle</span></a></div>
+          <div class="col"><a href="#sdwCoordinators" class="sdw-cell-card"><span class="sdw-cell-icon"><i class="fa-solid fa-handshake-angle"></i></span><span class="fw-bold small">NSS</span></a></div>
+          <div class="col"><a href="#sdwCoordinators" class="sdw-cell-card"><span class="sdw-cell-icon"><i class="fa-solid fa-seedling"></i></span><span class="fw-bold small">ISR</span></a></div>
+          <div class="col"><a href="#sdwCoordinators" class="sdw-cell-card"><span class="sdw-cell-icon"><i class="fa-solid fa-graduation-cap"></i></span><span class="fw-bold small">HSC</span></a></div>
+          <div class="col"><a href="#sdwCoordinators" class="sdw-cell-card"><span class="sdw-cell-icon"><i class="fa-solid fa-trophy"></i></span><span class="fw-bold small">Sports</span></a></div>
         </div>
       </section>
 
-      <section class="content-block-card">
+      <section class="content-block-card" id="sdwCoordinators">
         <div class="block-header"><h3 class="block-header-title"><i class="fa-solid fa-users"></i> SDW Cell Coordinators</h3></div>
         <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-3 g-3 mb-4">
       <div class="col">

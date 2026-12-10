@@ -23,9 +23,35 @@ All 28 pages in `revamped-site/` are built as clean static HTML5 + Bootstrap 5.3
    ```
 5. Update `.html` internal hrefs to `.php` (or keep URL rewrite rules in `.htaccess`).
 
-## 3. Optional Active-State Helper in PHP
-In `partials/header.php` and `partials/sidebar.php`, highlight the active link dynamically using:
+## 3. Contact Form (`contact.html` -> `contact.php`)
+In the static HTML preview, submitting `#entcContactForm` displays a client-side confirmation notice (no backend server is running in static HTML). All form inputs preserve the original PHP field names (`name`, `email`, `subject`, `phone`, `message`, `send`) and `method="post"`.
+
+When converting `contact.html` to `contact.php`, remove the inline `onsubmit="event.preventDefault()..."` handler and insert this PHP mail handler at the top of `contact.php` (before `<!DOCTYPE html>`):
+
 ```php
-$currentPage = basename($_SERVER['PHP_SELF']);
+<?php
+$contactStatus = '';
+if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['send'])) {
+    $name    = htmlspecialchars(trim($_POST['name'] ?? ''));
+    $email   = filter_var(trim($_POST['email'] ?? ''), FILTER_VALIDATE_EMAIL);
+    $subject = htmlspecialchars(trim($_POST['subject'] ?? 'E&TC Website Inquiry'));
+    $phone   = htmlspecialchars(trim($_POST['phone'] ?? ''));
+    $message = htmlspecialchars(trim($_POST['message'] ?? ''));
+
+    if ($name && $email && $message) {
+        $to      = 'hod.entc@pccoepune.org';
+        $headers = "From: {$email}\r\nReply-To: {$email}\r\nContent-Type: text/plain; charset=UTF-8\r\n";
+        $body    = "Name: {$name}\nEmail: {$email}\nPhone: {$phone}\n\nMessage:\n{$message}\n";
+        if (mail($to, "[PCCOE E&TC Contact] {$subject}", $body, $headers)) {
+            $contactStatus = 'success';
+        } else {
+            $contactStatus = 'error';
+        }
+    }
+}
+?>
 ```
-Static `.html` files already mark active state via CSS class `.active` on the current page's nav/sidebar item.
+(In production hosting, you can swap `mail()` for PHPMailer / SMTP credentials used by your server.)
+
+## 4. Active-State Helper
+`assets/js/main.js` (`initActiveNav()`) automatically marks both the top navbar link and the sidebar accordion group/link as active on page load using `window.location.pathname`.

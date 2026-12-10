@@ -326,58 +326,108 @@
     <div class="sidebar-header">
       <i class="fa-solid fa-compass"></i> E&amp;TC Department Portal
     </div>
-    <ul class="sidebar-nav-list">
-      <li class="sidebar-nav-item"><a href="index.html"><span><i class="fa-solid fa-house-chimney me-2 text-warning"></i>Home</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
 
-      <li class="sidebar-group-label">About Us</li>
-      <li class="sidebar-nav-item"><a href="about.html"><span>About Department</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="hod-desk.html"><span>HOD Desk</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="infrastructure.html"><span>Infrastructure</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="board-of-studies.html"><span>Board of Studies</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
+    <div class="sidebar-accordion" id="sidebarAccordion">
+      <a href="index.html" class="sidebar-top-link">
+        <span><i class="fa-solid fa-house-chimney me-2 text-warning"></i>Home</span>
+        <i class="fa-solid fa-chevron-right fa-xs"></i>
+      </a>
 
-      <li class="sidebar-group-label">People</li>
-      <li class="sidebar-nav-item"><a href="faculty-profile.html"><span>Faculty Profile</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="admin-staff.html"><span>Admin Staff Profile</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="staff-achievements.html"><span>Faculty &amp; Staff Achievements</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="staff-satisfaction.html"><span>Staff Satisfaction</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
+      <div class="sidebar-acc-group">
+        <button class="sidebar-acc-trigger" type="button" aria-expanded="false">
+          <span><i class="fa-solid fa-building-columns me-2 text-warning"></i>About Us</span>
+          <i class="fa-solid fa-chevron-down acc-arrow fa-xs"></i>
+        </button>
+        <ul class="sidebar-acc-menu">
+          <li class="sidebar-nav-item"><a href="about.html">About Department</a></li>
+          <li class="sidebar-nav-item"><a href="hod-desk.html">HOD Desk</a></li>
+          <li class="sidebar-nav-item"><a href="infrastructure.html">Infrastructure</a></li>
+          <li class="sidebar-nav-item"><a href="board-of-studies.html">Board of Studies</a></li>
+        </ul>
+      </div>
 
-      <li class="sidebar-group-label">Academics</li>
-      <li class="sidebar-nav-item"><a href="btech-entc.html"><span>B. Tech E&amp;TC Engineering</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="mtech-entc.html"><span>M. Tech E&amp;TC Engineering</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="phd-entc.html"><span>Ph.D E&amp;TC Engineering</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="syllabi.html"><span>Syllabi</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
+      <div class="sidebar-acc-group">
+        <button class="sidebar-acc-trigger" type="button" aria-expanded="false">
+          <span><i class="fa-solid fa-users me-2 text-warning"></i>People</span>
+          <i class="fa-solid fa-chevron-down acc-arrow fa-xs"></i>
+        </button>
+        <ul class="sidebar-acc-menu">
+          <li class="sidebar-nav-item"><a href="faculty-profile.html">Faculty Profile</a></li>
+          <li class="sidebar-nav-item"><a href="admin-staff.html">Admin Staff Profile</a></li>
+          <li class="sidebar-nav-item"><a href="staff-achievements.html">Faculty &amp; Staff Achievements</a></li>
+          <li class="sidebar-nav-item"><a href="staff-satisfaction.html">Staff Satisfaction</a></li>
+        </ul>
+      </div>
 
-      <li class="sidebar-group-label">Research &amp; Innovation</li>
-      <li class="sidebar-nav-item"><a href="research-innovation.html"><span>Research and Innovation</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="publications-patents.html"><span>Publications and Patents</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="workshops.html"><span>Workshops</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="proposals-funding.html"><span>Proposals and Funding</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="ipr.html"><span>IPR Cell</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="industry-interaction.html"><span>Industry Interaction</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
+      <div class="sidebar-acc-group">
+        <button class="sidebar-acc-trigger" type="button" aria-expanded="false">
+          <span><i class="fa-solid fa-graduation-cap me-2 text-warning"></i>Academics</span>
+          <i class="fa-solid fa-chevron-down acc-arrow fa-xs"></i>
+        </button>
+        <ul class="sidebar-acc-menu">
+          <li class="sidebar-nav-item"><a href="btech-entc.html">B. Tech E&amp;TC Engineering</a></li>
+          <li class="sidebar-nav-item"><a href="mtech-entc.html">M. Tech E&amp;TC Engineering</a></li>
+          <li class="sidebar-nav-item"><a href="phd-entc.html">Ph.D E&amp;TC Engineering</a></li>
+          <li class="sidebar-nav-item"><a href="syllabi.html">Syllabi</a></li>
+        </ul>
+      </div>
 
-      <li class="sidebar-group-label">Student Corner</li>
-      <li class="sidebar-nav-item"><a href="student-development-welfare.html"><span>Student Development &amp; Welfare</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="student-achievements.html"><span>Student Achievements</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="etsa.html"><span>ETSA</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="art-circle.html"><span>Art Circle</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="student-satisfaction-index.html"><span>Student Satisfaction Index</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="ieee-sps-chapter.html"><span>IEEE SPS Student Branch</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="etsa-isf-activities.html"><span>ETSA ISF Activities</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
+      <div class="sidebar-acc-group">
+        <button class="sidebar-acc-trigger" type="button" aria-expanded="false">
+          <span><i class="fa-solid fa-microscope me-2 text-warning"></i>Research</span>
+          <i class="fa-solid fa-chevron-down acc-arrow fa-xs"></i>
+        </button>
+        <ul class="sidebar-acc-menu">
+          <li class="sidebar-nav-item"><a href="research-innovation.html">Research and Innovation</a></li>
+          <li class="sidebar-nav-item"><a href="publications-patents.html">Publications and Patents</a></li>
+          <li class="sidebar-nav-item"><a href="workshops.html">Workshops</a></li>
+          <li class="sidebar-nav-item"><a href="proposals-funding.html">Proposals and Funding</a></li>
+        </ul>
+      </div>
 
-      <li class="sidebar-group-label">Resources</li>
-      <li class="sidebar-nav-item"><a href="downloads.html"><span>Downloads</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="contact.html"><span>Contact Us</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-    </ul>
-  </div>
+      <a href="ipr.html" class="sidebar-top-link">
+        <span><i class="fa-solid fa-shield-halved me-2 text-warning"></i>IPR Cell</span>
+        <i class="fa-solid fa-chevron-right fa-xs"></i>
+      </a>
 
-  <div class="sidebar-card">
-    <div class="sidebar-header accent">
-      <i class="fa-solid fa-headset"></i> Department Helpdesk
+      <a href="industry-interaction.html" class="sidebar-top-link">
+        <span><i class="fa-solid fa-industry me-2 text-warning"></i>Industry Interaction</span>
+        <i class="fa-solid fa-chevron-right fa-xs"></i>
+      </a>
+
+      <div class="sidebar-acc-group">
+        <button class="sidebar-acc-trigger" type="button" aria-expanded="false">
+          <span><i class="fa-solid fa-user-graduate me-2 text-warning"></i>Student Corner</span>
+          <i class="fa-solid fa-chevron-down acc-arrow fa-xs"></i>
+        </button>
+        <ul class="sidebar-acc-menu">
+          <li class="sidebar-nav-item"><a href="student-development-welfare.html">Student Development &amp; Welfare</a></li>
+          <li class="sidebar-nav-item"><a href="student-achievements.html">Student Achievements</a></li>
+          <li class="sidebar-nav-item"><a href="etsa.html">ETSA</a></li>
+          <li class="sidebar-nav-item"><a href="art-circle.html">Art Circle</a></li>
+          <li class="sidebar-nav-item"><a href="student-satisfaction-index.html">Student Satisfaction Index</a></li>
+          <li class="sidebar-nav-item"><a href="ieee-sps-chapter.html">IEEE SPS Student Branch</a></li>
+          <li class="sidebar-nav-item"><a href="etsa-isf-activities.html">ETSA ISF Activities</a></li>
+        </ul>
+      </div>
+
+      <a href="downloads.html" class="sidebar-top-link">
+        <span><i class="fa-solid fa-download me-2 text-warning"></i>Downloads</span>
+        <i class="fa-solid fa-chevron-right fa-xs"></i>
+      </a>
+
+      <a href="contact.html" class="sidebar-top-link">
+        <span><i class="fa-solid fa-envelope me-2 text-warning"></i>Contact Us</span>
+        <i class="fa-solid fa-chevron-right fa-xs"></i>
+      </a>
     </div>
-    <div class="p-3 small">
-      <p class="mb-2 text-secondary"><strong>HoD Office:</strong> 020-27600000-2101</p>
-      <p class="mb-2 text-secondary"><strong>Email:</strong> <a href="mailto:hod.entc@pccoepune.org">hod.entc@pccoepune.org</a></p>
-      <a href="contact.html" class="glance-btn w-100 mt-1">Reach Department <i class="fa-solid fa-arrow-right"></i></a>
+
+    <div class="sidebar-helpdesk-mini">
+      <div class="d-flex justify-content-between align-items-center mb-1">
+        <span class="fw-bold" style="color: var(--pccoe-navy);"><i class="fa-solid fa-headset text-warning me-1"></i> HoD Office</span>
+        <span class="text-muted">020-27600000-2101</span>
+      </div>
+      <a href="mailto:hod.entc@pccoepune.org" class="small text-decoration-none d-block text-truncate">hod.entc@pccoepune.org</a>
     </div>
   </div>
 </aside>
@@ -403,38 +453,39 @@
             </div>
 
             <div class="col-lg-5">
-              <div class="p-3 rounded-3 border" style="background: var(--pccoe-navy-wash);">
-                <h4 class="fw-bold mb-3 d-flex align-items-center gap-2" style="color: var(--pccoe-navy); font-family: var(--font-display); font-size: 1.05rem;">
-                  <i class="fa-solid fa-bullhorn text-warning"></i> Department Highlights
+              <div class="highlights-panel">
+                <h4 class="fw-bold mb-3 d-flex align-items-center justify-content-between" style="color: var(--pccoe-navy); font-family: var(--font-display); font-size: 1.02rem;">
+                  <span><i class="fa-solid fa-bullhorn text-warning me-2"></i>Department Highlights</span>
+                  <span class="badge rounded-pill" style="background: var(--pccoe-gold-soft); color: var(--pccoe-gold-dark); font-size: 0.68rem;">7 Updates</span>
                 </h4>
-                <div class="d-flex flex-column gap-2" style="max-height: 290px; overflow-y: auto;">
-                  <a href="https://entc.pccoepune.com/images/abhiyantrix-2026.webp" target="_blank" rel="noopener" class="notice-card text-decoration-none p-2">
-                    <div class="notice-date-box"><span class="notice-day">2026</span><span class="notice-month">CONF</span></div>
-                    <div><div class="notice-title mb-0">Fourth Student-Led Conference - Abhiyantrix 2026 - For the students, by the students.</div></div>
+                <div class="highlights-feed">
+                  <a href="https://entc.pccoepune.com/images/abhiyantrix-2026.webp" target="_blank" rel="noopener" class="highlight-item">
+                    <div class="highlight-meta-row"><span class="highlight-tag urgent">Conference 2026</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
+                    <div class="highlight-title">Fourth Student-Led Conference - Abhiyantrix 2026 - For the students, by the students.</div>
                   </a>
-                  <a href="https://entc.pccoepune.com/images/ieee-pune-awards.webp" target="_blank" rel="noopener" class="notice-card text-decoration-none p-2">
-                    <div class="notice-date-box"><span class="notice-day">250$</span><span class="notice-month">IEEE</span></div>
-                    <div><div class="notice-title mb-0">PCCOE IEEE SPS Student Branch Chapter got funding of 250$ from IEEE YP for Young Professionals in the Making.</div></div>
+                  <a href="https://entc.pccoepune.com/images/ieee-pune-awards.webp" target="_blank" rel="noopener" class="highlight-item">
+                    <div class="highlight-meta-row"><span class="highlight-tag">IEEE YP Grant &bull; $250</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
+                    <div class="highlight-title">PCCOE IEEE SPS Student Branch Chapter got funding of 250$ from IEEE YP for Young Professionals in the Making.</div>
                   </a>
-                  <a href="https://entc.pccoepune.com/images/sttp-adas.jpg" target="_blank" rel="noopener" class="notice-card text-decoration-none p-2">
-                    <div class="notice-date-box"><span class="notice-day">JUN</span><span class="notice-month">2025</span></div>
-                    <div><div class="notice-title mb-0">Online STTP on Advancing Autonomous Mobility through ADAS (June 30 - July 04, 2025).</div></div>
+                  <a href="https://entc.pccoepune.com/images/sttp-adas.jpg" target="_blank" rel="noopener" class="highlight-item">
+                    <div class="highlight-meta-row"><span class="highlight-tag">STTP &bull; Jun-Jul 2025</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
+                    <div class="highlight-title">Online STTP on Advancing Autonomous Mobility through ADAS (June 30 - July 04, 2025).</div>
                   </a>
-                  <a href="https://entc.pccoepune.com/pdf/Abhiyantrix25%20Invitation.pdf" target="_blank" rel="noopener" class="notice-card text-decoration-none p-2">
-                    <div class="notice-date-box"><span class="notice-day">2025</span><span class="notice-month">FEST</span></div>
-                    <div><div class="notice-title mb-0">E&amp;TC Department TechFest - Nexus 2025.</div></div>
+                  <a href="https://entc.pccoepune.com/pdf/Abhiyantrix25%20Invitation.pdf" target="_blank" rel="noopener" class="highlight-item">
+                    <div class="highlight-meta-row"><span class="highlight-tag urgent">TechFest 2025</span><i class="fa-solid fa-file-pdf fa-xs text-danger"></i></div>
+                    <div class="highlight-title">E&amp;TC Department TechFest - Nexus 2025.</div>
                   </a>
-                  <a href="https://etsaiete.github.io/FestX3.0/" target="_blank" rel="noopener" class="notice-card text-decoration-none p-2">
-                    <div class="notice-date-box"><span class="notice-day">18-19</span><span class="notice-month">JAN</span></div>
-                    <div><div class="notice-title mb-0">Event Announcement - FESTX 3.0 - 18, 19 January 2024. Reserve Your Spots Now.</div></div>
+                  <a href="https://etsaiete.github.io/FestX3.0/" target="_blank" rel="noopener" class="highlight-item">
+                    <div class="highlight-meta-row"><span class="highlight-tag">Event &bull; Jan 2024</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
+                    <div class="highlight-title">Event Announcement - FESTX 3.0 - 18, 19 January 2024. Reserve Your Spots Now.</div>
                   </a>
-                  <a href="https://entc.pccoepune.com/images/nptel-elite.png" target="_blank" rel="noopener" class="notice-card text-decoration-none p-2">
-                    <div class="notice-date-box"><span class="notice-day">7</span><span class="notice-month">NPTEL</span></div>
-                    <div><div class="notice-title mb-0">7 Students Scored Elite, Elite + Silver Medal in NPTEL MOOC Courses (July - Oct 2023).</div></div>
+                  <a href="https://entc.pccoepune.com/images/nptel-elite.png" target="_blank" rel="noopener" class="highlight-item">
+                    <div class="highlight-meta-row"><span class="highlight-tag">NPTEL &bull; 7 Medals</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
+                    <div class="highlight-title">7 Students Scored Elite, Elite + Silver Medal in NPTEL MOOC Courses (July - Oct 2023).</div>
                   </a>
-                  <a href="https://entc.pccoepune.com/pdf/Letter%20of%20Appreciation-for%20Australian%20Innovation%20patents%20Grant%20certificate.pdf" target="_blank" rel="noopener" class="notice-card text-decoration-none p-2">
-                    <div class="notice-date-box"><span class="notice-day">3</span><span class="notice-month">PATENT</span></div>
-                    <div><div class="notice-title mb-0">Congratulations to E&amp;TC department for getting 3 Australian international patents granted.</div></div>
+                  <a href="https://entc.pccoepune.com/pdf/Letter%20of%20Appreciation-for%20Australian%20Innovation%20patents%20Grant%20certificate.pdf" target="_blank" rel="noopener" class="highlight-item">
+                    <div class="highlight-meta-row"><span class="highlight-tag urgent">3 Australian Patents</span><i class="fa-solid fa-file-pdf fa-xs text-danger"></i></div>
+                    <div class="highlight-title">Congratulations to E&amp;TC department for getting 3 Australian international patents granted.</div>
                   </a>
                 </div>
               </div>
@@ -482,101 +533,111 @@
           </div>
         </section>
 
-        <!-- FESTX & Institute Website Cards -->
-        <section class="row g-4">
+        <!-- FESTX & Institute Website Callout Cards -->
+        <section class="row g-3">
           <div class="col-md-6">
-            <div class="content-block-card h-100 d-flex flex-column justify-content-between text-white" style="background: linear-gradient(135deg, var(--pccoe-navy-darkest), var(--pccoe-navy));">
-              <div>
-                <span class="badge bg-warning text-dark fw-bold mb-2">Annual TechFest</span>
-                <h3 class="fw-bold text-white" style="font-family: var(--font-display);">FESTX</h3>
-                <p class="small text-white-50 mb-3" style="text-align: justify;">Department of Electronics and Telecommunications in Association with ETSA and IETE student forum are thrilled to announce a techfest for you all.</p>
+            <div class="portal-callout-card festx h-100">
+              <div class="portal-callout-top">
+                <div class="portal-callout-icon"><i class="fa-solid fa-microchip"></i></div>
+                <div>
+                  <span class="badge bg-warning text-dark fw-bold mb-1">Annual TechFest</span>
+                  <h3 class="h5 fw-bold text-white mb-1" style="font-family: var(--font-display);">FESTX &mdash; Technical Symposium</h3>
+                  <p class="small text-white-50 mb-0">Department of Electronics &amp; Telecommunications in Association with ETSA and IETE Student Forum are thrilled to announce a techfest for you all.</p>
+                </div>
               </div>
-              <a href="https://etsaiete.github.io/FestX3.0/" target="_blank" rel="noopener" class="btn-hero-gold align-self-start">Click Here <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              <div class="portal-callout-footer">
+                <span class="small text-warning fw-semibold"><i class="fa-solid fa-users me-1"></i> ETSA &amp; IETE Forum</span>
+                <a href="https://etsaiete.github.io/FestX3.0/" target="_blank" rel="noopener" class="btn-hero-gold py-1 px-3" style="font-size: 0.78rem;">Explore FESTX <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
             </div>
           </div>
           <div class="col-md-6">
-            <div class="content-block-card h-100 d-flex flex-column justify-content-between text-white" style="background: linear-gradient(135deg, var(--pccoe-navy), var(--pccoe-navy-mid));">
-              <div>
-                <span class="badge bg-light text-primary fw-bold mb-2">Parent Institute</span>
-                <h3 class="fw-bold text-white" style="font-family: var(--font-display);">Pimpri Chinchwad College of Engineering, Pune</h3>
-                <p class="small text-white-50 mb-3">Visit the official institute portal for central admissions, campus governance, and institutional updates.</p>
+            <div class="portal-callout-card institute h-100">
+              <div class="portal-callout-top">
+                <div class="portal-callout-icon"><i class="fa-solid fa-landmark"></i></div>
+                <div>
+                  <span class="badge bg-light text-primary fw-bold mb-1">Parent Institute</span>
+                  <h3 class="h5 fw-bold text-white mb-1" style="font-family: var(--font-display);">Pimpri Chinchwad College of Engineering, Pune</h3>
+                  <p class="small text-white-50 mb-0">An Autonomous Institute affiliated to SPPU, NBA &amp; NAAC 'A' Accredited &bull; DTE Code: 6175.</p>
+                </div>
               </div>
-              <a href="http://www.pccoepune.com/" target="_blank" rel="noopener" class="btn-hero-outline align-self-start">Institute Website <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              <div class="portal-callout-footer">
+                <span class="small text-white-50 fw-semibold"><i class="fa-solid fa-globe me-1"></i> pccoepune.com</span>
+                <a href="http://www.pccoepune.com/" target="_blank" rel="noopener" class="btn-hero-outline py-1 px-3" style="font-size: 0.78rem;">Institute Website <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
             </div>
           </div>
         </section>
 
-        <!-- Element 03 Variant 1: Electronics Department at Glance -->
+        <!-- Interactive Electronics Department at a Glance Spotlight -->
         <section class="content-block-card">
           <div class="block-header">
             <h3 class="block-header-title"><i class="fa-solid fa-star"></i> Electronics Department at a Glance</h3>
-            <span class="block-badge">Explore</span>
+            <span class="block-badge">Interactive Spotlight</span>
           </div>
-          <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4">
-            <div class="col">
-              <article class="glance-card card h-100 border-0">
-                <div class="glance-media-box">
-                  <span class="glance-badge-tag">Faculty</span>
-                  <img src="https://entc.pccoepune.com/images/faculty.webp" alt="Meet our team" class="glance-img">
-                </div>
-                <div class="glance-content">
-                  <h4 class="glance-title">Meet Our Team</h4>
-                  <p class="glance-text">The influence of good <strong>Teacher</strong> can never be <strong>Erased</strong>.</p>
-                  <a href="faculty-profile.html" class="glance-btn mt-auto">Know More <i class="fa-solid fa-arrow-right"></i></a>
-                </div>
-              </article>
+          <div class="glance-showcase">
+            <div class="glance-nav-list" role="tablist" aria-label="Department Highlights Selector">
+              <button type="button" class="glance-nav-item active"
+                data-glance-badge="Faculty Excellence"
+                data-glance-title="Meet Our Team"
+                data-glance-desc="The influence of good Teacher can never be Erased. Connect with 41 experienced professors, deans, and domain researchers."
+                data-glance-img="https://entc.pccoepune.com/images/faculty.webp"
+                data-glance-href="faculty-profile.html">
+                <span class="glance-nav-icon"><i class="fa-solid fa-chalkboard-user"></i></span>
+                <div><div class="fw-bold small" style="color: var(--pccoe-navy);">Meet Our Team</div><small class="text-muted">41 Qualified Faculty</small></div>
+              </button>
+
+              <button type="button" class="glance-nav-item"
+                data-glance-badge="Student Life"
+                data-glance-title="Student Activities"
+                data-glance-desc="Our department organizes various technical, cultural, and professional chapter activities for active involvement of students."
+                data-glance-img="https://entc.pccoepune.com/images/entcevents1.webp"
+                data-glance-href="etsa-isf-activities.html">
+                <span class="glance-nav-icon"><i class="fa-solid fa-calendar-check"></i></span>
+                <div><div class="fw-bold small" style="color: var(--pccoe-navy);">Student Activities</div><small class="text-muted">ETSA, ISF &amp; IEEE SPS</small></div>
+              </button>
+
+              <button type="button" class="glance-nav-item"
+                data-glance-badge="Leadership"
+                data-glance-title="From HOD's Desk"
+                data-glance-desc="The Goal of Education is advancement of knowledge. Read Dr. Ajit Patil's vision for E&TC students."
+                data-glance-img="https://entc.pccoepune.com/images/ABP-homepage.webp"
+                data-glance-href="hod-desk.html">
+                <span class="glance-nav-icon"><i class="fa-solid fa-user-tie"></i></span>
+                <div><div class="fw-bold small" style="color: var(--pccoe-navy);">From HOD's Desk</div><small class="text-muted">Leadership Message</small></div>
+              </button>
+
+              <button type="button" class="glance-nav-item"
+                data-glance-badge="R&D Center"
+                data-glance-title="Research"
+                data-glance-desc="Research papers published in IEEE, Scopus indexed journals, funded grants, and granted international patents."
+                data-glance-img="https://entc.pccoepune.com/images/research.webp"
+                data-glance-href="research-innovation.html">
+                <span class="glance-nav-icon"><i class="fa-solid fa-microscope"></i></span>
+                <div><div class="fw-bold small" style="color: var(--pccoe-navy);">Research</div><small class="text-muted">IEEE &amp; Scopus Output</small></div>
+              </button>
+
+              <button type="button" class="glance-nav-item"
+                data-glance-badge="Accolades"
+                data-glance-title="Student Achievements"
+                data-glance-desc="Students have participated and won national and international competitions globally including Avishkar, SIH, Robocon, and SAE Aero."
+                data-glance-img="https://entc.pccoepune.com/images/achievements.webp"
+                data-glance-href="student-achievements.html">
+                <span class="glance-nav-icon"><i class="fa-solid fa-trophy"></i></span>
+                <div><div class="fw-bold small" style="color: var(--pccoe-navy);">Student Achievements</div><small class="text-muted">Global Competitions</small></div>
+              </button>
             </div>
-            <div class="col">
-              <article class="glance-card card h-100 border-0">
-                <div class="glance-media-box">
-                  <span class="glance-badge-tag">Students</span>
-                  <img src="https://entc.pccoepune.com/images/entcevents1.webp" alt="Student Activities" class="glance-img">
-                </div>
-                <div class="glance-content">
-                  <h4 class="glance-title">Student Activities</h4>
-                  <p class="glance-text">Our department organizes various activities for active involvement of students.</p>
-                  <a href="etsa-isf-activities.html" class="glance-btn mt-auto">Know More <i class="fa-solid fa-arrow-right"></i></a>
-                </div>
-              </article>
-            </div>
-            <div class="col">
-              <article class="glance-card card h-100 border-0">
-                <div class="glance-media-box">
-                  <span class="glance-badge-tag">Leadership</span>
-                  <img src="https://entc.pccoepune.com/images/ABP-homepage.webp" alt="From HOD's Desk" class="glance-img">
-                </div>
-                <div class="glance-content">
-                  <h4 class="glance-title">From HOD's Desk</h4>
-                  <p class="glance-text">The Goal of Education is advancement of knowledge.</p>
-                  <a href="hod-desk.html" class="glance-btn mt-auto">Know More <i class="fa-solid fa-arrow-right"></i></a>
-                </div>
-              </article>
-            </div>
-            <div class="col">
-              <article class="glance-card card h-100 border-0">
-                <div class="glance-media-box">
-                  <span class="glance-badge-tag">R&amp;D</span>
-                  <img src="https://entc.pccoepune.com/images/research.webp" alt="Research" class="glance-img">
-                </div>
-                <div class="glance-content">
-                  <h4 class="glance-title">Research</h4>
-                  <p class="glance-text">Research papers published in IEEE, Scopus indexed journals.</p>
-                  <a href="research-innovation.html" class="glance-btn mt-auto">Know More <i class="fa-solid fa-arrow-right"></i></a>
-                </div>
-              </article>
-            </div>
-            <div class="col">
-              <article class="glance-card card h-100 border-0">
-                <div class="glance-media-box">
-                  <span class="glance-badge-tag">Accolades</span>
-                  <img src="https://entc.pccoepune.com/images/achievements.webp" alt="Student Achievements" class="glance-img">
-                </div>
-                <div class="glance-content">
-                  <h4 class="glance-title">Student Achievements</h4>
-                  <p class="glance-text">Students have participated and won competitions globally.</p>
-                  <a href="student-achievements.html" class="glance-btn mt-auto">Know More <i class="fa-solid fa-arrow-right"></i></a>
-                </div>
-              </article>
+
+            <div class="glance-stage">
+              <div class="glance-stage-media">
+                <span id="glanceStageBadge" class="glance-badge-tag">Faculty Excellence</span>
+                <img id="glanceStageImg" src="https://entc.pccoepune.com/images/faculty.webp" alt="Meet Our Team">
+              </div>
+              <div class="glance-stage-body">
+                <h4 id="glanceStageTitle" class="glance-title" style="font-size: 1.3rem;">Meet Our Team</h4>
+                <p id="glanceStageDesc" class="glance-text">The influence of good Teacher can never be Erased. Connect with 41 experienced professors, deans, and domain researchers.</p>
+                <a id="glanceStageLink" href="faculty-profile.html" class="glance-btn mt-2">Know More <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
             </div>
           </div>
         </section>

@@ -5,24 +5,28 @@
 
 document.addEventListener('DOMContentLoaded', () => {
   initActiveNav();
+  initSidebarAccordion();
   initStickyNav();
   initAccessibility();
   initHeroSlider();
+  initGlanceShowcase();
   initTestimonialsCarousel();
   initCounters();
   initAccordions();
   initTableFilters();
+  initJournalScrollToggle();
+  initFacultyDropdownZIndex();
   initLightbox();
   initSearchModal();
   initBackToTop();
 });
 
 /* --------------------------------------------------------------------------
-   0. AUTO ACTIVE NAV & SIDEBAR HIGHLIGHTING
+   0. AUTO ACTIVE NAV & SIDEBAR HIGHLIGHTING + ACCORDION
    -------------------------------------------------------------------------- */
 function initActiveNav() {
   const current = (window.location.pathname.split('/').pop() || 'index.html').toLowerCase();
-  document.querySelectorAll('.nav-item a[href], .sidebar-nav-item a[href]').forEach(a => {
+  document.querySelectorAll('.nav-item a[href], .sidebar-nav-item a[href], .sidebar-top-link[href]').forEach(a => {
     const href = (a.getAttribute('href') || '').toLowerCase();
     if (href === current) {
       a.classList.add('active');
@@ -30,7 +34,34 @@ function initActiveNav() {
       if (navItem) navItem.classList.add('active');
       const sideItem = a.closest('.sidebar-nav-item');
       if (sideItem) sideItem.classList.add('active');
+      const accGroup = a.closest('.sidebar-acc-group');
+      if (accGroup) {
+        accGroup.classList.add('open');
+        const trig = accGroup.querySelector('.sidebar-acc-trigger');
+        if (trig) trig.setAttribute('aria-expanded', 'true');
+      }
     }
+  });
+}
+
+function initSidebarAccordion() {
+  const triggers = document.querySelectorAll('.sidebar-acc-trigger');
+  triggers.forEach(trigger => {
+    trigger.addEventListener('click', () => {
+      const group = trigger.closest('.sidebar-acc-group');
+      if (!group) return;
+      const wasOpen = group.classList.contains('open');
+      // Close other groups so sidebar always fits inside viewport height
+      document.querySelectorAll('.sidebar-acc-group.open').forEach(openGroup => {
+        if (openGroup !== group) {
+          openGroup.classList.remove('open');
+          const t = openGroup.querySelector('.sidebar-acc-trigger');
+          if (t) t.setAttribute('aria-expanded', 'false');
+        }
+      });
+      group.classList.toggle('open', !wasOpen);
+      trigger.setAttribute('aria-expanded', String(!wasOpen));
+    });
   });
 }
 
@@ -427,5 +458,62 @@ function initBackToTop() {
   }, { passive: true });
   btn.addEventListener('click', () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+}
+
+/* --------------------------------------------------------------------------
+   11. INTERACTIVE DEPARTMENT AT A GLANCE SHOWCASE (Home Page)
+   -------------------------------------------------------------------------- */
+function initGlanceShowcase() {
+  const navItems = document.querySelectorAll('.glance-nav-item[data-glance-title]');
+  const stageImg = document.getElementById('glanceStageImg');
+  const stageBadge = document.getElementById('glanceStageBadge');
+  const stageTitle = document.getElementById('glanceStageTitle');
+  const stageDesc = document.getElementById('glanceStageDesc');
+  const stageLink = document.getElementById('glanceStageLink');
+
+  if (!navItems.length || !stageImg || !stageTitle) return;
+
+  const activate = (btn) => {
+    navItems.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    stageImg.src = btn.getAttribute('data-glance-img') || '';
+    stageImg.alt = btn.getAttribute('data-glance-title') || '';
+    if (stageBadge) stageBadge.textContent = btn.getAttribute('data-glance-badge') || '';
+    stageTitle.textContent = btn.getAttribute('data-glance-title') || '';
+    if (stageDesc) stageDesc.textContent = btn.getAttribute('data-glance-desc') || '';
+    if (stageLink) stageLink.href = btn.getAttribute('data-glance-href') || '#';
+  };
+
+  navItems.forEach(btn => {
+    btn.addEventListener('click', () => activate(btn));
+  });
+}
+
+/* --------------------------------------------------------------------------
+   12. JOURNALS TABLE COMPACT SCROLL / EXPAND TOGGLE (Infrastructure Page)
+   -------------------------------------------------------------------------- */
+function initJournalScrollToggle() {
+  const toggleBtn = document.getElementById('toggleJournalsBtn');
+  const scrollWrap = document.getElementById('journalsScrollWrap');
+  if (!toggleBtn || !scrollWrap) return;
+
+  toggleBtn.addEventListener('click', () => {
+    const expanded = scrollWrap.dataset.expanded === 'true';
+    scrollWrap.dataset.expanded = String(!expanded);
+    scrollWrap.style.maxHeight = expanded ? '440px' : 'none';
+    toggleBtn.innerHTML = expanded
+      ? '<i class="fa-solid fa-expand me-1"></i> Expand All 27 Journals'
+      : '<i class="fa-solid fa-compress me-1"></i> Compact View (10 Rows)';
+  });
+}
+
+/* --------------------------------------------------------------------------
+   13. FACULTY CARD DROPDOWN STACKING CONTEXT FIX
+   -------------------------------------------------------------------------- */
+function initFacultyDropdownZIndex() {
+  document.querySelectorAll('.faculty-card').forEach(card => {
+    card.addEventListener('show.bs.dropdown', () => card.classList.add('dropdown-open'));
+    card.addEventListener('hide.bs.dropdown', () => card.classList.remove('dropdown-open'));
   });
 }

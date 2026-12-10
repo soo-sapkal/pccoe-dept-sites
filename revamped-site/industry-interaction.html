@@ -229,58 +229,108 @@
     <div class="sidebar-header">
       <i class="fa-solid fa-compass"></i> E&amp;TC Department Portal
     </div>
-    <ul class="sidebar-nav-list">
-      <li class="sidebar-nav-item"><a href="index.html"><span><i class="fa-solid fa-house-chimney me-2 text-warning"></i>Home</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
 
-      <li class="sidebar-group-label">About Us</li>
-      <li class="sidebar-nav-item"><a href="about.html"><span>About Department</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="hod-desk.html"><span>HOD Desk</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="infrastructure.html"><span>Infrastructure</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="board-of-studies.html"><span>Board of Studies</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
+    <div class="sidebar-accordion" id="sidebarAccordion">
+      <a href="index.html" class="sidebar-top-link">
+        <span><i class="fa-solid fa-house-chimney me-2 text-warning"></i>Home</span>
+        <i class="fa-solid fa-chevron-right fa-xs"></i>
+      </a>
 
-      <li class="sidebar-group-label">People</li>
-      <li class="sidebar-nav-item"><a href="faculty-profile.html"><span>Faculty Profile</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="admin-staff.html"><span>Admin Staff Profile</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="staff-achievements.html"><span>Faculty &amp; Staff Achievements</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="staff-satisfaction.html"><span>Staff Satisfaction</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
+      <div class="sidebar-acc-group">
+        <button class="sidebar-acc-trigger" type="button" aria-expanded="false">
+          <span><i class="fa-solid fa-building-columns me-2 text-warning"></i>About Us</span>
+          <i class="fa-solid fa-chevron-down acc-arrow fa-xs"></i>
+        </button>
+        <ul class="sidebar-acc-menu">
+          <li class="sidebar-nav-item"><a href="about.html">About Department</a></li>
+          <li class="sidebar-nav-item"><a href="hod-desk.html">HOD Desk</a></li>
+          <li class="sidebar-nav-item"><a href="infrastructure.html">Infrastructure</a></li>
+          <li class="sidebar-nav-item"><a href="board-of-studies.html">Board of Studies</a></li>
+        </ul>
+      </div>
 
-      <li class="sidebar-group-label">Academics</li>
-      <li class="sidebar-nav-item"><a href="btech-entc.html"><span>B. Tech E&amp;TC Engineering</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="mtech-entc.html"><span>M. Tech E&amp;TC Engineering</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="phd-entc.html"><span>Ph.D E&amp;TC Engineering</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="syllabi.html"><span>Syllabi</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
+      <div class="sidebar-acc-group">
+        <button class="sidebar-acc-trigger" type="button" aria-expanded="false">
+          <span><i class="fa-solid fa-users me-2 text-warning"></i>People</span>
+          <i class="fa-solid fa-chevron-down acc-arrow fa-xs"></i>
+        </button>
+        <ul class="sidebar-acc-menu">
+          <li class="sidebar-nav-item"><a href="faculty-profile.html">Faculty Profile</a></li>
+          <li class="sidebar-nav-item"><a href="admin-staff.html">Admin Staff Profile</a></li>
+          <li class="sidebar-nav-item"><a href="staff-achievements.html">Faculty &amp; Staff Achievements</a></li>
+          <li class="sidebar-nav-item"><a href="staff-satisfaction.html">Staff Satisfaction</a></li>
+        </ul>
+      </div>
 
-      <li class="sidebar-group-label">Research &amp; Innovation</li>
-      <li class="sidebar-nav-item"><a href="research-innovation.html"><span>Research and Innovation</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="publications-patents.html"><span>Publications and Patents</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="workshops.html"><span>Workshops</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="proposals-funding.html"><span>Proposals and Funding</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="ipr.html"><span>IPR Cell</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="industry-interaction.html"><span>Industry Interaction</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
+      <div class="sidebar-acc-group">
+        <button class="sidebar-acc-trigger" type="button" aria-expanded="false">
+          <span><i class="fa-solid fa-graduation-cap me-2 text-warning"></i>Academics</span>
+          <i class="fa-solid fa-chevron-down acc-arrow fa-xs"></i>
+        </button>
+        <ul class="sidebar-acc-menu">
+          <li class="sidebar-nav-item"><a href="btech-entc.html">B. Tech E&amp;TC Engineering</a></li>
+          <li class="sidebar-nav-item"><a href="mtech-entc.html">M. Tech E&amp;TC Engineering</a></li>
+          <li class="sidebar-nav-item"><a href="phd-entc.html">Ph.D E&amp;TC Engineering</a></li>
+          <li class="sidebar-nav-item"><a href="syllabi.html">Syllabi</a></li>
+        </ul>
+      </div>
 
-      <li class="sidebar-group-label">Student Corner</li>
-      <li class="sidebar-nav-item"><a href="student-development-welfare.html"><span>Student Development &amp; Welfare</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="student-achievements.html"><span>Student Achievements</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="etsa.html"><span>ETSA</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="art-circle.html"><span>Art Circle</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="student-satisfaction-index.html"><span>Student Satisfaction Index</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="ieee-sps-chapter.html"><span>IEEE SPS Student Branch</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="etsa-isf-activities.html"><span>ETSA ISF Activities</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
+      <div class="sidebar-acc-group">
+        <button class="sidebar-acc-trigger" type="button" aria-expanded="false">
+          <span><i class="fa-solid fa-microscope me-2 text-warning"></i>Research</span>
+          <i class="fa-solid fa-chevron-down acc-arrow fa-xs"></i>
+        </button>
+        <ul class="sidebar-acc-menu">
+          <li class="sidebar-nav-item"><a href="research-innovation.html">Research and Innovation</a></li>
+          <li class="sidebar-nav-item"><a href="publications-patents.html">Publications and Patents</a></li>
+          <li class="sidebar-nav-item"><a href="workshops.html">Workshops</a></li>
+          <li class="sidebar-nav-item"><a href="proposals-funding.html">Proposals and Funding</a></li>
+        </ul>
+      </div>
 
-      <li class="sidebar-group-label">Resources</li>
-      <li class="sidebar-nav-item"><a href="downloads.html"><span>Downloads</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="contact.html"><span>Contact Us</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-    </ul>
-  </div>
+      <a href="ipr.html" class="sidebar-top-link">
+        <span><i class="fa-solid fa-shield-halved me-2 text-warning"></i>IPR Cell</span>
+        <i class="fa-solid fa-chevron-right fa-xs"></i>
+      </a>
 
-  <div class="sidebar-card">
-    <div class="sidebar-header accent">
-      <i class="fa-solid fa-headset"></i> Department Helpdesk
+      <a href="industry-interaction.html" class="sidebar-top-link">
+        <span><i class="fa-solid fa-industry me-2 text-warning"></i>Industry Interaction</span>
+        <i class="fa-solid fa-chevron-right fa-xs"></i>
+      </a>
+
+      <div class="sidebar-acc-group">
+        <button class="sidebar-acc-trigger" type="button" aria-expanded="false">
+          <span><i class="fa-solid fa-user-graduate me-2 text-warning"></i>Student Corner</span>
+          <i class="fa-solid fa-chevron-down acc-arrow fa-xs"></i>
+        </button>
+        <ul class="sidebar-acc-menu">
+          <li class="sidebar-nav-item"><a href="student-development-welfare.html">Student Development &amp; Welfare</a></li>
+          <li class="sidebar-nav-item"><a href="student-achievements.html">Student Achievements</a></li>
+          <li class="sidebar-nav-item"><a href="etsa.html">ETSA</a></li>
+          <li class="sidebar-nav-item"><a href="art-circle.html">Art Circle</a></li>
+          <li class="sidebar-nav-item"><a href="student-satisfaction-index.html">Student Satisfaction Index</a></li>
+          <li class="sidebar-nav-item"><a href="ieee-sps-chapter.html">IEEE SPS Student Branch</a></li>
+          <li class="sidebar-nav-item"><a href="etsa-isf-activities.html">ETSA ISF Activities</a></li>
+        </ul>
+      </div>
+
+      <a href="downloads.html" class="sidebar-top-link">
+        <span><i class="fa-solid fa-download me-2 text-warning"></i>Downloads</span>
+        <i class="fa-solid fa-chevron-right fa-xs"></i>
+      </a>
+
+      <a href="contact.html" class="sidebar-top-link">
+        <span><i class="fa-solid fa-envelope me-2 text-warning"></i>Contact Us</span>
+        <i class="fa-solid fa-chevron-right fa-xs"></i>
+      </a>
     </div>
-    <div class="p-3 small">
-      <p class="mb-2 text-secondary"><strong>HoD Office:</strong> 020-27600000-2101</p>
-      <p class="mb-2 text-secondary"><strong>Email:</strong> <a href="mailto:hod.entc@pccoepune.org">hod.entc@pccoepune.org</a></p>
-      <a href="contact.html" class="glance-btn w-100 mt-1">Reach Department <i class="fa-solid fa-arrow-right"></i></a>
+
+    <div class="sidebar-helpdesk-mini">
+      <div class="d-flex justify-content-between align-items-center mb-1">
+        <span class="fw-bold" style="color: var(--pccoe-navy);"><i class="fa-solid fa-headset text-warning me-1"></i> HoD Office</span>
+        <span class="text-muted">020-27600000-2101</span>
+      </div>
+      <a href="mailto:hod.entc@pccoepune.org" class="small text-decoration-none d-block text-truncate">hod.entc@pccoepune.org</a>
     </div>
   </div>
 </aside>
@@ -298,17 +348,130 @@
       </section>
 
       <section class="content-block-card">
-        <div class="block-header"><h3 class="block-header-title"><i class="fa-solid fa-file-contract"></i> Memorandum Of Understanding (MoUs) &amp; Centres of Excellence</h3></div>
-        <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-2 mb-4"><div class="col"><div class="p-2 px-3 rounded border bg-light small fw-semibold"><i class="fa-solid fa-handshake text-warning me-2"></i>Xilinx - CoreEL FPGA Center of Excellence (VLSI Design Lab)</div></div><div class="col"><div class="p-2 px-3 rounded border bg-light small fw-semibold"><i class="fa-solid fa-handshake text-warning me-2"></i>Mentor Graphics - CoreEL VLSI Center of Excellence</div></div><div class="col"><div class="p-2 px-3 rounded border bg-light small fw-semibold"><i class="fa-solid fa-handshake text-warning me-2"></i>KPIT Technology</div></div><div class="col"><div class="p-2 px-3 rounded border bg-light small fw-semibold"><i class="fa-solid fa-handshake text-warning me-2"></i>Engikart Labs Pvt. Ltd</div></div><div class="col"><div class="p-2 px-3 rounded border bg-light small fw-semibold"><i class="fa-solid fa-handshake text-warning me-2"></i>Eduvance</div></div><div class="col"><div class="p-2 px-3 rounded border bg-light small fw-semibold"><i class="fa-solid fa-handshake text-warning me-2"></i>Mahindra Trucks & Buses Division</div></div><div class="col"><div class="p-2 px-3 rounded border bg-light small fw-semibold"><i class="fa-solid fa-handshake text-warning me-2"></i>Nayan Electronics</div></div><div class="col"><div class="p-2 px-3 rounded border bg-light small fw-semibold"><i class="fa-solid fa-handshake text-warning me-2"></i>AIC Pinnacle</div></div><div class="col"><div class="p-2 px-3 rounded border bg-light small fw-semibold"><i class="fa-solid fa-handshake text-warning me-2"></i>3DPLM</div></div><div class="col"><div class="p-2 px-3 rounded border bg-light small fw-semibold"><i class="fa-solid fa-handshake text-warning me-2"></i>Masstrans Power Electronics</div></div><div class="col"><div class="p-2 px-3 rounded border bg-light small fw-semibold"><i class="fa-solid fa-handshake text-warning me-2"></i>Texas Instruments</div></div><div class="col"><div class="p-2 px-3 rounded border bg-light small fw-semibold"><i class="fa-solid fa-handshake text-warning me-2"></i>Infosys Campus Connect</div></div><div class="col"><div class="p-2 px-3 rounded border bg-light small fw-semibold"><i class="fa-solid fa-handshake text-warning me-2"></i>B & R Industrial Automation Pvt Ltd.</div></div></div>
-        <h6 class="fw-bold mb-2" style="color: var(--pccoe-navy);">Centre Of Excellence Partners</h6>
-        <ul class="small text-secondary mb-0">
-          <li>CoreEL Technologies (I) Pvt. Ltd., Pune</li>
-          <li>Xilinx CoreEL FPGA Center of Excellence</li>
-          <li>Mentor Graphics CoreEL Center of Excellence</li>
-          <li>Eduvance (Arm of Vanmat Technologies Pvt. Ltd., Mumbai)</li>
-          <li>Cypress Semiconductors University Alliance (CUA)</li>
-          <li>ARM University Program (AUP)</li>
-        </ul>
+        <div class="block-header">
+          <h3 class="block-header-title"><i class="fa-solid fa-file-contract"></i> Memorandum Of Understanding (MoUs) &amp; Centres of Excellence</h3>
+          <span class="block-badge">13 Active MoUs &bull; 6 CoEs</span>
+        </div>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mb-4">
+      <div class="col">
+        <div class="mou-card">
+          <span class="mou-num">01</span>
+          <div>
+            <div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">Xilinx - CoreEL FPGA Center of Excellence (VLSI Design Lab)</div>
+            <span class="badge mt-1" style="background: var(--pccoe-gold-soft); color: var(--pccoe-gold-dark); font-size: 0.66rem;">FPGA & VLSI</span>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="mou-card">
+          <span class="mou-num">02</span>
+          <div>
+            <div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">Mentor Graphics - CoreEL VLSI Center of Excellence</div>
+            <span class="badge mt-1" style="background: var(--pccoe-gold-soft); color: var(--pccoe-gold-dark); font-size: 0.66rem;">EDA & VLSI</span>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="mou-card">
+          <span class="mou-num">03</span>
+          <div>
+            <div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">KPIT Technology</div>
+            <span class="badge mt-1" style="background: var(--pccoe-gold-soft); color: var(--pccoe-gold-dark); font-size: 0.66rem;">Automotive</span>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="mou-card">
+          <span class="mou-num">04</span>
+          <div>
+            <div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">Engikart Labs Pvt. Ltd</div>
+            <span class="badge mt-1" style="background: var(--pccoe-gold-soft); color: var(--pccoe-gold-dark); font-size: 0.66rem;">Embedded & Robotics</span>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="mou-card">
+          <span class="mou-num">05</span>
+          <div>
+            <div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">Eduvance</div>
+            <span class="badge mt-1" style="background: var(--pccoe-gold-soft); color: var(--pccoe-gold-dark); font-size: 0.66rem;">ARM & Microcontrollers</span>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="mou-card">
+          <span class="mou-num">06</span>
+          <div>
+            <div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">Mahindra Trucks & Buses Division</div>
+            <span class="badge mt-1" style="background: var(--pccoe-gold-soft); color: var(--pccoe-gold-dark); font-size: 0.66rem;">Automotive R&D</span>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="mou-card">
+          <span class="mou-num">07</span>
+          <div>
+            <div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">Nayan Electronics</div>
+            <span class="badge mt-1" style="background: var(--pccoe-gold-soft); color: var(--pccoe-gold-dark); font-size: 0.66rem;">Electronics Mfg</span>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="mou-card">
+          <span class="mou-num">08</span>
+          <div>
+            <div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">AIC Pinnacle</div>
+            <span class="badge mt-1" style="background: var(--pccoe-gold-soft); color: var(--pccoe-gold-dark); font-size: 0.66rem;">Incubation & Innovation</span>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="mou-card">
+          <span class="mou-num">09</span>
+          <div>
+            <div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">3DPLM</div>
+            <span class="badge mt-1" style="background: var(--pccoe-gold-soft); color: var(--pccoe-gold-dark); font-size: 0.66rem;">PLM & Simulation</span>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="mou-card">
+          <span class="mou-num">10</span>
+          <div>
+            <div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">Masstrans Power Electronics</div>
+            <span class="badge mt-1" style="background: var(--pccoe-gold-soft); color: var(--pccoe-gold-dark); font-size: 0.66rem;">Power Electronics</span>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="mou-card">
+          <span class="mou-num">11</span>
+          <div>
+            <div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">Texas Instruments</div>
+            <span class="badge mt-1" style="background: var(--pccoe-gold-soft); color: var(--pccoe-gold-dark); font-size: 0.66rem;">Semiconductors</span>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="mou-card">
+          <span class="mou-num">12</span>
+          <div>
+            <div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">Infosys Campus Connect</div>
+            <span class="badge mt-1" style="background: var(--pccoe-gold-soft); color: var(--pccoe-gold-dark); font-size: 0.66rem;">IT & Software</span>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="mou-card">
+          <span class="mou-num">13</span>
+          <div>
+            <div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">B & R Industrial Automation Pvt Ltd.</div>
+            <span class="badge mt-1" style="background: var(--pccoe-gold-soft); color: var(--pccoe-gold-dark); font-size: 0.66rem;">Industrial Automation</span>
+          </div>
+        </div>
+      </div></div>
+        <h6 class="fw-bold mb-3" style="color: var(--pccoe-navy);"><i class="fa-solid fa-microchip text-warning me-2"></i>Centres Of Excellence Partners</h6>
+        <div class="row row-cols-1 row-cols-md-2 g-2"><div class="col"><div class="coe-card"><i class="fa-solid fa-award text-warning"></i><span>CoreEL Technologies (I) Pvt. Ltd., Pune</span></div></div><div class="col"><div class="coe-card"><i class="fa-solid fa-award text-warning"></i><span>Xilinx CoreEL FPGA Center of Excellence</span></div></div><div class="col"><div class="coe-card"><i class="fa-solid fa-award text-warning"></i><span>Mentor Graphics CoreEL Center of Excellence</span></div></div><div class="col"><div class="coe-card"><i class="fa-solid fa-award text-warning"></i><span>Eduvance (Arm of Vanmat Technologies Pvt. Ltd., Mumbai)</span></div></div><div class="col"><div class="coe-card"><i class="fa-solid fa-award text-warning"></i><span>Cypress Semiconductors University Alliance (CUA)</span></div></div><div class="col"><div class="coe-card"><i class="fa-solid fa-award text-warning"></i><span>ARM University Program (AUP)</span></div></div></div>
       </section>
 
       <section class="content-block-card">

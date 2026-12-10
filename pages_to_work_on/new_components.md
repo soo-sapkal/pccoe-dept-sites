@@ -7,74 +7,58 @@ While the revamp reuses all 7 core component suites from `elements/` (`01-header
 ## 1. Inner Page Hero & Breadcrumb Banner (`.page-hero-banner`)
 - **What it does:** Renders a full-width PCCOE cerulean-navy gradient banner with subtle radial gold glow, hierarchical clickable breadcrumbs (`.page-breadcrumb`), main `<h1>` page title (`.page-hero-title`), and concise subtitle (`.page-hero-subtitle`).
 - **CSS / Implementation:** `revamped-site/assets/css/style.css` (`NEW COMPONENT 1`).
-- **Where it is used:** All 27 inner pages (`about.html`, `hod-desk.html`, `infrastructure.html`, `board-of-studies.html`, `faculty-profile.html`, `admin-staff.html`, `staff-achievements.html`, `staff-satisfaction.html`, `btech-entc.html`, `mtech-entc.html`, `phd-entc.html`, `syllabi.html`, `research-innovation.html`, `publications-patents.html`, `workshops.html`, `proposals-funding.html`, `ipr.html`, `industry-interaction.html`, `student-development-welfare.html`, `student-achievements.html`, `etsa.html`, `art-circle.html`, `student-satisfaction-index.html`, `ieee-sps-chapter.html`, `etsa-isf-activities.html`, `downloads.html`, `contact.html`).
+- **Where it is used:** All 27 inner pages.
 
 ---
 
-## 2. 2-Column Portal Layout & Sticky Department Sidebar (`.portal-layout-grid`, `.sidebar-wrapper`)
-- **What it does:** Provides a responsive 2-column grid (`290px` sticky left navigation sidebar + fluid main content stream `.main-content-stream`) mirroring the complete 28-page Sitemap, plus a Department Helpdesk quick-contact card. Automatically highlights the active page via `initActiveNav()` in `main.js`.
+## 2. 2-Column Portal Layout & Viewport-Fitted Accordion Sidebar (`.portal-layout-grid`, `.sidebar-wrapper`, `.sidebar-accordion`)
+- **What it does:** Provides a responsive 2-column grid (`280px` sticky left accordion sidebar + fluid `.main-content-stream`) mirroring the complete 28-page Sitemap. All 10 top-level categories fit within `100vh` without internal scrolling, with only the active page's group expanded automatically via `initActiveNav()` + `initSidebarAccordion()` in `main.js`.
 - **CSS / HTML / JS:** `revamped-site/assets/css/style.css`, `revamped-site/partials/sidebar.html`, `revamped-site/assets/js/main.js`.
 - **Where it is used:** All 28 pages (`index.html` and all 27 inner pages).
 
 ---
 
-## 3. Searchable & Filterable Data Directory / Tables (`.entc-table-card`, `.entc-table`, `.table-filter-bar`, `[data-filter-input]`, `[data-category-filter]`)
-- **What it does:** Upgrades plain legacy HTML tables into responsive Bootstrap-compatible data tables with dark navy headers, gold bottom border, hover states, PDF pill action buttons (`.pdf-pill-btn`), real-time text search filtering (`initTableFilters()`), and category button-group filters.
-- **CSS / JS:** `revamped-site/assets/css/style.css`, `revamped-site/assets/js/main.js` (`initTableFilters()`).
-- **Where it is used:**
-  - `faculty-profile.html` (live search + designation filter pills: All / Professors & Deans / Associate Prof. / Assistant Prof.)
-  - `admin-staff.html` (live search across staff directory)
-  - `infrastructure.html` (live filter on 27 Print Journals + Library tables)
-  - `board-of-studies.html` (live filter on 28 BOS members)
-  - `btech-entc.html`, `mtech-entc.html`, `syllabi.html`
-  - `publications-patents.html`, `workshops.html`, `proposals-funding.html`, `ipr.html`, `industry-interaction.html`
-  - `student-development-welfare.html`, `student-achievements.html` (live search), `etsa.html`, `etsa-isf-activities.html`
-  - `downloads.html` (live filter across calendars, annual reports, and ETSA Connect)
+## 3. Searchable, Scrollable & Filterable Data Tables (`.entc-table-card`, `.entc-table`, `.table-filter-bar`, `.journals-scroll-wrap`, `.workshops-table`)
+- **What it does:** Upgrades plain legacy HTML tables into responsive Bootstrap-compatible tables with dark navy headers, gold bottom border, PDF/LinkedIn/AGPA/Student-Count pills (`.pdf-pill-btn`, `.linkedin-btn`, `.agpa-pill`, `.student-count-pill`), real-time search filtering (`initTableFilters()`), and sticky-header scrollable viewports (`.journals-scroll-wrap` with `#toggleJournalsBtn` showing 10 rows at first on `infrastructure.html`).
+- **CSS / JS:** `revamped-site/assets/css/style.css`, `revamped-site/assets/js/main.js`.
+- **Where it is used:** `faculty-profile.html`, `admin-staff.html`, `infrastructure.html`, `board-of-studies.html`, `btech-entc.html`, `mtech-entc.html`, `syllabi.html`, `publications-patents.html`, `workshops.html`, `proposals-funding.html`, `ipr.html`, `industry-interaction.html`, `student-development-welfare.html`, `student-achievements.html`, `etsa.html`, `etsa-isf-activities.html`, `downloads.html`.
 
 ---
 
-## 4. Interactive Tabbed Content Switcher (`.entc-tabs`)
-- **What it does:** Uses Bootstrap 5.3.3 `nav-pills` styled in PCCOE navy/gold tokens to organize multi-year reports, toppers by year, and event galleries into clean switchable tabs without vertical clutter.
-- **CSS / HTML:** `revamped-site/assets/css/style.css` + Bootstrap 5.3.3 `data-bs-toggle="pill"`.
-- **Where it is used:**
-  - `btech-entc.html` (Final Year / TY / SY Toppers 2024-25)
-  - `art-circle.html` (A.Y. 2025-26 / 2024-25 / 2023-24 Events)
-  - `ieee-sps-chapter.html` (2026-27 / 2025-26 / 2024-25 / Achievements)
-  - `etsa-isf-activities.html` (A.Y. 2024-25 / 2023-24 / 2022-23 Activities & Galleries)
+## 4. Home Highlights Feed, Horizontal Callout Banners & Interactive Department Showcase
+- **Department Highlights Feed (`.highlights-panel`, `.highlights-feed`, `.highlight-item`):** Clean stacked announcement cards with top category tags and non-clipping hover states (`index.html`).
+- **Horizontal Feature Callouts (`.portal-callout-card`):** Structured icon + metadata banners for `FESTX` and `PCCOE Institute Website` (`index.html`).
+- **Interactive "Department at a Glance" Spotlight (`.glance-showcase`, `.glance-nav-item`, `.glance-stage`):** Interactive 5-item selector panel paired with a live featured spotlight stage controlled by `initGlanceShowcase()` in `main.js` (`index.html`).
 
 ---
 
-## 5. Photo Gallery Cards & Lightbox Modal (`.gallery-card`, `#lightboxModal`)
-- **What it does:** Displays activity photos, awards, and survey charts in responsive uniform cards that open full-resolution previews inside a Bootstrap modal (`#lightboxModal`) on click via `data-lightbox-src` and `data-lightbox-caption`.
-- **CSS / HTML / JS:** `revamped-site/assets/css/style.css`, `revamped-site/partials/footer.html`, `revamped-site/assets/js/main.js` (`initLightbox()`).
+## 5. Compact Faculty Card Profiles Dropdown (`.faculty-card` + Bootstrap `.dropdown`)
+- **What it does:** Keeps faculty cards clean and uniform by displaying Photo, Name, Designation, Qualification, Experience, Area of Interest, and Email in the upper section, while grouping Personal Website, Google Scholar, Scopus, Web of Science, and ORCID links inside a Bootstrap 5.3.3 `Profiles` dropdown menu with `initFacultyDropdownZIndex()`.
+- **Where it is used:** `faculty-profile.html`.
+
+---
+
+## 6. Uniform Hardware, E-Journal, MoU, CoE & SDW Tile Grids
+- **`.facility-chip-card` & `.ejournal-card`:** Equal-height hardware kit cards and E-Journal subscription tiles (`infrastructure.html`, `hod-desk.html`).
+- **`.mou-card` & `.coe-card`:** Numbered industry MoU directory cards with domain tags and Centres of Excellence highlight tiles (`industry-interaction.html`).
+- **`.sdw-cell-card`:** Uniform 4×2 interactive grid of the 8 Student Development & Welfare cells (`student-development-welfare.html`).
+
+---
+
+## 7. Interactive Tabbed Content Switcher (`.entc-tabs`)
+- **What it does:** Bootstrap 5.3.3 `nav-pills` styled in PCCOE navy/gold tokens for multi-year activities and toppers.
+- **Where it is used:** `btech-entc.html`, `art-circle.html`, `ieee-sps-chapter.html`, `etsa-isf-activities.html`.
+
+---
+
+## 8. Photo Gallery Cards & Lightbox Modal (`.gallery-card`, `.ipr-award-thumb`, `#lightboxModal`)
+- **What it does:** Responsive gallery cards (with taller `.ipr-award-thumb` `340px` framing on `ipr.html`) opening full-resolution previews inside `#lightboxModal` via `initLightbox()`.
 - **Where it is used:** `staff-achievements.html`, `staff-satisfaction.html`, `btech-entc.html`, `research-innovation.html`, `workshops.html`, `ipr.html`, `industry-interaction.html`, `student-achievements.html`, `art-circle.html`, `student-satisfaction-index.html`, `ieee-sps-chapter.html`, `etsa-isf-activities.html`.
 
 ---
 
-## 6. Instant Sitewide Search Modal (`#searchModal`, `Ctrl + K`)
-- **What it does:** Indexes all 28 Sitemap pages with category tags and keywords (`ENTC_PAGES_INDEX` in `main.js`) so visitors can jump to any department page via the navbar search icon or `Ctrl + K` shortcut.
-- **HTML / JS:** `revamped-site/partials/footer.html` + `revamped-site/partials/header.html` + `revamped-site/assets/js/main.js` (`initSearchModal()`).
-- **Where it is used:** All 28 pages via shared header & footer partials.
-
----
-
-## 7. Campus Tour Video Modal (`#collegeTourModal`) & Back-to-Top Floating Button (`#backToTop`)
-- **What it does:**
-  - `#collegeTourModal`: Responsive 16:9 Bootstrap modal embedding the PCCOE campus tour YouTube video (`MI1fzta6abA`) triggered from the Home Hero Slider.
-  - `#backToTop`: Floating scroll-to-top button appearing after `300px` vertical scroll.
-- **Where it is used:**
-  - `#collegeTourModal`: `index.html`
-  - `#backToTop`: All 28 pages via shared footer partial.
-
----
-
-## 8. Accessibility Persistence & High Contrast Mode (`initAccessibility()`)
-- **What it does:** Enhances Element 01's `A-`, `A`, `A+` and High Contrast toggle buttons with `localStorage` persistence (`entc_font_scale`, `entc_high_contrast`) and full dark high-contrast surface overrides (`body.high-contrast`).
-- **CSS / JS:** `revamped-site/assets/css/style.css`, `revamped-site/assets/js/main.js`.
-- **Where it is used:** All 28 pages via shared header partial.
-
----
-
-## 9. Contact Inquiry Form & Split Contact Card (`#entcContactForm`)
-- **What it does:** Modern Bootstrap 5.3.3 responsive inquiry form paired with HoD Office phone, emails, and campus Google Map embed.
-- **Where it is used:** `contact.html`.
+## 9. Instant Sitewide Search Modal (`#searchModal`, `Ctrl + K`), Video Modal & Accessibility Controls
+- **`#searchModal`:** Indexes all 28 Sitemap pages (`ENTC_PAGES_INDEX` in `main.js`). Used on all 28 pages.
+- **`#collegeTourModal` & `#backToTop`:** Campus tour YouTube embed (`index.html`) and floating scroll-to-top button (all 28 pages).
+- **`initAccessibility()`:** Persistent font scaling (`A-`, `A`, `A+`) and High Contrast mode across all 28 pages.
+- **`#entcContactForm`:** PHP-ready inquiry form with direct mail fallback and office hours strip (`contact.html`).

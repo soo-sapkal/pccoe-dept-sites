@@ -229,58 +229,108 @@
     <div class="sidebar-header">
       <i class="fa-solid fa-compass"></i> E&amp;TC Department Portal
     </div>
-    <ul class="sidebar-nav-list">
-      <li class="sidebar-nav-item"><a href="index.html"><span><i class="fa-solid fa-house-chimney me-2 text-warning"></i>Home</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
 
-      <li class="sidebar-group-label">About Us</li>
-      <li class="sidebar-nav-item"><a href="about.html"><span>About Department</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="hod-desk.html"><span>HOD Desk</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="infrastructure.html"><span>Infrastructure</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="board-of-studies.html"><span>Board of Studies</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
+    <div class="sidebar-accordion" id="sidebarAccordion">
+      <a href="index.html" class="sidebar-top-link">
+        <span><i class="fa-solid fa-house-chimney me-2 text-warning"></i>Home</span>
+        <i class="fa-solid fa-chevron-right fa-xs"></i>
+      </a>
 
-      <li class="sidebar-group-label">People</li>
-      <li class="sidebar-nav-item"><a href="faculty-profile.html"><span>Faculty Profile</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="admin-staff.html"><span>Admin Staff Profile</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="staff-achievements.html"><span>Faculty &amp; Staff Achievements</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="staff-satisfaction.html"><span>Staff Satisfaction</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
+      <div class="sidebar-acc-group">
+        <button class="sidebar-acc-trigger" type="button" aria-expanded="false">
+          <span><i class="fa-solid fa-building-columns me-2 text-warning"></i>About Us</span>
+          <i class="fa-solid fa-chevron-down acc-arrow fa-xs"></i>
+        </button>
+        <ul class="sidebar-acc-menu">
+          <li class="sidebar-nav-item"><a href="about.html">About Department</a></li>
+          <li class="sidebar-nav-item"><a href="hod-desk.html">HOD Desk</a></li>
+          <li class="sidebar-nav-item"><a href="infrastructure.html">Infrastructure</a></li>
+          <li class="sidebar-nav-item"><a href="board-of-studies.html">Board of Studies</a></li>
+        </ul>
+      </div>
 
-      <li class="sidebar-group-label">Academics</li>
-      <li class="sidebar-nav-item"><a href="btech-entc.html"><span>B. Tech E&amp;TC Engineering</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="mtech-entc.html"><span>M. Tech E&amp;TC Engineering</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="phd-entc.html"><span>Ph.D E&amp;TC Engineering</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="syllabi.html"><span>Syllabi</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
+      <div class="sidebar-acc-group">
+        <button class="sidebar-acc-trigger" type="button" aria-expanded="false">
+          <span><i class="fa-solid fa-users me-2 text-warning"></i>People</span>
+          <i class="fa-solid fa-chevron-down acc-arrow fa-xs"></i>
+        </button>
+        <ul class="sidebar-acc-menu">
+          <li class="sidebar-nav-item"><a href="faculty-profile.html">Faculty Profile</a></li>
+          <li class="sidebar-nav-item"><a href="admin-staff.html">Admin Staff Profile</a></li>
+          <li class="sidebar-nav-item"><a href="staff-achievements.html">Faculty &amp; Staff Achievements</a></li>
+          <li class="sidebar-nav-item"><a href="staff-satisfaction.html">Staff Satisfaction</a></li>
+        </ul>
+      </div>
 
-      <li class="sidebar-group-label">Research &amp; Innovation</li>
-      <li class="sidebar-nav-item"><a href="research-innovation.html"><span>Research and Innovation</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="publications-patents.html"><span>Publications and Patents</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="workshops.html"><span>Workshops</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="proposals-funding.html"><span>Proposals and Funding</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="ipr.html"><span>IPR Cell</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="industry-interaction.html"><span>Industry Interaction</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
+      <div class="sidebar-acc-group">
+        <button class="sidebar-acc-trigger" type="button" aria-expanded="false">
+          <span><i class="fa-solid fa-graduation-cap me-2 text-warning"></i>Academics</span>
+          <i class="fa-solid fa-chevron-down acc-arrow fa-xs"></i>
+        </button>
+        <ul class="sidebar-acc-menu">
+          <li class="sidebar-nav-item"><a href="btech-entc.html">B. Tech E&amp;TC Engineering</a></li>
+          <li class="sidebar-nav-item"><a href="mtech-entc.html">M. Tech E&amp;TC Engineering</a></li>
+          <li class="sidebar-nav-item"><a href="phd-entc.html">Ph.D E&amp;TC Engineering</a></li>
+          <li class="sidebar-nav-item"><a href="syllabi.html">Syllabi</a></li>
+        </ul>
+      </div>
 
-      <li class="sidebar-group-label">Student Corner</li>
-      <li class="sidebar-nav-item"><a href="student-development-welfare.html"><span>Student Development &amp; Welfare</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="student-achievements.html"><span>Student Achievements</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="etsa.html"><span>ETSA</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="art-circle.html"><span>Art Circle</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="student-satisfaction-index.html"><span>Student Satisfaction Index</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="ieee-sps-chapter.html"><span>IEEE SPS Student Branch</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="etsa-isf-activities.html"><span>ETSA ISF Activities</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
+      <div class="sidebar-acc-group">
+        <button class="sidebar-acc-trigger" type="button" aria-expanded="false">
+          <span><i class="fa-solid fa-microscope me-2 text-warning"></i>Research</span>
+          <i class="fa-solid fa-chevron-down acc-arrow fa-xs"></i>
+        </button>
+        <ul class="sidebar-acc-menu">
+          <li class="sidebar-nav-item"><a href="research-innovation.html">Research and Innovation</a></li>
+          <li class="sidebar-nav-item"><a href="publications-patents.html">Publications and Patents</a></li>
+          <li class="sidebar-nav-item"><a href="workshops.html">Workshops</a></li>
+          <li class="sidebar-nav-item"><a href="proposals-funding.html">Proposals and Funding</a></li>
+        </ul>
+      </div>
 
-      <li class="sidebar-group-label">Resources</li>
-      <li class="sidebar-nav-item"><a href="downloads.html"><span>Downloads</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-      <li class="sidebar-nav-item"><a href="contact.html"><span>Contact Us</span><i class="fa-solid fa-chevron-right fa-xs"></i></a></li>
-    </ul>
-  </div>
+      <a href="ipr.html" class="sidebar-top-link">
+        <span><i class="fa-solid fa-shield-halved me-2 text-warning"></i>IPR Cell</span>
+        <i class="fa-solid fa-chevron-right fa-xs"></i>
+      </a>
 
-  <div class="sidebar-card">
-    <div class="sidebar-header accent">
-      <i class="fa-solid fa-headset"></i> Department Helpdesk
+      <a href="industry-interaction.html" class="sidebar-top-link">
+        <span><i class="fa-solid fa-industry me-2 text-warning"></i>Industry Interaction</span>
+        <i class="fa-solid fa-chevron-right fa-xs"></i>
+      </a>
+
+      <div class="sidebar-acc-group">
+        <button class="sidebar-acc-trigger" type="button" aria-expanded="false">
+          <span><i class="fa-solid fa-user-graduate me-2 text-warning"></i>Student Corner</span>
+          <i class="fa-solid fa-chevron-down acc-arrow fa-xs"></i>
+        </button>
+        <ul class="sidebar-acc-menu">
+          <li class="sidebar-nav-item"><a href="student-development-welfare.html">Student Development &amp; Welfare</a></li>
+          <li class="sidebar-nav-item"><a href="student-achievements.html">Student Achievements</a></li>
+          <li class="sidebar-nav-item"><a href="etsa.html">ETSA</a></li>
+          <li class="sidebar-nav-item"><a href="art-circle.html">Art Circle</a></li>
+          <li class="sidebar-nav-item"><a href="student-satisfaction-index.html">Student Satisfaction Index</a></li>
+          <li class="sidebar-nav-item"><a href="ieee-sps-chapter.html">IEEE SPS Student Branch</a></li>
+          <li class="sidebar-nav-item"><a href="etsa-isf-activities.html">ETSA ISF Activities</a></li>
+        </ul>
+      </div>
+
+      <a href="downloads.html" class="sidebar-top-link">
+        <span><i class="fa-solid fa-download me-2 text-warning"></i>Downloads</span>
+        <i class="fa-solid fa-chevron-right fa-xs"></i>
+      </a>
+
+      <a href="contact.html" class="sidebar-top-link">
+        <span><i class="fa-solid fa-envelope me-2 text-warning"></i>Contact Us</span>
+        <i class="fa-solid fa-chevron-right fa-xs"></i>
+      </a>
     </div>
-    <div class="p-3 small">
-      <p class="mb-2 text-secondary"><strong>HoD Office:</strong> 020-27600000-2101</p>
-      <p class="mb-2 text-secondary"><strong>Email:</strong> <a href="mailto:hod.entc@pccoepune.org">hod.entc@pccoepune.org</a></p>
-      <a href="contact.html" class="glance-btn w-100 mt-1">Reach Department <i class="fa-solid fa-arrow-right"></i></a>
+
+    <div class="sidebar-helpdesk-mini">
+      <div class="d-flex justify-content-between align-items-center mb-1">
+        <span class="fw-bold" style="color: var(--pccoe-navy);"><i class="fa-solid fa-headset text-warning me-1"></i> HoD Office</span>
+        <span class="text-muted">020-27600000-2101</span>
+      </div>
+      <a href="mailto:hod.entc@pccoepune.org" class="small text-decoration-none d-block text-truncate">hod.entc@pccoepune.org</a>
     </div>
   </div>
 </aside>
@@ -315,8 +365,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>26+ Years</span>
               <span class="faculty-tag">Power Electronics and Communication</span>
             </div>
-            <div class="small text-muted mb-2">ajit.patil@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:ajit.patil@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://ajitpatil.wixsite.com/portfolio" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://scholar.google.co.in/citations?user=kqFxnV8AAAAJ&hl=en" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a><a href="https://www.scopus.com/authid/detail.uri?authorId=57209862179" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Scopus Profile</a></div>
+            <div class="small text-muted mb-3">ajit.patil@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:ajit.patil@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (3)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://ajitpatil.wixsite.com/portfolio" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.co.in/citations?user=kqFxnV8AAAAJ&hl=en" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://www.scopus.com/authid/detail.uri?authorId=57209862179" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Scopus Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="senior">
@@ -331,8 +387,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>29+ Years</span>
               <span class="faculty-tag">Signal Processing & Communication</span>
             </div>
-            <div class="small text-muted mb-2">nilkanth.chopade@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:nilkanth.chopade@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://nilkanthchopade.wixsite.com/portfolio" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://scholar.google.co.in/citations?user=E-bWVrUAAAAJ&hl=en" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a><a href="https://www.scopus.com/authid/detail.uri?authorId=25957914200" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Scopus Profile</a><a href="https://publons.com/researcher/4000046/nilkanth-chopade/" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Web of Science Profile</a><a href="https://orcid.org/0000-0001-5736-2713" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Orcid Profile</a></div>
+            <div class="small text-muted mb-3">nilkanth.chopade@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:nilkanth.chopade@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (5)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://nilkanthchopade.wixsite.com/portfolio" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.co.in/citations?user=E-bWVrUAAAAJ&hl=en" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://www.scopus.com/authid/detail.uri?authorId=25957914200" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Scopus Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://publons.com/researcher/4000046/nilkanth-chopade/" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Web of Science Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://orcid.org/0000-0001-5736-2713" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Orcid Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="senior">
@@ -347,8 +409,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>22+ Years</span>
               <span class="faculty-tag">VLSI & Reconfigure Computing</span>
             </div>
-            <div class="small text-muted mb-2">sheetal.bhandari@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:sheetal.bhandari@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://sheetalbhandari.weebly.com/" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://scholar.google.co.in/citations?user=vLU9b80AAAAJ&hl=en" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a><a href="https://www.scopus.com/authid/detail.uri?authorId=24829474600" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Scopus Profile</a><a href="https://www.webofscience.com/wos/author/record/AFQ-3333-2022" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Web of Science Profile</a><a href="https://orcid.org/0000-0002-8942-4533" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Orcid Profile</a></div>
+            <div class="small text-muted mb-3">sheetal.bhandari@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:sheetal.bhandari@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (5)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://sheetalbhandari.weebly.com/" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.co.in/citations?user=vLU9b80AAAAJ&hl=en" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://www.scopus.com/authid/detail.uri?authorId=24829474600" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Scopus Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://www.webofscience.com/wos/author/record/AFQ-3333-2022" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Web of Science Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://orcid.org/0000-0002-8942-4533" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Orcid Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="senior">
@@ -363,8 +431,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>27+ Years</span>
               <span class="faculty-tag">Signal Processing</span>
             </div>
-            <div class="small text-muted mb-2">mtkolte@yahoo.com</div>
-            <div class="faculty-actions"><a href="mailto:mtkolte@yahoo.com" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://mtkolte.wixsite.com/website" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://scholar.google.com/citations?user=NjnYY2oAAAAJ&hl=en" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a><a href="https://www.scopus.com/authid/detail.uri?authorId=36107009000" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Scopus Profile</a><a href="https://www.webofscience.com/wos/author/record/2043061" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Web of Science Profile</a><a href="https://orcid.org/0000-0002-6631-5529" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Orcid Profile</a></div>
+            <div class="small text-muted mb-3">mtkolte@yahoo.com</div>
+            <div class="faculty-actions"><a href="mailto:mtkolte@yahoo.com" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (5)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://mtkolte.wixsite.com/website" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.com/citations?user=NjnYY2oAAAAJ&hl=en" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://www.scopus.com/authid/detail.uri?authorId=36107009000" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Scopus Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://www.webofscience.com/wos/author/record/2043061" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Web of Science Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://orcid.org/0000-0002-6631-5529" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Orcid Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="senior">
@@ -379,8 +453,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>25+ Years</span>
               <span class="faculty-tag">Signal & Image Processing, Machine Learning,</span>
             </div>
-            <div class="small text-muted mb-2">sunil.tade@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:sunil.tade@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="http://suniltade.website2.me/" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://scholar.google.co.in/citations?user=EJaQWd0AAAAJ&hl=en" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a><a href="https://www.scopus.com/authid/detail.uri?authorId=56891478400" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Scopus Profile</a></div>
+            <div class="small text-muted mb-3">sunil.tade@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:sunil.tade@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (3)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="http://suniltade.website2.me/" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.co.in/citations?user=EJaQWd0AAAAJ&hl=en" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://www.scopus.com/authid/detail.uri?authorId=56891478400" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Scopus Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="senior">
@@ -395,8 +475,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>29+ Years</span>
               <span class="faculty-tag">Power Electronics and Renewable energy</span>
             </div>
-            <div class="small text-muted mb-2">ashok.suryawanshi@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:ashok.suryawanshi@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://sites.google.com/pccoepune.org/arsuryawanshi/home" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://scholar.google.co.in/citations?user=OL5u0bMAAAAJ&hl=en" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a><a href="https://www.scopus.com/authid/detail.uri?authorId=57193739253" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Scopus Profile</a></div>
+            <div class="small text-muted mb-3">ashok.suryawanshi@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:ashok.suryawanshi@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (3)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://sites.google.com/pccoepune.org/arsuryawanshi/home" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.co.in/citations?user=OL5u0bMAAAAJ&hl=en" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://www.scopus.com/authid/detail.uri?authorId=57193739253" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Scopus Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="senior">
@@ -411,8 +497,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>21+ Years</span>
               <span class="faculty-tag">VLSI & Embedded Systems, Biomedical</span>
             </div>
-            <div class="small text-muted mb-2">varsha.harpale@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:varsha.harpale@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://varshaharpale.weebly.com/" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://scholar.google.co.in/citations?user=So_XI2AAAAAJ&hl=en" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a><a href="https://www.scopus.com/authid/detail.uri?authorId=56891625600" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Scopus Profile</a><a href="https://www.webofscience.com/wos/author/record/AAT-5575-2020" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Web of Science Profile</a><a href="https://orcid.org/0000-0002-3537-5246" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Orcid Profile</a></div>
+            <div class="small text-muted mb-3">varsha.harpale@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:varsha.harpale@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (5)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://varshaharpale.weebly.com/" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.co.in/citations?user=So_XI2AAAAAJ&hl=en" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://www.scopus.com/authid/detail.uri?authorId=56891625600" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Scopus Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://www.webofscience.com/wos/author/record/AAT-5575-2020" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Web of Science Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://orcid.org/0000-0002-3537-5246" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Orcid Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="senior">
@@ -427,8 +519,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>21+ Years</span>
               <span class="faculty-tag">Signal Processing, AI/ML, Bioinspired Algorithms, Data Structures</span>
             </div>
-            <div class="small text-muted mb-2">rajani.pk@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:rajani.pk@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://rajanipk.weebly.com/" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://scholar.google.com/citations?user=zN-z9FYAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a><a href="https://www.scopus.com/authid/detail.uri?authorId=57193553259" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Scopus Profile</a><a href="https://publons.com/researcher/3769281/rajani-pk" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Web of Science Profile</a><a href="http://orcid.org/0000-0003-3635-2094" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Orcid Profile</a></div>
+            <div class="small text-muted mb-3">rajani.pk@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:rajani.pk@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (5)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://rajanipk.weebly.com/" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.com/citations?user=zN-z9FYAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://www.scopus.com/authid/detail.uri?authorId=57193553259" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Scopus Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://publons.com/researcher/3769281/rajani-pk" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Web of Science Profile</a></li><li><a class="dropdown-item small fw-semibold" href="http://orcid.org/0000-0003-3635-2094" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Orcid Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="senior">
@@ -443,8 +541,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>20+ Years</span>
               <span class="faculty-tag">Signal processing, Microelectronics, Low</span>
             </div>
-            <div class="small text-muted mb-2">varsha.bendre@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:varsha.bendre@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://varshaa-bendre.github.io/" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://scholar.google.co.in/citations?user=cXjs6CYAAAAJ&hl=en" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a><a href="https://www.scopus.com/authid/detail.uri?authorId=56891371800" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Scopus Profile</a><a href="https://www.webofscience.com/wos/author/record/AAQ-4245-2021" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Web of Science Profile</a><a href="https://orcid.org/0000-0003-0290-652X" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Orcid Profile</a></div>
+            <div class="small text-muted mb-3">varsha.bendre@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:varsha.bendre@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (5)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://varshaa-bendre.github.io/" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.co.in/citations?user=cXjs6CYAAAAJ&hl=en" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://www.scopus.com/authid/detail.uri?authorId=56891371800" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Scopus Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://www.webofscience.com/wos/author/record/AAQ-4245-2021" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Web of Science Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://orcid.org/0000-0003-0290-652X" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Orcid Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="senior">
@@ -459,8 +563,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>18+ Years</span>
               <span class="faculty-tag">Digital System Design, VLSI Design</span>
             </div>
-            <div class="small text-muted mb-2">dipti.khurge@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:dipti.khurge@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://diptikhurge.wixsite.com/drdsk" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://scholar.google.co.in/citations?user=fD8UbDUAAAAJ&hl=en" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a><a href="https://www.scopus.com/authid/detail.uri?authorId=56891418600" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Scopus Profile</a><a href="https://www.webofscience.com/wos/author/record/AAO-4841-2021" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Web of Science Profile</a><a href="https://orcid.org/0000-0001-8475-6099" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Orcid Profile</a></div>
+            <div class="small text-muted mb-3">dipti.khurge@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:dipti.khurge@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (5)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://diptikhurge.wixsite.com/drdsk" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.co.in/citations?user=fD8UbDUAAAAJ&hl=en" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://www.scopus.com/authid/detail.uri?authorId=56891418600" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Scopus Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://www.webofscience.com/wos/author/record/AAO-4841-2021" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Web of Science Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://orcid.org/0000-0001-8475-6099" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Orcid Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="assistant">
@@ -475,8 +585,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>17+ Years</span>
               <span class="faculty-tag">Renewable Energy, Battery Management, EV</span>
             </div>
-            <div class="small text-muted mb-2">suvarna.shete@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:suvarna.shete@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://sites.google.com/pccoepune.org/suwarna-shete/home" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://scholar.google.com/citations?view_op=new_articles&hl=en&imq=Suvarna+Shete#" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a></div>
+            <div class="small text-muted mb-3">suvarna.shete@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:suvarna.shete@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (2)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://sites.google.com/pccoepune.org/suwarna-shete/home" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.com/citations?view_op=new_articles&hl=en&imq=Suvarna+Shete#" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="assistant">
@@ -491,8 +607,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>19+ Years</span>
               <span class="faculty-tag">Renewable energy, Solar System and embedded</span>
             </div>
-            <div class="small text-muted mb-2">aarti.pawar@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:aarti.pawar@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://sites.google.com/pccoepune.org/aartipawar/home" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://scholar.google.com/citations?hl=en&authuser=3&user=WGrTLisAAAAJ" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a></div>
+            <div class="small text-muted mb-3">aarti.pawar@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:aarti.pawar@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (2)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://sites.google.com/pccoepune.org/aartipawar/home" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.com/citations?hl=en&authuser=3&user=WGrTLisAAAAJ" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="assistant">
@@ -507,8 +629,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>18+ Years</span>
               <span class="faculty-tag">Wireless power transfer for EV charging</span>
             </div>
-            <div class="small text-muted mb-2">pranjal.jog@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:pranjal.jog@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://pranjaljog.com/" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://scholar.google.co.in/scholar?hl=en&as_sdt=0%2C5&q=Pranjal+Jog&btnG=" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a></div>
+            <div class="small text-muted mb-3">pranjal.jog@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:pranjal.jog@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (2)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://pranjaljog.com/" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.co.in/scholar?hl=en&as_sdt=0%2C5&q=Pranjal+Jog&btnG=" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="assistant">
@@ -523,8 +651,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>15+ Years</span>
               <span class="faculty-tag">VLSI</span>
             </div>
-            <div class="small text-muted mb-2">anjali.shrivastav@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:anjali.shrivastav@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://sites.google.com/view/anjalishrivastav" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://scholar.google.co.in/citations?user=lyJWX2IAAAAJ&hl=en" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a></div>
+            <div class="small text-muted mb-3">anjali.shrivastav@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:anjali.shrivastav@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (2)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://sites.google.com/view/anjalishrivastav" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.co.in/citations?user=lyJWX2IAAAAJ&hl=en" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="assistant">
@@ -539,8 +673,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>15+ Years</span>
               <span class="faculty-tag">Signal Processing</span>
             </div>
-            <div class="small text-muted mb-2">swati.jagtap@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:swati.jagtap@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://sites.google.com/pccoepune.org/swatijagtap/home" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://scholar.google.com/citations?user=ev9DNtgAAAAJ&hl=en" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a></div>
+            <div class="small text-muted mb-3">swati.jagtap@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:swati.jagtap@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (2)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://sites.google.com/pccoepune.org/swatijagtap/home" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.com/citations?user=ev9DNtgAAAAJ&hl=en" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="assistant">
@@ -555,8 +695,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>13+ Years</span>
               <span class="faculty-tag">Deep Learning, Renewable Energy, Drone Technology</span>
             </div>
-            <div class="small text-muted mb-2">pramod.sonawane@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:pramod.sonawane@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://sites.google.com/pccoepune.org/pramodsonawane/home" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://scholar.google.com/citations?user=oAZrSu0AAAAJ&hl=en&authuser=1" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a><a href="https://www.scopus.com/authid/detail.uri?authorId=58144131800" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Scopus Profile</a><a href="https://www.webofscience.com/wos/author/record/AFF-7192-2022" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Web of Science Profile</a><a href="https://orcid.org/0000-0001-5011-7379" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Orcid Profile</a></div>
+            <div class="small text-muted mb-3">pramod.sonawane@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:pramod.sonawane@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (5)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://sites.google.com/pccoepune.org/pramodsonawane/home" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.com/citations?user=oAZrSu0AAAAJ&hl=en&authuser=1" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://www.scopus.com/authid/detail.uri?authorId=58144131800" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Scopus Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://www.webofscience.com/wos/author/record/AFF-7192-2022" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Web of Science Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://orcid.org/0000-0001-5011-7379" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Orcid Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="assistant">
@@ -571,8 +717,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>15+ Years</span>
               <span class="faculty-tag">Speech Processing,Signal Processing</span>
             </div>
-            <div class="small text-muted mb-2">ashwini.shinde@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:ashwini.shinde@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://sites.google.com/pccoepune.org/ashwinishinde/home" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://scholar.google.com/citations?user=2FxCe3YAAAAJ&hl=en" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a><a href="https://www.scopus.com/authid/detail.uri?authorId=57540758500" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Scopus Profile</a><a href="https://www.webofscience.com/wos/author/record/HJJ-0568-2023" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Web of Science Profile</a><a href="https://orcid.org/0000-0002-9388-3345" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Orcid Profile</a></div>
+            <div class="small text-muted mb-3">ashwini.shinde@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:ashwini.shinde@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (5)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://sites.google.com/pccoepune.org/ashwinishinde/home" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.com/citations?user=2FxCe3YAAAAJ&hl=en" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://www.scopus.com/authid/detail.uri?authorId=57540758500" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Scopus Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://www.webofscience.com/wos/author/record/HJJ-0568-2023" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Web of Science Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://orcid.org/0000-0002-9388-3345" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Orcid Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="assistant">
@@ -587,8 +739,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>15+ Years</span>
               <span class="faculty-tag">AI,VLSI,Data Science,BMS</span>
             </div>
-            <div class="small text-muted mb-2">satyashil.nagrale@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:satyashil.nagrale@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://satyashilnagrale.wixsite.com/website" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://scholar.google.com/citations?hl=en&user=MY3wWqsAAAAJ" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a><a href="https://www.webofscience.com/wos/author/record/AEY-1717-2022" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Web of Science Profile</a><a href="https://orcid.org/0000-0003-1080-3870" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Orcid Profile</a></div>
+            <div class="small text-muted mb-3">satyashil.nagrale@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:satyashil.nagrale@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (4)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://satyashilnagrale.wixsite.com/website" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.com/citations?hl=en&user=MY3wWqsAAAAJ" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://www.webofscience.com/wos/author/record/AEY-1717-2022" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Web of Science Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://orcid.org/0000-0003-1080-3870" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Orcid Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="assistant">
@@ -603,8 +761,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>12+ Years</span>
               <span class="faculty-tag">Communication, Analog & Digital</span>
             </div>
-            <div class="small text-muted mb-2">kapil.kotangale@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:kapil.kotangale@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://sites.google.com/pccoepune.org/kapilkotangale/home" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://scholar.google.co.in/citations?user=Xio_GGEAAAAJ&hl=en" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a></div>
+            <div class="small text-muted mb-3">kapil.kotangale@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:kapil.kotangale@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (2)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://sites.google.com/pccoepune.org/kapilkotangale/home" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.co.in/citations?user=Xio_GGEAAAAJ&hl=en" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="assistant">
@@ -619,8 +783,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>12+ Years</span>
               <span class="faculty-tag">Automotive Electronics, Embedded Systems, AI, Computer Vision</span>
             </div>
-            <div class="small text-muted mb-2">manish.narkhede@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:manish.narkhede@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://sites.google.com/view/mmnarkhede" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://scholar.google.com/citations?user=GCvQuPIAAAAJ" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a><a href="https://www.scopus.com/authid/detail.uri?authorId=57194040565" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Scopus Profile</a><a href="https://www.webofscience.com/wos/author/record/HIZ-7361-2022" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Web of Science Profile</a><a href="https://orcid.org/0000-0002-5598-5527" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Orcid Profile</a></div>
+            <div class="small text-muted mb-3">manish.narkhede@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:manish.narkhede@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (5)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://sites.google.com/view/mmnarkhede" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.com/citations?user=GCvQuPIAAAAJ" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://www.scopus.com/authid/detail.uri?authorId=57194040565" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Scopus Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://www.webofscience.com/wos/author/record/HIZ-7361-2022" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Web of Science Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://orcid.org/0000-0002-5598-5527" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Orcid Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="assistant">
@@ -635,8 +805,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>15+ Years</span>
               <span class="faculty-tag">Image Processing</span>
             </div>
-            <div class="small text-muted mb-2">swati.patil@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:swati.patil@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://sites.google.com/view/swati-website/home" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a></div>
+            <div class="small text-muted mb-3">swati.patil@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:swati.patil@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (1)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://sites.google.com/view/swati-website/home" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="senior">
@@ -651,8 +827,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>26+ Years</span>
               <span class="faculty-tag">Wireless Communication and</span>
             </div>
-            <div class="small text-muted mb-2">ganesh.rahate@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:ganesh.rahate@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://sites.google.com/pccoepune.org/ganesh-rahate/home" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://scholar.google.co.in/citations?user=eifslPcAAAAJ&hl=en" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a><a href="https://www.scopus.com/authid/detail.uri?authorId=57204115405" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Scopus Profile</a><a href="https://www.webofscience.com/wos/author/record/ABB-8777-2021" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Web of Science Profile</a><a href="https://orcid.org/0000-0002-5847-5936" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Orcid Profile</a></div>
+            <div class="small text-muted mb-3">ganesh.rahate@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:ganesh.rahate@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (5)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://sites.google.com/pccoepune.org/ganesh-rahate/home" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.co.in/citations?user=eifslPcAAAAJ&hl=en" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://www.scopus.com/authid/detail.uri?authorId=57204115405" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Scopus Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://www.webofscience.com/wos/author/record/ABB-8777-2021" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Web of Science Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://orcid.org/0000-0002-5847-5936" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Orcid Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="senior">
@@ -667,8 +849,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>9+ Years</span>
               <span class="faculty-tag">VLSI Design</span>
             </div>
-            <div class="small text-muted mb-2">ujjwal.shirode@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:ujjwal.shirode@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://sites.google.com/view/ujwalshirode/home" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://scholar.google.co.in/citations?user=9dS4g78AAAAJ&hl=en" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a><a href="https://www.scopus.com/authid/detail.uri?authorId=57223048011" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Scopus Profile</a><a href="https://www.webofscience.com/wos/author/record/HJA-1594-2022" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Web of Science Profile</a><a href="https://orcid.org/0000-0001-7644-0991" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Orcid Profile</a></div>
+            <div class="small text-muted mb-3">ujjwal.shirode@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:ujjwal.shirode@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (5)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://sites.google.com/view/ujwalshirode/home" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.co.in/citations?user=9dS4g78AAAAJ&hl=en" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://www.scopus.com/authid/detail.uri?authorId=57223048011" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Scopus Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://www.webofscience.com/wos/author/record/HJA-1594-2022" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Web of Science Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://orcid.org/0000-0001-7644-0991" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Orcid Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="assistant">
@@ -683,8 +871,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>14+ Years</span>
               <span class="faculty-tag">Communication, Image Processing</span>
             </div>
-            <div class="small text-muted mb-2">prakash.sontakke@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:prakash.sontakke@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://sites.google.com/view/www-prakashsontakke-pccoepune-/home" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://scholar.google.co.in/citations?user=lezVJdkAAAAJ&hl=en" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a><a href="https://www.scopus.com/authid/detail.uri?authorId=57955323200" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Scopus Profile</a><a href="https://www.webofscience.com/wos/author/record/HGE-2900-2022" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Web of Science Profile</a><a href="https://orcid.org/0000-0002-7129-7513" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Orcid Profile</a></div>
+            <div class="small text-muted mb-3">prakash.sontakke@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:prakash.sontakke@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (5)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://sites.google.com/view/www-prakashsontakke-pccoepune-/home" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.co.in/citations?user=lezVJdkAAAAJ&hl=en" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://www.scopus.com/authid/detail.uri?authorId=57955323200" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Scopus Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://www.webofscience.com/wos/author/record/HGE-2900-2022" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Web of Science Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://orcid.org/0000-0002-7129-7513" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Orcid Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="assistant">
@@ -699,8 +893,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>17+ Years</span>
               <span class="faculty-tag">Embedded Systems and Microcontroller</span>
             </div>
-            <div class="small text-muted mb-2">sapatil1912@gmail.com</div>
-            <div class="faculty-actions"><a href="mailto:sapatil1912@gmail.com" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://sangitapatil0.wixsite.com/sapsite" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a></div>
+            <div class="small text-muted mb-3">sapatil1912@gmail.com</div>
+            <div class="faculty-actions"><a href="mailto:sapatil1912@gmail.com" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (1)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://sangitapatil0.wixsite.com/sapsite" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="assistant">
@@ -715,8 +915,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>10+ Years</span>
               <span class="faculty-tag">Digital Electronics, VLSI</span>
             </div>
-            <div class="small text-muted mb-2">rashmi.patil@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:rashmi.patil@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://sites.google.com/view/drrashmipatil/home" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://scholar.google.co.in/citations?hl=en&user=jfsNwD0AAAAJ" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a><a href="https://orcid.org/my-orcid?orcid=0000-0002-0042-129X" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Orcid Profile</a></div>
+            <div class="small text-muted mb-3">rashmi.patil@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:rashmi.patil@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (3)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://sites.google.com/view/drrashmipatil/home" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.co.in/citations?hl=en&user=jfsNwD0AAAAJ" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://orcid.org/my-orcid?orcid=0000-0002-0042-129X" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Orcid Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="assistant">
@@ -731,8 +937,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>12+ Years</span>
               <span class="faculty-tag">Biomedical Image processing</span>
             </div>
-            <div class="small text-muted mb-2">prasad.maldhure@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:prasad.maldhure@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://sites.google.com/view/prasadmaldhure/home" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://scholar.google.com/citations?hl=en&user=YzAXvj4AAAAJ" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a><a href="https://orcid.org/0000-0001-5612-7615" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Orcid Profile</a></div>
+            <div class="small text-muted mb-3">prasad.maldhure@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:prasad.maldhure@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (3)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://sites.google.com/view/prasadmaldhure/home" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.com/citations?hl=en&user=YzAXvj4AAAAJ" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://orcid.org/0000-0001-5612-7615" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Orcid Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="senior">
@@ -747,8 +959,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>8+ Years</span>
               <span class="faculty-tag">VLSI and Embedded System</span>
             </div>
-            <div class="small text-muted mb-2">ajay.gadhe@gmail.com</div>
-            <div class="faculty-actions"><a href="mailto:ajay.gadhe@gmail.com" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://sites.google.com/view/ajjaysg/" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://scholar.google.com/citations?user=ASTDpbwAAAAJ&hl=en" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a></div>
+            <div class="small text-muted mb-3">ajay.gadhe@gmail.com</div>
+            <div class="faculty-actions"><a href="mailto:ajay.gadhe@gmail.com" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (2)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://sites.google.com/view/ajjaysg/" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.com/citations?user=ASTDpbwAAAAJ&hl=en" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="assistant">
@@ -763,8 +981,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>25+ Years</span>
               <span class="faculty-tag">Biomedical Signal Processing</span>
             </div>
-            <div class="small text-muted mb-2">veena.kulkarni@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:veena.kulkarni@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://sites.google.com/view/veena-vak/" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a></div>
+            <div class="small text-muted mb-3">veena.kulkarni@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:veena.kulkarni@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (1)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://sites.google.com/view/veena-vak/" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="assistant">
@@ -779,8 +1003,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>17+ Years</span>
               <span class="faculty-tag">Speech Processing</span>
             </div>
-            <div class="small text-muted mb-2">seema.deoghare@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:seema.deoghare@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://sites.google.com/pccoepune.org/seema-deoghare" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://scholar.google.co.in/citations?user=-9BzHPUAAAAJ" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a></div>
+            <div class="small text-muted mb-3">seema.deoghare@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:seema.deoghare@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (2)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://sites.google.com/pccoepune.org/seema-deoghare" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.co.in/citations?user=-9BzHPUAAAAJ" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="assistant">
@@ -795,8 +1025,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>20+ Years</span>
               <span class="faculty-tag">Communication , Microwave Engineering,</span>
             </div>
-            <div class="small text-muted mb-2">suvarna.gaikwad@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:suvarna.gaikwad@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://sites.google.com/pccoepune.org/skg/home" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="http://scholar.google.co.in/citations?user=DxwbRtMAAAAJ&hl=en" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a></div>
+            <div class="small text-muted mb-3">suvarna.gaikwad@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:suvarna.gaikwad@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (2)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://sites.google.com/pccoepune.org/skg/home" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="http://scholar.google.co.in/citations?user=DxwbRtMAAAAJ&hl=en" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="assistant">
@@ -811,8 +1047,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>19+ Years</span>
               <span class="faculty-tag">Image Processing</span>
             </div>
-            <div class="small text-muted mb-2">sharda.dhvale@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:sharda.dhvale@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://sites.google.com/view/shardadhavale" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://scholar.google.com/citations?hl=en&user=4X_4TAUAAAAJ" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a><a href="https://www.scopus.com/authid/detail.uri?authorId=58091270400" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Scopus Profile</a><a href="https://www.webofscience.com/wos/author/record/OEP-2737-202" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Web of Science Profile</a><a href="https://orcid.org/my-orcid?orcid=0000-0002-7951-9395" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Orcid Profile</a></div>
+            <div class="small text-muted mb-3">sharda.dhvale@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:sharda.dhvale@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (5)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://sites.google.com/view/shardadhavale" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.com/citations?hl=en&user=4X_4TAUAAAAJ" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://www.scopus.com/authid/detail.uri?authorId=58091270400" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Scopus Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://www.webofscience.com/wos/author/record/OEP-2737-202" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Web of Science Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://orcid.org/my-orcid?orcid=0000-0002-7951-9395" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Orcid Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="assistant">
@@ -827,8 +1069,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>19+ Years</span>
               <span class="faculty-tag">Speech Processing</span>
             </div>
-            <div class="small text-muted mb-2">mrunalini.bhandarkar@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:mrunalini.bhandarkar@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://sites.google.com/pccoepune.org/mrunalinibhandarkar/home" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://scholar.google.co.in/citations?user=4paBKGUAAAAJ&hl=en" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a><a href="https://orcid.org/0000-0003-4403-4010" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Orcid Profile</a></div>
+            <div class="small text-muted mb-3">mrunalini.bhandarkar@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:mrunalini.bhandarkar@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (3)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://sites.google.com/pccoepune.org/mrunalinibhandarkar/home" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.co.in/citations?user=4paBKGUAAAAJ&hl=en" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://orcid.org/0000-0003-4403-4010" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Orcid Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="assistant">
@@ -843,8 +1091,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>19+ Years</span>
               <span class="faculty-tag">Signal processing</span>
             </div>
-            <div class="small text-muted mb-2">sonali.sawant@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:sonali.sawant@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://sites.google.com/pccoepune.org/sonali-bhapkar-sawant/home" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://scholar.google.com/citations?user=KnO5opAAAAAJ&hl=en" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a><a href="https://orcid.org/0000-0003-1715-2572" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Orcid Profile</a></div>
+            <div class="small text-muted mb-3">sonali.sawant@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:sonali.sawant@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (3)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://sites.google.com/pccoepune.org/sonali-bhapkar-sawant/home" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.com/citations?user=KnO5opAAAAAJ&hl=en" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://orcid.org/0000-0003-1715-2572" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Orcid Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="assistant">
@@ -859,8 +1113,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>14+ Years</span>
               <span class="faculty-tag">Image Processing</span>
             </div>
-            <div class="small text-muted mb-2">swapnil.ayane@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:swapnil.ayane@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://sites.google.com/view/mrswapnilsayane/home" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://scholar.google.co.in/citations?user=kl_2OTcAAAAJ&hl=en" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a><a href="https://orcid.org/0000-0001-6693-2933" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Orcid Profile</a></div>
+            <div class="small text-muted mb-3">swapnil.ayane@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:swapnil.ayane@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (3)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://sites.google.com/view/mrswapnilsayane/home" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.co.in/citations?user=kl_2OTcAAAAJ&hl=en" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://orcid.org/0000-0001-6693-2933" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Orcid Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="assistant">
@@ -875,8 +1135,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>10+ Years</span>
               <span class="faculty-tag">VLSI & Embedded System, Image</span>
             </div>
-            <div class="small text-muted mb-2">archanabhamare1234@gmail.com</div>
-            <div class="faculty-actions"><a href="mailto:archanabhamare1234@gmail.com" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://sites.google.com/view/archanabhamare/home" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://scholar.google.com/citations?hl=en&authuser=2&user=So_wNSAAAAAJ" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a><a href="https://orcid.org/0000-0001-8630-9671" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Orcid Profile</a></div>
+            <div class="small text-muted mb-3">archanabhamare1234@gmail.com</div>
+            <div class="faculty-actions"><a href="mailto:archanabhamare1234@gmail.com" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (3)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://sites.google.com/view/archanabhamare/home" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.com/citations?hl=en&authuser=2&user=So_wNSAAAAAJ" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://orcid.org/0000-0001-8630-9671" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Orcid Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="assistant">
@@ -891,8 +1157,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>19+ Years</span>
               <span class="faculty-tag">Communication</span>
             </div>
-            <div class="small text-muted mb-2">sonalshirke@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:sonalshirke@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://sites.google.com/view/sonal-i-shirke/home" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://scholar.google.com/citations?hl=en&user=JJFSqYYAAAA" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a></div>
+            <div class="small text-muted mb-3">sonalshirke@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:sonalshirke@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (2)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://sites.google.com/view/sonal-i-shirke/home" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.com/citations?hl=en&user=JJFSqYYAAAA" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="assistant">
@@ -907,8 +1179,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>2+ Years</span>
               <span class="faculty-tag">Embedded System and Speech Processing</span>
             </div>
-            <div class="small text-muted mb-2">vaishali.patil@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:vaishali.patil@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://sites.google.com/view/mrsvaishalipatil/home" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://scholar.google.com/citations?user=RHbJdC0AAAAJ&hl=en" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a></div>
+            <div class="small text-muted mb-3">vaishali.patil@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:vaishali.patil@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (2)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://sites.google.com/view/mrsvaishalipatil/home" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.com/citations?user=RHbJdC0AAAAJ&hl=en" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="assistant">
@@ -923,8 +1201,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>8+ Years</span>
               <span class="faculty-tag">VLSI & Embedded System, Network Analysis &</span>
             </div>
-            <div class="small text-muted mb-2">kalpana.patil@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:kalpana.patil@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://sites.google.com/pccoepune.org/kalpanapatil" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://www.scopus.com/authid/detail.uri?authorId=58920106500-" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Scopus Profile</a><a href="https://scholar.google.com/citations?view_op=list_works&hl=en&user=r8WIqV4AAAAJ" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a><a href="https://orcid.org/0009-0002-3649-026X" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Orcid Profile</a></div>
+            <div class="small text-muted mb-3">kalpana.patil@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:kalpana.patil@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (4)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://sites.google.com/pccoepune.org/kalpanapatil" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://www.scopus.com/authid/detail.uri?authorId=58920106500-" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Scopus Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.com/citations?view_op=list_works&hl=en&user=r8WIqV4AAAAJ" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://orcid.org/0009-0002-3649-026X" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Orcid Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="assistant">
@@ -939,8 +1223,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>11+ Years</span>
               <span class="faculty-tag">Control Systems, Data Analytics</span>
             </div>
-            <div class="small text-muted mb-2">isha.vyas@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:isha.vyas@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://sites.google.com/pccoepune.org/prof-isha-vyas/bio" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://scholar.google.com/citations?user=ibnok1IAAAAJ&hl=en" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a><a href="https://orcid.org/0009-0003-1782-0806" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Orcid Profile</a></div>
+            <div class="small text-muted mb-3">isha.vyas@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:isha.vyas@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (3)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://sites.google.com/pccoepune.org/prof-isha-vyas/bio" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.com/citations?user=ibnok1IAAAAJ&hl=en" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li><li><a class="dropdown-item small fw-semibold" href="https://orcid.org/0009-0003-1782-0806" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Orcid Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         <div class="col faculty-filter-item" data-category="assistant">
@@ -955,8 +1245,14 @@
               <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>4 years</span>
               <span class="faculty-tag">AIML, Robotics, Signals and Systems</span>
             </div>
-            <div class="small text-muted mb-2">vaishnavi.pujari@pccoepune.org</div>
-            <div class="faculty-actions"><a href="mailto:vaishnavi.pujari@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a><a href="https://sites.google.com/pccoepune.org/ms-vaishnavi-vinayak-pujari/" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Personal Website</a><a href="https://scholar.google.com/citations?user=tW9H2i8AAAAJ&hl=en" target="_blank" rel="noopener" class="faculty-btn outline"><i class="fa-solid fa-link"></i> Google Scholar Profile</a></div>
+            <div class="small text-muted mb-3">vaishnavi.pujari@pccoepune.org</div>
+            <div class="faculty-actions"><a href="mailto:vaishnavi.pujari@pccoepune.org" class="faculty-btn primary"><i class="fa-solid fa-envelope"></i> Email</a>
+            <div class="dropdown">
+              <button class="faculty-btn outline dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-link"></i> Profiles (2)
+              </button>
+              <ul class="dropdown-menu shadow-sm"><li><a class="dropdown-item small fw-semibold" href="https://sites.google.com/pccoepune.org/ms-vaishnavi-vinayak-pujari/" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Personal Website</a></li><li><a class="dropdown-item small fw-semibold" href="https://scholar.google.com/citations?user=tW9H2i8AAAAJ&hl=en" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square me-2 text-warning"></i>Google Scholar Profile</a></li></ul>
+            </div></div>
           </article>
         </div>
         </div>
