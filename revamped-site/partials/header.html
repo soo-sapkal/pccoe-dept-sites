@@ -86,12 +86,21 @@
 <!-- 3. Primary Sticky Navigation Bar (Sitemap Structure) -->
 <nav class="site-navigation" aria-label="Main Navigation">
   <div class="elem-container nav-container">
-    <button class="mobile-menu-toggle" id="mobileMenuToggle" type="button" aria-label="Toggle Mobile Menu" aria-expanded="false" aria-controls="navLinksWrapper">
-      <i class="fa-solid fa-bars"></i>
-    </button>
+    <a href="index.html" class="mobile-nav-brand">
+      <i class="fa-solid fa-microchip" aria-hidden="true"></i>
+      <span>PCCOE E&amp;TC</span>
+    </a>
 
-      <div class="nav-links-wrapper" id="navLinksWrapper">
-        <ul class="nav-list">
+    <div class="nav-links-wrapper" id="navLinksWrapper">
+      <div class="mobile-drawer-header">
+        <span class="mobile-drawer-title">
+          <i class="fa-solid fa-microchip" aria-hidden="true"></i> E&amp;TC Engg.
+        </span>
+        <button type="button" class="mobile-drawer-close" aria-label="Close Navigation Menu">
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+      </div>
+      <ul class="nav-list">
           <li class="nav-item" data-nav="index.html">
             <a href="index.html" class="nav-link-btn"><i class="fa-solid fa-house-chimney"></i> Home</a>
           </li>
@@ -180,6 +189,9 @@
       <div class="nav-actions">
         <button class="nav-search-btn trigger-search-modal" type="button" title="Search Department Portal (Ctrl + K)" aria-label="Search Portal">
           <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        <button class="mobile-menu-toggle" id="mobileMenuToggle" type="button" aria-label="Toggle Mobile Menu" aria-expanded="false" aria-controls="navLinksWrapper">
+          <i class="fa-solid fa-bars"></i>
         </button>
       </div>
     </div>
