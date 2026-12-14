@@ -55,3 +55,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['send'])) {
 
 ## 4. Active-State Helper
 `assets/js/main.js` (`initActiveNav()`) automatically marks both the top navbar link and the sidebar accordion group/link as active on page load using `window.location.pathname`.
+
+
+## 4. Client-Side Routing, 404 Handler & Contact Form Migration
+- **`assets/js/main.js` Routing Update:** When converting `.html` pages to `.php`, update the `.html` links in `ENTC_PAGES_INDEX` and adjust `initActiveNav()` path matching (`index.php` / `*.php`) inside `assets/js/main.js` so quick-search results and active nav highlighting target the `.php` routes.
+- **Custom 404 Error Page:** Configure Apache `.htaccess` with `ErrorDocument 404 /404.php` pointing to the converted `404.html` template.
+- **Contact Form Security (`contact.html` -> `contact.php`):** Replace the static demo submit handler with a server-side PHP `POST` handler backed by CSRF token validation, a hidden honeypot field, server-side regex validation, and SMTP mail delivery (or embed the official PCET Zoho Admission Enquiry URL directly where appropriate).

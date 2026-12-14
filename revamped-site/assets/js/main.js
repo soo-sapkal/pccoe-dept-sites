@@ -17,6 +17,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initJournalScrollToggle();
   initFacultyDropdownZIndex();
   initLightbox();
+  initVideoModal();
   initSearchModal();
   initBackToTop();
 });
@@ -79,27 +80,79 @@ function initStickyNav() {
     }, { passive: true });
   }
 
+  const closeMobileMenu = () => {
+    if (!navLinks || !toggleBtn) return;
+    navLinks.classList.remove('open');
+    toggleBtn.setAttribute('aria-expanded', 'false');
+    const icon = toggleBtn.querySelector('i');
+    if (icon) {
+      icon.classList.add('fa-bars');
+      icon.classList.remove('fa-xmark');
+    }
+  };
+
   if (toggleBtn && navLinks) {
     toggleBtn.addEventListener('click', () => {
-      navLinks.classList.toggle('open');
+      const isOpen = navLinks.classList.toggle('open');
+      toggleBtn.setAttribute('aria-expanded', String(isOpen));
       const icon = toggleBtn.querySelector('i');
       if (icon) {
-        icon.classList.toggle('fa-bars');
-        icon.classList.toggle('fa-xmark');
+        icon.classList.toggle('fa-bars', !isOpen);
+        icon.classList.toggle('fa-xmark', isOpen);
+      }
+    });
+
+    window.addEventListener('resize', () => {
+      if (window.innerWidth > 991.98 && navLinks.classList.contains('open')) {
+        closeMobileMenu();
+      }
+    });
+
+    document.addEventListener('click', (e) => {
+      if (navLinks.classList.contains('open') && nav && !nav.contains(e.target)) {
+        closeMobileMenu();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        if (navLinks.classList.contains('open')) closeMobileMenu();
+        document.querySelectorAll('.nav-item[data-nav-group] > .nav-link-btn').forEach(b => b.setAttribute('aria-expanded', 'false'));
+        if (document.activeElement && document.activeElement.closest('.site-navigation')) {
+          document.activeElement.blur();
+        }
       }
     });
   }
 
-  // Mobile submenu toggles
+  // Mobile submenu toggles & desktop aria-expanded sync
   document.querySelectorAll('.nav-item > .nav-link-btn').forEach(link => {
     const dropdown = link.nextElementSibling;
+    const item = link.closest('.nav-item');
     if (dropdown && dropdown.classList.contains('nav-dropdown')) {
       link.addEventListener('click', (e) => {
-        if (window.innerWidth <= 992) {
+        if (window.innerWidth <= 991.98) {
           e.preventDefault();
-          dropdown.classList.toggle('show');
+          const shown = dropdown.classList.toggle('show');
+          link.setAttribute('aria-expanded', String(shown));
         }
       });
+      if (item) {
+        item.addEventListener('mouseenter', () => {
+          if (window.innerWidth > 991.98) link.setAttribute('aria-expanded', 'true');
+        });
+        item.addEventListener('mouseleave', () => {
+          if (window.innerWidth > 991.98) link.setAttribute('aria-expanded', 'false');
+        });
+        item.addEventListener('focusin', () => {
+          if (window.innerWidth > 991.98) link.setAttribute('aria-expanded', 'true');
+        });
+        item.addEventListener('focusout', (e) => {
+          if (window.innerWidth > 991.98 && !item.contains(e.relatedTarget)) {
+            link.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
     }
   });
 }
@@ -187,6 +240,7 @@ function initHeroSlider() {
   if (prevBtn) prevBtn.addEventListener('click', () => { goToSlide(currentSlide - 1); resetAutoSlide(); });
 
   function startAutoSlide() {
+    clearInterval(slideInterval);
     if (slides.length > 1) {
       slideInterval = setInterval(() => goToSlide(currentSlide + 1), 5500);
     }
@@ -273,11 +327,22 @@ function initCounters() {
    -------------------------------------------------------------------------- */
 function initAccordions() {
   document.querySelectorAll('.collapsible-header').forEach(header => {
-    header.addEventListener('click', () => {
+    if (header.tagName !== 'BUTTON' && !header.hasAttribute('tabindex')) {
+      header.setAttribute('tabindex', '0');
+      header.setAttribute('role', 'button');
+    }
+    const toggleCard = () => {
       const card = header.closest('.collapsible-card');
       if (!card) return;
       const isOpen = card.classList.toggle('open');
       header.setAttribute('aria-expanded', String(isOpen));
+    };
+    header.addEventListener('click', toggleCard);
+    header.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        toggleCard();
+      }
     });
   });
 
@@ -309,17 +374,59 @@ function initAccordions() {
    7. LIVE SEARCH & FILTER FOR TABLES / CARDS
    -------------------------------------------------------------------------- */
 function initTableFilters() {
+  const filterStates = new Map();
+
+  const getState = (sel) => {
+    if (!filterStates.has(sel)) filterStates.set(sel, { query: '', category: 'all' });
+    return filterStates.get(sel);
+  };
+
+  const applyFilter = (targetSelector, anchorEl) => {
+    const state = getState(targetSelector);
+    const items = document.querySelectorAll(targetSelector);
+    if (!items.length) return;
+
+    let visibleCount = 0;
+    items.forEach(el => {
+      const textMatch = !state.query || el.textContent.toLowerCase().includes(state.query);
+      const itemCat = (el.getAttribute('data-category') || '').toLowerCase();
+      const catMatch = state.category === 'all' || itemCat.split(/\s+/).includes(state.category.toLowerCase());
+      const show = textMatch && catMatch;
+      el.style.display = show ? '' : 'none';
+      if (show) visibleCount++;
+    });
+
+    const container = anchorEl ? anchorEl.closest('.content-block-card, section') : items[0].closest('.content-block-card, section');
+    if (container) {
+      let emptyBanner = container.querySelector('.filter-empty-state');
+      if (visibleCount === 0) {
+        if (!emptyBanner) {
+          emptyBanner = document.createElement('div');
+          emptyBanner.className = 'filter-empty-state alert alert-light border text-muted text-center py-3 mt-3 mb-0 small';
+          emptyBanner.setAttribute('role', 'status');
+          emptyBanner.innerHTML = '<i class="fa-solid fa-magnifying-glass me-2"></i>No matching records found. Clear search or choose another filter.';
+          const refTable = container.querySelector('.entc-table-card, .row');
+          if (refTable && refTable.parentNode) {
+            refTable.parentNode.insertBefore(emptyBanner, refTable.nextSibling);
+          } else {
+            container.appendChild(emptyBanner);
+          }
+        }
+        emptyBanner.style.display = '';
+      } else if (emptyBanner) {
+        emptyBanner.style.display = 'none';
+      }
+    }
+  };
+
   document.querySelectorAll('[data-filter-input]').forEach(input => {
     const targetSelector = input.getAttribute('data-filter-input');
     const items = document.querySelectorAll(targetSelector);
     if (!items.length) return;
 
     input.addEventListener('input', () => {
-      const q = input.value.trim().toLowerCase();
-      items.forEach(el => {
-        const text = el.textContent.toLowerCase();
-        el.style.display = text.includes(q) ? '' : 'none';
-      });
+      getState(targetSelector).query = input.value.trim().toLowerCase();
+      applyFilter(targetSelector, input);
     });
   });
 
@@ -327,37 +434,66 @@ function initTableFilters() {
     btn.addEventListener('click', () => {
       const group = btn.closest('[data-filter-group]');
       const targetSelector = group ? group.getAttribute('data-filter-group') : '';
-      const cat = btn.getAttribute('data-category-filter');
+      const cat = btn.getAttribute('data-category-filter') || 'all';
 
       if (group) {
         group.querySelectorAll('[data-category-filter]').forEach(b => b.classList.remove('active'));
       }
       btn.classList.add('active');
 
-      document.querySelectorAll(targetSelector).forEach(el => {
-        const itemCat = (el.getAttribute('data-category') || '').toLowerCase();
-        el.style.display = (cat === 'all' || itemCat.includes(cat.toLowerCase())) ? '' : 'none';
-      });
+      getState(targetSelector).category = cat;
+      applyFilter(targetSelector, group || btn);
     });
   });
 }
 
 /* --------------------------------------------------------------------------
-   8. LIGHTBOX MODAL FOR PHOTO GALLERIES
+   8. LIGHTBOX MODAL FOR PHOTO GALLERIES & TOUR VIDEO CLEANUP
    -------------------------------------------------------------------------- */
 function initLightbox() {
   const modalEl = document.getElementById('lightboxModal');
   if (!modalEl || typeof bootstrap === 'undefined') return;
+  modalEl.classList.remove('fade');
   const imgEl = document.getElementById('lightboxImg');
   const capEl = document.getElementById('lightboxCaption');
   const modal = new bootstrap.Modal(modalEl);
 
   document.querySelectorAll('[data-lightbox-src]').forEach(trigger => {
-    trigger.addEventListener('click', () => {
+    if (trigger.tagName !== 'BUTTON' && trigger.tagName !== 'A') {
+      if (!trigger.hasAttribute('tabindex')) trigger.setAttribute('tabindex', '0');
+      if (!trigger.hasAttribute('role')) trigger.setAttribute('role', 'button');
+    }
+    const openLightbox = () => {
       if (imgEl) imgEl.src = trigger.getAttribute('data-lightbox-src') || '';
       if (capEl) capEl.textContent = trigger.getAttribute('data-lightbox-caption') || '';
       modal.show();
+    };
+    trigger.addEventListener('click', openLightbox);
+    trigger.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        openLightbox();
+      }
     });
+  });
+}
+
+function initVideoModal() {
+  const tourModal = document.getElementById('collegeTourModal');
+  if (!tourModal) return;
+  const ifr = tourModal.querySelector('iframe');
+  if (!ifr) return;
+  const savedSrc = ifr.dataset.videoSrc || ifr.getAttribute('src') || '';
+  if (savedSrc && savedSrc !== 'about:blank') ifr.dataset.videoSrc = savedSrc;
+
+  tourModal.addEventListener('show.bs.modal', () => {
+    const targetSrc = ifr.dataset.videoSrc;
+    if (targetSrc && ifr.getAttribute('src') !== targetSrc) {
+      ifr.setAttribute('src', targetSrc);
+    }
+  });
+  tourModal.addEventListener('hidden.bs.modal', () => {
+    ifr.setAttribute('src', 'about:blank');
   });
 }
 
@@ -398,6 +534,7 @@ const ENTC_PAGES_INDEX = [
 function initSearchModal() {
   const modalEl = document.getElementById('searchModal');
   if (!modalEl || typeof bootstrap === 'undefined') return;
+  modalEl.classList.remove('fade');
   const searchModal = new bootstrap.Modal(modalEl);
   const inputEl = document.getElementById('siteSearchInput');
   const resultsEl = document.getElementById('searchResults');
@@ -475,8 +612,12 @@ function initGlanceShowcase() {
   if (!navItems.length || !stageImg || !stageTitle) return;
 
   const activate = (btn) => {
-    navItems.forEach(b => b.classList.remove('active'));
+    navItems.forEach(b => {
+      b.classList.remove('active');
+      b.setAttribute('aria-selected', 'false');
+    });
     btn.classList.add('active');
+    btn.setAttribute('aria-selected', 'true');
     stageImg.src = btn.getAttribute('data-glance-img') || '';
     stageImg.alt = btn.getAttribute('data-glance-title') || '';
     if (stageBadge) stageBadge.textContent = btn.getAttribute('data-glance-badge') || '';
