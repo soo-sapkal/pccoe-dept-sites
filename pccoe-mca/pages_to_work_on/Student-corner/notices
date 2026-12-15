@@ -1,0 +1,2091 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<title>MCA Research & Development – PCCOE Pune Dept</title>
+<meta name="description" content="Explore research & development at PCCOE Pune's MCA department — faculty research areas, publications & collaboration opportunities.">
+<meta name="keywords" content="MCA research PCCOE, R&D MCA department, MCA faculty publications, research collaboration PCCOE, MCA research areas, PCCOE Pune academic research">
+
+    <meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+
+
+<!-- Favicons -->
+<link href="assets/img/favicon.png" rel="icon">
+
+<!-- Google Fonts -->
+<link
+    href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Roboto:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i"
+    rel="stylesheet">
+
+
+<!-- Font awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<!-- Vendor CSS Files -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-F3w7mX95PdgyTmZZMECAngseQB83DfGTowi0iMjiWaeVhAn4FJkqJByhZMI3AhiU" crossorigin="anonymous">
+
+</script>
+<!-- <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet"> -->
+<link href="assets/vendor/icofont/icofont.min.css" rel="stylesheet">
+<link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+<link href="assets/vendor/owl.carousel/assets/owl.carousel.min.css" rel="stylesheet">
+<link href="assets/vendor/venobox/venobox.css" rel="stylesheet">
+<link href="assets/vendor/aos/aos.css" rel="stylesheet">
+
+<!--Owl Carousel-->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" integrity="sha512-tS3S5qG0BlhnQROyJXvNjeEM4UpMXHrQfTGmbQ1gKmelCxlSEBUaxhRBj/EFTzpbP4RVSrpEikbmdJobCvhE3g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" integrity="sha512-sMXtMNL1zRzolHYKEujM2AqCLUR9F2C4/05cdbxjjLSRvMQIciEPCQZo++nk7go3BtSuK9kfa/s+a4f4i5pLkw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<!-- Template Main CSS File -->
+<link href="assets/css/style.css" rel="stylesheet">
+<link href="assets/css/ticker.css" rel="stylesheet">
+
+
+<!-- Academics -->
+
+<link rel="stylesheet" href="ism/css/my-slider.css" />
+<script src="ism/js/ism-2.2.min.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/5.0.0/normalize.min.css">
+<!-- <link rel="stylesheet" href="assets/css/table2style.css"> -->
+<link rel="stylesheet" href="pccoehf/imp-pccoe-style.css">
+
+
+
+
+
+<!-- Activities: as it is -->
+
+
+<!-- contact us: as it is -->
+
+
+
+<!-- portfolio-details: as it is  -->
+
+<!-- rd:  -->
+
+<!-- Start WOWSlider.com HEAD section -->
+<link rel="stylesheet" type="text/css" href="engine1/style.css" />
+<script type="text/javascript" src="engine1/jquery.js"></script>
+<!-- End WOWSlider.com HEAD section -->
+
+<link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/css/bootstrap.min.css"
+      integrity="sha384-r4NyP46KrjDleawBgD5tp8Y7UzmLA05oM1iAEQ17CSuDqnUK2+k9luXQOfXJCJ4I"
+      crossorigin="anonymous"
+    />
+   
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+	
+	<!-- Google tag (gtag.js) --> <script async src="https://www.googletagmanager.com/gtag/js?id=G-NCCK4V72EF"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-NCCK4V72EF'); </script>	
+    <style>
+        .text-justify {
+            text-align: justify !important;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ======= Top Bar ======= -->
+
+
+    <!-- HEADER -->
+
+    <div class="wmh-top-strip">
+	<div class="wmh-mlr-90">
+		<div class="wmh-full">
+			<div class="wmh-wdt-50">
+				<div class="wmh-plr-15">
+					 <img src="http://www.pccoepune.com/telephone_icon.png" class="eticon" width="15px" height="15px"> <a href="tel:+91-9960984347">+91 - 9960984347  </a> | <img src="http://www.pccoepune.com/email_icon.png" class="eticon" width="16px" height="16px"> <a href="mailto:pccoeadmin@gmail.com">pccoeadmin@gmail.com</a>
+				</div>
+			</div>
+			<div class="wmh-wdt-50">
+				<div class="wmh-plr-15">
+					<div class="tright">
+						<a class="button enq-btn blink border-0" style="font-size:14px;" href="https://forms.zohopublic.in/dmteampcco1/form/PCETForm/formperma/tYvqjs2MVyQV3phz1vyaomCABN2zsmOV12BKDcKD3ck" target="_blank">Admission Enquiry</a> | <span><a href="http://www.pccoepune.com/nirf.php">NIRF</a></span> | <span><a href="http://sig.pccoepune.com/" target="_blank">SIG</a></span> | <span><a href="http://www.pccoepune.com/AlmaConnect.php" target="_blank">Alumni</a></span> | <span><a href="http://www.pccoepune.com/scholarship-details.php">Scholarships</a></span>
+					</div>
+				</div>
+			</div>
+		</div> <div class="wmh-cleardiv"></div>
+	</div>
+</div>
+
+<div class="wmh-mlr-90">
+	<div class="wmh-full-wdt">
+
+		<div class="wmh-wdt-12">
+			<div class="wmh-plr-15 wmh-logo">
+				<a href="http://www.pccoepune.com/"><img alt="PCCOE LOGO" class="wmh-img-rsp" src="assets/img/pccoe-logo-new.png"></a>
+			</div>
+		</div>
+
+		<div class="wmh-wdt-76">
+			<div class="wmh-plr-15">
+				<div class="wmh_header1" align="center">PIMPRI CHINCHWAD EDUCATION TRUST's</div>
+				<div class="wmh_header2" align="center">PIMPRI CHINCHWAD COLLEGE OF ENGINEERING</div>
+				<div class="wmh_para">
+					<i><span><strong>NBA</strong> Accredited</span> | <span><strong>NAAC</strong> Accredited with <strong>'A'</strong> Grade</span> | <span>An <strong>Autonomous</strong> Institute</span> | <span><strong>AICTE</strong> Approved</span> <!--| <span><strong>ISO 9001: 2015</strong> Certified</span> -->| <span>Permanently Affiliated to <strong>SPPU</strong>, Pune</span></i>
+				</div>
+
+				<div class="mt-3">
+					<h2 class="text-center text-primary fw-bold"> <span>
+							Master of Computer Application
+						</span> </h2>
+				</div>
+			</div>
+		</div>
+
+		<div class="wmh-wdt-12">
+			<div class="wmh-plr-15 wmh-logo">
+				<img src="assets/img/pcet-trust-logo-new.png" class="wmh-img-rsp" alt="PCET TRUST LOGO">
+			</div>
+		</div>
+
+	</div>
+	<div class="wmh-cleardiv"></div>
+</div>
+
+<div class="pccoe-sm-bar d-flex flex-column mt-5 rounded-start" style="z-index: 100000000;" >
+	<a href="https://www.facebook.com/pages/PCCOE/725095680876531" target="_blank" class="facebook"><img src="pccoehf/img/pccoe_facebook_social_icon.png" class="img-responsive iconspin" width="30" height="30"></a>
+	<a href="https://www.linkedin.com/company/pccoe-pune?trk=biz-companies-cym" target="_blank" class="linkedin"><img src="pccoehf/img/pccoe_linkedin_social_icon.png" class="img-responsive iconspin" width="30" height="30"></a>
+	<a href="https://twitter.com/pccoe_pune" target="_blank" class="twitter"><img src="pccoehf/img/pccoe_twitter_social_icon.png" class="img-responsive iconspin" width="30" height="30"></a>
+	<a href="https://www.instagram.com/pccoepune/" target="_blank" class="instagram"><img src="pccoehf/img/pccoe_instagram_social_icon.png" class="img-responsive iconspin" width="30" height="30"></a>
+	<a href="https://www.youtube.com/channel/UCQiPDETOiteTLmAvvPk1WjA" target="_blank" class="youtube"><img src="pccoehf/img/pccoe_youtube_social_icon.png" class="img-responsive iconspin" width="30" height="30"></a>
+</div>  
+  
+  
+  <!-- ======= Header ======= -->
+  <header id="header" class="fixed-top">
+      <div class="inner-nav  container-fluid d-flex align-items-center  justify-content-center nav py-2">
+          <div class="dept-details d-flex align-items-center justify-content-center">
+              <div class="dept-logo">
+
+                  <!-- <a href="index.php" class="logo"><img src="assets/img/logo.png" alt=""></a> -->
+              </div>
+             
+
+          </div>
+
+          <nav class="nav-menu d-none d-lg-block">
+              <ul>
+                  <li><a href="index.php">Home</a></li>
+                  <li class="drop-down"><a href="#">About Us</a>
+                      <ul>
+                          <!-- <li><a href="#">About PCET</a></li> -->
+                          <!-- <li><a href="#">About PCCOE</a></li> -->
+                          <li><a href="about-mca.php" class="text-black">About MCA</a></li>
+                          <li><a href="vision-mission-peo.php">Vision Mission PEO</a></li>
+                          <!-- <li><a href="#">Faculty and Staff</a></li> -->
+                          <!-- <li><a href="#">Director's Message</a></li> -->
+                          <!-- <li><a href="hod-desk.php">HOD Desk</a></li> -->
+                          <li><a href="governance.php">Governance</a></li>
+                          <li><a href="our-staff.php">Faculty</a></li>
+                      </ul>
+                  </li>
+
+
+
+
+                  <li class="drop-down"><a href="academics.php">Academics</a>
+                      <ul>
+                          <!-- <li class="drop-down">
+                <a tabindex="-1" href="#">Syllabus</a>
+                <ul class="drop-down">
+                  <li><a href="assets/pdf/MCA-Autonomy-Structure-and-Syllabus-student-Website-version-01022021.pdf" download=true>First
+                      Year Syllabus</a></li>
+                  <li><a href="assets/pdf/SYMCA-Autonomy Structure 14082021.pdf" download>Second Year
+                      Syllabus</a></li>
+                </ul>
+              </li> -->
+
+                          <li>
+                              <a href="./academics.php">Academics at MCA</a>
+                          </li>
+
+                          <li>
+                              <a href="./learning-resources.php">Learning Resources</a>
+                          </li>
+                      </ul>
+                  </li>
+
+
+                  <li><a href="rd.php">Research</a>
+
+                  </li>
+                  <li class="drop-down"><a href="student-development.php">Student Corner</a>
+                  <ul>
+                    <li><a href="notices.php">Notices</a></li>
+					<li><a href="pma.php">PMA Student Chapter</a></li>
+                    <li><a href="syllabus.php">Syllabus</a></li>
+                    <li><a href="event_calendar.php">Event Calendar</a></li>
+                  </ul>
+                        
+                        
+                        
+                  </li>
+
+                  <!-- <li><a href="rd.php">R&D</a></li> -->
+                  <li class="drop-down"><a href="pccoe-mca-training-and-placement.php">Placements</a>
+                    <ul>
+                        <li>
+                              <!-- <a href="/">Internships</a> -->
+                        </li>
+                        <li>
+                              <a href="./alumni-meet.php">Alumni</a>
+                        </li>
+                    </ul>
+                 </li>
+                  <!-- <li><a href="activities.php">Activities</a></li> -->
+                  <!-- <li><a href="achievements.php">Achievements</a></li> -->
+                  <li><a href="admission.php">Admission</a></li>
+                  <li><a href="contactus.php">Contact Us</a></li>
+              </ul>
+          </nav><!-- .nav-menu -->
+
+      </div>
+
+
+
+      <section class="ticker-container shadow-sm">
+
+          <div class="d-flex justify-content-center align-items-center  ticker " style="max-height:35px">
+    <div class=" text-white p-0 ticker">
+        <!-- <span class="d-flex align-items-center pl-2 pr-2 font-weight-bold">Spotlight</span> -->
+        <i class="fas fa-4x fa-caret-right text-primary"></i>
+    </div>
+    <marquee onmouseover="this.stop();" onmouseout="this.start();" class="ticker-scroll" behavior="scroll" direction="left" onmouseover="this.stop();" onmouseout="this.start();" scrollamount="10">
+        <span class="notification me-2  mt-0 mb-0 text-primary fw-bold">
+			<span class="dot "></span>
+			<a class="text-success" href="assets/pdf/List-of-MCA-Toppers-24-25.PDF" target="_blank">
+                Congratulations to FYMCA and SYMCA MCA TOPPERS (2024-25)
+            </a>
+            <span class="dot "></span>
+            <a class="text-success" href="assets/img/Topper_Card.jpg" target="_blank">
+                Congratulations to PCCOE MCA TOPPERS
+            </a>
+            <!--span class="dot "></span>
+            <a class="text-success" href="assets/pdf/Commencement of Academic Session of MCA A.Y.2024-25.pdf" target="_blank">
+                Commencement of SYMCA from 1 August 2024
+            </a-->
+        </span>
+    </marquee>
+</div>      </section>
+  </header><!-- End Header -->
+    <!-- ======= Hero Section ======= -->
+    <section id="hero" class="d-flex align-items-center">
+        <div class="container" data-aos="zoom-out" data-aos-delay="100">
+            <h1>Welcome to <span>PCCOE - MCA </span> | <br>Research & Development
+            </h1>
+            <h2>NAAC Accredited. Autonomous. DTE Code - 6175</h2>
+            <div class="d-flex">
+
+                <!-- <a href="https://youtu.be/FKXRu9yoPh4" class="venobox btn-watch-video" data-vbtype="video" data-autoplay="true"> Campus Tour <i class="icofont-play-alt-2"></i></a> -->
+            </div>
+        </div>
+    </section>
+    <!-- End Hero -->
+
+    <!--open features services of r and d-->
+    <!--open menu-card -->
+    <section id="featured-services philosophy" class="featured-services bg-white">
+        <div class="container bg-white p-5 mb-3 aos-init aos-animate" data-aos="fade-up">
+            <div class="row">
+                <div class="col-6 col-md-6  col-lg-2 d-flex align-items-stretch mb-5 mb-lg-0">
+                    <div class="icon-box box-shape d-flex flex-column align-items-center" data-aos="fade-up" data-aos-delay="100">
+                        <div class="icon"><i class='icofont-brainstorming'></i></div>
+                        <h4 class="title"><a href="#philosophy">Philosophy</a></h4>
+                        <!--<p class="description">  </p>-->
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-6 col-lg-2 d-flex align-items-stretch mb-5 mb-lg-0">
+                    <div class="icon-box box-shape d-flex flex-column align-items-center" data-aos="fade-up" data-aos-delay="200">
+                        <div class="icon"><i class='fas fa-file-alt'></i></div>
+                        <h4 class="title"><a href="#paper-publication">Paper Publication</a></h4>
+                        <!--<p class="description">  </p>-->
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-6 col-lg-2 d-flex align-items-stretch mb-5 mb-lg-0">
+                    <div class="icon-box box-shape d-flex flex-column align-items-center" data-aos="fade-up" data-aos-delay="300">
+                        <div class="icon"><i class='fa fa-book-reader'></i></div>
+                        <h4 class="title"><a href="#book-publication">Book Publication</a></h4>
+                        <!--<p class="description">  </p>-->
+                    </div>
+                </div>
+
+
+                <div class="col-6 col-md-6 col-lg-2 d-flex align-items-stretch mb-5 mb-lg-0">
+                    <div class="icon-box box-shape d-flex flex-column align-items-center" data-aos="fade-up" data-aos-delay="400">
+                        <div class="icon"><i class='fas fa-copyright'></i></div>
+                        <h4 class="title"><a href="#copyright">Copyrights</a></h4>
+                        <!--<p class="description">  </p>-->
+                    </div>
+                </div>
+				
+				<div class="col-6 col-md-6 col-lg-2 d-flex align-items-stretch mb-5 mb-lg-0">
+                    <div class="icon-box box-shape d-flex flex-column align-items-center" data-aos="fade-up" data-aos-delay="400">
+                        <div class="icon"><i class='fas fa-file-alt'></i></div>
+                        <h4 class="title"><a href="#patent">Patent </a></h4>
+                        <!--<p class="description">  </p>-->
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-6 col-lg-2 d-flex align-items-stretch mb-5 mb-lg-0">
+                    <div class="icon-box box-shape d-flex flex-column align-items-center" data-aos="fade-up" data-aos-delay="500">
+                        <div class="icon"><i class='fas fa-project-diagram'></i></div>
+                        <h4 class="title"><a href="#project-head">Project Work At Department</a></h4>
+                        <!--<p class="description">  </p>-->
+                    </div>
+                </div>
+
+
+                <div class="col-6 col-md-6 col-lg-2 d-flex align-items-stretch mb-5 mb-lg-0">
+                    <div class="icon-box box-shape d-flex flex-column align-items-center" data-aos="fade-up" data-aos-delay="600">
+                        <div class="icon"><i class='fas fa-users'></i></div>
+                        <h4 class="title"><a href="#sig">Special Interest Groups</a></h4>
+                        <!--<p class="description">  </p>-->
+                    </div>
+                </div>
+            </div>
+            <!--
+            <div class="border2 mb-5 mt-5" style="width:100%; border-bottom: 1px solid #106eea; margin: auto" data-aos="fade-up" data-aos-delay="10"></div>
+         -->
+        </div>
+    </section>
+    <!--close menu-card -->
+    <hr style="border-top:1px solid gray;" />
+    <!-- Open Main content-section -->
+    <section id="featured-services" class="featured-services">
+        <!-- Open Philosophy -->
+
+        <div class="container shadow-sm p-3 text-justify mb-5">
+            <div class="row">
+                <div class="col-12">
+                    <div class="philosophy " data-aos-delay="100" data-aos="fade-up">
+                        <span id="philosophy">
+                            <h4>Philosophy</h4>
+                        </span>
+                        <div class="philosophy-content m-4  text-justify" data-aos-delay="100" data-aos="fade-up">
+                            <!--Here is philosophy-->
+                            <span data-aos-delay="100" data-aos="fade-up">The academic is well proven when combined with innovation and research. Students witness research culture in the department. Students are motivated towards innovative ideas and making them realized through their mini projects and major projects. The concept underlying this is that when you dig deep into something, the result will be new discoveries and inventions. We are always in pursuit of the ultimate limits. Research and innovation go hand in hand and it can be a great strength of the Indian economy. We at PCCOE are inculcating the culture of Research and Innovation among students and faculty. Our prime role is to create contacts with the real world and promote research through a range of publications. It enables a congenial environment for technological development and monitors the research activities of the college.The R&D Cell takes upon the responsibility of creating a workplace to attract the best talent and strives continuously in pooling of skills and internal resources, creating strategy, overcoming limitations, and makes the College proud to be amongst the best institutions around the Globe.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- <div class="border2 mb-5 mt-5" style="width:100%; border-bottom: 1px solid #106eea; margin: auto" data-aos="fade-up" data-aos-delay="10"></div> -->
+
+        </div>
+        <!-- Close Philosophy -->
+        <hr style="border-top:1px solid gray;" />
+        <!--Open Paper-Publicaation -->
+
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="paper-publication justify-content-center mt-5 shadow-sm p-3" data-aos-delay="100" data-aos="fade-up">
+                        <span id="paper-publication">
+                            <h4>Paper Publication</h4>
+                        </span>
+                        <div class="paper-publication-content m-4" data-aos-delay="100" data-aos="fade-up">
+                            <!--Here is Paper publication content-->
+
+                            <div class="row mt-5">
+                                <div class="col-12">
+                                    <h6 data-aos-delay="100" data-aos="fade-up">Year Wise Paper Publication</h6>
+                                    <br>
+                                    <!--Open Table of paper-publication-->
+                                    <ul class="nav nav-tabs mb-3 bg-white" id="paper-publication-year-wise-nav" role="tablist" data-aos="fade-up" data-aos-delay="100">
+                                        <li class="nav-item ml-1" role="presentation">
+                                            <button class="nav-link active" id="2025-tab" data-bs-toggle="tab" data-bs-target="#content-2025" role="tab" aria-controls="content-2025" aria-selected="true">2025</button>
+                                        </li>
+										<li class="nav-item ml-1" role="presentation">
+                                            <button class="nav-link" id="2024-tab" data-bs-toggle="tab" data-bs-target="#content-2024" role="tab" aria-controls="content-2024" aria-selected="true">2024</button>
+                                        </li>
+                                        <li class="nav-item ml-1" role="presentation">
+                                            <button class="nav-link" id="2023-tab" data-bs-toggle="tab" data-bs-target="#content-2023" role="tab" aria-controls="content-2023" aria-selected="true">2023</button>
+                                        </li>
+                                        <li class="nav-item ml-1" role="presentation">
+                                            <button class="nav-link" id="2022-tab" data-bs-toggle="tab" data-bs-target="#content-2022" role="tab" aria-controls="content-2022" aria-selected="true">2022</button>
+                                        </li>
+                                        <li class="nav-item ml-1" role="presentation">
+                                            <button class="nav-link" id="2021-tab" data-bs-toggle="tab" data-bs-target="#content-2021" role="tab" aria-controls="content-2021" aria-selected="true">2021</button>
+                                        </li>
+                                        <li class="nav-item ml-1" role="presentation">
+                                            <button class="nav-link" id="2020-tab" data-bs-toggle="tab" data-bs-target="#content-2020" role="tab" aria-controls="content-2020" aria-selected="true">2020</button>
+                                        </li>
+                                        <li class="nav-item ms-1" role="presentation">
+                                            <button class="nav-link" id="2019-tab" data-bs-toggle="tab" data-bs-target="#content-2019" role="tab" aria-controls="content-2019" aria-selected="false">2019</button>
+                                        </li>
+                                        <li class="nav-item ms-1" role="presentation">
+                                            <button class="nav-link" id="2018-tab" data-bs-toggle="tab" data-bs-target="#content-2018" role="tab" aria-controls="content-2018" aria-selected="false">2018</button>
+                                        </li>
+                                    </ul>
+
+                                    <div class="tab-content" id="paper-publication-year-wise-content">
+                                        <div class="tab-pane fade show active" id="content-2025" role="tabpanel" aria-labelledby="2025-tab">
+                                            <ul class="pl-5  text-justify">
+                                                <li data-aos-delay="100" data-aos="fade-up">Prof. Anjana Arakerimath published a paper on “Review and Development of Innopreneurship Model to Enhance the University Ecosystem”, International Journal of Scientific Research in Engineering and Management (IJSREM), 2024, ISSN: 2582-3930.</li>
+												<li data-aos-delay="100" data-aos="fade-up">Prof. Anjana Arakerimath published a paper on “Prediction of Entrepreneurship Spirit and Innovation Competency of Post Graduate Students in University”, Elsevier SSRN, 2025, SSRN ID: 5103507.</li>
+												<li data-aos-delay="100" data-aos="fade-up">Prof. Anjana Arakerimath published a paper on “Modelling and Fostering Innopreneurship Spirit of Students”, International Journal of Environmental Sciences, 2025, ISSN: 2229-7359.</li>
+												<li data-aos-delay="100" data-aos="fade-up">Suchita Nilesh Borkar published a paper on “A Review of Advancements and Application of the Stock Market in Q-Learning Reward Function Analysis”, International Journal of Applied Mathematics, 2025, ISSN: 1314-8060.</li>
+												<li data-aos-delay="100" data-aos="fade-up">Prof. Bali Shankar Khurana published a paper on “CNN-Driven Smart System for Automated Plant Disease Detection and Classification”, IEEE Xplore International Conference Proceedings, 2025, ISBN: 979-8-3315-4903-9.</li>
+                                            </ul>
+                                        </div>
+										<div class="tab-pane fade" id="content-2024" role="tabpanel" aria-labelledby="2024-tab">
+                                            <ul class="pl-5  text-justify">
+                                                <li data-aos-delay="100" data-aos="fade-up"> Rajkamal Sangole published the paper "Prediction of Selection of Communication Tools and Platforms to Support Education 4.0 in India" in Online Learning Systems by Taylor and Francis.</li>
+                                                <li data-aos-delay="100" data-aos="fade-up"> Rajkamal Sangole published the paper "A Systematic Literature Review: Effect of Education 4.0 on Computer Management Students for Studying Different Languages" in ANVESHAK-International Journal of Management.</li>
+												<li data-aos-delay="100" data-aos="fade-up">Prof. Prakash Ukhalkar published a paper on “Exploring Recent Advances in Sentiment Analysis, Research Methodologies, and Technical Approaches for the Study of Bank Nifty Index”, IEEE International Conference Proceedings, 2024, Electronic ISSN: 2771-1358, Print on Demand (PoD) ISSN: 2771-134X, Electronic ISBN: 979-8-3503-9177-0.</li>
+												<li data-aos-delay="100" data-aos="fade-up">Prof. Prakash Ukhalkar published a paper on “Exploring Investor Sentiment and Nifty 50 Volatility: A Behavioural Finance Perspective”, IEEE International Conference Proceedings, 2024, Electronic ISSN: 2771-1358, Print on Demand (PoD) ISSN: 2771-134X, Electronic ISBN: 979-8-3503-9177-0.</li>
+												<li data-aos-delay="100" data-aos="fade-up">Prof. Prakash Ukhalkar published a paper on “Analysis of the Impact of Economic and Demographic Factors on Women’s FMCG Perspective and Behavior Using Machine Learning Algorithms”, IEEE International Conference Proceedings, 2024, Electronic ISSN: 2771-1358, Print on Demand (PoD) ISSN: 2771-134X, Electronic ISBN: 979-8-3503-9177-0.</li>
+												<li data-aos-delay="100" data-aos="fade-up">Suchita Borkar published a paper on “Comparative Analysis of Linear Regression, Random Forest Regressor and LSTM for Stock Price Prediction”, IEEE International Conference Proceedings, 2024, Electronic ISSN: 2771-1358, Print on Demand (PoD) ISSN: 2771-134X, Electronic ISBN: 979-8-3503-9177-0. <br>
+												Suchita Borkar published a paper on “Reinforcement Learning Techniques for Stock Trading: A Survey of Current Research”, Journal of Financial Data Science, 2024, ISSN: 2640-3943.</li>
+												<li data-aos-delay="100" data-aos="fade-up">Prof. Bali Shankar Khurana published a paper on “IoT Based Intelligent Parking System for Smart Cities”, IEEE International Conference Proceedings, 2024, Electronic ISSN: 2771-1358, Print on Demand (PoD) ISSN: 2771-134X, Electronic ISBN: 979-8-3503-9177-0.</li>
+												<li data-aos-delay="100" data-aos="fade-up">Dr. Avinash Chormale published a paper on “Clustering-Based Intrusion Detection System for High Volume and High Velocity Packet Streams”, IEEE International Conference Proceedings, 2024, Electronic ISSN: 2771-1358, Print on Demand (PoD) ISSN: 2771-134X, Electronic ISBN: 979-8-3503-9177-0.</li>
+
+                                            </ul>
+                                        </div>
+                                        <div class="tab-pane fade" id="content-2023" role="tabpanel" aria-labelledby="2023-tab">
+                                            <ul class="pl-5  text-justify">
+                                                <li data-aos-delay="100" data-aos="fade-up"> Suchita Borkar published the paper "A Systematic Review: Prediction of Students Academic Performance Using Machine Learning" in the International Journal of All Research Education & Scientific Methods (IJARESM).</li>
+                                                <li data-aos-delay="100" data-aos="fade-up"> Anand Jain published the paper "A Case Study on Use of Blockchain Technology as a Dominant Feature to Issue and Verify Documents Required for Admission to UG/PG Technical Programs in Maharashtra (India)" in IEEE Xplore (2022 IEEE Pune Section International Conference).</li>
+                                                <li data-aos-delay="100" data-aos="fade-up"> Rajkamal Sangole published the paper "Selection of Digital Learning Platforms for Future Education 4.0 in India" in IEEE Xplore (2022 IEEE Pune Section International Conference).</li>
+                                                <li data-aos-delay="100" data-aos="fade-up"> Rajkamal Sangole published the paper "Education 4.0: Case Study on Selection of Digital Learning Platform and Communication Tools for Future Education 4.0 in India" in IEEE Xplore (2022 IEEE Pune Section International Conference).</li>
+                                                <li data-aos-delay="100" data-aos="fade-up"> Anjana R Arakerimath published the paper "Modeling of Innopreneurship Process. A Multi-Concept Perspective Education in Universities" in the UGC Care journal: International Journal of Management, Technology And Engineering.</li>
+                                                <li data-aos-delay="100" data-aos="fade-up"> Anjana R Arakerimath published the paper "Effective Use of Different Phases in Project Management Life Cycle and Ecosystem" in the International Journal of Latest Engineering and Management Research (IJLEMR).</li>
+                                                <li data-aos-delay="100" data-aos="fade-up"> Anjana R Arakerimath published the paper "Parametric Analysis Of Innopreneurship In University System Using Taguchi Method" in the European Chemical Bulletin, Scopus Q3 Journal.</li>
+
+                                            </ul>
+                                        </div>
+                                        <div class="tab-pane fade" id="content-2022" role="tabpanel" aria-labelledby="2022-tab">
+                                            <ul class="pl-5  text-justify">
+                                                <li data-aos-delay="100" data-aos="fade-up"> Prof. Prakash Ukhalkar published the paper "A Study on the Changing Role of Internet Of Things (IoT) in Businesses and the Various IoT Data Sources Utilized to bring Value Addition in Telecom Industry" in the Journal of Huazhong University of Science and Technology.</li>
+                                                <li data-aos-delay="100" data-aos="fade-up"> Prof. Bali Shankar Khurana published the paper "Liveness detection in Face Recognition using Deep Learning" in the Turkish Journal of Computer and Mathematics Education (TURCOMAT).</li>
+                                                <li data-aos-delay="100" data-aos="fade-up"> Prof. Dipali Railkar published the paper "A Comprehensive Literature Review Artificial Intelligent Practices in the field of Penetration Testing" in the International Journal of Scientific Research in Computer Science, Engineering and Information Technology.</li>
+                                            </ul>
+                                        </div>
+                                        <div class="tab-pane fade " id="content-2021" role="tabpanel" aria-labelledby="2021-tab">
+                                            <ul class="pl-5  text-justify">
+                                                <li data-aos-delay="100" data-aos="fade-up"> Prof. Prakash Ukhalkar published the paper "Business Intelligence and Analytics: Challenges and Opportunities" in the International Journal of Advanced Science and Technology.</li>
+                                                <li data-aos-delay="100" data-aos="fade-up"> Prof. Prakash Ukhalkar published the paper "Machine Learning-Based IoT-Enabled Perspective Model for Prediction of COVID-19 Test in Early Stage" in the International Journal of Advanced Science and Technology.</li>
+                                                <li data-aos-delay="100" data-aos="fade-up"> Prof. Prakash Ukhalkar published the paper "Smart Rain Water Harvesting System (SRWHS) Using IoT Enabled Smart Kit for Better Tracking and Management in Pune City" in the Allana Management Journal of Research.</li>
+                                                <li data-aos-delay="100" data-aos="fade-up"> Prof. Prakash Ukhalkar published the paper "Augmented Analytics and Modern Business Intelligence Adoption to Maximize Business Value" in the Journal of University of Shanghai for Science and Technology.</li>
+                                                <li data-aos-delay="100" data-aos="fade-up"> Prof. Prakash Ukhalkar published the paper "Digital Wallet and Mobile Banking Adoption Among Rural Bank Customer" in the International Research Journal of Business Studies.</li>
+                                                <li data-aos-delay="100" data-aos="fade-up"> Prof. Suchita Borkar published the paper "A Perceptual Study of Data Mining and Machine Learning Techniques in Education" in the International Journal of All Research Education and Scientific Methods (IJARESM).</li>
+                                                <li data-aos-delay="100" data-aos="fade-up"> Prof. Suchita Borkar published the paper "Study of Stock Market Predictions Using Machine Learning" in the International Journal of All Research Education and Scientific Methods (IJARESM).</li>
+                                                <li data-aos-delay="100" data-aos="fade-up"> Dr. Avinash A. Chormale published the paper "Development of Cloud based IDS: a security enhancement framework using FC-ANN" in the International Journal of Physics.</li>
+
+                                            </ul>
+                                        </div>
+                                        <div class="tab-pane fade" id="content-2020" role="tabpanel" aria-labelledby="2020-tab">
+                                            <ul class="pl-5  text-justify">
+                                                <li data-aos-delay="100" data-aos="fade-up"> Prof. Prakash Ukhalkar published paper on “The role of Big data
+                                                    in enhancing business value through
+                                                    Business Intelligence and Big Data Analytics”, Our Heritage - Multidisciplinary UGC Care International
+                                                    Indexed and Referred Journal, Vol-68, No. 27 (2020), ISSN: 0474-9030 SJIF 4.912, Page No. 83-91.</li>
+                                                <li data-aos-delay="100" data-aos="fade-up">Prof. Prakash Ukhalkar published paper on “How companies are
+                                                    effectively using Big Data!”, Our Heritage
+                                                    -
+                                                    Multidisciplinary UGC Care International Indexed and Referred Journal, Vol-68, No. 15 (2020), ISSN:
+                                                    0474-9030 SJIF 4.912, Page No. 352-357.</li>
+                                                <li data-aos-delay="100" data-aos="fade-up">Prof. Bali S. Khurana published paper on " Rooftop Solar Energy
+                                                    Start-Ups: Some Issues, Challenges and
+                                                    Problems" in Our Heritage journal on 2/2/2020 . (ISSN : 0474-9030, Impact Factor : 6.8)</li>
+                                                <li data-aos-delay="100" data-aos="fade-up">Prof. Prakash Ukhalkar presented paper on "Big Data and
+                                                    Analytics Use Cases for Banking and Financial
+                                                    Services Industry" in Research Review International Journal of Multidisciplinary.</li>
+                                                <li data-aos-delay="100" data-aos="fade-up">Prof. Poonam Katyare & Akshay Karkhile presented paper on
+                                                    “Security Aspects in E-Business Applications"
+                                                    in
+                                                    Research Review International Journal of Multidisciplinary.</li>
+                                            </ul>
+                                        </div>
+                                        <div class="tab-pane fade" id="content-2019" role="tabpanel" aria-labelledby="2019-tab">
+                                            <ul class="pl-5">
+                                                <li data-aos-delay="100" data-aos="fade-up">Prof. Prakash Ukhalkar published paper on “Unexpected use of Big
+                                                    Data and Analytics in Government and
+                                                    Industry Domains”, International Research Journal I4 , Vol.13, Issue1, Feb 2019, ISSN No.0975 2757 SJIF
+                                                    2018: 6.851. Page No.5-8.</li>
+                                                <li data-aos-delay="100" data-aos="fade-up">Prof. Prakash Ukhalkar presented paper on "Big Data and
+                                                    Analytics Use Cases for Banking and Financial
+                                                    Services Industry" in Research Review International Journal of Multidisciplinary.</li>
+                                                <li data-aos-delay="100" data-aos="fade-up">Prof. Poonam Katyare & Akshay Karkhile presented paper on
+                                                    “Security Aspects in E-Business Applications"
+                                                    in
+                                                    Research Review International Journal of Multidisciplinary.</li>
+                                                <li data-aos-delay="100" data-aos="fade-up">Prof Bali S. Khurana Presented a Paper titled “Solar Energy
+                                                    Start-Up: Some Issues and Challenges with
+                                                    reference to Rooftop Solar Business” in National Conference on Indian Start-ups: issues, Challenges &
+                                                    Opportunities held on 1st & 2nd March, 2019 at IMDR, Pune.</li>
+                                                <li data-aos-delay="100" data-aos="fade-up">Prof. Prakash Ukhalkar presented paper on "Unexpected use of Big
+                                                    Data and Analytics in Government and
+                                                    Industry Domains” in Institute, Industry Integration with Innovative Strategies.</li>
+                                                <li data-aos-delay="100" data-aos="fade-up">Prof. Sopan Aghav presented case study on “A case of growing
+                                                    Online Food Delivery sector in
+                                                    India-Swiggy”
+                                                    in Case Studies in Management (ISBN: 978-81-927423-5-9).</li>
+                                                <li data-aos-delay="100" data-aos="fade-up">Prof. Bali S Khurana published paper on “IT initiatives in Power
+                                                    Distribution Sector” in International
+                                                    Journal of Advanced Science and Research (ISSN: 2455-4227)</li>
+                                                <li data-aos-delay="100" data-aos="fade-up">Prof. Prakash Ukhalkar presented paper on “The transformative
+                                                    potential benefits of big data in
+                                                    government
+                                                    and public sector domains” in International Journal of Advanced Science and Research (ISSN: 2455-4227)
+                                                </li>
+                                            </ul>
+                                        </div>
+                                        <div class="tab-pane fade" id="content-2018" role="tabpanel" aria-labelledby="2018-tab">
+                                            <ul class="pl-5">
+                                                <li data-aos-delay="100" data-aos="fade-up">Prof. Prakash Ukhalkar published paper on “The transformative
+                                                    potential benefits of big data in
+                                                    government
+                                                    and public sector domains” in International Journal of Advanced Science and Research, Volume 3; Special
+                                                    Issue 1; Mar 2018; ISSN: 2455-4227, Impact Factor: RJIF 5.12, Page No. 30-33.</li>
+                                                <li data-aos-delay="100" data-aos="fade-up">Mr. Akshay Karkhile from SYMCA has participated in 2nd Two Days
+                                                    National Conference on “Innovations and
+                                                    Developments in Computational & Applied Science” at MIT, Alandi and presented his paper on “Security
+                                                    Aspects
+                                                    of E-Business Applications” on 21/12/2018 and 22/12/2018.</li>
+                                                <li data-aos-delay="100" data-aos="fade-up">Prof. Prakash Ukhalkar published paper on “Big Data and
+                                                    Analytics Use Cases for Banking and Financial
+                                                    Services Industry” in RESEARCH REVIEW International Journal of Multidisciplinary, NCIDCAS-2018, Dec 2018,
+                                                    Special Issue. ISSN: 2455-3085, Page No. 43-45.</li>
+                                                <li data-aos-delay="100" data-aos="fade-up">Prof. Bali S. Khurana presented paper on ''Research on Detecting
+                                                    Faults based on Internet Control
+                                                    Message
+                                                    Protocol'' in International Journal of Science & Technology.</li>
+                                                <li data-aos-delay="100" data-aos="fade-up">Prof. Anjana Arakerimath published paper on "Digital Footprint:
+                                                    Pros, Cons, and Future" in International
+                                                    Journal of Latest Technology in Engineering, Management & Applied Science with impact factor of 2.115</li>
+                                                <li data-aos-delay="100" data-aos="fade-up">Prof. Poonam Katyare published paper on, "The Review on
+                                                    Implementation of Circular Stack Data Structure"
+                                                    in International Journal of Exploring emerging Trends in Engineering (IJEETE), Volume-2.5, Issue: 05, ISSN
+                                                    No. 2394-0573</li>
+                                                <li data-aos-delay="100" data-aos="fade-up">Mr. Saurbh S. Gadodiya and Mr. Amar E. Bhagat of SYMCA presented
+                                                    paper on "Review on Prevention and
+                                                    Detection of Frauds in Finance Using Data Mining" in National Conference UTKARSH-III " Innovative Quest In
+                                                    Management and Zest in Information Technology for the Modern Era" organized by Dr. D. Y. Patil School of
+                                                    MCA, D. Y. Patil Knowledge City, Charholi Bk., Via Lohegaon, Pune</li>
+                                                <li data-aos-delay="100" data-aos="fade-up">Prof. Dipali Railkar and Prof. Poonam Katyare published research
+                                                    paper on: "A Comparative Analysis of
+                                                    Computer Literacy in Rural And Urban Schools of Pune Region" in International Journal of Innovative
+                                                    Research
+                                                    in Computer Science & Technology(IJIRCST), Journal Indexing: ISSN-2347-5552.</li>
+                                                <!--<li data-aos-delay="100" data-aos="fade-up">Prof. Anjana Arakerimath and Mr. Pankaj Kumar, MCA(II year),
+                                                    presented a research paper in the National
+                                                    Conference organized by New Arts, Commerce and Science College, Parner, "Role of Artificial Intelligence
+                                                    in
+                                                    computer science RAICS-2014" on 26th and 27th September 2014. The title of the paper was: "Vital Role of
+                                                    AI
+                                                    in Education".</li>
+                                                -->
+                                            </ul>
+
+                                        </div>
+                                    </div>
+                                    <!--Close Paper-publication table-->
+
+                                </div>
+                                <!--col table close-->
+
+                            </div>
+                            <!--row close-->
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--
+            <div class="border2 mb-5 mt-5" style="width:100%; border-bottom: 1px solid #106eea; margin: auto" data-aos="fade-up" data-aos-delay="10"></div>
+            -->
+        </div>
+        </div>
+
+        </div>
+        <!-- Close Paper-Publication -->
+
+        <hr style="border-top:1px solid gray;" />
+
+        <!--Open Book-Publication -->
+        <div class="container shadow-sm p-3 text-justify">
+            <div class="row">
+                <div class="col-12">
+
+                    <div class="book-publication" data-aos-delay="100" data-aos="fade-up">
+                        <span id="book-publication">
+                            <h4 data-aos-delay="100" data-aos="fade-up">Book Publication</h4>
+                        </span>
+                        <div class="book-publication-content m-4 " data-aos-delay="100" data-aos="fade-up">
+                            <!--Here is book publication content-->
+
+                            <div class="book-publication-carousel bg-white shadow owl-carousel owl-theme" data-aos-delay="100" data-aos="fade-up">
+
+                            <div class="item p-4">
+                                    <div class="row">
+										
+										<div class=" col-lg-4 mt-sm-4 mt-xs-4 d-flex flex-column align-items-center">
+                                            <div class="card shadow rounded p-4" style="width: 18rem;">
+                                                <img class="card-img-top border border-1 border-primary" src="assets/img/R&D resources/book publication/Advanced DBMS(Prof. Bali S. Khurana).jpg" alt="Data warehouse and data mining(Prof. Bali S. Khurana)">
+                                                <div class="card-body">
+                                                    <p class="card-text">
+                                                    <p><b>Name of Faculty </b>:<br> Prof. Bali S. Khurana</p>
+                                                    <p><b>Title of Book </b>:<br><small> Advanced DBMS </small></p>
+                                                    <p><b>ISBN No. </b>:<br> 978-93-90646-59-3</p>
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+									
+                                        <div class=" col-lg-4 mt-sm-4 mt-xs-4 d-flex flex-column align-items-center">
+                                            <div class="card shadow rounded p-4" style="width: 18rem;">
+                                                <img class="card-img-top border border-1 border-primary" src="assets/img/R&D resources/book publication/Data warehouse and data mining(Prof. Bali S. Khurana).jpg" alt="Data warehouse and data mining(Prof. Bali S. Khurana)">
+                                                <div class="card-body">
+                                                    <p class="card-text">
+                                                    <p><b>Name of Faculty </b>:<br> Prof. Bali S. Khurana</p>
+                                                    <p><b>Title of Book </b>:<br><small> Data Warehouse and Data Mining </small></p>
+                                                    <p><b>ISBN No. </b>:<br> 978-81-947753-6-2</p>
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>										
+										
+                                        <div class=" col-lg-4 mt-sm-4 mt-xs-4 d-flex flex-column align-items-center">
+                                            <div class="card shadow rounded p-4" style="width: 18rem;">
+                                                <img class="card-img-top border border-1 border-primary" src="assets/img/R&D resources/book publication/Mobile Technologies(Prof. Rajkamal Sangole).jpg" alt="Mobile Technologies(Prof. Rajkamal Sangole)">
+                                                <div class="card-body">
+                                                    <p class="card-text">
+                                                    <p><b>Name of Faculty </b>:<br> Prof. Rajkamal Sangole</p>
+                                                    <p><b>Title of Book </b>:<br><small> Mobile Technologies</small></p>
+                                                    <p><b>ISBN No. </b>:<br> 978-81--944620-8-8</p>
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <!-- <div class=" col-lg-4 mt-sm-4 mt-xs-4 d-flex flex-column align-items-center">
+                                            <div class="card shadow rounded p-4" style="width: 18rem;">
+                                                <img class="card-img-top border border-1 border-primary" src="assets/img/R&D resources/book publication/Web Frameworks(Prof. Rajkamal Sangole).jpg" alt="Web Frameworks(Prof. Rajkamal Sangole)">
+                                                <div class="card-body">
+                                                    <p class="card-text">
+                                                    <p><b>Name of Faculty </b>:<br> Prof. Rajkamal Sangole</p>
+                                                    <p><b>Title of Book </b>:<br><small> Web Frameworks</small></p>
+                                                    <p><b>ISBN No. </b>:<br> 978-81-947753-8-6</p>
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div> -->
+                                    </div>
+                                </div>
+                                <div class="item p-4">
+                                    <div class="row">
+                                        <!-- <div class=" col-lg-4 mt-sm-4 mt-xs-4 d-flex flex-column align-items-center">
+                                            <div class="card shadow rounded p-4" style="width: 18rem;">
+                                                <img class="card-img-top border border-1 border-primary" src="assets/img/R&D resources/book publication/Advanced DBMS(Prof. Bali S. Khurana).jpg" alt="Advanced DBMS(Prof. Bali S. Khurana)">
+                                                <div class="card-body">
+                                                    <p class="card-text">
+                                                    <p><b>Name of Faculty </b>:<br> Prof. Bali S. Khurana</p>
+                                                    <p><b>Title of Book </b>:<br><small> Advanced DBMS</small></p>
+                                                    <p><b>ISBN No. </b>:<br> 978-93-90646-59-3</p>
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div> -->
+										
+                                        <div class=" col-lg-4 mt-sm-4 mt-xs-4 d-flex flex-column align-items-center">
+                                            <div class="card shadow rounded p-4" style="width: 18rem;">
+                                                <img class="card-img-top border border-1 border-primary" src="assets/img/R&D resources/book publication/Recent Trends in IT(Prof. Bali S. Khurana).jpg" alt="Recent Trends in IT(Prof. Bali S. Khurana)">
+                                                <div class="card-body">
+                                                    <p class="card-text">
+                                                    <p><b>Name of Faculty </b>:<br> Prof. Bali S. Khurana</p>
+                                                    <p><b>Title of Book </b>:<br><small> Recent Trends in IT</small></p>
+                                                    <p><b>ISBN No. </b>:<br> 978-93-906463-2-6</p>
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+										
+                                        <div class=" col-lg-4 mt-sm-4 mt-xs-4 d-flex flex-column align-items-center">
+                                            <div class="card shadow rounded p-4" style="width: 18rem;">
+                                                <img class="card-img-top border border-1 border-primary" src="assets/img/R&D resources/book publication/fundamentals-of-computer(Prof. Anand Jain).jpg" alt="fundamentals-of-computer(Prof. Anand Jain)">
+                                                <div class="card-body">
+                                                    <p class="card-text">
+                                                    <p><b>Name of Faculty </b>:<br> Prof. Anand Jain</p>
+                                                    <p><b>Title of Book </b>:<br><small> Fundamentals of Computer</small></p>
+                                                    <p><b>ISBN No. </b>:<br> 978-93-5016-457-0</p>
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class=" col-lg-4 mt-sm-4 mt-xs-4  d-flex flex-column align-items-center">
+                                            <div class="card shadow rounded p-4" style="width: 18rem;">
+                                                <img class="card-img-top border border-1 border-primary" src="assets/img/R&D resources/book publication/business-communication-skills(Prof. Anand Jain).jpg" alt="business-communication-skills(Prof. Anand Jain)">
+                                                <div class="card-body">
+                                                    <p class="card-text">
+                                                    <p><b>Name of Faculty </b>:<br> Prof. Anand Jain</p>
+                                                    <p><b>Title of Book </b>:<br><small> Business Communication Skills</small></p>
+                                                    <p><b>ISBN No. </b>:<br> 978-93-5016-463-1</p>
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+                                <div class="item">
+                                    <div class="row">
+
+                                        <div class=" col-lg-4 mt-sm-4 mt-xs-4  d-flex flex-column align-items-center">
+                                            <div class="card shadow rounded p-4" style="width: 18rem;">
+                                                <img class="card-img-top border border-1 border-primary" src="assets/img/R&D resources/book publication/software-engineering-with-uml(Prof. Anand Jain).jpg" alt="software-engineering-with-uml(Prof. Anand Jain)">
+                                                <div class="card-body">
+                                                    <p class="card-text">
+                                                    <p><b>Name of Faculty </b>:<br> Prof. Anand Jain</p>
+                                                    <p><b>Title of Book </b>:<br><small> Software Engineering using UML</small></p>
+                                                    <p><b>ISBN No. </b>:<br> 978-93-5016-451-8</p>
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class=" col-lg-4 mt-sm-4 mt-xs-4  d-flex flex-column align-items-center">
+                                            <div class="card shadow rounded p-4" style="width: 18rem;">
+                                                <img class="card-img-top border border-1 border-primary" src="assets/img/R&D resources/book publication/mobile-computing(Prof. Rajkamal Sangole).jpg" alt="mobile-computing(Prof. Rajkamal Sangole)">
+                                                <div class="card-body">
+                                                    <p class="card-text">
+                                                    <p><b>Name of Faculty </b>:<br> Prof. Rajkamal Sangole</p>
+                                                    <p><b>Title of Book </b>:<br><small> Mobile Computing</small></p>
+                                                    <p><b>ISBN No. </b>:<br> 978-81-944620-8-8</p>
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class=" col-lg-4 mt-sm-4 mt-xs-4  d-flex flex-column align-items-center">
+                                            <div class="card shadow rounded p-4" style="width: 18rem;">
+                                                <img class="card-img-top border border-1 border-primary" src="assets/img/R&D resources/book publication/web-technology(Prof. Rajkaml Sangole).jpg" alt="web-technology(Prof. Rajkaml Sangole)">
+                                                <div class="card-body">
+                                                    <p class="card-text">
+                                                    <p><b>Name of Faculty </b>:<br> Prof. Rajkamal Sangole</p>
+                                                    <p><b>Title of Book </b>:<br><small> Web Technology</small></p>
+                                                    <p><b>ISBN No. </b>:<br> 978-81-945104-2-0</p>
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+								
+								<div class="item">
+                                    <div class="row">
+									
+                                        <div class=" col-lg-4 mt-sm-4 mt-xs-4  d-flex flex-column align-items-center">
+                                            <div class="card  shadow rounded p-4" style="width: 18rem;">
+                                                <img class="card-img-top border border-1 border-primary" src="assets/img/R&D resources/book publication/programming-with-dot-net(Prof. Anand Jain).jpg" alt="programming-with-dot-net(Prof. Anand Jain)">
+                                                <div class="card-body">
+                                                    <p class="card-text">
+                                                    <p><b>Name of Faculty </b>:<br> Prof. Anand Jain</p>
+                                                    <p><b>Title of Book </b>:<br><small> Programming with Dot Net</small></p>
+                                                    <p><b>ISBN No. </b>:<br> 978-93-5016-370-2</p>
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+								
+									</div>
+                                </div>
+								
+                            </div>
+                        </div>
+                    </div>
+                    <!-- <div class="border2 mb-5 mt-5" style="width:100%; border-bottom: 1px solid #106eea; margin: auto" data-aos="fade-up" data-aos-delay="10"></div> -->
+                </div>
+            </div>
+        </div>
+        <!--Close Publication -->
+
+
+        <hr style="border-top:1px solid gray;" />
+
+
+
+
+
+
+
+
+        <!-- Open Copyrights -->
+        <div class="container shadow-sm p-3 text-justify text-justify mt-5 mb-5">
+            <div class="row">
+                <div class="col-12">
+
+                    <div class="copyright " data-aos-delay="100" data-aos="fade-up">
+                        <span id="copyright">
+                            <h4>Copyrights</h4>
+                        </span>
+                        <div class="copyright-content m-4 " data-aos-delay="100" data-aos="fade-up">
+                            <li>Prof. Anand Jain filed a copyright on "Form Validation using HTML and JavaScript" in 2023.</li>
+                            <li>Prof. Suchita Borkar filed a copyright on "Permutation and Combination" in 2020.</li>
+                            <li>Prof. Poonam Katyare filed a copyright on “Applications of an
+                                Array Data Structure” in May 2020.</li>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- <div class="border2 mb-5 mt-5" style="width:100%; border-bottom: 1px solid #106eea; margin: auto" data-aos="fade-up" data-aos-delay="10"></div> -->
+        </div>
+        <!-- Close Copyrights -->
+        <hr style="border-top:1px solid gray;" />
+		
+		
+		<div class="container shadow-sm p-3 text-justify text-justify mt-5 mb-5">
+            <div class="row">
+                <div class="col-12">
+
+                    <div class="patent" data-aos-delay="100" data-aos="fade-up">
+                        <span id="patent">
+                            <h4>Patent</h4>
+                        </span>
+                        <div class="patent-content m-4 " data-aos-delay="100" data-aos="fade-up">
+                            
+							<table class="table table-bordered text-left" data-aos-delay="100" data-aos="fade-up">
+                                <tbody>
+                                    <tr class="bg-primary text-white">
+										<td width="88" valign="top">
+											<p>
+												<strong>Sr.</strong> <strong>No.</strong> <strong></strong>
+											</p>
+										</td>
+										<td width="200" valign="top">
+											<p align="left">
+												<strong>Name</strong> <strong>of</strong>
+												<strong>
+													Inventor
+												</strong>
+												<strong></strong>
+											</p>
+										</td>
+										<td width="245" valign="top">
+											<p>
+												<strong>Patent</strong> <strong>Title</strong>
+												<strong>
+												</strong>
+											</p>
+										</td>
+									</tr>
+									<tr>
+										<td width="88" valign="top">
+											<p>
+												1
+											</p>
+										</td>
+										<td width="200" valign="top">
+											<p align="left">
+												Prof.   Anjana   Arakerimath
+											</p>
+										</td>
+										<td width="245" valign="top">
+											<p align="left">
+												AI-powered Cardiac   Health   Monitoring
+											</p>
+											<p align="left">
+												Device
+											</p>
+										</td>
+									</tr>
+									<tr>
+										<td width="88" valign="top">
+											<p>
+												2
+											</p>
+										</td>
+										<td width="200" valign="top">
+											<p align="left">
+												Prof. Prakash Ukhalkar
+											</p>
+										</td>
+										<td width="245" valign="top">
+											<p align="left">
+												Stock Market Analysis   Device
+											</p>
+										</td>
+									</tr>
+									<tr>
+										<td width="88" valign="top">
+											<p>
+												3
+											</p>
+										</td>
+										<td width="200" valign="top">
+											<p align="left">
+												Prof.   Prakash   Ukhalkar
+											</p>
+										</td>
+										<td width="245" valign="top">
+											<p align="left">
+												Advanced Nanotechnology-Based
+											</p>
+											<p align="left">
+												Drug Delivery   Apparatus
+											</p>
+										</td>
+									</tr>
+									<tr>
+										<td width="88" valign="top">
+											<p>
+												4
+											</p>
+										</td>
+										<td width="200" valign="top">
+											<p align="left">
+												Prof.   Prakash   Ukhalkar
+											</p>
+										</td>
+										<td width="245" valign="top">
+											<p align="left">
+												The Vibrational Ear   Cleaning   Device
+											</p>
+											<p align="left">
+												With Ayurvedic   Herb
+											</p>
+										</td>
+									</tr>
+									<tr>
+										<td width="88" valign="top">
+											<p>
+												5
+											</p>
+										</td>
+										<td width="200" valign="top">
+											<p align="left">
+												Prof.   Prakash   Ukhalkar
+											</p>
+										</td>
+										<td width="245" valign="top">
+											<p align="left">
+												System   and   Method   For   Marking
+											</p>
+											<p align="left">
+												Layout   Coordinates   On   A   Geographic Area
+											</p>
+										</td>
+									</tr>
+									<tr>
+										<td width="88" valign="top">
+											<p>
+												6
+											</p>
+										</td>
+										<td width="200" valign="top">
+											<p align="left">
+												Prof.   Prakash   Ukhalkar
+											</p>
+										</td>
+										<td width="245" valign="top">
+											<p align="left">
+												Layout   Marking   Vehicle
+											</p>
+										</td>
+									</tr>
+								</tbody>
+							</table>
+							
+							
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- <div class="border2 mb-5 mt-5" style="width:100%; border-bottom: 1px solid #106eea; margin: auto" data-aos="fade-up" data-aos-delay="10"></div> -->
+        </div>
+		
+		
+		
+		 <hr style="border-top:1px solid gray;" />
+		 
+		 
+        <!-- Open Project Head -->
+        <div class="container shadow-sm p-3 text-justify mt-5 mb-5">
+            <div class="row">
+                <div class="col-12">
+
+                    <div class="project-head" data-aos-delay="100" data-aos="fade-up">
+                        <span id="project-head">
+                            <h4>Project Work At Department </h4>
+                        </span>
+                        <div class="project-head-content m-4 " data-aos-delay="100" data-aos="fade-up">
+
+
+                            <!-- Software Project table open-->
+                            <div class="row">
+                                <div class="col-12">
+
+                                    <h6>Software Project Development(Developed by Department)</h6>
+                                    <br>
+                                    <table class="table table-bordered text-left" data-aos-delay="100" data-aos="fade-up">
+                                        <tbody>
+                                            <tr class="bg-primary text-white">
+                                                <th>
+                                                    Sr. No.
+                                                </th>
+                                                <th>
+                                                    Title of Project
+                                                </th>
+                                                <th>
+                                                    Faculty Coordinator
+                                                </th>
+                                                <!--
+                                                <th>
+                                                    Name of Students Associated
+                                                </th>
+                                                <th>
+                                                    Industry / Organization
+                                                </th>
+                                                <th>
+                                                    Status
+                                                </th>
+                                                -->
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    1
+                                                </td>
+                                                <td>
+                                                    Design and Development of the website<br> for Fabrication Management System
+                                                </td>
+                                                <td>
+                                                    Prof. Suchita Borkar
+                                                </td>
+                                                <!--
+                                                <td>
+                                                    Mandar Phadke
+                                                </td>
+                                                <td>
+                                                    Pride AluFab Pvt Ltd
+                                                </td>
+                                                <td>
+                                                    Completed
+                                                </td>
+                                                -->
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    2
+                                                </td>
+                                                <td>
+                                                    Raw Material Management System
+                                                </td>
+                                                <td>
+                                                    Prof. Anjana R. A
+                                                </td>
+                                                <!--
+                                                <td>
+                                                    Harshvardhan Joshi Tejas
+                                                </td>
+                                                <td>
+                                                    Softbiszol Pvt. Ltd
+                                                </td>
+                                                <td>
+                                                    Completed
+                                                </td>
+                                                -->
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    3
+                                                </td>
+                                                <td>
+                                                    PCCoE Insperia App
+                                                </td>
+                                                <td>
+                                                    Prof. Rajkamal Sangole
+                                                </td>
+                                                <!--
+                                                <td>
+                                                    Allan M.
+                                                </td>
+                                                <td>
+                                                    In house
+                                                </td>
+                                                <td>
+                                                    Completed
+                                                </td>
+                                                -->
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    4
+                                                </td>
+                                                <td>
+                                                    Result Analysis Tool
+                                                </td>
+                                                <td>
+                                                    Prof. Anjana Arakerimath
+                                                </td>
+                                                <!--
+                                                <td>
+                                                    Nivrutti B.
+                                                </td>
+                                                <td>
+                                                    In house
+                                                </td>
+                                                <td>
+                                                    Completed
+                                                </td>
+                                                -->
+                                            </tr>
+                                            <tr>
+                                                <td>
+
+                                                    5
+
+                                                </td>
+                                                <td>
+
+                                                    Salary Management System
+
+                                                </td>
+                                                <td>
+
+                                                    Prof. Anjana R.A
+
+                                                </td>
+                                                <!--
+                                                <td>
+
+                                                    Manjusha Viraj Akshay
+
+                                                </td>
+                                                <td>
+
+                                                    Virdahsk Pvt. Ltd
+
+                                                </td>
+                                                <td>
+
+                                                    In Progress
+
+                                                </td>
+                                                -->
+                                            </tr>
+                                            <tr>
+                                                <td>
+
+                                                    6
+
+                                                </td>
+                                                <td>
+
+                                                    Portal for Sharing Study Material
+
+                                                </td>
+                                                <td>
+
+                                                    Prof. Anjana Arakerimath
+
+                                                </td>
+                                                <!--
+                                                <td>
+
+                                                    Amey Taksale
+
+                                                </td>
+                                                <td>
+
+                                                    In house
+
+                                                </td>
+                                                <td>
+
+                                                    In Progress
+
+                                                </td>
+                                                -->
+                                            </tr>
+                                            <tr>
+                                                <td>
+
+                                                    7
+
+                                                </td>
+                                                <td>
+
+                                                    Online exam Tool
+
+                                                </td>
+                                                <td>
+
+                                                    Prof. Anand Jain
+
+                                                </td>
+                                                <!--
+                                                <td>
+
+                                                    Lalit Sonawane
+
+                                                </td>
+                                                <td>
+
+                                                    In house
+
+                                                </td>
+                                                <td>
+
+                                                    In Progress
+
+                                                </td>
+                                                -->
+                                            </tr>
+                                            <tr>
+                                                <td>
+
+                                                    8
+
+                                                </td>
+                                                <td>
+
+                                                    Equipment Management System
+
+                                                </td>
+                                                <td>
+
+                                                    Prof. Poonam Katyare and Prof. Suchita Borkar
+
+                                                </td>
+                                                <!--
+                                                <td>
+
+                                                    Yash Patekar
+
+                                                </td>
+                                                <td>
+
+                                                    In house
+
+                                                </td>
+                                                <td>
+
+                                                    In Progress
+
+                                                </td>
+                                                -->
+                                            </tr>
+                                            <tr>
+                                                <td>
+
+                                                    9
+
+                                                </td>
+                                                <td>
+
+                                                    Circular Management System
+
+                                                </td>
+                                                <td>
+
+                                                    Prof. Bali Shankar Khurana
+
+                                                </td>
+                                                <!--
+                                                <td>
+
+                                                    Yash Patekar
+
+                                                </td>
+                                                <td>
+
+                                                    In house
+
+                                                </td>
+                                                <td>
+
+                                                    In Progress
+
+                                                </td>
+                                                -->
+                                            </tr>
+                                            <tr>
+                                                <td>
+
+                                                    10
+
+                                                </td>
+                                                <td>
+
+                                                    Designing a Framework for Analyzing the Research Publications Data of Academic Staff
+
+                                                </td>
+                                                <td>
+
+                                                    Prof. Bali Shankar Khurana
+
+                                                </td>
+                                                <!--
+                                                <td>
+
+                                                    Yash Patekar
+
+                                                </td>
+                                                <td>
+
+                                                    In house
+
+                                                </td>
+                                                <td>
+
+                                                    In Progress
+
+                                                </td>
+                                                -->
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+
+                            <!--Software Project table Close-->
+
+
+                            <!--project-competition table open-->
+                            <div class="row">
+                                <div class="col-12 mt-5">
+
+                                    <h6 data-aos-delay="100" data-aos="fade-up">List of Projects Selected for Zonal Level and University Level in
+                                        Avishkar State Level Project Competition
+                                    </h6>
+                                    <br>
+                                    <table class="table table-bordered text-left" data-aos-delay="100" data-aos="fade-up">
+
+                                        <tbody>
+                                            <tr class="bg-primary text-white">
+                                                <th>
+
+                                                    Sr. No.
+
+                                                </th>
+                                                <th>
+
+                                                    Name of Students
+
+                                                </th>
+                                                <th>
+
+                                                    Title of Project
+
+                                                </th>
+                                                <th>
+
+                                                    Year
+
+                                                </th>
+                                            </tr>
+                                            <tr>
+                                                <td>
+
+                                                    1
+
+                                                </td>
+                                                <td>
+
+                                                   Amaan Mulla (SYMCA)
+
+                                                </td>
+                                                <td>
+
+                                                    AI Enabled Automated Admissions System
+
+                                                </td>
+                                                <td>
+
+                                                    2023
+
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+
+                                                    2
+
+                                                </td>
+                                                <td>
+
+                                                    Pratik Naik & Nitish Kumar Roy (TYMCA)
+
+                                                </td>
+                                                <td>
+
+                                                    Web Portal for Earn and Learn Scheme
+
+                                                </td>
+                                                <td>
+
+                                                    2019
+
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+
+                                                    3
+
+                                                </td>
+                                                <td>
+
+                                                    Rajkiran Nadar (SYMCA)
+
+                                                </td>
+                                                <td>
+
+                                                    Web Coding System
+
+                                                </td>
+                                                <td>
+
+                                                    2018
+
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+
+                                                    4
+
+                                                </td>
+                                                <td>
+
+                                                    Sumeet Karpe
+
+                                                </td>
+                                                <td>
+
+                                                    DigiPanchayat
+
+                                                </td>
+                                                <td>
+
+                                                    2017
+
+                                                </td>
+                                            </tr>
+
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                            <!--project-competition table close-->
+
+
+                            <!--smart-city-project carousel open -->
+                            <div class="row">
+                                <div class="col-12 mt-4">
+
+                                    <h6 data-aos-delay="100" data-aos="fade-up">Participation in Innovate for Smart Pimpri Chinchwad Competition
+                                    </h6>
+                                    <br>
+                                    <p data-aos-delay="100" data-aos="fade-up">Pimpri Chinchwad Municipal Corporation organized project
+                                        competition in association with Pimpri Chinchwad
+                                        Smart City Limited. Many students form PCCoE MCA department have participated in the competition and
+                                        presented their idea.</p>
+                                    <br>
+
+                                    <div class="smart-city-project-carousel owl-carousel owl-theme shadow bg-white" data-aos-delay="100" data-aos="fade-up">
+
+                                        <div class="item p-1">
+                                            <div class="icon-box text-left smart-city-project-box-shape" data-aos="fade-up" data-aos-delay="400">
+                                                <div class="icon d-flex flex-column align-items-center"><i class="icofont-unique-idea"></i></div>
+                                                <h4 class="title">Gift Life Saving Medicines</h4>
+                                                <p class="description">
+                                                    <b>Faculty Coordinator :</b> <br> Prof. Anjana R. Arakerimath <br>
+                                                    <b>Students : </b>
+                                                    <br>
+                                                <div class=" text-nowrap description">
+
+                                                    a) Ankeeta Zore
+                                                    <br>
+                                                    b) Anjali Jagtap
+                                                    <br>
+                                                    c) Shivani
+
+                                                </div>
+                                                <b class="description">Focus Area: <br> Health & Hygiene</b>
+                                                </p>
+                                            </div>
+                                        </div>
+
+                                        <div class="item p-1">
+                                            <div class="icon-box text-left smart-city-project-box-shape" data-aos="fade-up" data-aos-delay="400">
+                                                <div class="icon d-flex flex-column align-items-center"><i class="icofont-unique-idea"></i></div>
+                                                <h4 class="title">Bus Pass Management System</h4>
+                                                <p class="description">
+                                                    <b>Faculty Coordinator :</b> <br> Prof. Bali S. Khurana <br>
+                                                    <b>Students : </b>
+                                                    <br>
+                                                <div class=" text-nowrap description">
+
+                                                    a) Rachana Kumar
+                                                    <br>
+                                                    b) Nikita Tajane
+
+                                                </div>
+                                                <b class="description">Focus Area: <br> Transport & Mobility </b>
+                                                </p>
+                                            </div>
+                                        </div>
+
+                                        <div class="item p-1">
+                                            <div class="icon-box text-left smart-city-project-box-shape" data-aos="fade-up" data-aos-delay="400">
+                                                <div class="icon d-flex flex-column align-items-center"><i class="icofont-unique-idea"></i></div>
+                                                <h4 class="title">Water Absorbing Roads</h4>
+                                                <p class="description">
+                                                    <b>Faculty Coordinator :</b> <br> Prof. Prashant B. Kulkarni <br>
+                                                    <b>Students : </b>
+                                                    <br>
+                                                <div class=" text-nowrap description">
+
+                                                    a) Dinesh Chormale
+                                                    <br>
+                                                    b) Suraj Ganage
+
+                                                </div>
+                                                <b class="description">Focus Area: <br> Transport & Mobility </b>
+                                                </p>
+                                            </div>
+                                        </div>
+
+                                        <div class="item p-1">
+                                            <div class="icon-box text-left smart-city-project-box-shape" data-aos="fade-up" data-aos-delay="400">
+                                                <div class="icon d-flex flex-column align-items-center"><i class="icofont-unique-idea"></i></div>
+                                                <h4 class="title">Health Record Dashboard and Reminder System
+                                                    for Women </h4>
+                                                <p class="description">
+                                                    <b>Faculty Coordinator :</b> <br> Prof. Anand Jain <br>
+                                                    <b>Students : </b>
+                                                    <br>
+                                                <div class=" text-nowrap description">
+
+                                                    a) Pratiksha Hajarge
+                                                    <br>
+                                                    b) Ruchita Nevgire
+                                                    <br>
+                                                    c) Prachi Kedar
+                                                </div>
+                                                <b class="description">Focus Area: <br> Health & Hygiene </b>
+                                                </p>
+                                            </div>
+                                        </div>
+
+                                        <div class="item p-1">
+                                            <div class="icon-box text-left smart-city-project-box-shape" data-aos="fade-up" data-aos-delay="400">
+                                                <div class="icon d-flex flex-column align-items-center"><i class="icofont-unique-idea"></i></div>
+                                                <h4 class="title">Smart Traffic Signal</h4>
+                                                <p class="description">
+                                                    <b>Faculty Coordinator :</b> <br> Prof. Sopan S. Aghav <br>
+                                                    <b>Students : </b>
+                                                    <br>
+                                                <div class=" text-nowrap description">
+
+                                                    a) Shudhanshu
+                                                    <br>
+                                                    b) Ashish
+                                                    <br>
+                                                    c) Mayuri
+
+                                                </div>
+                                                <b class="description">Focus Area: <br> Transport & Mobility </b>
+                                                </p>
+                                            </div>
+                                        </div>
+
+                                        <div class="item p-1">
+                                            <div class="icon-box text-left smart-city-project-box-shape d-flex flex-column " data-aos="fade-up" data-aos-delay="400">
+                                                <div class="icon d-flex flex-column align-items-center"><i class="icofont-unique-idea"></i></div>
+                                                <h4 class="title">Automatic Generation of Health Record
+                                                    Of PCMC School Children</h4>
+                                                <p class="description">
+                                                    <b>Faculty Coordinator :</b> <br> Prof. Dipali Railkar <br>
+                                                    <b>Students : </b>
+                                                    <br>
+                                                <div class=" text-nowrap description">
+
+                                                    a) Vivek Sharma
+                                                    <br>
+                                                    b) Ankit Jaiswal
+                                                    <br>
+                                                    c) Jayesh Yadav
+
+                                                </div>
+                                                <b class="description">Focus Area: <br> Health & Hygiene </b>
+                                                </p>
+                                            </div>
+                                        </div>
+
+                                        <div class="item p-1">
+                                            <div class="icon-box text-left smart-city-project-box-shape" data-aos="fade-up" data-aos-delay="400">
+                                                <div class="icon d-flex flex-column align-items-center"><i class="icofont-unique-idea"></i></div>
+                                                <h4 class="title">Traffic Light (LED)</h4>
+                                                <p class="description">
+                                                    <b>Faculty Coordinator :</b> <br> Prof. Poonam P. Katyare <br>
+                                                    <b>Students : </b>
+                                                    <br>
+                                                <div class=" text-nowrap description">
+
+                                                    a) Dinesh Chormale
+                                                    <br>
+                                                    b) Suraj Ganage
+
+                                                </div>
+                                                <b class="description">Focus Area: <br> Transport & Mobility </b>
+                                                </p>
+                                            </div>
+                                        </div>
+
+                                        <div class="item p-1">
+                                            <div class="icon-box text-left smart-city-project-box-shape" data-aos="fade-up" data-aos-delay="400">
+                                                <div class="icon d-flex flex-column align-items-center"><i class="icofont-unique-idea"></i></div>
+                                                <h4 class="title">Food Management System (Hunger Investment)</h4>
+                                                <p class="description">
+                                                    <b>Faculty Coordinator :</b> <br> Prof. Suchita N. Borkar <br>
+                                                    <b>Students : </b>
+                                                    <br>
+                                                <div class=" text-nowrap description">
+
+                                                    a) Ninad Pujary
+                                                    <br>
+                                                    b) Utkarsh
+                                                    <br>
+                                                    c) Aniket
+
+                                                </div>
+                                                <b class="description">Focus Area: <br> Waste Management </b>
+                                                </p>
+                                            </div>
+                                        </div>
+
+                                        <div class="item p-1">
+                                            <div class="icon-box text-left smart-city-project-box-shape" data-aos="fade-up" data-aos-delay="400">
+                                                <div class="icon d-flex flex-column align-items-center"><i class="icofont-unique-idea"></i></div>
+                                                <h4 class="title">Map Based Information on Various Aspects of PCMC</h4>
+                                                <p class="description">
+                                                    <b>Faculty Coordinator :</b> <br> Prof. Rajkamal C. Sangole <br>
+                                                    <b>Students : </b>
+                                                    <br>
+                                                <div class=" text-nowrap description">
+
+                                                    a) Yogita
+                                                    <br>
+                                                    b) Ragini
+                                                    <br>
+                                                    c) Sayali
+
+                                                </div>
+                                                <b class="description">Focus Area: <br> Transport & Mobility </b>
+                                                </p>
+                                            </div>
+                                        </div>
+
+                                        <div class="item text-left p-1">
+                                            <div class="icon-box smart-city-project-box-shape" data-aos="fade-up" data-aos-delay="400">
+                                                <div class="icon d-flex flex-column align-items-center"><i class="icofont-unique-idea"></i></div>
+                                                <h4 class="title">Electricity Production from Organic and Waste Management</h4>
+                                                <p class="description">
+                                                    <b>Faculty Coordinator :</b> <br> Prof. Rajkamal C. Sangole <br>
+                                                    <b>Students : </b>
+                                                    <br>
+                                                <div class=" text-nowrap description">
+
+                                                    a) Abhishek Bidkar
+                                                    <br>
+                                                    b) Ashlesh Ghore
+                                                    <br>
+                                                    c) Akash Sarode
+
+                                                </div>
+                                                <b>Focus Area: <br> Waste Management </b>
+                                                </p>
+                                            </div>
+                                        </div>
+
+                                        <div class="item p-1">
+                                            <div class="icon-box text-left smart-city-project-box-shape" data-aos="fade-up" data-aos-delay="400">
+                                                <div class="icon d-flex flex-column align-items-center"><i class="icofont-unique-idea"></i></div>
+                                                <h4 class="title">Smart Garbage Bin</h4>
+                                                <p class="description">
+                                                    <b>Faculty Coordinator :</b> <br> Prof. Prakash K. Ukhalkar <br>
+                                                    <b>Students : </b>
+                                                    <br>
+                                                <div class=" text-nowrap description">
+
+                                                    a) Vivek Sharma
+                                                    <br>
+                                                    b) Ninad Pujary
+                                                    <br>
+                                                    c) Prabhat
+
+                                                </div>
+                                                <b class="description">Focus Area: <br> Waste Management </b>
+                                                </p>
+                                            </div>
+                                        </div>
+
+                                        <div class="item p-1">
+                                            <div class="icon-box text-left  smart-city-project-box-shape" data-aos="fade-up" data-aos-delay="400">
+                                                <div class="icon d-flex flex-column align-items-center"><i class="icofont-unique-idea"></i></div>
+                                                <h4 class="title">Geo Tag System</h4>
+                                                <p class="description">
+                                                    <b>Faculty Coordinator :</b> <br> Prof. Suchita Borkar <br>
+                                                    <b>Students : </b>
+                                                    <br>
+                                                <div class="text-nowrap description">
+
+                                                    a) Viren
+                                                    <br>
+                                                    b) Sahil
+
+                                                </div>
+                                                <b class="description">Focus Area: <br> Transport & Mobility </b>
+                                                </p>
+                                            </div>
+                                        </div>
+
+
+                                    </div>
+                                </div>
+                            </div>
+                            <!--smart-city-project carousel close -->
+
+
+                            <!--coursera project open-->
+                            <div class="row mt-5">
+                                <div class="col-12">
+
+                                    <h6 data-aos-delay="100" data-aos="fade-up">Coursera Project Network</h6>
+                                    <br>
+                                    <p data-aos-delay="100" data-aos="fade-up">Prof. Prakash Ukhalkar has successfully completed the following
+                                        projects on Coursera Project Networks:</p>
+                                    <br>
+                                    <ul class="pl-4" data-aos-delay="100" data-aos="fade-up">
+                                        <li>COVID19 Data Analysis Using Python on June 01, 2020</li>
+                                        <li>Build Data Analysis tools using R and DPLYR on June 02, 2020</li>
+                                        <li>Predicting House Prices with Regression using TensorFlow on June 04, 2020</li>
+                                        <li>Predict Future Product Prices Using Facebook Prophet on June 06, 2020</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <!-- coursera project close-->
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- <div class="border2 mb-5 mt-5" style="width:100%; border-bottom: 1px solid #106eea; margin: auto" data-aos="fade-up" data-aos-delay="10"></div> -->
+        </div>
+        <!-- Close Project Head -->
+        <hr style="border-top:1px solid gray;" />
+
+        <!-- Open SIG -->
+        <div class="container shadow-sm p-3 text-justify mb-5">
+            <div class="row">
+                <div class="col-12">
+                    <div class="sig" data-aos-delay="100" data-aos="fade-up">
+                        <span id="sig">
+                            <h4>Special Interest Groups</h4>
+                        </span>
+                        <div class="sig-content m-4  text-justify" data-aos-delay="100" data-aos="fade-up">
+                            <!--Here is philosophy-->
+                            <span data-aos-delay="100" data-aos="fade-up">Forming a Special Interest Group (SIG) for 'Data Management' is a great way to encourage faculty and students participation for creativity and learning.</span><br><br>
+                            <!-- <span data-aos-delay="100" data-aos="fade-up">Dr. Avinash Chormale<br>SIG Coordinator</span> -->
+                            <span data-aos-delay="100" data-aos="fade-up"><b>Philosophy</b></span><br><br>
+                            <span data-aos-delay="100" data-aos="fade-up">The Data Management Special Interest Group is founded on the belief that data is a vital asset in the modern world, driving decision-making, innovation  and research across all fields. Our philosophy is to cultivate an environment where students and faculty can collaborate, share knowledge  and advance the understanding and application of data management principles and technologies. Our goal is to successfully bridge the gap between theoretical understanding and real-world application while encouraging a collaborative, rigorous and curious community.</span><br><br>
+                            <span data-aos-delay="100" data-aos="fade-up"><b>SIG committee</b></span><br><br>
+                            <table class="table table-bordered text-left" data-aos-delay="100" data-aos="fade-up">
+                                        <tbody>
+                                            <tr class="bg-primary text-white">
+                                                <th>Sr No.</th>
+                                                <th>SIG Committee</th>
+                                                <th>Name of Faculty</th>
+                                            </tr>
+                                            <tr>
+                                                <td>1</td>
+                                                <td>Convener</td>
+                                                <td>Dr. Avinash Chormale</td>
+                                            </tr>
+                                            <tr>
+                                                <td>2</td>
+                                                <td>Secretary</td>
+                                                <td>Dr. Ashvini Ladekar</td>
+                                            </tr>
+                                            <tr>
+                                                <td>3</td>
+                                                <td>Convener</td>
+                                                <td>Prof. Anjana Arakerimath</td>
+                                            </tr>
+                                            <tr>
+                                                <td>4</td>
+                                                <td>Member</td>
+                                                <td>Prof. Bali Khurana</td>
+                                            </tr>
+                                            <tr>
+                                                <td>5</td>
+                                                <td>Member</td>
+                                                <td>Prof. Suchita Borkar</td>
+                                            </tr>
+                                            <tr>
+                                                <td>6</td>
+                                                <td>Member</td>
+                                                <td>Prof. Anand Jain</td>
+                                            </tr>
+                                            <tr>
+                                                <td>7</td>
+                                                <td>Member</td>
+                                                <td>Prof. Rajkamal Sangole</td>
+                                            </tr>
+                                            <tr>
+                                                <td>8</td>
+                                                <td>Member</td>
+                                                <td>Prof. Prakash Ukhalkar</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                    <br>
+                            <span data-aos-delay="100" data-aos="fade-up"><b>Objectives</b></span><br><br>
+                            <span data-aos-delay="100" data-aos="fade-up"><b>1. To Promote Research and Innovation:</b></span><br><br>
+                            <ul class="pl-4" data-aos-delay="100" data-aos="fade-up">
+                                <li>Encourage a cooperative atmosphere where participants can engage in innovative data management studies.</li>
+                                <li>Encourage interdisciplinary research by collaborating with other SIGs, departments  and external organizations.</li><br>
+                            </ul>
+                            <span data-aos-delay="100" data-aos="fade-up"><b>2. To Enhance Learning and Skills Development:</b></span><br><br>
+                            <ul class="pl-4" data-aos-delay="100" data-aos="fade-up">
+                                <li>Organize workshops, seminars  and guest lectures on various topics related to data management, including data analytics, data warehousing, big data technologies  and data governance.</li>
+                                <li>Provide hands-on training sessions and tutorials on popular data management tools and technologies such as SQL, NoSQL databases, Hadoop, Spark  and data visualization tools.</li><br>
+                            </ul>
+                            <span data-aos-delay="100" data-aos="fade-up"><b>3. To Support Academic and Industry Projects:</b></span><br><br>
+                            <ul class="pl-4" data-aos-delay="100" data-aos="fade-up">
+                                <li>Facilitate the development of academic projects that apply data management techniques to solve real-world problems.</li>
+                                <li>Partner with industry to provide students with opportunities to work on live projects, internships  and case studies.</li><br>
+                            </ul>
+                            <span data-aos-delay="100" data-aos="fade-up"><b>4. To Encourage Knowledge Sharing and Networking:</b></span><br><br>
+                            <ul class="pl-4" data-aos-delay="100" data-aos="fade-up">
+                                <li>Create a platform for members to share their research findings, project experiences  and industry insights through regular meetups, presentations  and discussion forums.</li>
+                                <li>Build a network of professionals, alumni  and experts in the field of data management to provide mentorship and career guidance to members.</li><br>
+                            </ul>
+                            <span data-aos-delay="100" data-aos="fade-up"><b>5. To Publish and Spread Knowledge:</b></span><br><br>
+                            <ul class="pl-4" data-aos-delay="100" data-aos="fade-up">
+                                <li>Encourage members to publish their research in reputed journals, conferences  and SIG publications.</li>
+                                <li>Develop and maintain an online repository of resources, research papers, project reports  and presentations accessible to all members.</li><br>
+                            </ul>
+                            <span data-aos-delay="100" data-aos="fade-up"><b>6. To Stay Updated with Emerging Trends and Technologies:</b></span><br><br>
+                            <ul class="pl-4" data-aos-delay="100" data-aos="fade-up">
+                                <li>Regularly update the SIG curriculum and activities to reflect the latest trends and advancements in data management.</li>
+                                <li>Promote continuous learning by subscribing to relevant journals, attending conferences  and participating in online courses and webinars.</li><br>
+                            </ul><br>
+
+                            <span data-aos-delay="100" data-aos="fade-up"><b>Activities and Initiatives</b></span><br><br>
+                            <span data-aos-delay="100" data-aos="fade-up"><b>1. Research Groups:</b></span><br><br>
+                            <ul class="pl-4" data-aos-delay="100" data-aos="fade-up">
+                                <li>Form small research groups focused on specific areas within data management such as data mining, data security, data analytics and data ethics.</li>
+                            </ul>
+                            <span data-aos-delay="100" data-aos="fade-up"><b>2. Annual Data Management Symposium:</b></span><br><br>
+                            <ul class="pl-4" data-aos-delay="100" data-aos="fade-up">
+                                <li>Host an annual symposium where members can present their research, participate in panel discussions  and network with industry experts.</li>
+                            </ul>
+                            <span data-aos-delay="100" data-aos="fade-up"><b>3. Hackathons and Competitions:</b></span><br><br>
+                            <ul class="pl-4" data-aos-delay="100" data-aos="fade-up">
+                                <li>Organize hackathons, coding competitions  and data challenges to encourage practical problem-solving skills and innovation.</li>
+                            </ul>
+                            <span data-aos-delay="100" data-aos="fade-up"><b>4. Collaborative Projects:</b></span><br><br>
+                            <ul class="pl-4" data-aos-delay="100" data-aos="fade-up">
+                                <li>Work on collaborative projects with other academic institutions, industry partners  and research organizations to tackle complex data management problems.</li>
+                            </ul>
+                            <span data-aos-delay="100" data-aos="fade-up"><b>5. Mentorship Programs:</b></span><br><br>
+                            <ul class="pl-4" data-aos-delay="100" data-aos="fade-up">
+                                <li>Establish a mentorship program where experienced members and alumni can guide new members in their research and career development.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+    </section>
+    <!-- Close Main content-section -->
+
+
+    <hr style="border-top:1px solid gray;" />
+    <!-- FOOTER -->
+
+    <!-- ======= Footer ======= -->
+<footer id="footer">
+
+  <!--BY ME
+    <div class="footer-newsletter">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-6">
+            <h4>Join Our Newsletter</h4>
+            <p>Tamen quem nulla quae legam multos aute sint culpa legam noster magna</p>
+            <form action="" method="post">
+              <input type="email" name="email"><input type="submit" value="Subscribe">
+            </form>
+          </div>
+        </div>
+      </div>
+    </div> -->
+
+  <div class="footer-top pt-4">
+    <div class="container-fluid">
+      <div class="row d-flex align-items-start justify-content-around">
+
+        <!-- <div class="col-lg-3 col-md-6 footer-contact">
+            <h3>PCET's PCCOE</h3>
+            <p>
+              Sector No. 26 <br>
+              Nigdi, Pradhikaran<br>
+              Pune - 411 044.<br><br>
+              <strong>Phone:</strong> 020-27653168<br>
+              <strong>Email:</strong> mcadept@pccoepune.org<br>
+            </p>
+          </div> -->
+
+        <div class="col-lg-4 col-md-4 footer-links">
+          <h4 class="text-center">Useful Links</h4>
+
+          <div class="links-container d-flex align-items-center justify-content-center">
+
+            <ul>
+              <li><i class="bx bx-chevron-right"></i> <a href="index.php">Home</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="about-mca.php">About us</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="academics.php">Academics</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="rd.php">Research & Development</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="pccoe-mca-training-and-placement.php">Training & Placement</a></li>
+
+            </ul>
+
+            <ul class="ml-2">
+              <li><i class="bx bx-chevron-right"></i> <a href="student-corner.php">Student Corner</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="student-development.php">Student Development</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="achievements.php">Achievements</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="admission.php">Admission</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="infrastructure.php">Infrastructure</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-4 footer-links">
+          <h4 class="text-center">Important Links</h4>
+
+          <div class="links-container d-flex align-items-center justify-content-center">
+
+            <ul>
+              <li><i class="bx bx-chevron-right"></i> <a href="http://www.pccoepune.com" target="_blank">PCCOE</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="http://pcet.org.in" target="_blank">PCET</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="http://www.unipune.ac.in" target="_blank">SPPU</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="https://www.aicte-india.org" target="_blank">AICTE</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="http://www.dtemaharashtra.gov.in/index.html" target="_blank">DTE</a></li>
+
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-4 footer-links row d-flex align-items-center justify-content-center">
+          <div class="col-lg-6">
+
+            <h4 class="text-center">Reach out to us:</h4>
+            <p class="text-center">Follow us, share your thoughts and suggestions.</p>
+            <div class="social-links mt-3 text-center">
+              <a href="#" class="facebook"><i class="bx bxl-facebook"></i></a>
+              <a href="#" class="instagram"><i class="bx bxl-instagram"></i></a>
+              <a href="#" class="linkedin"><i class="bx bxl-linkedin"></i></a>
+            </div>
+          </div>
+          <div class="col-lg-6 text-center">
+            <h6 class="text-center">Visitors</h6>
+<!-- hitwebcounter Code START -->
+<img src="https://hitwebcounter.com/counter/counter.php?page=7913467&style=0025&nbdigits=6&type=ip&initCount=0" title="Free Counter" Alt="web counter"   border="0" /></a>                                    
+                                    
+
+
+
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="wmh-footer">
+<div class="wmh-mlr-90">
+	<div class="wmh-wdt-50">
+		<div class="wmh-plr-15">
+			<span align="left">Copyright @ 2026 Pimpri Chinchwad College of Engineering <b>(PCCOE)</b></span>
+		</div>
+	</div>
+	<div class="wmh-wdt-50">
+		<div class="wmh-plr-15">
+			<div class="tright">
+				<span>Designed & Developed by <a href="https://pcet.org.in/digital-marketing-team/" target="_blank"><b>Digital Marketing Team, PCET</b></a></span>
+			</div>
+		</div>
+	</div> <div class="wmh-cleardiv"></div>	
+</div>
+</div>    <!-- <div class="container-fluid py-1 d-flex align-items-end  justify-content-center">
+      <div class="copyright">
+        <p class="m-0">
+          &copy; Copyright 2021, <strong><span>MCA Department, PCCOE</span></strong>. All Rights Reserved
+          
+        </p>
+        
+        
+      </div>
+      
+    </div> -->
+
+
+
+</footer><!-- End Footer -->    <div id="preloader"></div>
+    <a href="#" class="back-to-top"><i class="icofont-simple-up"></i></a>
+
+
+    <!-- JS Files -->
+      
+  <!--Owl Carousel-->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js" integrity="sha512-bPs7Ae6pVvhOSiIcyUClR7/q2OAsRiovw4vAkX+zJbw3ShAeeqezq50RIIcIURq7Oa20rW2n2q+fyXBNcU9lrw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+
+  <!-- Vendor JS Files -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.0.1/js/bootstrap.min.js"
+      integrity="sha512-EKWWs1ZcA2ZY9lbLISPz8aGR2+L7JVYqBAYTq5AXgBkSjRSuQEGqWx8R1zAX16KdXPaCjOCaKE8MCpU0wcHlHA=="
+      crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+  <script src="assets/vendor/jquery/jquery.min.js"></script>
+  <!-- <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script> -->
+  <script src="assets/vendor/jquery.easing/jquery.easing.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/waypoints/jquery.waypoints.min.js"></script>
+  <script src="assets/vendor/counterup/counterup.min.js"></script>
+  <script src="assets/vendor/owl.carousel/owl.carousel.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/venobox/venobox.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+
+
+  <!-- Template Main JS File 
+-->
+  <script src="assets/js/main.js"></script>
+
+  <script
+      src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
+      integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/js/bootstrap.min.js"
+      integrity="sha384-oesi62hOLfzrys4LxRF63OJCXdXDipiYWBnvTl9Y9/TRlw5xlKIEHpNyvvDShgf/"
+      crossorigin="anonymous"
+    ></script>
+</body>
+
+</html>
