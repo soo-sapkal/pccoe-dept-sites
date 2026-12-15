@@ -1,0 +1,1066 @@
+# Pagewise Resources Reference
+
+Complete catalog of all images, PDFs, videos, embeds, external URLs, icons, fonts, and CDN libraries used across every page of the revamped **PCCOE Department of CSE (AI & ML)** portal.
+
+> [!NOTE]
+> All relative media paths (`./assets/...`, `./data1/...`, `/ai-ml-pioneer-summit/assets/...`) from the original codebase resolve to `https://aiml.pccoepune.com/...` with zero references to `computer.pccoepune.com`.
+
+## Shared Global Dependencies (All 37 Portal Pages)
+
+### CDN Stylesheets, Fonts, Scripts & Icons
+- **Bootstrap 5.3.3 CSS**: `https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css`
+- **Bootstrap 5.3.3 JS Bundle**: `https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js`
+- **Font Awesome 6.5.1 CSS**: `https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css`
+- **Google Fonts (`Outfit` & `Plus Jakarta Sans`)**: `https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap`
+- **Local Stylesheet & Scripts**: `assets/css/style.css`, `assets/js/main.js`
+- **Favicons**: `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`, `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`, `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+
+### Shared Partials Resources (`partials/header.html`, `partials/sidebar.html`, `partials/footer.html`)
+- **`partials/header.html`**:
+  - Image: `https://aiml.pccoepune.com/assets/banner_img/pccoe-logo-new.webp`
+  - Image: `https://aiml.pccoepune.com/assets/banner_img/pcet-trust-logo-new.webp`
+  - External Link: `https://www.facebook.com/pages/PCCOE/725095680876531`
+  - External Link: `https://www.linkedin.com/company/pccoe-pune?trk=biz-companies-cym`
+  - External Link: `https://twitter.com/pccoe_pune`
+  - External Link: `https://www.instagram.com/pccoepune/`
+  - External Link: `https://www.youtube.com/channel/UCQiPDETOiteTLmAvvPk1WjA`
+  - External Link: `http://www.pccoepune.com/international-admissions.php`
+  - External Link: `https://forms.zohopublic.in/dmteampcco1/form/PCETForm/formperma/tYvqjs2MVyQV3phz1vyaomCABN2zsmOV12BKDcKD3ck`
+  - External Link: `http://www.pccoepune.com/faculty-training-opportunities.php`
+  - External Link: `http://www.pccoepune.com/nirf.php`
+  - External Link: `https://www.aicte-india.org/feedback/index.php`
+  - External Link: `http://www.pccoepune.com/`
+  - External Link: `http://pcet.org.in/`
+- **`partials/sidebar.html`**:
+  - Video Iframe Embed: `https://drive.google.com/file/d/1_IItQfIKuRyARV58DSNJiU2TV9LfFAt2/preview`
+  - Video Iframe Embed: `https://drive.google.com/file/d/17Te-rBdNtFqrdw_ik_OVaphNV9ySGe3A/preview`
+  - External Link: `https://www.aicte.gov.in/schemes`
+  - External Link: `http://www.unipune.ac.in/`
+  - External Link: `http://www.pccoepune.com/`
+  - External Link: `https://www.aicte-india.org/`
+  - External Link: `https://pcu.edu.in/`
+  - External Link: `https://dst.gov.in/`
+  - External Link: `https://drive.google.com/file/d/1_IItQfIKuRyARV58DSNJiU2TV9LfFAt2/view?usp=drive_link`
+  - External Link: `https://drive.google.com/file/d/17Te-rBdNtFqrdw_ik_OVaphNV9ySGe3A/view?usp=drivesdk`
+  - Commented Resource (Preserved): `https://www.freecounterstat.com` / `https://counter4.optistats.ovh/private/freecounterstat.php?c=6sd7blzj6cde5byrawufyddxfhcxmlzm`
+- **`partials/footer.html`**:
+  - Visitor Counter Image: `https://hitwebcounter.com/counter/counter.php?page=7871008&style=0025&nbdigits=4&type=ip&initCount=400`
+  - Video Iframe Embed: `https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3780.273169721106!2d73.75906487501848!3d18.651733865154938!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2b9e76c8fa205%3A0x1b210131915734fd!2sPCCOE%20-%20Pimpri%20Chinchwad%20College%20Of%20Engineering!5e0!3m2!1sen!2sin!4v1691487741463!5m2!1sen!2sin`
+  - External Link: `http://www.pccoepune.com/best-engineering-college-in-akurdi.php`
+  - External Link: `http://pcet.org.in/`
+  - External Link: `http://www.unipune.ac.in/`
+  - External Link: `https://www.aicte-india.org/`
+  - External Link: `https://pcu.edu.in/`
+  - External Link: `https://dst.gov.in/`
+  - External Link: `http://pcet.org.in/digital-marketing-team/`
+
+---
+## Page-by-Page Resources (All 38 Sitemap Pages)
+
+### 1. Home (`index.html`)
+- **Images (19)**:
+  - `https://aiml.pccoepune.com/data1/images/Team_Matru_Seva.webp`
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+  - `https://aiml.pccoepune.com/data1/images/google-ambassador.webp`
+  - `https://aiml.pccoepune.com/data1/images/nhcx-hackathon-2026.webp`
+  - `https://aiml.pccoepune.com/data1/images/final-year-btech-batch-2024-25.webp`
+  - `https://aiml.pccoepune.com/data1/images/screenshot_20221224_212525.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/team.jpg`
+  - `https://aiml.pccoepune.com/data1/images/collage.jpg`
+  - `https://aiml.pccoepune.com/data1/images/group_gfg.jpg`
+  - `https://aiml.pccoepune.com/assets/images/mentored-ai-ml-skill-enhancement.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Quantiphi.jpg`
+  - `https://aiml.pccoepune.com/data1/images/IMG_20190704_120835__02-04.jpeg`
+  - `https://aiml.pccoepune.com/data1/images/DSC_0725.jpg`
+  - `https://aiml.pccoepune.com/data1/images/nvidia.jpg`
+  - `https://aiml.pccoepune.com/data1/images/_dsc04181.jpg`
+  - `https://aiml.pccoepune.com/data1/images/IMG-20220614-WA0070.jpg`
+  - `https://aiml.pccoepune.com/assets/images/faculty/hod_desk.webp`
+- **External Links (1)**:
+  - `https://www.aicte.gov.in/schemes`
+- **Preserved Commented Resources (3)**:
+  - `https://aiml.pccoepune.com/assets/images/computerlogo.png`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS/ARTIMAS.png`
+  - `https://aiml.pccoepune.com/assets/images/popup/Coming%20Soon%20TEDx%20PCCOE%20Banner.png`
+
+### 2. About Us — About Department (`about-department.html`)
+- **Images (3)**:
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+- **Preserved Commented Resources (1)**:
+  - `https://assets10.lottiefiles.com/packages/lf20_zrqthn6o.json`
+
+### 3. About Us — HOD Desk (`hod-desk.html`)
+- **Images (4)**:
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+  - `https://aiml.pccoepune.com/assets/images/faculty/hod.webp`
+- **External Links (1)**:
+  - `https://www.anuradhathakare.in`
+
+### 4. About Us — Board of Studies (`board-of-studies.html`)
+- **Images (25)**:
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+  - `https://aiml.pccoepune.com/assets/images/Anuradha%20Thakare.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/BOS/parikshit-mahalle.JPG`
+  - `https://aiml.pccoepune.com/assets/images/BOS/jibi-abraham.JPG`
+  - `https://aiml.pccoepune.com/assets/images/BOS/mangesh-bedekar.JPG`
+  - `https://aiml.pccoepune.com/assets/images/BOS/avinash-jadhav.JPG`
+  - `https://aiml.pccoepune.com/assets/images/BOS/ajay-deshpande.JPG`
+  - `https://aiml.pccoepune.com/assets/images/BOS/hemant-selmokar.jpg`
+  - `https://aiml.pccoepune.com/assets/images/BOS/manisha-mantri.jpg`
+  - `https://aiml.pccoepune.com/assets/images/BOS/sachin-pawar.JPG`
+  - `https://aiml.pccoepune.com/assets/images/BOS/sonal-gore.jpg`
+  - `https://aiml.pccoepune.com/assets/images/faculty/jskulkarni.webp`
+  - `https://aiml.pccoepune.com/assets/images/BOS/shailaja-pede%20-%20Copy.jpg`
+  - `https://aiml.pccoepune.com/assets/images/BOS/pallavi-dhade%20-%20Copy.jpg`
+  - `https://aiml.pccoepune.com/assets/images/BOS/santwana-gudadhe%20-%20Copy.jpg`
+  - `https://aiml.pccoepune.com/assets/images/faculty/puja.webp`
+  - `https://aiml.pccoepune.com/assets/images/faculty/Rajesh%20lomte.webp`
+  - `https://aiml.pccoepune.com/assets/images/faculty/Suvarna%20Bhatsangave.webp`
+  - `https://aiml.pccoepune.com/assets/images/faculty/Pranita%20S.%20Chaudhary.webp`
+  - `https://aiml.pccoepune.com/assets/images/faculty/deshpande.webp`
+  - `https://aiml.pccoepune.com/assets/images/faculty/Pradnya%20Narkhede.webp`
+  - `https://aiml.pccoepune.com/assets/images/faculty/Madhuri%20Ganesh%20Pagale.webp`
+  - `https://aiml.pccoepune.com/assets/images/faculty/mrs-sarika-milind-bartakke.jpg`
+- **PDF Documents (4)**:
+  - `https://aiml.pccoepune.com/assets/docs/BOS/BoS-MoM-AI&amp;ML-26-may-2025.pdf`
+  - `https://aiml.pccoepune.com/assets/docs/BOS/BoS-MoM-AI&amp;ML-30-novenber-2024.pdf`
+  - `https://aiml.pccoepune.com/assets/docs/BOS/BoS-MoM-AI&amp;ML-7-may-2024.pdf`
+  - `https://aiml.pccoepune.com/assets/docs/BOS/BoS-MoM-AI&amp;ML-23-may-2023.pdf`
+- **Preserved Commented Resources (6)**:
+  - `https://aiml.pccoepune.com/assets/images/BOS/yogesh-deshpande.jpg`
+  - `https://aiml.pccoepune.com/assets/images/BOS/sudhir-dhage.jpg`
+  - `https://aiml.pccoepune.com/assets/images/BOS/sandhya-arora.jpg`
+  - `https://aiml.pccoepune.com/assets/images/BOS/yogesh-kulkarni.jpg`
+  - `https://aiml.pccoepune.com/assets/images/BOS/ambrish-dantrey.jpg`
+  - `https://aiml.pccoepune.com/assets/images/BOS/shyam-deshmukh.jpg`
+
+### 5. People — Faculty Profile (`faculty-profile.html`)
+- **Images (25)**:
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+  - `https://aiml.pccoepune.com/assets/images/faculty/dr.adt.webp`
+  - `https://aiml.pccoepune.com/assets/images/faculty/sonal-gore.webp`
+  - `https://aiml.pccoepune.com/assets/images/faculty/jskulkarni.webp`
+  - `https://aiml.pccoepune.com/assets/images/faculty/shailaja-pede.webp`
+  - `https://aiml.pccoepune.com/assets/images/pallavi-dhade.webp`
+  - `https://aiml.pccoepune.com/assets/images/faculty/santwana-gudadhe.webp`
+  - `https://aiml.pccoepune.com/assets/images/faculty/puja.webp`
+  - `https://aiml.pccoepune.com/assets/images/faculty/Rajesh%20lomte.webp`
+  - `https://aiml.pccoepune.com/assets/images/faculty/Suvarna%20Bhatsangave.webp`
+  - `https://aiml.pccoepune.com/assets/images/faculty/Pranita%20S.%20Chaudhary.webp`
+  - `https://aiml.pccoepune.com/assets/images/faculty/deshpande.webp`
+  - `https://aiml.pccoepune.com/assets/images/faculty/Pradnya%20Narkhede.webp`
+  - `https://aiml.pccoepune.com/assets/images/faculty/Madhuri%20Ganesh%20Pagale.webp`
+  - `https://aiml.pccoepune.com/assets/images/faculty/mrs-sarika-milind-bartakke.jpg`
+  - `https://aiml.pccoepune.com/assets/images/faculty/yogita-sharma.jpg`
+  - `https://aiml.pccoepune.com/assets/images/faculty/priyanka-jadhav.webp`
+  - `https://aiml.pccoepune.com/assets/images/faculty/vaishnavi-pujari.jpg`
+  - `https://aiml.pccoepune.com/assets/images/faculty/isha-vyas.JPG`
+  - `https://aiml.pccoepune.com/assets/images/faculty/deepti-gupta.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/faculty/krutika-kushal-lohiya.jpg`
+  - `https://aiml.pccoepune.com/assets/images/faculty/Dr.%20Sanjay%20Talbar.webp`
+  - `https://aiml.pccoepune.com/assets/images/faculty/Dr.%20Vishal%20Patil.webp`
+
+### 6. People — Admin Staff Profile (`admin-staff-profile.html`)
+- **Images (12)**:
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+  - `https://aiml.pccoepune.com/assets/images/Admin-staff/mrs-maya-bhosale.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Admin-staff/Saurabh%20borhade.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/Admin-staff/Vimal.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/Admin-staff/Sachin%20Mane.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/Admin-staff/Rohan%20Landge.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/Admin-staff/Disha.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/Admin-staff/Asiya.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Admin-staff/Rahul%20Vetale.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Admin-staff/pankaj.webp`
+
+### 7. Academics — Academic Coordinator (`academic-coordinator.html`)
+- **Images (4)**:
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+  - `https://aiml.pccoepune.com/assets/images/BOS/santwana-gudadhe.jpg`
+
+### 8. Academics — Teaching Learning (`teaching-learning.html`)
+- **Images (3)**:
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+- **Iframe Embeds (2)**:
+  - `https://drive.google.com/file/d/1bOxVUDSTSJLFncoYryrCIoh5dMjLOjD-/preview`
+  - `https://drive.google.com/file/d/1L6EWJkRIITEqWnPU951cJZHP68sU4K0B/preview`
+
+### 9. Academics — Academic Calendar (`academic-calendar.html`)
+- **Images (3)**:
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+- **PDF Documents (3)**:
+  - `https://aiml.pccoepune.com/assets/docs/Academic%20calendar/Academic_Calendar_2025-26.pdf`
+  - `https://aiml.pccoepune.com/assets/docs/Academic%20calendar/Academic-Calendar-2023-24.pdf`
+  - `https://aiml.pccoepune.com/assets/docs/Academic%20calendar/Event%20calender%20of%20the%20department%202023-24.pdf`
+- **Preserved Commented Resources (1)**:
+  - `https://aiml.pccoepune.com/assets/docs/Academic%20calendar/Event%20calender%20of%20the%20department%202023-24.pdf`
+
+### 10. Academics — Syllabus (`syllabus.html`)
+- **Images (3)**:
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+- **PDF Documents (11)**:
+  - `https://aiml.pccoepune.com/assets/docs/Syllabus/SY_BTech_AIML_Syllabus_2022.pdf`
+  - `https://aiml.pccoepune.com/assets/docs/Syllabus/SY-BTech-2024-25-Syllabus.pdf`
+  - `https://aiml.pccoepune.com/assets/docs/Syllabus/TY-BTech-2025-26-syllabus.pdf`
+  - `https://aiml.pccoepune.com/assets/docs/Syllabus/finalyear-syllabus-2026-27-regulations-2023.pdf`
+  - `https://aiml.pccoepune.com/assets/docs/Syllabus/syllabus-2025-26-regulations-2023.pdf`
+  - `https://aiml.pccoepune.com/assets/docs/Syllabus/ty-syllabus-2026-27-regulations-2023.pdf`
+  - `https://aiml.pccoepune.com/assets/docs/Syllabus/sy-syllabus-2026-27-regulations-2023.pdf`
+  - `https://aiml.pccoepune.com/assets/docs/Syllabus/TY-B.Tech-CSE(AI-ML).pdf`
+  - `https://aiml.pccoepune.com/assets/docs/Syllabus/UG-CSE(AI&ML)-BTech-24-25.pdf`
+  - `https://aiml.pccoepune.com/assets/docs/Syllabus/SY_Btech_minor_Updates%20(1).pdf`
+  - `https://aiml.pccoepune.com/assets/docs/Syllabus/UG-CSE(AI&ML)-TY-24-25.pdf`
+- **Preserved Commented Resources (3)**:
+  - `https://aiml.pccoepune.com/assets/docs/Syllabus/TY%20Syllabus%203-7-24.pdf`
+  - `https://aiml.pccoepune.com/assets/docs/Syllabus/Final%20Year%20BTech%203-7-24.pdf`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Ai%20tools/1.jpg`
+
+### 11. Academics — Academic Results (`academic-results.html`)
+- **Images (4)**:
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+  - `https://aiml.pccoepune.com/assets/images/academic-results-last-4-years.png`
+- **Preserved Commented Resources (2)**:
+  - `https://aiml.pccoepune.com/assets/images/Academics/sy_23-24_1.webp`
+  - `https://aiml.pccoepune.com/assets/images/Academics/sy_22-23_1.webp`
+
+### 12. Academics — Co-Teaching Programs with Industry (`co-teaching-programs-with-industry.html`)
+- **Images (5)**:
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+  - `https://aiml.pccoepune.com/assets/images/Industry%20Interaction/Quantiphi/students.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Industry%20Interaction/Quantiphi/talk.jpg`
+
+### 13. Research — Research and Innovation Coordinator (`research-and-innovation-coordinator.html`)
+- **Images (4)**:
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+  - `https://aiml.pccoepune.com/assets/images/faculty/jskulkarni.webp`
+
+### 14. Research — Research Paper Publication (`research-paper-publication.html`)
+- **Images (4)**:
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+  - `https://aiml.pccoepune.com/assets/images/Research/Publications/research-publications.jpg`
+- **Preserved Commented Resources (2)**:
+  - `https://aiml.pccoepune.com/assets/images/Research/Publications/publicationstats.png`
+  - `https://aiml.pccoepune.com/assets/images/Research/Publications/patents.png`
+
+### 15. Research — Book Publication (`book-publication.html`)
+- **Images (3)**:
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+- **Preserved Commented Resources (1)**:
+  - `https://aiml.pccoepune.com/assets/images/Research/Publications/publicationstats.png`
+
+### 16. Research — Intellectual Property Rights (`intellectual-property-rights.html`)
+- **Images (4)**:
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+  - `https://aiml.pccoepune.com/assets/images/Research/Intellectual%20Property%20Rights/patents.png`
+
+### 17. Research — Research Funding (`research-funding.html`)
+- **Images (3)**:
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+
+### 18. Research — Consultancy / Sponsored Projects (`consultancy-sponsored-projects.html`)
+- **Images (3)**:
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+
+### 19. Research — Specialized Labs (`specialized-labs.html`)
+- **Images (14)**:
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+  - `https://aiml.pccoepune.com/assets/images/lab/lab1.webp`
+  - `https://aiml.pccoepune.com/assets/images/lab/lab2.webp`
+  - `https://aiml.pccoepune.com/assets/images/lab/lab3.webp`
+  - `https://aiml.pccoepune.com/assets/images/lab/lab4.webp`
+  - `https://aiml.pccoepune.com/assets/images/lab/lab5.webp`
+  - `https://aiml.pccoepune.com/assets/images/lab/lab6.webp`
+  - `https://aiml.pccoepune.com/assets/images/Research/Specialized%20Labs/AI.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Research/Specialized%20Labs/programming.webp`
+  - `https://aiml.pccoepune.com/assets/images/Research/Specialized%20Labs/Embedded-AI-LinkedIn.png`
+  - `https://aiml.pccoepune.com/assets/images/Research/Specialized%20Labs/data-science.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Research/Specialized%20Labs/Algorithm.webp`
+
+### 20. Student Corner — Student Development and Welfare (`student-development-and-welfare.html`)
+- **Images (21)**:
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+  - `https://aiml.pccoepune.com/assets/images/pallavi-dhade.webp`
+  - `https://aiml.pccoepune.com/assets/images/sdw-cells/prof-sarika-bartakke.jpg`
+  - `https://aiml.pccoepune.com/assets/images/sdw-cells/himanshu-dhakad.jpg`
+  - `https://aiml.pccoepune.com/assets/images/sdw-cells/abhay-patil.jpg`
+  - `https://aiml.pccoepune.com/assets/images/sdw-cells/prof-pallavi-nikumbh.jpg`
+  - `https://aiml.pccoepune.com/assets/images/sdw-cells/ruturaj-pandharkar.jpg`
+  - `https://aiml.pccoepune.com/assets/images/sdw-cells/prithviraj-more.jpg`
+  - `https://aiml.pccoepune.com/assets/images/sdw-cells/prof-rajesh-lomte.jpg`
+  - `https://aiml.pccoepune.com/assets/images/sdw-cells/govind-bamble.jpg`
+  - `https://aiml.pccoepune.com/assets/images/sdw-cells/shraddha-golekar.jpg`
+  - `https://aiml.pccoepune.com/assets/images/sdw-cells/prof-suvarna-bhatsangve.jpg`
+  - `https://aiml.pccoepune.com/assets/images/sdw-cells/adinna-thaware.jpg`
+  - `https://aiml.pccoepune.com/assets/images/sdw-cells/vipul-phatangare.jpg`
+  - `https://aiml.pccoepune.com/assets/images/sdw-cells/sandesh-phad.jpg`
+  - `https://aiml.pccoepune.com/assets/images/sdw-cells/piyush-patil.jpg`
+  - `https://aiml.pccoepune.com/assets/images/sdw-cells/digvijay-bhadgale.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Anuradha%20Thakare.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/Student%20Development%20%26%20Welfare/sonal-gore.jpg`
+
+### 21. Student Corner — AiMSA (Student Association) (`aimsa.html`)
+- **Images (108)**:
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+  - `https://aiml.pccoepune.com/assets/images/aimsa-first-photo.png`
+  - `https://aiml.pccoepune.com/assets/images/pallavi-dhade.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/harshil_biyani_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/anushka-shinde-26-27.webp`
+  - `https://aiml.pccoepune.com/data1/images/img_5833_101_1.jpg`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/shruti_jahagirdar_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/meet_shah_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/rajan_garudkar_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/parth_bendre_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/pratham_bokefode_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/soham_nangare_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/sayee_shinde_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/sanika_gosavi_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/bhumika_jadhav_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/anuska_misra_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/tanmayee_gaonkar_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/sharvari_sawarkar_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/jatin_patil_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/ansh_dudhe_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/hari_chaudhari_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/krish_patel_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/sarfaraz_khan_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/hrishikesh_bhande_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/chirag_ferwani_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/vrushabh_hirap_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/ved_dhapodkar_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/prince_kushwaha_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/ananya_goutam_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/rutuja_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/shamal_dighole_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/ruturaj_pandharkar.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/shruti_mahadik.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/prithviraj_more.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/anuj_chandak.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/piyush_daspute.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/om_deshmukh.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/piyush_patil.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/diksha_bhosale.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/vaidavi_naik.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/abhishek_nikam.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/om_pangaonkar.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/parth_kathane.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/digvijay_bhadgale.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/harshal_raut.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/shruti_jaggi.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/kosada_bhat.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/diya_kote.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/adinna_thaware.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/ketan_agarwal.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/trupti_sukale.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/om_shirigiriwar.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/prasad_pawar.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/abhay_ingle.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/ananya_rajankar.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/shreyas_bile.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/mitali_sonkamble.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/siddhika_pujari.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/aditya_more.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/harsh_mulimani.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/yash_mulimani.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/vinayak_pawara.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/tejas_shidam.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/KHELESH-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/SANIYA-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/SOHAM-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/FELINA-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/TEJAS-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/NAMISH-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/HARSHAL-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/ATHARVA-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/RUTUJ-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/ANUSHKA-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/PRATHAM-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/SAGAR-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/PRAGATI-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/TEJASHREE-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/ARYA-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/HARSH-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/SUPRIYA-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/SWETANK-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/BHAVESH-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/YUKTA-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/SUSHANT-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/SIDDHESH-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/PRANAV-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/NISHKA-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/PARTH-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/atharva-joshi.webp`
+  - `https://aiml.pccoepune.com/assets/images/parth-singhal.webp`
+  - `https://aiml.pccoepune.com/assets/images/lokesh-kad.webp`
+  - `https://aiml.pccoepune.com/assets/images/soham-narsale.webp`
+  - `https://aiml.pccoepune.com/assets/images/shubham-singh.webp`
+  - `https://aiml.pccoepune.com/assets/images/vaibhav-gangurde.webp`
+  - `https://aiml.pccoepune.com/assets/images/prathmesh-kolekar.webp`
+  - `https://aiml.pccoepune.com/assets/images/parth-halwane.webp`
+  - `https://aiml.pccoepune.com/assets/images/tushar-garad.webp`
+  - `https://aiml.pccoepune.com/assets/images/om-bhavsar.webp`
+  - `https://aiml.pccoepune.com/assets/images/aarya-hire.webp`
+  - `https://aiml.pccoepune.com/assets/images/jivan-karande.webp`
+  - `https://aiml.pccoepune.com/assets/images/anurag-mishra.webp`
+  - `https://aiml.pccoepune.com/assets/images/harshal-nikalje.webp`
+  - `https://aiml.pccoepune.com/assets/images/parth-chitale.webp`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/tushar_mahajan.webp`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/anurag_karpe.webp`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/harshad.webp`
+- **External Links (1)**:
+  - `https://www.pccoeaimsa.org/`
+- **Preserved Commented Resources (1)**:
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/harshad.webp`
+
+### 22. Student Corner — GeeksForGeeks Campus Body (`geeksforgeeks-campus-body.html`)
+- **Images (73)**:
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+  - `https://aiml.pccoepune.com/assets/images/GeeksforGeeks/GeeksforGeeks-img.png`
+  - `https://aiml.pccoepune.com/assets/images/pallavi-dhade.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/saish_walavalkar_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/harsh_lal_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS%202025/marketing-campaign-01.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS%202025/marketing-campaign-02.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS%202025/web-development-bootcamp-01.jpg`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS%202025/web-development-bootcamp-02.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS%202025/web-development-bootcamp-03.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS%202025/artimas-2026-01.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS%202025/artimas-2026-02.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS%202025/artimas-2026-03.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS%202025/artimas-2026-04.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS%202024/sandeep%20jain.webp`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS%202024/sandeep_jain.webp`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/gfg%20induction/3.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/gfg%20induction/4.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/gfg%20induction/5.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/gfg%20induction/6.jpg`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/nirbhay_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/meet_ramjiyani_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/shamal_dighole_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/anuska_misra_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/parth_bendre_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/ved_dhapodkar_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/anuj-chandak.png`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/prithviraj-more.png`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/digvijay-bhadgale.png`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/adinna-thaware.png`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/siddhika-pujari.png`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/ananya-rajankar.png`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-25/parth-kathane.png`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/PRATHAM-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/SOHAM-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/FELINA-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/TEJAS-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/NAMISH-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/HARSHAL-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/ATHARVA-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/RUTUJ-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/ANUSHKA-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/KHELESH-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/SANIYA-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/PRAGATI-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/TEJASHREE-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/ARYA-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/HARSH-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/SUPRIYA-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/SWETANK-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/BHAVESH-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/YUKTA-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/SUSHANT-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/SIDDHESH-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/PRANAV-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/NISHKA-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-24/PARTH-modified.webp`
+  - `https://aiml.pccoepune.com/assets/images/GeeksforGeeks/gautam.webp`
+  - `https://aiml.pccoepune.com/assets/images/GeeksforGeeks/powalkar.webp`
+  - `https://aiml.pccoepune.com/assets/images/GeeksforGeeks/pranav.webp`
+  - `https://aiml.pccoepune.com/assets/images/GeeksforGeeks/yash.webp`
+  - `https://aiml.pccoepune.com/assets/images/GeeksforGeeks/piyush-agarwal.jpg`
+  - `https://aiml.pccoepune.com/assets/images/GeeksforGeeks/koustubh.webp`
+  - `https://aiml.pccoepune.com/assets/images/GeeksforGeeks/atharva-galne.jpg`
+  - `https://aiml.pccoepune.com/assets/images/GeeksforGeeks/sayali-jadhao.jpg`
+  - `https://aiml.pccoepune.com/assets/images/GeeksforGeeks/sonali-mankare.jpg`
+  - `https://aiml.pccoepune.com/assets/images/GeeksforGeeks/utkarsh.webp`
+  - `https://aiml.pccoepune.com/assets/images/GeeksforGeeks/santrupti-golhar.jpg`
+  - `https://aiml.pccoepune.com/assets/images/GeeksforGeeks/vaishnavi-chopade.jpg`
+  - `https://aiml.pccoepune.com/assets/images/GeeksforGeeks/siddhesh.webp`
+  - `https://aiml.pccoepune.com/assets/images/GeeksforGeeks/aparna-hatte.jpg`
+- **Preserved Commented Resources (8)**:
+  - `https://aiml.pccoepune.com/assets/images/GeeksforGeeks/GeeksforGeeks-img.png`
+  - `https://aiml.pccoepune.com/assets/images/pallavi-dhade.webp`
+  - `https://aiml.pccoepune.com/assets/images/atharva-joshi.webp`
+  - `https://aiml.pccoepune.com/assets/images/parth-singhal.webp`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/harshad.webp`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Photography-Cell-Workshop/photography-cell-workshop-03.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Photography-Cell-Workshop/photography-cell-workshop-04.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Photography-Cell-Workshop/photography-cell-workshop-05.jpg`
+
+### 23. Student Corner — Abhyudaya E-Cell (`abhyudaya-e-cell.html`)
+- **Images (15)**:
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+  - `https://aiml.pccoepune.com/assets/images/ecell/1_ecell.webp`
+  - `https://aiml.pccoepune.com/assets/images/ecell/2_ecell.webp`
+  - `https://aiml.pccoepune.com/assets/images/ecell/3_ecell.webp`
+  - `https://aiml.pccoepune.com/assets/images/ecell/4_ecell.webp`
+  - `https://aiml.pccoepune.com/assets/images/ecell/5_ecell.webp`
+  - `https://aiml.pccoepune.com/assets/images/ecell/6_ecell.webp`
+  - `https://aiml.pccoepune.com/assets/images/ecell/7_ecell.webp`
+  - `https://aiml.pccoepune.com/assets/images/ecell/8_ecell.webp`
+  - `https://aiml.pccoepune.com/assets/images/ecell/9_ecell.webp`
+  - `https://aiml.pccoepune.com/assets/images/ecell/10_ecell.webp`
+  - `https://aiml.pccoepune.com/assets/images/ecell/abhyudaya.webp`
+  - `https://aiml.pccoepune.com/assets/images/ecell/ayush.webp`
+
+### 24. Student Corner — Student Activities (`student-activities.html`)
+- **Images (186)**:
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+  - `assets/images/AiMSA/ARTIMAS%202024/neuro_r1.webp`
+  - `assets/images/AiMSA/ARTIMAS%202024/houdini_r2.webp`
+  - `assets/images/AiMSA/ARTIMAS%202024/hack1.webp`
+  - `assets/images/AiMSA/ARTIMAS%202024/inaugration.webp`
+  - `assets/images/AiMSA/ARTIMAS%202024/sandeep%20jain.webp`
+  - `assets/images/AiMSA/ARTIMAS/20220417154748_IMG_9664.jpg`
+  - `assets/images/AiMSA/ARTIMAS/DSC_0503.JPG`
+  - `assets/images/AiMSA/ARTIMAS/DSC_0077.jpg`
+  - `assets/images/Students%20Activities/Build%20Your%20Own%20Website/WhatsApp%20Image%202023-06-20%20at%207.33.13%20PM.jpeg`
+  - `assets/images/Students%20Activities/Tree%20Plantation/WhatsApp%20Image%202023-03-30%20at%2011.06.02%20AM.jpeg`
+  - `assets/images/Students%20Activities/IMG_5834.JPG`
+  - `assets/images/Students%20Activities/IMG20221006100912.jpg`
+  - `assets/images/Students%20Activities/WhatsApp%20Image%202023-02-27%20at%206.25.01%20PM.jpeg`
+  - `assets/images/Students%20Activities/_DSC0209.jpg`
+  - `assets/images/Students%20Activities/Higher-Studies-Cell-Session/Placement%20opportunities%20through%20gate/1.webp`
+  - `assets/images/Students%20Activities/Higher-Studies-Cell-Session/Placement%20opportunities%20through%20gate/2.webp`
+  - `assets/images/Students%20Activities/Prepairing%20for%20job/1.webp`
+  - `assets/images/Students%20Activities/Prepairing%20for%20job/2.webp`
+  - `assets/images/Students%20Activities/Prepairing%20for%20job/3.webp`
+  - `assets/images/Students%20Activities/Fixfrenzy/1.webp`
+  - `assets/images/Students%20Activities/Fixfrenzy/2.webp`
+  - `assets/images/Students%20Activities/Mindshot/1.webp`
+  - `assets/images/Students%20Activities/Mindshot/2.webp`
+  - `assets/images/Students%20Activities/Teachers%20day/1.webp`
+  - `assets/images/Students%20Activities/Teachers%20day/2.webp`
+  - `assets/images/Students%20Activities/Teachers%20day/3.webp`
+  - `assets/images/Students%20Activities/Teachers%20day/4.webp`
+  - `assets/images/Students%20Activities/Future%20of%20Technology/1.webp`
+  - `assets/images/Students%20Activities/Future%20of%20Technology/2.webp`
+  - `assets/images/Students%20Activities/Menstrual%20hygine/1.webp`
+  - `assets/images/Students%20Activities/Menstrual%20hygine/2.webp`
+  - `assets/images/Students%20Activities/Candle%20march/1.webp`
+  - `assets/images/Students%20Activities/Candle%20march/2.webp`
+  - `assets/images/Students%20Activities/Learning%20Generative%20ai/1.webp`
+  - `assets/images/Students%20Activities/Learning%20Generative%20ai/2.webp`
+  - `assets/images/AiMSA/ARTIMAS%202024/sandeep_jain.webp`
+  - `assets/images/AiMSA/ARTIMAS%202024/hack.webp`
+  - `assets/images/AiMSA/ARTIMAS%202024/vr.webp`
+  - `assets/images/AiMSA/ARTIMAS%202024/among.webp`
+  - `assets/images/AiMSA/ARTIMAS%202024/houdini.webp`
+  - `assets/images/AiMSA/ARTIMAS%202024/pixel.webp`
+  - `assets/images/AiMSA/ARTIMAS%202024/neuro.webp`
+  - `assets/images/Students%20Activities/Higher-Studies-Cell-Session/hsc16jan1.webp`
+  - `assets/images/Students%20Activities/Higher-Studies-Cell-Session/hsc16jan2.webp`
+  - `assets/images/Students%20Activities/3_90/390_1.webp`
+  - `assets/images/Students%20Activities/3_90/390_2.webp`
+  - `assets/images/Students%20Activities/Higher-Studies-Cell-Session/Higher-Studies-Cell-9jan1.webp`
+  - `assets/images/Students%20Activities/Higher-Studies-Cell-Session/Higher-Studies-Cell-9jan2.webp`
+  - `assets/images/Students%20Activities/Ai%20in%20Radiology/4.jpg`
+  - `assets/images/Students%20Activities/Ai%20in%20Radiology/1.jpg`
+  - `assets/images/Students%20Activities/Ai%20in%20Radiology/2.jpg`
+  - `assets/images/Students%20Activities/Ai%20in%20Radiology/3.jpg`
+  - `assets/images/Students%20Activities/Ai%20in%20Radiology/6.jpg`
+  - `assets/images/Students%20Activities/Ai%20in%20Radiology/5.jpg`
+  - `assets/images/Students%20Activities/Ai%20tools/1.jpg`
+  - `assets/images/Students%20Activities/Ai%20tools/2.jpg`
+  - `assets/images/Students%20Activities/gfg%20induction/1.jpg`
+  - `assets/images/Students%20Activities/gfg%20induction/2.jpg`
+  - `assets/images/Students%20Activities/resume%20building/1.png`
+  - `assets/images/Students%20Activities/resume%20building/2.png`
+  - `assets/images/Students%20Activities/Photography-Cell-Workshop/photography-cell-workshop-01.jpg`
+  - `assets/images/Students%20Activities/Photography-Cell-Workshop/photography-cell-workshop-02.jpg`
+  - `assets/images/Students%20Activities/Photography-Cell-Workshop/photography-cell-workshop-03.jpg`
+  - `assets/images/Students%20Activities/Photography-Cell-Workshop/photography-cell-workshop-04.jpg`
+  - `assets/images/Students%20Activities/Photography-Cell-Workshop/photography-cell-workshop-05.jpg`
+  - `assets/images/Students%20Activities/Higher-Studies-Cell-Session/Higher-Studies-Cell-Session-01.jpg`
+  - `assets/images/Students%20Activities/Higher-Studies-Cell-Session/Higher-Studies-Cell-Session-02.jpg`
+  - `assets/images/AiMSA/ARTIMAS/hackmatrix.jpeg`
+  - `assets/images/AiMSA/ARTIMAS/adrenaline.jpeg`
+  - `assets/images/AiMSA/ARTIMAS/cybernetic.jpeg`
+  - `assets/images/AiMSA/ARTIMAS/houdini.jpeg`
+  - `assets/images/AiMSA/ARTIMAS/pixelperfect.jpeg`
+  - `assets/images/AiMSA/ARTIMAS/neurodrain.jpeg`
+  - `assets/images/Students%20Activities/Build%20Your%20Own%20Website/WhatsApp%20Image%202023-06-20%20at%208.55.23%20PM.jpeg`
+  - `assets/images/Students%20Activities/Build%20Your%20Own%20Website/WhatsApp%20Image%202023-03-16%20at%205.53.44%20AM.jpeg`
+  - `assets/images/Students%20Activities/Build%20Your%20Own%20Website/WhatsApp%20Image%202023-03-16%20at%205.53.47%20AM.jpeg`
+  - `assets/images/Students%20Activities/Impact%20of%20AI%20%26%20ML%20on%20Future%20of%20Healthcare/_DSC0209.JPG`
+  - `assets/images/Students%20Activities/Impact%20of%20AI%20%26%20ML%20on%20Future%20of%20Healthcare/IMG_5920.JPG`
+  - `assets/images/Students%20Activities/Python%20for%20Data%20science/IMG20221006100912.jpg`
+  - `assets/images/Students%20Activities/Demystifying%20the%20Secret%20to%20Coding%20with%20Data%20and%20Storage%20Structures/IMG20221107150706.jpg`
+  - `assets/images/Students%20Activities/CPR%20Training/1686638075174.jpg`
+  - `assets/images/Students%20Activities/CPR%20Training/1686638075157.jpg`
+  - `assets/images/Students%20Activities/CPR%20Training/1686638075149.jpg`
+  - `assets/images/Students%20Activities/Organic%20Farming/1686639275562.jpg`
+  - `assets/images/Students%20Activities/Organic%20Farming/1686639275581.jpg`
+  - `assets/images/Students%20Activities/Organic%20Farming/PHOTO-2023-06-13-12-23-20.jpg`
+  - `assets/images/Students%20Activities/Tree%20Plantation/WhatsApp%20Unknown%202023-03-30%20at%2011.56.46%20PM/WhatsApp%20Image%202023-03-30%20at%2011.04.47%20AM.jpeg`
+  - `assets/images/Students%20Activities/Tree%20Plantation/WhatsApp%20Image%202023-03-30%20at%2011.05.27%20AM.jpeg`
+  - `assets/images/Students%20Activities/Tree%20Plantation/WhatsApp%20Unknown%202023-03-30%20at%2011.56.46%20PM/WhatsApp%20Image%202023-03-30%20at%2011.03.03%20AM.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS%202024/neuro_r1.webp`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS%202024/houdini_r2.webp`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS%202024/hack1.webp`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS%202024/inaugration.webp`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS%202024/sandeep%20jain.webp`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS/DSC_0413%20(1).jpg`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS/20220417154748_IMG_9664.jpg`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS/DSC_0503.JPG`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS/DSC_0077.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Build%20Your%20Own%20Website/WhatsApp%20Image%202023-06-20%20at%207.33.13%20PM.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Tree%20Plantation/WhatsApp%20Image%202023-03-30%20at%2011.06.02%20AM.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/IMG_5834.JPG`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/IMG20221006100912.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/WhatsApp%20Image%202023-02-27%20at%206.25.01%20PM.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/_DSC0209.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Higher-Studies-Cell-Session/Placement%20opportunities%20through%20gate/1.webp`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Higher-Studies-Cell-Session/Placement%20opportunities%20through%20gate/2.webp`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Prepairing%20for%20job/1.webp`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Prepairing%20for%20job/2.webp`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Prepairing%20for%20job/3.webp`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Fixfrenzy/1.webp`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Fixfrenzy/2.webp`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Mindshot/1.webp`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Mindshot/2.webp`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Teachers%20day/1.webp`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Teachers%20day/2.webp`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Teachers%20day/3.webp`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Teachers%20day/4.webp`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Future%20of%20Technology/1.webp`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Future%20of%20Technology/2.webp`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Menstrual%20hygine/1.webp`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Menstrual%20hygine/2.webp`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Candle%20march/1.webp`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Candle%20march/2.webp`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Learning%20Generative%20ai/1.webp`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Learning%20Generative%20ai/2.webp`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS%202024/sandeep_jain.webp`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS%202024/hack.webp`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS%202024/vr.webp`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS%202024/among.webp`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS%202024/houdini.webp`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS%202024/pixel.webp`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS%202024/neuro.webp`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Higher-Studies-Cell-Session/hsc16jan1.webp`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Higher-Studies-Cell-Session/hsc16jan2.webp`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/3_90/390_1.webp`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/3_90/390_2.webp`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Higher-Studies-Cell-Session/Higher-Studies-Cell-9jan1.webp`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Higher-Studies-Cell-Session/Higher-Studies-Cell-9jan2.webp`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Ai%20in%20Radiology/4.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Ai%20in%20Radiology/1.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Ai%20in%20Radiology/2.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Ai%20in%20Radiology/3.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Ai%20in%20Radiology/6.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Ai%20in%20Radiology/5.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Ai%20tools/1.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Ai%20tools/2.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/gfg%20induction/1.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/gfg%20induction/2.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/resume%20building/1.png`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/resume%20building/2.png`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Photography-Cell-Workshop/photography-cell-workshop-01.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Photography-Cell-Workshop/photography-cell-workshop-02.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Photography-Cell-Workshop/photography-cell-workshop-03.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Photography-Cell-Workshop/photography-cell-workshop-04.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Photography-Cell-Workshop/photography-cell-workshop-05.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Higher-Studies-Cell-Session/Higher-Studies-Cell-Session-01.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Higher-Studies-Cell-Session/Higher-Studies-Cell-Session-02.jpg`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS/hackmatrix.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS/adrenaline.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS/cybernetic.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS/houdini.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS/pixelperfect.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS/neurodrain.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Build%20Your%20Own%20Website/WhatsApp%20Image%202023-06-20%20at%208.55.23%20PM.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Build%20Your%20Own%20Website/WhatsApp%20Image%202023-03-16%20at%205.53.44%20AM.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Build%20Your%20Own%20Website/WhatsApp%20Image%202023-03-16%20at%205.53.47%20AM.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Impact%20of%20AI%20%26%20ML%20on%20Future%20of%20Healthcare/_DSC0209.JPG`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Impact%20of%20AI%20%26%20ML%20on%20Future%20of%20Healthcare/_DSC0420%20(1).JPG`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Impact%20of%20AI%20%26%20ML%20on%20Future%20of%20Healthcare/IMG_5920.JPG`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Python%20for%20Data%20science/IMG20221006100727%20(1).jpg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Python%20for%20Data%20science/IMG20221006100912.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Python%20for%20Data%20science/IMG20221006100754%20(1).jpg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Demystifying%20the%20Secret%20to%20Coding%20with%20Data%20and%20Storage%20Structures/IMG20221107150610%20(1).jpg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Demystifying%20the%20Secret%20to%20Coding%20with%20Data%20and%20Storage%20Structures/IMG20221107150706.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/CPR%20Training/1686638075174.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/CPR%20Training/1686638075157.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/CPR%20Training/1686638075149.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Organic%20Farming/1686639275562.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Organic%20Farming/1686639275581.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Organic%20Farming/PHOTO-2023-06-13-12-23-20.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Tree%20Plantation/WhatsApp%20Unknown%202023-03-30%20at%2011.56.46%20PM/WhatsApp%20Image%202023-03-30%20at%2011.04.47%20AM.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Tree%20Plantation/WhatsApp%20Image%202023-03-30%20at%2011.05.27%20AM.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Tree%20Plantation/WhatsApp%20Unknown%202023-03-30%20at%2011.56.46%20PM/WhatsApp%20Image%202023-03-30%20at%2011.03.03%20AM.jpeg`
+- **PDF Documents (1)**:
+  - `https://aiml.pccoepune.com/assets/pdf/sdw-activities-2025-26.pdf`
+- **Videos (2)**:
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS%202024/trailer.mkv`
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS/final%20bts.mp4`
+- **Preserved Commented Resources (1)**:
+  - `https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS%202024/POSTERMAIN.webp`
+
+### 25. Student Corner — Student Achievement (`student-achievement.html`)
+- **Images (62)**:
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+  - `assets/images/Student%20Achievements/automatons24.png`
+  - `assets/images/Student%20Achievements/maverick24.png`
+  - `assets/images/Student%20Achievements/redbaron23.png`
+  - `assets/images/Student%20Achievements/automatons23.png`
+  - `assets/images/Student%20Achievements/maverick22.png`
+  - `assets/images/Student%20Achievements/Team_Matru_Seva.webp`
+  - `assets/images/Student%20Achievements/google-student-ambassador-01.webp`
+  - `assets/images/Student%20Achievements/google-student-ambassador-02.webp`
+  - `assets/images/Student%20Achievements/ieee-cs-syp-ambassdor.webp`
+  - `assets/images/Student%20Achievements/amazon-ml-summer-school.webp`
+  - `assets/images/Student%20Achievements/gate-2026-qualifiers.webp`
+  - `assets/images/Student%20Achievements/1st-prize-in-ps3.png`
+  - `assets/images/Student%20Achievements/2nd-runnerup-nlh-amd-ai.png`
+  - `assets/images/Student%20Achievements/3rd-rank-in-il-techfiesta-hackathon.png`
+  - `assets/images/Student%20Achievements/jivan%20vinodottam1.jpg`
+  - `assets/images/Student%20Achievements/jivan%20vinodottam2.jpg`
+  - `assets/images/Student%20Achievements/pulzion1.webp`
+  - `assets/images/Student%20Achievements/pulzion2.webp`
+  - `assets/images/Student%20Achievements/harsh.webp`
+  - `assets/images/Student%20Achievements/winners%20mindshot1.webp`
+  - `assets/images/Student%20Achievements/winners%20mindshot2.webp`
+  - `assets/images/Student%20Achievements/winners%20fixfrenzy.webp`
+  - `assets/images/Student%20Achievements/jivan.jpg`
+  - `assets/images/Student%20Achievements/jeevan%20daji%20kaka.jpg`
+  - `assets/images/Student%20Achievements/gate-toppers.webp`
+  - `assets/images/Student%20Achievements/atharva1.webp`
+  - `assets/images/Student%20Achievements/atharva2.webp`
+  - `assets/images/Student%20Achievements/atharva3.webp`
+  - `assets/images/Student%20Achievements/quiz1.jpg`
+  - `assets/images/Student%20Achievements/quiz2.jpg`
+  - `assets/images/Student%20Achievements/sih.jpeg`
+  - `assets/images/Student%20Achievements/winners%20ai%20in%20industry.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Student%20Achievements/Team_Matru_Seva.webp`
+  - `https://aiml.pccoepune.com/assets/images/Student%20Achievements/google-student-ambassador-01.webp`
+  - `https://aiml.pccoepune.com/assets/images/Student%20Achievements/google-student-ambassador-02.webp`
+  - `https://aiml.pccoepune.com/assets/images/Student%20Achievements/ieee-cs-syp-ambassdor.webp`
+  - `https://aiml.pccoepune.com/assets/images/Student%20Achievements/amazon-ml-summer-school.webp`
+  - `https://aiml.pccoepune.com/assets/images/Student%20Achievements/gate-2026-qualifiers.webp`
+  - `https://aiml.pccoepune.com/assets/images/Student%20Achievements/1st-prize-in-ps3.png`
+  - `https://aiml.pccoepune.com/assets/images/Student%20Achievements/2nd-runnerup-nlh-amd-ai.png`
+  - `https://aiml.pccoepune.com/assets/images/Student%20Achievements/3rd-rank-in-il-techfiesta-hackathon.png`
+  - `https://aiml.pccoepune.com/assets/images/Student%20Achievements/jivan%20vinodottam1.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Student%20Achievements/jivan%20vinodottam2.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Student%20Achievements/pulzion1.webp`
+  - `https://aiml.pccoepune.com/assets/images/Student%20Achievements/pulzion2.webp`
+  - `https://aiml.pccoepune.com/assets/images/Student%20Achievements/harsh.webp`
+  - `https://aiml.pccoepune.com/assets/images/Student%20Achievements/winners%20mindshot1.webp`
+  - `https://aiml.pccoepune.com/assets/images/Student%20Achievements/winners%20mindshot2.webp`
+  - `https://aiml.pccoepune.com/assets/images/Student%20Achievements/winners%20fixfrenzy.webp`
+  - `https://aiml.pccoepune.com/assets/images/Student%20Achievements/jivan.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Student%20Achievements/jeevan%20daji%20kaka.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Student%20Achievements/gate-toppers.webp`
+  - `https://aiml.pccoepune.com/assets/images/Student%20Achievements/atharva1.webp`
+  - `https://aiml.pccoepune.com/assets/images/Student%20Achievements/atharva2.webp`
+  - `https://aiml.pccoepune.com/assets/images/Student%20Achievements/atharva3.webp`
+  - `https://aiml.pccoepune.com/assets/images/Student%20Achievements/quiz1.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Student%20Achievements/quiz2.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Student%20Achievements/sih.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/Student%20Achievements/winners%20ai%20in%20industry.jpg`
+- **Iframe Embeds (1)**:
+  - `https://youtube.com/embed/UntanPU7tfk`
+- **Preserved Commented Resources (5)**:
+  - `https://aiml.pccoepune.com/assets/images/achievements/Arya%20jagtap.webp`
+  - `https://aiml.pccoepune.com/assets/images/achievements/on_ACM_India_Student_Chapter_Website.webp`
+  - `https://aiml.pccoepune.com/assets/images/Student%20Achievements/gate-toppers.webp`
+  - `https://aiml.pccoepune.com/assets/images/Student%20Achievements/quiz2.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Students%20Activities/Photography-Cell-Workshop/photography-cell-workshop-02.jpg`
+
+### 26. Student Corner — AI/ML Pioneer Summit (`ai-ml-pioneer-summit/index.html`)
+- **Standalone Styles & Scripts**:
+  - `https://aiml.pccoepune.com/ai-ml-pioneer-summit/assets/style.css`
+  - `https://aiml.pccoepune.com/ai-ml-pioneer-summit/assets/script.js`
+  - `https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css`
+- **Images (8)**:
+  - `https://aiml.pccoepune.com/ai-ml-pioneer-summit/assets/img/logo.jpeg`
+  - `https://aiml.pccoepune.com/ai-ml-pioneer-summit/assets/img/gallery-1.jpeg`
+  - `https://aiml.pccoepune.com/ai-ml-pioneer-summit/assets/img/gallery-2.jpeg`
+  - `https://aiml.pccoepune.com/ai-ml-pioneer-summit/assets/img/gallery-3.jpeg`
+  - `https://aiml.pccoepune.com/ai-ml-pioneer-summit/assets/img/gallery-4.jpeg`
+  - `https://aiml.pccoepune.com/ai-ml-pioneer-summit/assets/img/winner.jpeg`
+  - `https://aiml.pccoepune.com/ai-ml-pioneer-summit/assets/img/first-runner-up.jpeg`
+  - `https://aiml.pccoepune.com/ai-ml-pioneer-summit/assets/img/second-runner-up.jpeg`
+- **Preserved Commented Resources (1)**:
+  - `https://aiml.pccoepune.com/ai-ml-pioneer-summit/assets/img/logo.jpeg`
+
+### 27. Student Corner — International Neural Network Society (INNS) (`international-neural-network-society.html`)
+- **Images (12)**:
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+  - `https://aiml.pccoepune.com/assets/images/Anuradha%20Thakare.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/faculty/jskulkarni.webp`
+  - `https://aiml.pccoepune.com/assets/images/faculty/puja.webp`
+  - `https://aiml.pccoepune.com/assets/images/inns/inns-event-1.webp`
+  - `https://aiml.pccoepune.com/assets/images/inns/inns-event-2.webp`
+  - `https://aiml.pccoepune.com/assets/images/inns/inns-event-4.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/shamal_dighole_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/rutuja_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/meet_shah_26-27.webp`
+- **Preserved Commented Resources (8)**:
+  - `https://aiml.pccoepune.com/assets/images/inns/inns-event-3.webp`
+  - `https://aiml.pccoepune.com/assets/images/inns/vaishnavi-chormale.webp`
+  - `https://aiml.pccoepune.com/assets/images/inns/ishita-dhindsa.webp`
+  - `https://aiml.pccoepune.com/assets/images/inns/pankaj-more.webp`
+  - `https://aiml.pccoepune.com/assets/images/inns/arpita-nair.webp`
+  - `https://aiml.pccoepune.com/assets/images/inns/ganesh-gaikwad.webp`
+  - `https://aiml.pccoepune.com/assets/images/inns/gaurav-tarate.webp`
+  - `https://aiml.pccoepune.com/assets/images/inns/varun-bhilare.webp`
+
+### 28. Student Corner — AAAI Student Chapter (`aaai-student-chapter.html`)
+- **Images (19)**:
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+  - `https://aiml.pccoepune.com/assets/images/faculty/jskulkarni.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/muskan_thakur_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/shruti_jahagirdar_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/meet_shah_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/aaa/artimas-prompt-relay-01.jpg`
+  - `https://aiml.pccoepune.com/assets/images/aaa/artimas-prompt-relay-02.jpg`
+  - `https://aiml.pccoepune.com/assets/images/aaa/artimas-prompt-relay-03.jpg`
+  - `https://aiml.pccoepune.com/assets/images/aaa/artimas-prompt-relay-04.jpg`
+  - `https://aiml.pccoepune.com/assets/images/aaa/artimas-prompt-relay-05.jpg`
+  - `https://aiml.pccoepune.com/assets/images/aaa/young-researchers-conference-01.jpg`
+  - `https://aiml.pccoepune.com/assets/images/aaa/young-researchers-conference-02.jpg`
+  - `https://aiml.pccoepune.com/assets/images/aaa/young-researchers-conference-03.jpg`
+  - `https://aiml.pccoepune.com/assets/images/aaa/young-researchers-conference-04.jpg`
+  - `https://aiml.pccoepune.com/assets/images/aaa/young-researchers-conference-05.jpg`
+  - `https://aiml.pccoepune.com/assets/images/aaa/aaai-student-chapter-induction-01.jpg`
+  - `https://aiml.pccoepune.com/assets/images/aaa/aaai-tech-talk-series-01.png`
+- **Preserved Commented Resources (2)**:
+  - `https://aiml.pccoepune.com/assets/images/aaa/harshal-raut.png`
+  - `https://assets10.lottiefiles.com/packages/lf20_zrqthn6o.json`
+
+### 29. Student Corner — IEEE CS Chapter (`ieee-cs-chapter.html`)
+- **Images (26)**:
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+  - `https://aiml.pccoepune.com/assets/images/faculty/santwana-gudadhe.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/kshitij_jadhav_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/arya_dhumal_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/shruti_jahagirdar_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/chirag_ferwani_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/vrushabh_hirap_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/ieee-cs/capture-the-flag-01.jpg`
+  - `https://aiml.pccoepune.com/assets/images/ieee-cs/capture-the-flag-02.jpg`
+  - `https://aiml.pccoepune.com/assets/images/ieee-cs/capture-the-flag-05.jpg`
+  - `https://aiml.pccoepune.com/assets/images/ieee-cs/capture-the-flag-06.jpg`
+  - `https://aiml.pccoepune.com/assets/images/ieee-cs/capture-the-flag-03.jpg`
+  - `https://aiml.pccoepune.com/assets/images/ieee-cs/capture-the-flag-04.jpg`
+  - `https://aiml.pccoepune.com/assets/images/ieee-cs/techxpune-25-01.jpg`
+  - `https://aiml.pccoepune.com/assets/images/ieee-cs/techxpune-25-02.jpg`
+  - `https://aiml.pccoepune.com/assets/images/ieee-cs/techxpune-25-03.jpg`
+  - `https://aiml.pccoepune.com/assets/images/ieee-cs/techxpune-25-04.jpg`
+  - `https://aiml.pccoepune.com/assets/images/ieee-cs/techxpune-25-05.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/ieee-cs/techxpune-25-06.jpg`
+  - `https://aiml.pccoepune.com/assets/images/ieee-cs/techxpune-25-07.jpg`
+  - `https://aiml.pccoepune.com/assets/images/ieee-cs/ieee-induction-01.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/ieee-cs/ieee-induction-02.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/ieee-cs/ieee-induction-03.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/ieee-cs/ieee-induction-04.jpeg`
+- **Preserved Commented Resources (3)**:
+  - `https://aiml.pccoepune.com/assets/images/ieee-cs/ananya-rajankar.png`
+  - `https://aiml.pccoepune.com/assets/images/ieee-cs/om-pangaokar.png`
+  - `https://assets10.lottiefiles.com/packages/lf20_zrqthn6o.json`
+
+### 30. Student Corner — IEEE CIS Chapter (`ieee-cis-chapter.html`)
+- **Images (23)**:
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+  - `https://aiml.pccoepune.com/assets/images/pallavi-dhade.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/debottam_debnath_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/anushka-shinde-26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/shruti_jahagirdar_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/chirag_ferwani_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/AIMSA-26/vrushabh_hirap_26-27.webp`
+  - `https://aiml.pccoepune.com/assets/images/ieee-cis/insightx-01.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/ieee-cis/insightx-02.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/ieee-cis/insightx-03.jpg`
+  - `https://aiml.pccoepune.com/assets/images/ieee-cis/insightx-04.jpg`
+  - `https://aiml.pccoepune.com/assets/images/ieee-cis/insightx-05.jpg`
+  - `https://aiml.pccoepune.com/assets/images/ieee-cis/iee-techxpune-25-01.jpg`
+  - `https://aiml.pccoepune.com/assets/images/ieee-cis/iee-techxpune-25-02.jpg`
+  - `https://aiml.pccoepune.com/assets/images/ieee-cis/iee-techxpune-25-03.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/ieee-cis/iee-techxpune-25-04.jpg`
+  - `https://aiml.pccoepune.com/assets/images/ieee-cis/iee-techxpune-25-05.jpg`
+  - `https://aiml.pccoepune.com/assets/images/ieee-cs/ieee-induction-01.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/ieee-cs/ieee-induction-02.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/ieee-cs/ieee-induction-03.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/ieee-cs/ieee-induction-04.jpeg`
+- **Preserved Commented Resources (3)**:
+  - `https://aiml.pccoepune.com/assets/images/ieee-cis/piysh-dashpute.png`
+  - `https://aiml.pccoepune.com/assets/images/ieee-cis/abhishek-nikam.png`
+  - `https://assets10.lottiefiles.com/packages/lf20_zrqthn6o.json`
+
+### 31. Industry Interaction — III Coordinator (`iii-coordinator.html`)
+- **Images (4)**:
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+  - `https://aiml.pccoepune.com/assets/images/sonal-gore.jpg`
+
+### 32. Industry Interaction — Industry Associations (`industry-associations.html`)
+- **Images (12)**:
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+  - `https://aiml.pccoepune.com/assets/images/Industry%20Interaction/dolphin-labs.png`
+  - `https://aiml.pccoepune.com/assets/images/Industry%20Interaction/hematite-infotech.png`
+  - `https://aiml.pccoepune.com/assets/images/Industry%20Interaction/switch.png`
+  - `https://aiml.pccoepune.com/assets/images/Industry%20Interaction/adyra.png`
+  - `https://aiml.pccoepune.com/assets/images/Industry%20Interaction/quantiphi.png`
+  - `https://aiml.pccoepune.com/assets/images/Industry%20Interaction/01-nvidia-logo-vert-500x200-2c50-d.png`
+  - `https://aiml.pccoepune.com/assets/images/Industry%20Interaction/Muks-Robotics.png`
+  - `https://aiml.pccoepune.com/assets/images/Industry%20Interaction/2895133.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Industry%20Interaction/logo-bharat-soft-sol.png`
+- **Preserved Commented Resources (1)**:
+  - `https://aiml.pccoepune.com/assets/images/Industry%20Interaction/robotics_2.jpg`
+
+### 33. Industry Interaction — Industrial Visits (`industrial-visits.html`)
+- **Images (19)**:
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+  - `https://aiml.pccoepune.com/assets/images/Industry%20Interaction/puncom-1.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Industry%20Interaction/puncom-2.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Industry%20Interaction/puncom-3.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Industry%20Interaction/puncom-4.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Industry%20Interaction/johari-digital-and-stpi-1.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Industry%20Interaction/johari-digital-and-stpi-2.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Industry%20Interaction/johari-digital-and-stpi-3.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Industry%20Interaction/johari-digital-and-stpi-4.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Industry%20Interaction/johari-digital-and-stpi-5.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Industry%20Interaction/isro%20and%20gvk%20visit/isro1.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Industry%20Interaction/isro%20and%20gvk%20visit/isro2.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Industry%20Interaction/isro%20and%20gvk%20visit/gvk1.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Industry%20Interaction/isro%20and%20gvk%20visit/gvk2.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Industry%20Interaction/Minda%20CREAT/IMG-20230413-WA0062.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Industry%20Interaction/Minda%20CREAT/IMG-20230413-WA0061.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Industry%20Interaction/Minda%20CREAT/IMG-20230413-WA0063.jpg`
+- **Preserved Commented Resources (1)**:
+  - `https://assets10.lottiefiles.com/packages/lf20_zrqthn6o.json`
+
+### 34. Industry Interaction — Industry Training (`industry-training.html`)
+- **Images (12)**:
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+  - `https://aiml.pccoepune.com/assets/images/Teaching%20Learning/Full%20Stack%20Logo.jpg`
+  - `https://aiml.pccoepune.com/assets/images/Teaching%20Learning/week1.png`
+  - `https://aiml.pccoepune.com/assets/images/Teaching%20Learning/week2.png`
+  - `https://aiml.pccoepune.com/assets/images/Teaching%20Learning/week3.png`
+  - `https://aiml.pccoepune.com/assets/images/faculty/Rajesh%20lomte.webp`
+  - `https://aiml.pccoepune.com/assets/images/Industry%20Training/salesforce-certified.png`
+  - `https://aiml.pccoepune.com/assets/images/Industry%20Training/marketing-cloud.png`
+  - `https://aiml.pccoepune.com/assets/images/Industry%20Training/sales-cloud.png`
+  - `https://aiml.pccoepune.com/assets/images/Industry%20Training/service-cloud.png`
+- **Preserved Commented Resources (1)**:
+  - `https://aiml.pccoepune.com/assets/images/Industry%20Interaction/Quantiphi/talk.jpg`
+
+### 35. Industry Interaction — Internships (`internships.html`)
+- **Images (13)**:
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+  - `https://aiml.pccoepune.com/assets/images/internships/shriniwas-kulkarni.webp`
+  - `https://aiml.pccoepune.com/assets/images/internships/manthan-barhate.jpg`
+  - `https://aiml.pccoepune.com/assets/images/internships/shravani-deshpande.webp`
+  - `https://aiml.pccoepune.com/assets/images/internships/santrupti.webp`
+  - `https://aiml.pccoepune.com/assets/images/internships/sambhav.webp`
+  - `https://aiml.pccoepune.com/assets/images/internships/parth.webp`
+  - `https://aiml.pccoepune.com/assets/images/internships/rushikesh.webp`
+  - `https://aiml.pccoepune.com/assets/images/internships/shailesh.webp`
+  - `https://aiml.pccoepune.com/assets/images/internships/minal.webp`
+  - `https://aiml.pccoepune.com/assets/images/internships/koustubh.webp`
+- **PDF Documents (3)**:
+  - `https://aiml.pccoepune.com/assets/docs/Internships/Internship%20Guidelines.pdf`
+  - `https://aiml.pccoepune.com/assets/docs/Internships/Int_1_Permission%20Letter%20for%20Internship.pdf`
+  - `https://aiml.pccoepune.com/assets/docs/Internships/Int_2_Parent%20Consent%20Form%20for%20%20Internship.pdf`
+- **Preserved Commented Resources (1)**:
+  - `https://aiml.pccoepune.com/assets/images/sonal-gore.jpg`
+
+### 36. Industry Interaction — Placement (`placement.html`)
+- **Images (6)**:
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+  - `https://aiml.pccoepune.com/assets/images/placement/barhate-vijay.jpg`
+  - `https://aiml.pccoepune.com/assets/images/placement/bhalge-sanika.jpeg`
+  - `https://aiml.pccoepune.com/assets/images/Industry%20Interaction/placement/batch-2025-placements-pccoe-aiml.webp`
+
+### 37. Student Satisfaction Index (`student-satisfaction-index.html`)
+- **Images (6)**:
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`
+  - `https://aiml.pccoepune.com/assets/images/student%20satisfaction%20report/students-satisfaction-index-2025-26-sem-I.png`
+  - `https://aiml.pccoepune.com/assets/images/student%20satisfaction%20report/students-satisfaction-index-2024-25-sem-I.png`
+  - `https://aiml.pccoepune.com/assets/images/student%20satisfaction%20report/students-satisfaction-index-2024-25-sem-II.png`
+
+### 38. Contact (`contact.html`)
+- **Images (3)**:
+  - `https://aiml.pccoepune.com/assets/images/fav/apple-icon-180x180.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-32x32.png`
+  - `https://aiml.pccoepune.com/assets/images/fav/favicon-16x16.png`

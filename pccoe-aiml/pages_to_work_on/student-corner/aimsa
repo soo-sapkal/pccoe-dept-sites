@@ -1,0 +1,2196 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>AiMSA - AI & ML Students Association | PCCOE Pune</title>
+    <meta name="description" content="Join AiMSA, the premier AI & ML student association at PCCOE Pune. Explore technical events, NVIDIA partnerships, industry connections & student development programs.">
+    <meta name="keywords" content="AiMSA, artificial intelligence students association, machine learning students, PCCOE Pune, NVIDIA student network, student clubs, faculty profiles, NAAC accreditation, NBA accreditation, student testimonials, academic calendar">
+
+    <link rel="stylesheet" type="text/css" href="assets/css/banner.css">
+ <!--<link href="http://www.pccoepune.com/imp-pccoe-style.css" rel="stylesheet">-->
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css" rel="stylesheet" />
+   <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/3.6.0/mdb.min.js"></script>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap" rel="stylesheet" />
+  <!-- MDB -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/3.6.0/mdb.min.css" rel="stylesheet" />
+  <!-- MDB -->
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <link rel="stylesheet" type="text/css" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/loader.css"> 
+  <link rel="apple-touch-icon" sizes="57x57" href="assets/images/fav/apple-icon-57x57.png">
+  <link rel="apple-touch-icon" sizes="60x60" href="assets/images/fav/apple-icon-60x60.png">
+  <link rel="apple-touch-icon" sizes="72x72" href="assets/images/fav/apple-icon-72x72.png">
+  <link rel="apple-touch-icon" sizes="76x76" href="assets/images/fav/apple-icon-76x76.png">
+  <link rel="apple-touch-icon" sizes="114x114" href="assets/images/fav/apple-icon-114x114.png">
+  <link rel="apple-touch-icon" sizes="120x120" href="assets/images/fav/apple-icon-120x120.png">
+  <link rel="apple-touch-icon" sizes="144x144" href="assets/images/fav/apple-icon-144x144.png">
+  <link rel="apple-touch-icon" sizes="152x152" href="assets/images/fav/apple-icon-152x152.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/fav/apple-icon-180x180.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/images/fav/android-icon-192x192.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/fav/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="assets/images/fav/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/images/fav/favicon-16x16.png">
+  <link rel="manifest" href="assets/images/fav/manifest.json">
+  <meta name="msapplication-TileColor" content="#ffffff">
+  <meta name="msapplication-TileImage" content="assets/images/fav/ms-icon-144x144.png">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet">
+  
+  <!-- Google tag (gtag.js) --> <script async src="https://www.googletagmanager.com/gtag/js?id=G-BSWGP8K1VK"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-BSWGP8K1VK'); </script>  
+  
+  
+    <!-- Tailwind -->
+    <link rel="stylesheet" href="https://unpkg.com/flowbite@1.5.5/dist/flowbite.min.css" />
+
+    <!-- Animate On Scroll Library(AOS) -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    <style>
+        .stud-container {
+            display: flex;
+            flex-direction: row;
+            margin-top: 0px;
+            justify-content: space-evenly;
+            flex-wrap: wrap;
+        }
+        
+        .stud_card {
+            width: 200px;
+            text-align: center;
+        }
+        
+        .flex {
+            flex-wrap: wrap
+        }
+    </style>
+</head>
+
+<body>
+    <!-- <div class="loading-screen" id="loader">-->
+<!--      <div class="loading-animation">-->
+<!--        <img src="https://computer.pccoepune.com/assets/loader/logo.png" alt="" class="logo">-->
+<!--        <div class="loading-bar"></div>-->
+<!--      </div>-->
+<!--    </div>-->
+      
+<!--        <script type="text/javascript">-->
+<!--  window.addEventListener('DOMContentLoaded',function () {-->
+<!--    console.log('DOMContentLoaded');-->
+<!--    document.getElementById('maindata').style.display='none';-->
+<!--  });-->
+<!--   window.addEventListener('load',function () {-->
+<!--    document.getElementById('loader').style.display='none';-->
+<!--    document.getElementById('maindata').style.display='block';-->
+<!--  });-->
+<!--</script>-->
+    <div id="maindata">
+        <!-- banner start here-->
+        <div class="wmh-top-strip">
+	<div class="container">		 
+		<div class="row">
+		
+			<div class="col-xs-12 col-sm-4 col-md-4 col-lg-4 px-15" style='padding-left: 15px;padding-right: 15px; display:flex;'>
+				<img src="assets/banner_img/telephone_icon.png" style="margin:5px"  class="eticon" width="12px" height="12px"> <a href="tel:+91-8087174347 "> +91 - 8087174347  </a>  | <img src="assets/banner_img/email_icon.png" style="margin:5px" class="eticon" width="12px" height="12px"> <a href="mailto:pccoeadmin@gmail.com"> pccoeadmin@gmail.com</a>
+			</div>
+			<div class="col-xs-12 col-sm-8 col-md-8 col-lg-8 px-15">
+				<div class="tright">
+					<a class="button ia-enq-btn blink" style="font-size:14px;" href="http://www.pccoepune.com/international-admissions.php" target="_blank">International Admission Enquiry</a> | <a class="button enq-btn blink" style="font-size:14px;" href="https://forms.zohopublic.in/dmteampcco1/form/PCETForm/formperma/tYvqjs2MVyQV3phz1vyaomCABN2zsmOV12BKDcKD3ck" target="_blank">Admission Enquiry</a> | <!--span><a href="http://www.pccoepune.com/kshitij-2023/" target="_blank">Kshitij</a></span> | <span><a href="http://sig.pccoepune.com/" target="_blank">SIG</a></span> | <span><a href="http://www.pccoepune.com/iic-home.php">IIC Cell</a></span--> <span><a href="http://www.pccoepune.com/faculty-training-opportunities.php">FTO</a></span> | <span><a href="http://www.pccoepune.com/nirf.php">NIRF</a></span> | <span><a href="https://www.aicte-india.org/feedback/index.php" target="_blank">AICTE Feedback</a></span>
+				</div>
+			</div> <div class="clearfix"></div>
+		
+		</div>
+	</div>
+</div>
+
+<div class="container">		 
+	<div class="row pt-10">
+	
+		<div class="col-xs-12 col-sm-2 col-md-2 col-lg-2 px-15 wmh-logo">
+			<a style="display:flex; justify-content:center;" href="http://www.pccoepune.com/"><img alt="PCCOE LOGO" class="wmh-img-rsp" src="assets/banner_img/pccoe-logo-new.webp" width="100px"></a>
+		</div>
+
+		<div class="col-xs-12 col-sm-8 col-md-8 col-lg-8 px-15">
+			<div class="wmh_header1" align="center">PIMPRI CHINCHWAD EDUCATION TRUST's</div>
+			<div class="wmh_header2" align="center">PIMPRI CHINCHWAD COLLEGE OF ENGINEERING</div>                				
+			<div class="wmh_para">
+				<i><span><strong>NBA</strong> Accredited</span> | <span><strong>NAAC</strong> Accredited with <strong>'A'</strong> Grade</span> | <span>An <strong>Autonomous</strong> Institute</span> | <span><strong>AICTE</strong> Approved</span> | <span>Permanently Affiliated to <strong>SPPU</strong>, Pune</span></i>
+			</div> 
+		</div>
+
+		<div class="col-xs-12 col-sm-2 col-md-2 col-lg-2 px-15 wmh-logo">
+			<div class="tright">
+				<a style="display:flex; justify-content:center;" href="http://pcet.org.in/" target="_blank"><img src="assets/banner_img/pcet-trust-logo-new.webp" class="wmh-img-rsp" alt="PCET TRUST LOGO" width="100px"></a>
+			</div>
+		</div> <div class="clearfix"></div>
+		
+		<div class="row">
+			
+			
+			
+			<div class="col-md-12">
+                    <div class="text-center">
+                        <h5 class="mb-2 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">Department of Computer Science & Engineering (AIML)</h5>
+                    </div>
+                </div>
+				
+			
+		
+		</div>
+		
+	</div>
+</div>
+
+<div class="pccoe-sm-bar">
+	<a href="https://www.facebook.com/pages/PCCOE/725095680876531" target="_blank" class="facebook"><img src="assets/banner_img/pccoe_facebook_social_icon.webp" class="img-responsive iconspin" width="30" height="30"></a>
+	<a href="https://www.linkedin.com/company/pccoe-pune?trk=biz-companies-cym" target="_blank" class="linkedin"><img src="assets/banner_img/pccoe_linkedin_social_icon.webp" class="img-responsive iconspin" width="30" height="30"></a>
+	<a href="https://twitter.com/pccoe_pune" target="_blank" class="twitter"><img src="assets/banner_img/pccoe_twitter_social_icon.webp" class="img-responsive iconspin" width="30" height="30"></a>
+	<a href="https://www.instagram.com/pccoepune/" target="_blank" class="instagram"><img src="assets/banner_img/pccoe_instagram_social_icon.webp" class="img-responsive iconspin" width="30" height="30"></a>
+	<a href="https://www.youtube.com/channel/UCQiPDETOiteTLmAvvPk1WjA" target="_blank" class="youtube"><img src="assets/banner_img/pccoe_youtube_social_icon.webp" class="img-responsive iconspin" width="30" height="30"></a>
+</div>        <!-- banner ends here -->
+
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand-lg navbar-light bg-info" style='padding:0' id="nav">
+    <!-- Container wrapper -->
+    <div class="container-fluid">
+        <!-- Toggle button -->
+        <button class="navbar-toggler" type="button" data-mdb-toggle="collapse" data-mdb-target="#navbarCenteredExample"
+            aria-controls="navbarCenteredExample" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="fas fa-bars"></i>
+        </button>
+        <!-- Collapsible wrapper -->
+        <div class="collapse visible navbar-collapse justify-content-center" id="navbarCenteredExample">
+            <!-- Left links -->
+            <ul class="navbar-nav mb-1 mb-lg-0">
+                <li class="hover-underline-animation nav-item text-red-600">
+                    <a class="nav-link active text-uppercase text-light" aria-current="page"
+                        href="./"><strong>Home</strong></a>
+                </li>
+                <!-- Navbar dropdown -->
+                <li class="hover-underline-animation nav-item dropdown">
+                    <a class="nav-link text-uppercase dropdown-toggle text-light about_link" href="about"
+                        id="navbarDropdown" role="button" data-mdb-toggle="dropdown" aria-expanded="false">
+                        About us
+                    </a>
+                    <!-- Dropdown menu -->
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <li>
+                            <a class="dropdown-item" href="about">About Department</a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="aiml-hod">HOD Desk</a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="BOS">Board Of Studies</a>
+                        </li>
+                    </ul>
+                </li>
+                <li class="hover-underline-animation nav-item dropdown">
+                    <a class="nav-link text-uppercase dropdown-toggle text-light about_link" href="faculty-profile"
+                        id="navbarDropdown" role="button" data-mdb-toggle="dropdown" aria-expanded="false">
+                        People
+                    </a>
+                    <!-- Dropdown menu -->
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <li>
+                            <a class="dropdown-item" href="faculty-profile">Faculty Profile</a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="admin-staff">Admin Staff Profile</a>
+                        </li>
+                    </ul>
+                </li>
+                <li class="hover-underline-animation nav-item dropdown">
+                    <strong> <a class="nav-link dropdown-toggle  about_link text-light text-uppercase"
+                            aria-current="page" href="B-tech-aiml" id="navbarDropdown" role="button"
+                            data-mdb-toggle="dropdown" aria-expanded="false">Academics</a></strong>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <li>
+                            <a class="dropdown-item" href="academic-coordinator">Academic Coordinator</a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="teaching-learning">Teaching Learning</a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="academic-calendar">Academic calendar</a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="syllabus">Syllabus</a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="academic-results">Academic Results</a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="co-teaching-programs">Co-Teaching Programs with Industry</a>
+                        </li>
+						
+						<!--<li>
+                            <a class="dropdown-item" href="circular">Circular</a>
+                        </li>-->
+
+                        <!-- <li>
+                            <a class="dropdown-item" href="academic-outcomes">Academic Outcomes</a>
+                        </li> -->
+
+
+                        <!-- <li>
+                                        <a class="dropdown-item" href="M. Tech computer engg">M. Tech Computer Engineering</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="Ph. D computer engg">Ph. D Computer Engineering</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="B. Tech computer engg(Marathi)">B. Tech Computer Engineering(Marathi)</a>
+                                    </li> -->
+                    </ul>
+                </li>
+                <li class="hover-underline-animation nav-item dropdown">
+
+                    <a class="nav-link dropdown-toggle text-light about_link text-uppercase" href="" id="navbarDropdown"
+                        role="button" data-mdb-toggle="dropdown" aria-expanded="false">
+                        research
+                    </a>
+                    <!-- Dropdown menu -->
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <li>
+                            <a class="dropdown-item text-lg-start" href="research-area-sigs">Research And Innovation Coordinator</a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="research-publication">Research Paper Publication</a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="book-publication">Book Publication</a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="intellectual-property-rights">Intellectual Property Rights
+                            </a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="research-funding">Research Funding</a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="consultancy-sponsored-projects">Consultancy/Sponsored
+                                Projects</a>
+                        </li>
+                        <!-- <li>
+                            <a class="dropdown-item" href="stud-achievements">Student Achievements</a>
+                        </li> -->
+                        <li>
+                            <a class="dropdown-item" href="specialized-labs">Specialized Labs</a>
+                        </li>
+                    </ul>
+                </li>
+                <li class="hover-underline-animation nav-item dropdown">
+                    <a class="nav-link dropdown-toggle text-light about_link text-uppercase" href="student-dev-welfare"
+                        id="navbarDropdown" role="button" data-mdb-toggle="dropdown" aria-expanded="false">
+                        Student Corner
+                    </a>
+                    <!-- Dropdown menu -->
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <li>
+                            <a class="dropdown-item" href="student-dev-welfare"> Student Development and Welfare </a>
+                        </li>
+						
+						<li>
+                            <a class="dropdown-item" href="aimsa"> AiMSA (Student Association) </a>
+                        </li>
+						
+						<li>
+                            <a class="dropdown-item" href="geeks-for-geeks"> GeeksforGeeks Campus Body </a>
+                        </li>
+
+                        <li>
+                            <a class="dropdown-item" href="abhyudaya">Abhyudaya E-Cell</a>
+                        </li>
+						
+						
+						
+                        <!-- <li>
+                                        <a class="dropdown-item" href="opportunities">Opportunities</a>
+                                    </li> -->
+									
+									
+                       <!-- <li>
+                            <a class="dropdown-item" target="_blank" href="">Professional Body Student Chapters</a>
+                        </li>-->
+                        <!-- <li>
+                                        <a class="dropdown-item" href="awards"> Awards </a>
+                                    </li> -->
+                        <li>
+                            <a class="dropdown-item" href="stud-activities">Student Activities</a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="stud-achievements">Student Achievement</a>
+                        </li>												 
+						<li>                            
+							<a class="dropdown-item" href="https://aiml.pccoepune.com/ai-ml-pioneer-summit/index.html">AI/ML Pioneer Summit</a>
+						</li>
+						<li>
+                            <a class="dropdown-item" href="inns">International Neural Network Society (INNS)</a>
+                        </li>
+						<li>
+                            <a class="dropdown-item" href="aaai-student-chapter">AAAI Student Chapter</a>
+                        </li>
+						
+						<li>
+                            <a class="dropdown-item" href="ieee-cs">IEEE CS Chapter</a>
+                        </li>
+						<li>
+                            <a class="dropdown-item" href="ieee-cis">IEEE CIS Chapter</a>
+                        </li>
+                    </ul>
+                </li>
+                <li class="hover-underline-animation nav-item dropdown">
+                <a class="nav-link dropdown-toggle text-light about_link text-uppercase" href="student-dev-welfare"
+                        id="navbarDropdown" role="button" data-mdb-toggle="dropdown" aria-expanded="false">
+                        INDUSTRY INTERACTION
+                    </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+
+                            <li>
+                            <a class="dropdown-item" href="iii-coordinator">III Coordinator</a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item" href="industry-association">Industry Associations</a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item" href="industry-visit">Industrial Visits</a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item" href="industry-training">Industry Training</a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item" href="internship">Internships</a>
+                            </li>							
+							<li>
+                                <a class="dropdown-item" href="placement">Placement</a>
+                            </li>
+                            </ul>
+                </li>
+                <li class="nav-item">
+                    <strong> <a class="hover-underline-animation  nav-link  text-light text-uppercase"
+                            aria-current="page" href="student-satisfaction">STUDENT SATISFACTION INDEX</a></strong>
+                </li>
+                <!-- <li class="nav-item">
+                                <a class="nav-link dropdown-toggle text-light about_link text-uppercase" href="industry-interaction" id="navbarDropdown"
+                                    role="button" data-mdb-toggle="dropdown" aria-expanded="false">
+                                    INDUSTRY INTERACTION
+                                </a>                                
+                                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                    <li>
+                                        <a class="dropdown-item" href="placements">Placements</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="internships">Internships</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="alumini">Alumni</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="industrial">Industrial Visits and Training Program</a>
+                                    </li>
+                                </ul>
+                            </li> -->
+                <li class="nav-item">
+                    <strong> <a class="hover-underline-animation  nav-link  text-light text-uppercase"
+                            aria-current="page" href="contact">contact</a></strong>
+                </li>
+            </ul>
+            <!-- Left links -->
+        </div>
+        <!-- Collapsible wrapper -->
+    </div>
+    <!-- Container wrapper -->
+</nav>
+        <div class="container-fluid ">
+            <div class="col-md-12">
+                <br>
+                <center>
+                    <h3 style="margin-top: 15px;"></h3>
+                    <!-- <hr style="height: 3px;margin-top: 5px" width="10%;"> -->
+                </center>
+            </div>
+            <div class="row">
+                <div class="col-md-3" data-aos="zoom-in">
+                    <!-- <div class="col-md-3" data-aos="zoom-in"> -->
+
+<aside class="w-100" aria-label="Sidebar">
+  <div class="overflow-y-auto mt-2 p-2 bg-white shadow-md rounded dark:bg-gray-800">
+    <h6 class="card-header text-light bg-info text-uppercase"><b>Department of Computer Science &
+        Engineering(AI & ML)</b></h6>
+    <ul class="space-y-2">
+      <!-- HOME TAB -->
+      <li class="border-b border-gray-200 dark:border-gray-700">
+        <a href="index"
+          class="flex items-center p-3 text-base font-normal text-gray-900 rounded-lg dark:text-white hover:bg-gray-100 dark:hover:bg-gray-700">
+          <span class="ml-3 font-semibold">Home</span>
+        </a>
+      </li>
+      <!-- ABOUT TAB -->
+      <li class="border-b border-gray-200 dark:border-gray-700">
+        <button type="button"
+          class="flex items-center p-2 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700"
+          aria-controls="dropdown-about" data-collapse-toggle="dropdown-about">
+          <span class="flex-1 ml-3 text-left whitespace-nowrap font-semibold" sidebar-toggle-item>About
+            us</span>
+          <svg sidebar-toggle-item class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"
+            xmlns="http://www.w3.org/2000/svg">
+            <path fill-rule="evenodd"
+              d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"
+              clip-rule="evenodd"></path>
+          </svg>
+        </button>
+        <ul id="dropdown-about" class="hidden pl-3 py-2 space-y-2">
+          <li>
+            <a href="about"
+              class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">About
+              Department</a>
+          </li>
+          <li>
+            <a href="aiml-hod"
+              class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">HOD
+              Desk</a>
+          </li>
+          <li>
+            <a href="BOS"
+              class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">Board
+              Of Studies</a>
+          </li>
+        </ul>
+      </li>
+      <!-- PEOPLE TAB -->
+      <li class="border-b border-gray-200 dark:border-gray-700">
+        <button type="button"
+          class="flex items-center p-2 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700"
+          aria-controls="dropdown-people" data-collapse-toggle="dropdown-people">
+          <span class="flex-1 ml-3 text-left whitespace-nowrap font-semibold" sidebar-toggle-item>People</span>
+          <svg sidebar-toggle-item class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"
+            xmlns="http://www.w3.org/2000/svg">
+            <path fill-rule="evenodd"
+              d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"
+              clip-rule="evenodd"></path>
+          </svg>
+        </button>
+        <ul id="dropdown-people" class="hidden pl-3 py-2 space-y-2">
+          <li>
+            <a href="faculty-profile"
+              class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">Faculty
+              Profile</a>
+          </li>
+          <li>
+            <a href="admin-staff"
+              class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">Admin
+              Staff Profile</a>
+          </li>
+        </ul>
+      </li>
+      <!-- ACADAMIC TAB -->
+      <li class="border-b border-gray-200 dark:border-gray-700">
+        <button type="button"
+          class="flex items-center p-2 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700"
+          aria-controls="dropdown-Academics" data-collapse-toggle="dropdown-Academics">
+          <span class="flex-1 ml-3 text-left whitespace-nowrap font-semibold" sidebar-toggle-item>Academics</span>
+          <svg sidebar-toggle-item class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"
+            xmlns="http://www.w3.org/2000/svg">
+            <path fill-rule="evenodd"
+              d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"
+              clip-rule="evenodd"></path>
+          </svg>
+        </button>
+        <ul id="dropdown-Academics" class="hidden pl-3 py-2 space-y-2">
+          <li>
+            <a href="academic-coordinator"
+              class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">Academic
+              Coordinator</a>
+          </li>
+          <li>
+            <a href="teaching-learning"
+              class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">Teaching
+              Learning</a>
+          </li>
+
+          <li>
+            <a href="academic-calendar"
+              class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">Academic
+              calendar</a>
+          </li>
+
+          <li>
+            <a href="syllabus"
+              class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">Syllabus</a>
+          </li>
+          <li>
+            <a href="academic-results"
+              class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">Academic
+              Results</a>
+          </li>
+
+          <li>
+            <a href="co-teaching-programs"
+              class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">Co-Teaching
+              Programs with Industry</a>
+          </li>
+		  
+		  <!--li>
+            <a href="circular"
+              class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">Circular </a>
+          </li-->
+
+          <!-- <li>
+                 <a href="#" class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">Billing</a>
+               </li>
+               <li>
+                 <a href="#" class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">Invoice</a>
+               </li> -->
+        </ul>
+      </li>
+
+      <!-- RESEARCH TAB -->
+      <li class="border-b border-gray-200 dark:border-gray-700">
+        <button type="button"
+          class="flex items-center p-2 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700"
+          aria-controls="dropdown-Research" data-collapse-toggle="dropdown-Research">
+          <span class="flex-1 ml-3 text-left whitespace-nowrap font-semibold" sidebar-toggle-item>Research</span>
+          <svg sidebar-toggle-item class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"
+            xmlns="http://www.w3.org/2000/svg">
+            <path fill-rule="evenodd"
+              d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"
+              clip-rule="evenodd"></path>
+          </svg>
+        </button>
+        <ul id="dropdown-Research" class="hidden pl-3 py-2 space-y-2">
+          <li>
+            <a href="research-area-sigs"
+              class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">Research
+              and Innovation Coordinator</a>
+          </li>
+          <li>
+            <a href="research-publication"
+              class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">Research
+              Publication</a>
+          </li>
+
+          <li>
+            <a href="book-publication"
+              class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">Book
+              Publication</a>
+          </li>
+
+          <li>
+            <a href="intellectual-property-rights"
+              class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">Intellectual
+              Property Rights </a>
+          </li>
+          <li>
+            <a href="research-funding"
+              class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">Research
+              Funding</a>
+          </li>
+          <li>
+            <a href="consultancy-sponsored-projects"
+              class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">Consultancy/Sponsored
+              Projects</a>
+          </li>
+          <!-- <li>
+                <a href="#" class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">Student Achievements</a>
+              </li> -->
+          <li>
+            <a href="specialized-labs"
+              class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">Specialized
+              Labs</a>
+          </li>
+        </ul>
+      </li>
+
+      <!-- STUDENT CORNER -->
+      <li class="border-b border-gray-200 dark:border-gray-700">
+        <button type="button"
+          class="flex items-center p-2 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700"
+          aria-controls="dropdown-Student" data-collapse-toggle="dropdown-Student">
+          <span class="flex-1 ml-3 text-left whitespace-nowrap font-semibold" sidebar-toggle-item>Student
+            Corner</span>
+          <svg sidebar-toggle-item class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"
+            xmlns="http://www.w3.org/2000/svg">
+            <path fill-rule="evenodd"
+              d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"
+              clip-rule="evenodd"></path>
+          </svg>
+        </button>
+        <ul id="dropdown-Student" class="hidden pl-3 py-2 space-y-2">
+          <li>
+            <a href="student-dev-welfare"
+              class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">
+              Student Development and Welfare</a>
+          </li>
+          <li>
+            <a href="aimsa"
+              class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">
+              AiMSA</a>
+          </li>
+          <li>
+            <a href="geeks-for-geeks"
+              class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">
+              GFG Student Chapter</a>
+          </li>
+          <li>
+            <a href="abhyudaya"
+              class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">
+              Abhyudaya E-Cell</a>
+          </li>
+          <li>
+            <a href="stud-activities"
+              class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">
+              Student Activities</a>
+          </li>
+          <li>
+            <a href="stud-achievements"
+              class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">
+              Student Achievements</a>
+          </li>		  		  <li>            <a href="ai-ml-pioneer-summit/index.html"              class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">              AI/ML Pioneer Summit</a>          </li>		  		  <li>            <a href="inns"              class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">              INNS</a>          </li>
+		  
+		   <li>
+            <a href="aaai-student-chapter"
+              class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">
+              AAAI Student Chapter</a>
+          </li>
+		   <li>
+            <a href="ieee-cs"
+              class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">
+              IEEE CS Chapter</a>
+          </li>
+		  <li>
+            <a href="ieee-cis"
+              class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">
+              IEEE CIS Chapter</a>
+          </li>
+		  
+		  
+		  
+        </ul>
+      </li>
+      <!-- INDUSTRY INTERACTION TAB -->
+      <li class="border-b border-gray-200 dark:border-gray-700">
+        <button type="button"
+          class="flex items-center p-2 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700"
+          aria-controls="dropdown-Industry" data-collapse-toggle="dropdown-Industry">
+          <span class="flex-1 ml-3 text-left whitespace-nowrap font-semibold" sidebar-toggle-item>
+            Industry Interaction</span>
+          <svg sidebar-toggle-item class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"
+            xmlns="http://www.w3.org/2000/svg">
+            <path fill-rule="evenodd"
+              d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"
+              clip-rule="evenodd"></path>
+          </svg>
+        </button>
+        <ul id="dropdown-Industry" class="hidden pl-3 py-2 space-y-2">
+          <li>
+            <a href="iii-coordinator"
+              class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">
+              III Coordinator</a>
+          </li>
+          <li>
+            <a href="industry-association"
+              class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">
+              Industry Associations</a>
+          </li>
+          <li>
+            <a href="industry-visit"
+              class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">
+              Industrial Visits</a>
+          </li>
+          <li>
+            <a href="industry-training"
+              class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">
+              Industry Training</a>
+          </li>
+          <li>
+            <a href="internship"
+              class="flex items-center p-2 pl-11 w-full text-base font-normal text-gray-900 rounded-lg transition duration-75 group hover:bg-gray-100 dark:text-white dark:hover:bg-gray-700">
+              Internships</a>
+          </li>
+        </ul>
+      <li class="border-b border-gray-200 dark:border-gray-700">
+        <a href="student-satisfaction"
+          class="flex items-center p-2 text-base font-normal text-gray-900 rounded-lg dark:text-white hover:bg-gray-100 dark:hover:bg-gray-700">
+          <span class="flex-1 ml-3 text-left whitespace-nowrap font-semibold">Student Satisfaction</span>
+        </a>
+      </li>
+	  <li class="border-b border-gray-200 dark:border-gray-700">
+        <a href="staff-satisfaction"
+          class="flex items-center p-2 text-base font-normal text-gray-900 rounded-lg dark:text-white hover:bg-gray-100 dark:hover:bg-gray-700">
+          <span class="flex-1 ml-3 text-left whitespace-nowrap font-semibold">Staff Satisfaction</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+</aside>
+
+<!-- <div class="row">
+       <div class="col-md-12">
+         <div class="card">
+           <h6 class="card-header text-light bg-info text-uppercase"><b>COMPUTER DEPARTMENT</b></h6>
+           <div class="accordion accordion-flush" id="accordionFlushExample">
+             HOME TAB
+             <div class="accordion-item">
+               <h2 class="accordion-header" id="flush-headingOne">
+                 <button class="accordion-button collapsed hover-shadow" type="button" data-mdb-toggle="collapse" data-mdb-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne" onclick="window.open('./','_self');">
+                   <strong>Home</strong>
+                 </button>
+               </h2>
+             </div>
+             ABOUT TAB
+             <div class="accordion-item">
+               <h2 class="accordion-header" id="flush-headingTwo">
+                 <button class="accordion-button collapsed hover-shadow" type="button" data-mdb-toggle="collapse" data-mdb-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+                   <strong>About us</strong>
+                 </button>
+               </h2>
+               <div id="flush-collapseTwo" class="accordion-collapse collapse" aria-labelledby="flush-headingTwo" data-mdb-parent="#accordionFlushExample">
+                 <div class="accordion-body">
+                   <ul>
+                     <li class="sidenav-item text-info"><a class=" text-info sidenav-link" href="about">About Department</a></li>
+                     <li class="sidenav-item text-info"><a class=" text-info" href="computer-hod">HOD Desk</a></li>
+                     <li class="sidenav-item text-info"><a class=" text-info" href="BOS">Board Of Studies </a></li>
+
+                   </ul>
+                 </div>
+               </div>
+             </div>
+             PEOPLE TAB
+             <div class="accordion-item">
+               <h2 class="accordion-header" id="flush-headingThree">
+                 <button class="accordion-button collapsed hover-shadow" type="button" data-mdb-toggle="collapse" data-mdb-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+                   <strong>People</strong>
+                 </button>
+               </h2>
+               <div id="flush-collapseThree" class="accordion-collapse collapse" aria-labelledby="flush-headingThree" data-mdb-parent="#accordionFlushExample">
+                 <div class="accordion-body">
+                   <ul>
+                     <li class="sidenav-item text-info"><a class=" text-info sidenav-link" href="faculty-profile">Faculty Profile</a></li>
+                     <li class="sidenav-item text-info"><a class=" text-info" href="admin-staff-profile">Admin
+                         Profile</a></li>
+
+                   </ul>
+                 </div>
+               </div>
+             </div>
+             ACADAMIC TAB
+             <div class="accordion-item">
+               <h2 class="accordion-header" id="flush-headingFour">
+                 <button class="accordion-button collapsed hover-shadow" type="button" data-mdb-toggle="collapse" data-mdb-target="#flush-collapseFour" aria-expanded="false" aria-controls="flush-collapseFour">
+                   <strong>Academics</strong>
+                 </button>
+               </h2>
+               <div id="flush-collapseFour" class="accordion-collapse collapse" aria-labelledby="flush-headingFour" data-mdb-parent="#accordionFlushExample">
+                 <div class="accordion-body">
+                   <ul>
+                     <li class="sidenav-item text-info">
+                       <a class=" text-info sidenav-link" href="B-tech-comp">B. Tech Computer Engineering</a>
+                     </li>
+                     <li class="sidenav-item text-info">
+                       <a class=" text-info sidenav-link" href="M. Tech computer engg">M. Tech Computer Engineering</a>
+                     </li>
+                     <li class="sidenav-item text-info">
+                       <a class=" text-info sidenav-link" href="Ph. D computer engg">Ph. D Computer Engineering</a>
+                     </li>
+                     <li class="sidenav-item text-info">
+                       <a class=" text-info sidenav-link" href="B. Tech computer engg(Marathi)">B. Tech Computer Engineering(Marathi)</a>
+                     </li>
+
+                   </ul>
+                 </div>
+               </div>
+             </div>
+             RESEARCH TAB
+             <div class="accordion-item">
+               <h2 class="accordion-header" id="flush-headingFive">
+                 <button class="accordion-button collapsed hover-shadow" type="button" data-mdb-toggle="collapse" data-mdb-target="#flush-collapseFive" aria-expanded="false" aria-controls="flush-collapseFive">
+                   <strong>Research</strong>
+                 </button>
+               </h2>
+               <div id="flush-collapseFive" class="accordion-collapse collapse" aria-labelledby="flush-headingFive" data-mdb-parent="#accordionFlushExample">
+                 <div class="accordion-body">
+                   <ul>
+                     <li class="sidenav-item text-info text-uppercase"><a class=" text-info sidenav-link" href="research-area-sigs">research area sigs</a></li>
+                     <li class="sidenav-item text-info"><a class=" text-info" href="publication">PUBLICATION</a></li>
+                     <li class="sidenav-item text-info"><a class=" text-info" href="intellectual-property-rights">INTELLECTUAL PROPERTY RIGHTS
+                       </a></li>
+                     <li class="sidenav-item text-info"><a class=" text-info" href="research-funding">RESEARCH FUNDING
+                       </a></li>
+                     <a class=" text-info" href="consultancy-sponsored-projects">CONSULTANCY/SPONSORED PROJECTS
+                     </a></li>
+                     <li class="text-info">
+                       <a class=" text-info text-uppercase" href="student-achivements">student achivements
+                       </a>
+                     </li>
+                     <li class="text-info">
+                       <a class=" text-info text-uppercase" href="specialized-labs">specialized labs
+                       </a>
+                     </li>
+                   </ul>
+                 </div>
+               </div>
+             </div>
+             STUDENT CORNER
+             <div class="accordion-item">
+               <h2 class="accordion-header" id="flush-headingSix">
+                 <button class="accordion-button collapsed hover-shadow" type="button" data-mdb-toggle="collapse" data-mdb-target="#flush-collapseSix" aria-expanded="false" aria-controls="flush-collapseSix">
+                   <strong>Student Corner</strong>
+                 </button>
+               </h2>
+               <div id="flush-collapseSix" class="accordion-collapse collapse" aria-labelledby="flush-headingSix" data-mdb-parent="#accordionFlushExample">
+                 <div class="accordion-body">
+                   <ul>
+                     <li class="sidenav-item text-info"><a class=" text-info sidenav-link" href="student-dev-welfare">Student Development and Welfare
+                       </a></li>
+                     <li class="sidenav-item text-info"><a class=" text-info" href="opportunities">Opportunities
+                       </a></li>
+                     <li class="sidenav-item text-info"><a class=" text-info" href="prof-body-stud-chapters">Professional Body Student Chapters
+                       </a></li>
+                     <li class="sidenav-item text-info"><a class=" text-info" href="awards">Awards
+                       </a></li>                  
+                     </a></li>
+                     <li class="sidenav-item text-info"><a class=" text-info" href="stud-activities">Student Activities
+                       </a></li>
+                     <li class="sidenav-item text-info"><a class=" text-info" href="contact"> Student Achievement
+                       </a></li>
+                   </ul>
+                 </div>
+               </div>
+             </div>
+             PLACEMENT TAB
+             <div class="accordion-item">
+               <h2 class="accordion-header" id="flush-headingSeven">
+                 <button class="accordion-button collapsed hover-shadow" type="button" data-mdb-toggle="collapse" data-mdb-target="#flush-collapseSeven" aria-expanded="false" aria-controls="flush-collapseSeven">
+                   <strong>Placements</strong>
+                 </button>
+               </h2>
+               <div id="flush-collapseSeven" class="accordion-collapse collapse" aria-labelledby="flush-headingSeven" data-mdb-parent="#accordionFlushExample">
+                 <div class="accordion-body">
+                   <ul>
+                     <li class="sidenav-item text-info"><a class=" text-info sidenav-link" href="placements">Placements
+                       </a></li>
+                     <li class="sidenav-item text-info"><a class=" text-info" href="internships">Internships
+                       </a></li>
+                     <li class="sidenav-item text-info"><a class=" text-info" href="alumini">
+                         Alumni
+                       </a></li>
+                     <li class="sidenav-item text-info"><a class=" text-info" href="industrial">Industrial Visits and Training Programs
+
+
+                       </a></li>
+
+                   </ul>
+                 </div>
+               </div>
+             </div>
+             ACADAMIC TAB
+             <div class="accordion-item">
+               <h2 class="accordion-header" id="flush-headingFour">
+                 <button class="accordion-button collapsed hover-shadow" type="button" data-mdb-toggle="collapse" data-mdb-target="#flush-collapseFour" aria-expanded="false" aria-controls="flush-collapseFour" onclick="window.open('http://www.pccoepune.com/international-relations.php');">
+                   <strong>International Relations</strong>
+                 </button>
+               </h2>
+             </div>
+           </div>
+         </div>
+       </div>
+     </div> -->
+
+<div class="col-md-12" style="margin-top:20px">
+  <div class="card ml-2">
+    <h6 class="card-header text-light bg-info text-uppercase"><b>Important Links</b></h6>
+    <div class="card-body">
+      <marquee width="100%" direction="up" scrollamount="3" onMouseOver="this.stop()" onMouseOut="this.start()">
+        <a href="https://www.aicte.gov.in/schemes" target="_blank">
+          <div class="links mx-2 my-3">
+            <div class="p-3">AICTE Funding Scheme</div>
+          </div>
+        </a>
+		<a href="http://www.unipune.ac.in/" target="_blank">
+          <div class="links mx-2 my-3">
+            <div class="p-3">Savitribai Phule Pune University</div>
+          </div>
+        </a>
+        <a href="http://www.pccoepune.com/" target="_blank">
+          <div class="links mx-2 my-3">
+            <div class="p-3">Pimpri Chinchwad College Of Engineering</div>
+          </div>
+        </a>
+        <a href="https://www.aicte-india.org/" target="_blank">
+          <div class="links mx-2 my-3">
+            <div class="p-3">All India Council for Technical Education</div>
+          </div>
+        </a>
+        <a href="https://pcu.edu.in/" target="_blank">
+          <div class="links mx-2 my-3">
+            <div class="p-3">Pimpri Chinchwad University</div>
+          </div>
+        </a>
+        <a href="https://dst.gov.in/" target="_blank">
+          <div class="links mx-2 my-3">
+            <div class="p-3">Department of Science and Technology</div>
+          </div>
+        </a>
+        <!-- <a href="https://computer.pccoepune.com/nba-docs">
+               <div class="links mx-2 my-3">
+                 <div class="p-3"> NBA Documents</div>
+               </div>
+             </a> -->
+      </marquee>
+    </div>
+  </div>
+
+  <!-- <div class="card ml-2">
+      <div class="flex items-center justify-center bg-info">
+        <h5 class="card-header text-light text-uppercase"><b>Vistors Count :</b></h5>
+        <a href="https://www.freecounterstat.com" title="website counter"><img
+            src="https://counter4.optistats.ovh/private/freecounterstat.php?c=6sd7blzj6cde5byrawufyddxfhcxmlzm"
+            border="0" title="website counter" alt="website counter"></a>
+      </div>
+
+    </div> -->
+</div>
+
+<div class="col-md-12" style="margin-top:30px">
+  <div class="card">
+    <h6 class="card-header text-light bg-info text-uppercase"><b>Video Section</b></h6>
+    <div class="card-body">
+
+      <a href="https://drive.google.com/file/d/1_IItQfIKuRyARV58DSNJiU2TV9LfFAt2/view?usp=drive_link" target="_blank">
+        <div class="card  hover-shadow" style="margin: 30px 0;">
+          <iframe src="https://drive.google.com/file/d/1_IItQfIKuRyARV58DSNJiU2TV9LfFAt2/preview">
+          </iframe>
+          <div class="card-body">
+            <h5 class="card-title" style="color:black;">
+              <center><b>ARTIMAS 2024</b></center>
+            </h5>
+
+          </div>
+        </div>
+      </a>
+
+      <a href="https://drive.google.com/file/d/17Te-rBdNtFqrdw_ik_OVaphNV9ySGe3A/view?usp=drivesdk" target="_blank">
+        <div class="card  hover-shadow" style="margin: 30px 0;">
+          <iframe src="https://drive.google.com/file/d/17Te-rBdNtFqrdw_ik_OVaphNV9ySGe3A/preview">
+          </iframe>
+          <div class="card-body">
+            <h5 class="card-title" style="color:black;">
+              <center><b>ARTIMAS 2023</b></center>
+            </h5>
+
+          </div>
+        </div>
+      </a>
+
+
+      <!-- <a href="https://www.youtube.com/embed/eYlLB8Pz87s" target="_blank">
+             <div class="card  hover-shadow" style="margin: 30px 0;">
+               <iframe src="https://www.youtube.com/embed/eYlLB8Pz87s">
+               </iframe>
+               <div class="card-body">
+                 <h5 class="card-title">ACM PCL 2.0</h5>
+
+               </div>
+             </div>
+           </a> -->
+
+
+    </div>
+  </div>
+</div>
+<!-- </div> -->                </div>
+                <div class="col-md-9">
+                    <div class="card">
+                        <h6 class="card-header text-light bg-info"><b> AiMSA (Artificial Intelligence and Machine learning Students Association)</b></h6>
+                        <div class="flex p-3" style='justify-content:space-evenly'>
+                            <div class="p-3">
+
+                                <!-- Main Responsive Section -->
+                                <div class="flex flex-col-reverse md:flex-row items-center justify-between gap-6">
+
+                                    <!-- Text -->
+                                    <div class="w-full md:w-[70%] text-justify" data-aos="fade-down">
+
+                                        <b>
+                                            <a href="https://www.pccoeaimsa.org/" target="_blank" style="color:blue;">
+                                                AiMSA
+                                            </a>
+                                        </b>
+
+                                        is the Artificial Intelligence and Machine learning Students Association run by students of Department of
+                                        Computer Science & Engineering (AI & ML) at PCCOE, Pune. Team AiMSA formed in December 2022 with the
+                                        strong support of our respected HOD, Dr. Anuradha Thakare. The main objective of the AiMSA is to provide
+                                        a platform to students to explore their skills and knowledge through curricular and extracurricular
+                                        activities in the field of CSE (AI&ML). It is the managing body that handles all the events in the
+                                        department. It introduced various Student Development Cells to the Department like Art Circle, Higher
+                                        Studies, Communication and Personality Development Cell, Professional Development Cell, NSS and Sports
+                                        Cell, Coding Cell, Photography Cell and ISR.
+
+                                    </div>
+
+                                    <!-- Image -->
+                                    <div class="w-full md:w-[30%] flex justify-center" data-aos="fade-down">
+
+                                        <a href="https://www.pccoeaimsa.org/" target="_blank">
+
+                                            <img class="w-48 md:w-72 h-auto object-contain" src="./assets/images/aimsa-first-photo.png" alt="AiMSA Logo">
+
+                                        </a>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+                            <br>
+                            <div style='display:flex;flex-direction:row;flex-wrap:wrap;justify-content:space-evenly;width:100%'>
+                                <div class="flex flex-col" data-aos="fade-down">
+                                    <img class="rounded-full" src="./assets/images/pallavi-dhade.webp" width="250px" alt="Pallavi Dhade" style="height: 250px;" />
+                                    <div class="text-center text-md font-semibold mt-2">
+                                        <p>Prof Pallavi Dhade</p>
+                                        <p>Faculty Coordinator</p>
+                                    </div>
+                                </div>
+                                <div class='flex' style='padding:10px align-items:centre' data-aos="fade-down">
+                                    <div class="flex flex-col">
+                                        <img class="rounded-full" src="assets/images/AIMSA-26/harshil_biyani_26-27.webp" width="250px" alt="Harshil Biyani" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Harshil Biyani </p>
+                                            <p>President (AiMSA)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class='flex' style='padding:10px align-items:centre' data-aos="fade-down">
+                                    <div class="flex flex-col">
+                                        <img class="rounded-full" src="assets/images/AIMSA-26/anushka-shinde-26-27.webp" width="250px" alt="Anushka Shinde" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Anushka Shinde</p>
+                                            <p>Vice- President (AiMSA)</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <br>
+                            <h6 style="font-size: 1.5rem;font-weight: bold; display: flex; justify-content: space-around;"> AiMSA is
+                                now recognised as - NVIDIA Student Network</h6>
+                            <div class="m-1" data-aos="fade-up" style=' display:flex ;justify-content:center'>
+                                <img class="rounded-md" src="./data1/images/img_5833_101_1.jpg" alt="" srcset="" style='max-width:95%'>
+                            </div>
+                        </div>
+
+                        <div id="accordion-color" data-accordion="collapse" data-active-classes="bg-blue-100 dark:bg-gray-800 text-blue-600 dark:text-white">
+                            <div class="card mt-4">
+                                <h2 id="accordion-color-heading-20" class="title">
+                                    <button type="button" class="flex items-center justify-between w-full p-3 font-medium text-left text-gray-500 border border-b-0 border-gray-200 focus:ring-4 focus:ring-blue-200 dark:focus:ring-blue-800 dark:border-gray-700 dark:text-gray-400 hover:bg-blue-100 dark:hover:bg-gray-800" data-accordion-target="#accordion-color-body-20" aria-expanded="true" aria-controls="accordion-color-body-20">
+                                        <span>Student Coordinators 2026 - 2027 </span>
+                                        <svg data-accordion-icon class="w-6 h-6 shrink-0" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                                            <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+                                        </svg>
+                                    </button>
+                                </h2>
+                                <div id="accordion-color-body-20" class="" aria-labelledby="accordion-color-heading-20">
+                                    <div class="flex m-3 p-3 items-center" style="justify-content: space-around;">
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-26/harshil_biyani_26-27.webp" width="250px" alt="Harshil Biyani" style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Harshil Biyani </p>
+                                                <p>President (AiMSA)</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-26/anushka-shinde-26-27.webp" width="250px" alt="Anushka Shinde" style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Anushka Shinde</p>
+                                                <p>Vice- President (AiMSA)</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex m-3 p-3 items-center" style="justify-content: space-around;">
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-26/shruti_jahagirdar_26-27.webp" width="250px" alt="Shruti Jahagirdar" style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Shruti Jahagirdar</p>
+                                                <p>Secretary</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-26/meet_shah_26-27.webp" width="250px" alt="Meet Shah" style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Meet Shah</p>
+                                                <p>Secretary</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-26/rajan_garudkar_26-27.webp" width="250px" alt="Rajan Garudkar" style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Rajan Garudkar</p>
+                                                <p>Treasurer</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-26/parth_bendre_26-27.webp" width="250px" alt="Parth Bendre" style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Parth Bendre</p>
+                                                <p>Events Head</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex m-3 p-3 items-center" style="justify-content: space-around;">
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-26/pratham_bokefode_26-27.webp" width="250px" alt="Pratham Bokefode" style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Pratham Bokefode</p>
+                                                <p>Events Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-26/soham_nangare_26-27.webp" width="250px" alt="Soham Nangare" style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Soham Nangare</p>
+                                                <p>Events Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-26/sayee_shinde_26-27.webp" width="250px" alt="Sayee Shinde" style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Sayee Shinde</p>
+                                                <p>Events Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-26/sanika_gosavi_26-27.webp" width="250px" alt="Sanika Gosavi" style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Sanika Gosavi</p>
+                                                <p>Design Head</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex m-3 p-3 items-center" style="justify-content: space-around;">
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-26/bhumika_jadhav_26-27.webp" width="250px" alt="Bhumika Jadhav" style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Bhumika Jadhav</p>
+                                                <p>Design Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-26/anuska_misra_26-27.webp" width="250px" alt="Anuska Misra" style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Anuska Misra</p>
+                                                <p>Design Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-26/tanmayee_gaonkar_26-27.webp" width="250px" alt="Tanmayee Gaonkar" style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Tanmayee Gaonkar</p>
+                                                <p>Design Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-26/sharvari_sawarkar_26-27.webp" width="250px" alt="Digvijay Bhadgale" style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Sharvari Sawarkar</p>
+                                                <p>Design Head</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex m-3 p-3 items-center" style="justify-content: space-around;">
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-26/jatin_patil_26-27.webp" width="250px" alt="Jatin Patil" style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Jatin Patil</p>
+                                                <p>Technical Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-26/ansh_dudhe_26-27.webp" width="250px" alt="Ansh Dudhe" style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Ansh Dudhe </p>
+                                                <p>Technical Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-26/hari_chaudhari_26-27.webp" width="250px" alt="Hari Chaudhari " style="height: 250px; border: radius 50%;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Hari Chaudhari </p>
+                                                <p>Technical Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-26/krish_patel_26-27.webp" width="250px" alt="Krish Patel" style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Krish Patel </p>
+                                                <p>Technical Head</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex m-3 p-3 items-center" style="justify-content: space-around;">
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-26/sarfaraz_khan_26-27.webp" width="250px" alt="Sarfaraz Khan" style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Sarfaraz Khan </p>
+                                                <p>Technical Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-26/hrishikesh_bhande_26-27.webp" width="250px" alt="Hrishikesh Bhande" style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Hrishikesh Bhande </p>
+                                                <p>Technical Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-26/chirag_ferwani_26-27.webp" width="250px" alt="Chirag Ferwani" style="height: 250px; border: radius 50%;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Chirag Ferwani</p>
+                                                <p>Technical Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-26/vrushabh_hirap_26-27.webp" width="250px" alt="Vrushabh Hirap" style="height: 250px; border: radius 50%;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Vrushabh Hirap</p>
+                                                <p>Technical Head</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex m-3 p-3 items-center" style="justify-content: space-around;">
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-26/ved_dhapodkar_26-27.webp" width="250px" alt="Ved Dhapodkar" style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Ved Dhapodkar</p>
+                                                <p>Social Media Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-26/prince_kushwaha_26-27.webp" width="250px" alt="Prince Kushwaha" style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Prince Kushwaha</p>
+                                                <p>Social Media Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-26/bhumika_jadhav_26-27.webp" width="250px" alt="Bhumika Jadhav" style="height: 250px; border: radius 50%;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Bhumika Jadhav</p>
+                                                <p>Social Media Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-26/ananya_goutam_26-27.webp" width="250px" alt="Ananya Goutam" style="height: 250px; border: radius 50%;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Ananya Goutam </p>
+                                                <p>Social Media Head</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex m-3 p-3 items-center" style="justify-content: space-around;">
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-26/anuska_misra_26-27.webp" width="250px" alt="Anuska Misra" style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Anuska Misra</p>
+                                                <p>Marketing & Sponsorship Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-26/rutuja_26-27.webp" width="250px" alt="Rutuja Rajendra Pawar" style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Rutuja Rajendra Pawar </p>
+                                                <p>Marketing & Sponsorship Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-26/harshil_biyani_26-27.webp" width="250px" alt="Harshil Biyani" style="height: 250px; border: radius 50%;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Harshil Biyani </p>
+                                                <p>Marketing & Sponsorship Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-26/sayee_shinde_26-27.webp" width="250px" alt="Sayee Shinde " style="height: 250px; border: radius 50%;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Sayee Shinde </p>
+                                                <p>Marketing & Sponsorship Head</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex m-3 p-3 items-center" style="justify-content: space-around;">
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-26/shamal_dighole_26-27.webp" width="250px" alt="Shamal Dighole" style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Shamal Dighole</p>
+                                                <p>Marketing & Sponsorship Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-26/ved_dhapodkar_26-27.webp" width="250px" alt="Ved Dhapodkar" style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Ved Dhapodkar</p>
+                                                <p>Photography Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-26/prince_kushwaha_26-27.webp" width="250px" alt="Prince Kushwaha" style="height: 250px; border: radius 50%;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Prince Kushwaha</p>
+                                                <p>Photography Head</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <h2 id="accordion-color-heading-21" class="title">
+
+                                <button type="button" class="flex items-center justify-between w-full p-3 font-medium text-left text-gray-500 border border-b-0 border-gray-200 focus:ring-4 focus:ring-blue-200 dark:focus:ring-blue-800 dark:border-gray-700 dark:text-gray-400 hover:bg-blue-100 dark:hover:bg-gray-800" data-accordion-target="#accordion-color-body-21" aria-expanded="true" aria-controls="accordion-color-body-21">
+
+                                    <span>Student Coordinators 2025 - 2026 </span>
+
+                                    <svg data-accordion-icon class="w-6 h-6 shrink-0" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+
+                                        <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+
+                                    </svg>
+
+                                </button>
+
+                            </h2>
+
+                            <div id="accordion-color-body-21" class="" aria-labelledby="accordion-color-heading-21">
+
+
+                                <div id="accordion-color-body-20" class="" aria-labelledby="accordion-color-heading-20">
+                                    <div class="flex m-3 p-3 items-center" style="justify-content: space-around;">
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-25/ruturaj_pandharkar.webp" width="250px" alt="Ruturaj Pandharkar"
+                                                style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Ruturaj Pandharkar </p>
+                                                <p>President (AiMSA)</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-25/shruti_mahadik.webp" width="250px"
+                                                alt="Shruti Mahadik" style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Shruti Mahadik</p>
+                                                <p>Vice- President (AiMSA)</p>
+                                            </div>
+                                        </div>  
+                                    </div>
+                                    <div class="flex m-3 p-3 items-center" style="justify-content: space-around;">
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-25/prithviraj_more.webp" width="250px"
+                                                alt="Prithviraj More" style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Prithviraj More</p>
+                                                <p>President <br>(GFG Campus Body-PCCOE)</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-lg" src="assets/images/AIMSA-25/anuj_chandak.webp" width="250px" alt="Anuj Chandak"
+                                                style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Anuj Chandak</p>
+                                                <p>Vice- President <br>(GFG Campus Body- PCCOE)</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-lg" src="assets/images/AIMSA-25/piyush_daspute.webp" width="250px" alt="Piyush Daspute"
+                                                style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Piyush Daspute</p>
+                                                <p>President (INNS)</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-lg" src="assets/images/AIMSA-25/om_deshmukh.webp" width="250px" alt="Om Deshmukh"
+                                                style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Om Deshmukh</p>
+                                                <p>Vice- President</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex m-3 p-3 items-center" style="justify-content: space-around;">
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-25/piyush_patil.webp" width="250px"
+                                                alt="Piyush Patil" style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Piyush Patil</p>
+                                                <p>President (AAAI)</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-lg" src="assets/images/AIMSA-25/diksha_bhosale.webp" width="250px" alt="Diksha Bhosale"
+                                                style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Diksha Bhosale</p>
+                                                <p>Vice- President (AAAI)</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-lg" src="assets/images/AIMSA-25/vaidavi_naik.webp" width="250px" alt="Vaidavi Naik"
+                                                style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Vaidavi Naik</p>
+                                                <p>Secretary</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-lg" src="assets/images/AIMSA-25/piyush_daspute.webp" width="250px" alt="Piyush Daspute"
+                                                style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Piyush Daspute</p>
+                                                <p>Secretary</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex m-3 p-3 items-center" style="justify-content: space-around;">
+                                        <div class="flex flex-col">
+                                            <img class="rounded-lg" src="assets/images/AIMSA-25/abhishek_nikam.webp" width="250px" alt="Abhishek Nikam"
+                                                style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Abhishek Nikam</p>
+                                                <p>Treasurer</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-lg" src="assets/images/AIMSA-25/om_pangaonkar.webp" width="250px" alt="Om Pangaonkar"
+                                                style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Om Pangaonkar</p>
+                                                <p>Treasurer</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-full" src="assets/images/AIMSA-25/parth_kathane.webp" width="250px"
+                                                alt="Parth Kathane" style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Parth Kathane</p>
+                                                <p>Events Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-lg" src="assets/images/AIMSA-25/digvijay_bhadgale.webp" width="250px" alt="Digvijay Bhadgale"
+                                                style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Digvijay Bhadgale</p>
+                                                <p>Events Head</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex m-3 p-3 items-center" style="justify-content: space-around;">
+                                        <div class="flex flex-col">
+                                            <img class="rounded-lg" src="assets/images/AIMSA-25/om_deshmukh.webp" width="250px" alt="Om Deshmukh"
+                                                style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Om Deshmukh</p>
+                                                <p>Events Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-lg" src="assets/images/AIMSA-25/harshal_raut.webp" width="250px"
+                                                alt="Harshal Raut" style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Harshal Raut</p>
+                                                <p>Events Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-lg" src="assets/images/AIMSA-25/shruti_jaggi.webp" width="250px"
+                                                alt="Shruti Jaggi" style="height: 250px; border: radius 50%;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Shruti Jaggi</p>
+                                                <p>Design Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-lg" src="assets/images/AIMSA-25/kosada_bhat.webp" width="250px" alt="Kosada Bhat"
+                                                style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Kosada Bhat</p>
+                                                <p>Design Head</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex m-3 p-3 items-center" style="justify-content: space-around;">
+                                        <div class="flex flex-col">
+                                            <img class="rounded-lg" src="assets/images/AIMSA-25/diya_kote.webp" width="250px" alt="Diya Kote"
+                                                style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Diya Kote</p>
+                                                <p>Design Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-lg" src="assets/images/AIMSA-25/adinna_thaware.webp" width="250px"
+                                                alt="Adinna Thaware" style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Adinna Thaware</p>
+                                                <p>Design Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-lg" src="assets/images/AIMSA-25/ketan_agarwal.webp" width="250px"
+                                                alt="Ketan Agrawal" style="height: 250px; border: radius 50%;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Ketan Agrawal</p>
+                                                <p>Technical Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-lg" src="assets/images/AIMSA-25/trupti_sukale.webp" width="250px"
+                                                alt="Trupti Sukale" style="height: 250px; border: radius 50%;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Trupti Sukale</p>
+                                                <p>Technical Head</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex m-3 p-3 items-center" style="justify-content: space-around;">
+                                        <div class="flex flex-col">
+                                            <img class="rounded-lg" src="assets/images/AIMSA-25/om_shirigiriwar.webp" width="250px" alt="Om Shirigiriwar"
+                                                style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Om Shirigiriwar</p>
+                                                <p>Technical Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-lg" src="assets/images/AIMSA-25/prasad_pawar.webp" width="250px"
+                                                alt="Prasad Pawar" style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Prasad Pawar</p>
+                                                <p>Technical Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-lg" src="assets/images/AIMSA-25/abhay_ingle.webp" width="250px"
+                                                alt="Abhay Ingle" style="height: 250px; border: radius 50%;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Abhay Ingle</p>
+                                                <p>Technical Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-lg" src="assets/images/AIMSA-25/ananya_rajankar.webp" width="250px"
+                                                alt="Ananya Rajankar" style="height: 250px; border: radius 50%;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Ananya Rajankar</p>
+                                                <p>Social Media Head</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex m-3 p-3 items-center" style="justify-content: space-around;">
+                                        <div class="flex flex-col">
+                                            <img class="rounded-lg" src="assets/images/AIMSA-25/shreyas_bile.webp" width="250px" alt="Shreyas Bile"
+                                                style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Shreyas Bile</p>
+                                                <p>Social Media Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-lg" src="assets/images/AIMSA-25/mitali_sonkamble.webp" width="250px"
+                                                alt="Mitali Sonkamble" style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Mitali Sonkamble</p>
+                                                <p>Social Media Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-lg" src="assets/images/AIMSA-25/siddhika_pujari.webp" width="250px"
+                                                alt="Siddhika Pujari" style="height: 250px; border: radius 50%;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Siddhika Pujari</p>
+                                                <p>Marketing & Sponsorship Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-lg" src="assets/images/AIMSA-25/aditya_more.webp" width="250px"
+                                                alt="Aditya More" style="height: 250px; border: radius 50%;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Aditya More</p>
+                                                <p>Marketing & Sponsorship Head</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex m-3 p-3 items-center" style="justify-content: space-around;">
+                                        <div class="flex flex-col">
+                                            <img class="rounded-lg" src="assets/images/AIMSA-25/harsh_mulimani.webp" width="250px" alt="Harsh Mulimani"
+                                                style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Harsh Mulimani</p>
+                                                <p>Marketing & Sponsorship Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-lg" src="assets/images/AIMSA-25/yash_mulimani.webp" width="250px"
+                                                alt="Yash Mulimani" style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Yash Mulimani</p>
+                                                <p>Marketing & Sponsorship Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-lg" src="assets/images/AIMSA-25/piyush_patil.webp" width="250px"
+                                                alt="Piyush Patil" style="height: 250px; border: radius 50%;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Piyush Patil</p>
+                                                <p>Marketing & Sponsorship Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-lg" src="assets/images/AIMSA-25/diksha_bhosale.webp" width="250px"
+                                                alt="Diksha Bhosale" style="height: 250px; border: radius 50%;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Diksha Bhosale</p>
+                                                <p>Marketing & Sponsorship Head</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="flex m-3 p-3 items-center" style="justify-content: space-around;">
+                                        <div class="flex flex-col">
+                                            <img class="rounded-lg" src="assets/images/AIMSA-25/vinayak_pawara.webp" width="250px" alt="Vinayak Pawara"
+                                                style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Vinayak Pawara</p>
+                                                <p>Photography Head</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <img class="rounded-lg" src="assets/images/AIMSA-25/tejas_shidam.webp" width="250px"
+                                                alt="Tejas Shidam" style="height: 250px;" />
+                                            <div class="text-center text-md font-semibold mt-2">
+                                                <p>Tejas Shidam</p>
+                                                <p>Photography Head</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <h2 id="accordion-color-heading-19" class="title">
+
+                                <button type="button" class="flex items-center justify-between w-full p-3 font-medium text-left text-gray-500 border border-b-0 border-gray-200 focus:ring-4 focus:ring-blue-200 dark:focus:ring-blue-800 dark:border-gray-700 dark:text-gray-400 hover:bg-blue-100 dark:hover:bg-gray-800" data-accordion-target="#accordion-color-body-19" aria-expanded="true" aria-controls="accordion-color-body-19">
+
+                                    <span>Student Coordinators 2024 - 2025 </span>
+
+                                    <svg data-accordion-icon class="w-6 h-6 shrink-0" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+
+                                        <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+
+                                    </svg>
+
+                                </button>
+
+                            </h2>
+
+                            <div id="accordion-color-body-19" class="" aria-labelledby="accordion-color-heading-19">
+
+
+                                <div class="flex m-3 p-3 items-center" style="justify-content: space-around;">
+                                    <div class="flex flex-col">
+                                        <img class="rounded-full" src="assets/images/AIMSA-24/KHELESH-modified.webp" width="250px" alt="Khelesh Patil" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Khelesh Patil </p>
+                                            <p>President</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col">
+                                        <img class="rounded-full" src="assets/images/AIMSA-24/SANIYA-modified.webp" width="250px" alt="Saniya Thigale" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Saniya Thigale</p>
+                                            <p>Vice President </p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="flex m-3 p-3 items-center" style="justify-content: space-around;">
+                                    <div class="flex flex-col">
+                                        <img class="rounded-full" src="assets/images/AIMSA-24/SOHAM-modified.webp" width="250px" alt="nuradha Thakare" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Soham Mhatre </p>
+                                            <p>Secretary</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col">
+                                        <img class="rounded-full" src="assets/images/AIMSA-24/FELINA-modified.webp" width="250px" alt="nuradha Thakare" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Felina Mathew</p>
+                                            <p>Secretary</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col">
+                                        <img class="rounded-full" src="assets/images/AIMSA-24/TEJAS-modified.webp" width="250px" alt="nuradha Thakare" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Tejas Ubale</p>
+                                            <p>Treasurer</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col">
+                                        <img class="rounded-lg" src="assets/images/AIMSA-24/NAMISH-modified.webp" width="250px" alt="sonal-gore" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Namish Arora</p>
+                                            <p>Treasurer</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="flex m-3 p-3 items-center" style="justify-content: space-around;">
+                                    <div class="flex flex-col">
+                                        <img class="rounded-full" src="assets/images/AIMSA-24/HARSHAL-modified.webp" width="250px" alt="nuradha Thakare" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Harshal Mali</p>
+                                            <p> Technical Head</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col">
+                                        <img class="rounded-lg" src="assets/images/AIMSA-24/ATHARVA-modified.webp" width="250px" alt="sonal-gore" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Atharva Kamtalwar</p>
+                                            <p>Technical Head</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col">
+                                        <img class="rounded-lg" src="assets/images/AIMSA-24/RUTUJ-modified.webp" width="250px" alt="Pallavi Dhade" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Rutuj Dhongade</p>
+                                            <p> Technical Head</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col">
+                                        <img class="rounded-lg" src="assets/images/AIMSA-24/ANUSHKA-modified.webp" width="250px" alt="Pallavi Dhade" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Anushka Patil</p>
+                                            <p> Technical Head</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="flex m-3 p-3 items-center" style="justify-content: space-around;">
+                                    <div class="flex flex-col">
+                                        <img class="rounded-full" src="assets/images/AIMSA-24/PRATHAM-modified.webp" width="250px" alt="nuradha Thakare" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Pratham Mali</p>
+                                            <p> Events Head</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col">
+                                        <img class="rounded-lg" src="assets/images/AIMSA-24/SAGAR-modified.webp" width="250px" alt="sonal-gore" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Sagar Karatagi</p>
+                                            <p>Events Head</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col">
+                                        <img class="rounded-lg" src="assets/images/AIMSA-24/PRAGATI-modified.webp" width="250px" alt="Pallavi Dhade" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Pragati Hinge</p>
+                                            <p> Design head</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col">
+                                        <img class="rounded-lg" src="assets/images/AIMSA-24/TEJASHREE-modified.webp" width="250px" alt="Pallavi Dhade" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Tejashree Chougule</p>
+                                            <p> Design head</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="flex m-3 p-3 items-center" style="justify-content: space-around;">
+                                    <div class="flex flex-col">
+                                        <img class="rounded-lg" src="assets/images/AIMSA-24/ARYA-modified.webp" width="250px" alt="Pallavi Dhade" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Arya Singh</p>
+                                            <p>Social Media Head</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col">
+                                        <img class="rounded-lg" src="assets/images/AIMSA-24/HARSH-modified.webp" width="250px" alt="Pallavi Dhade" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Harsh Vahal</p>
+                                            <p> Social Media Head</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col">
+                                        <img class="rounded-full" src="assets/images/AIMSA-24/SUPRIYA-modified.webp" width="250px" alt="nuradha Thakare" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Supriya Baride</p>
+                                            <p>Social Media Head</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col">
+                                        <img class="rounded-lg" src="assets/images/AIMSA-24/SWETANK-modified.webp" width="250px" alt="sonal-gore" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Swetank Raut</p>
+                                            <p>Social Media and Photography Head</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="flex m-3 p-3 items-center" style="justify-content: space-around;">
+                                    <div class="flex flex-col">
+                                        <img class="rounded-lg" src="assets/images/AIMSA-24/BHAVESH-modified.webp" width="250px" alt="Pallavi Dhade" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Bhavesh Pagare</p>
+                                            <p>Photography Head</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col">
+                                        <img class="rounded-lg" src="assets/images/AIMSA-24/YUKTA-modified.webp" width="250px" alt="Pallavi Dhade" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Yukta Joshi</p>
+                                            <p>Marketing and Publicity Head </p>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col">
+                                        <img class="rounded-lg" src="assets/images/AIMSA-24/SUSHANT-modified.webp" width="250px" alt="Pallavi Dhade" style="height: 250px; border: radius 50%;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Sushant Kabra</p>
+                                            <p>Marketing and Publicity Head </p>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col">
+                                        <img class="rounded-lg" src="assets/images/AIMSA-24/SIDDHESH-modified.webp" width="250px" alt="Pallavi Dhade" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Siddhesh Pohare</p>
+                                            <p>Marketing and Publicity Head </p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="flex m-3 p-3 items-center" style="justify-content: space-around;">
+                                    <div class="flex flex-col">
+                                        <img class="rounded-lg" src="assets/images/AIMSA-24/PRANAV-modified.webp" width="250px" alt="Pallavi Dhade" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Pranav Jagtap</p>
+                                            <p>Marketing and Sponsorship Head</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col">
+                                        <img class="rounded-lg" src="assets/images/AIMSA-24/NISHKA-modified.webp" width="250px" alt="Pallavi Dhade" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Nishka Salunkhe</p>
+                                            <p>Membership Chairperson</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col">
+                                        <img class="rounded-lg" src="assets/images/AIMSA-24/PARTH-modified.webp" width="250px" alt="Pallavi Dhade" style="height: 250px; border: radius 50%;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Parth Chitale</p>
+                                            <p>Membership Chairperson </p>
+                                        </div>
+                                    </div>
+                                    <!-- <div class="flex flex-col">
+                                    <img class="rounded-lg" src="assets/images/AiMSA/harshad.webp" width="250px" alt="Pallavi Dhade"
+                                        style="height: 250px;" />
+                                    <div class="text-center text-md font-semibold mt-2">
+                                        <p>Siddesh Pohare</p>
+                                        <p>Marketing and Publicity Head </p>
+                                    </div>
+                                    </div> -->
+                                </div>
+                            </div>
+
+                            <h2 id="accordion-color-heading-18" class="title">
+                                <button type="button" class="flex items-center justify-between w-full p-3 font-medium text-left text-gray-500 border border-b-0 border-gray-200 focus:ring-4 focus:ring-blue-200 dark:focus:ring-blue-800 dark:border-gray-700 dark:text-gray-400 hover:bg-blue-100 dark:hover:bg-gray-800" data-accordion-target="#accordion-color-body-18" aria-expanded="false" aria-controls="accordion-color-body-18">
+                                    <span>Student Coordinators 2022 - 2024 </span>
+                                    <svg data-accordion-icon class="w-6 h-6 shrink-0" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                                        <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+                                    </svg>
+                                </button>
+                            </h2>
+                            <div id="accordion-color-body-18" class="hidden" aria-labelledby="accordion-color-heading-18">
+                                <div class="flex m-3 p-3 items-center" style="justify-content: space-around;">
+                                    <div class="flex flex-col">
+                                        <img class="rounded-full" src="assets/images/atharva-joshi.webp" width="250px" alt="Atharva Joshi" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p> Atharva Joshi</p>
+                                            <p>President</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col">
+                                        <img class="rounded-full" src="assets/images/parth-singhal.webp" width="250px" alt="Parth Singhal" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Parth Singhal </p>
+                                            <p>Vice President </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="flex m-3 p-3 items-center" style="justify-content: space-around;">
+                                    <div class="flex flex-col">
+                                        <img class="rounded-full" src="assets/images/lokesh-kad.webp" width="250px" alt="Lokesh Kad" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Lokesh kad </p>
+                                            <p>Secretary</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col">
+                                        <img class="rounded-full" src="assets/images/soham-narsale.webp" width="250px" alt="Soham Narsale" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Soham Narsale</p>
+                                            <p>Secretary</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col">
+                                        <img class="rounded-full" src="assets/images/shubham-singh.webp" width="250px" alt="Shubham Singh" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Shubham Singh</p>
+                                            <p>Treasurer</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col">
+                                        <img class="rounded-lg" src="assets/images/vaibhav-gangurde.webp" width="250px" alt="Vaibhav Gangurde" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Vaibhav Gangurde</p>
+                                            <p>Treasurer</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="flex m-3 p-3 items-center" style="justify-content: space-around;">
+                                    <div class="flex flex-col">
+                                        <img class="rounded-full" src="assets/images/prathmesh-kolekar.webp" width="250px" alt="Prathmesh Kolekar" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Prathmesh Kolekar</p>
+                                            <p> Web Master</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col">
+                                        <img class="rounded-lg" src="assets/images/parth-halwane.webp" width="250px" alt="Parth Halwane" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Parth Halwane</p>
+                                            <p>Web Master</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col">
+                                        <img class="rounded-lg" src="assets/images/tushar-garad.webp" width="250px" alt="Tushar Garad" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Tushar Garad</p>
+                                            <p> Design head</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col">
+                                        <img class="rounded-lg" src="assets/images/om-bhavsar.webp" width="250px" alt="Om Bhavsar" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Om Bhavsar</p>
+                                            <p> Design head</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="flex m-3 p-3 items-center" style="justify-content: space-around;">
+                                    <div class="flex flex-col">
+                                        <img class="rounded-lg" src="assets/images/aarya-hire.webp" width="250px" alt="Aarya Hire" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Aarya Hire</p>
+                                            <p> Marketing and Sponsorship Head</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col">
+                                        <img class="rounded-lg" src="assets/images/jivan-karande.webp" width="250px" alt="Jivan Karande" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Jivan Karande</p>
+                                            <p> Marketing and Sponsorship Head</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col">
+                                        <img class="rounded-full" src="assets/images/anurag-mishra.webp" width="250px" alt="Anurag Mishra" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Anurag Mishra</p>
+                                            <p>Social Media Head</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col">
+                                        <img class="rounded-lg" src="assets/images/harshal-nikalje.webp" width="250px" alt="Harshal Nikalje" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Harshal Nikalje</p>
+                                            <p>Social Media Head</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="flex m-3 p-3 items-center" style="justify-content: space-around;">
+                                    <div class="flex flex-col">
+                                        <img class="rounded-lg" src="assets/images/parth-chitale.webp" width="250px" alt="Parth Chitale" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Parth Chitale</p>
+                                            <p> Managing Professional Body chairperson</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col">
+                                        <img class="rounded-lg" src="assets/images/AiMSA/tushar_mahajan.webp" width="250px" alt="Tushar Mahajan" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Tushar Mahajan</p>
+                                            <p>Photography Head </p>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col">
+                                        <img class="rounded-lg" src="assets/images/AiMSA/anurag_karpe.webp" width="250px" alt="Anurag Karpe" style="height: 250px; border: radius 50%;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Anurag Karpe</p>
+                                            <p>Photography Head </p>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col">
+                                        <img class="rounded-lg" src="assets/images/AiMSA/harshad.webp" width="250px" alt="Harshad Gholve" style="height: 250px;" />
+                                        <div class="text-center text-md font-semibold mt-2">
+                                            <p>Harshad Gholve</p>
+                                            <p>Photography Head </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- footer -->
+    
+  <footer class="text-center text-lg-start bg-info text-light">
+  
+    <section class="d-flex justify-content-center justify-content-lg-between p-4 border-bottom">
+    
+      <div class="me-5 d-none d-lg-block">
+        <span>Get connected with us on social networks:</span>
+      </div>
+     
+      <div>
+        <a href="https://www.facebook.com/pccoe.acm
+" class="me-4 text-reset">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://twitter.com/pccoeacm" class="me-4 text-reset">
+          <i class="fab fa-twitter"></i>
+        </a>
+        <a href="https://pccoe.acm.org/" class="me-4 text-reset">
+          <i class="fab fa-google"></i>
+        </a>
+        <a href="https://www.instagram.com/pccoeacm/" class="me-4 text-reset">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://in.linkedin.com/company/pccoe-acm-student-chapter" class="me-4 text-reset">
+          <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="" class="me-4 text-reset">
+          <i class="fab fa-github"></i>
+        </a>
+      </div>
+      
+    </section>
+    
+    <section class="">
+      <div class="container text-center text-md-start mt-5">
+        
+        <div class="row mt-3">
+             
+          <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+           
+         
+<a href="#">
+<img src="https://hitwebcounter.com/counter/counter.php?page=7871008&style=0025&nbdigits=4&type=ip&initCount=400" title="Free Counter" Alt="web counter"   border="0" /></a>  
+
+
+            <h6 class="text-uppercase fw-bold mb-4">
+           
+            </h6>
+            <p><i class="fas fa-map-marker  me-3"></i>Near Akurdi Railway Station Road, Sector No. 26, Pradhikaran,
+              Nigdi, Pimpri, Maharashtra 411044</p>
+            <p>
+              <i class="fas fa-envelope me-3"></i>
+             computer_quries@pccoepune.org
+            </p>
+            <p><i class="fas fa-phone me-3"></i>020-27653168-2151</p>
+        
+          </div>
+       
+          <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+        
+            <h6 class="text-uppercase fw-bold mb-4">
+          
+            </h6>
+            <p>
+              <a href="./" class="text-reset">Home</a>
+            </p>
+            <p>
+              <a href="http://www.pccoepune.com/best-engineering-college-in-akurdi.php" class="text-reset" target="_blank">About PCCOE</a>
+            </p>
+            <p>
+              <a href="http://pcet.org.in/" class="text-reset" target="_blank">About PCET</a>
+            </p>
+            <p>
+              <a href="contact" class="text-reset" target="_blank">Contact us</a>
+            </p>
+          </div>
+           
+          <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+           
+            <h6 class="text-uppercase fw-bold mb-4">
+              <i class="fas fa-map-marker me-3"></i>Location
+            </h6>
+            <p>
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3780.273169721106!2d73.75906487501848!3d18.651733865154938!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2b9e76c8fa205%3A0x1b210131915734fd!2sPCCOE%20-%20Pimpri%20Chinchwad%20College%20Of%20Engineering!5e0!3m2!1sen!2sin!4v1691487741463!5m2!1sen!2sin" width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </p>
+          </div>
+          
+        </div>
+    
+      </div>
+    </section>
+   
+    <!-- <div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.05);">
+      © Copyright Computer Department. All Rights Reserved
+      <br>
+      Designed and developed by <a href="team" target = "_blank" class="text-light"><b>Website Team</b></a>
+
+      <a class="text-reset fw-bold" href="./"></a>
+    </div> -->
+   
+  </footer>
+  <div class="wmh-footer">
+<div class="wmh-mlr-90">
+	<div class="wmh-wdt-50">
+		<div class="wmh-plr-15">
+			<span align="left">Copyright @ 2026 Pimpri Chinchwad College of Engineering <b>(PCCOE)</b></span>
+		</div>
+	</div>
+	<div class="wmh-wdt-50">
+		<div class="wmh-plr-15">
+			<div class="tright">
+				<span>Designed & Developed by <a href="http://pcet.org.in/digital-marketing-team/" target="_blank"><b>Digital Marketing Team, PCET</b></a></span>
+			</div>
+		</div>
+	</div> <div class="wmh-cleardiv"></div>	
+</div>
+</div>
+<script type="text/javascript"> document.addEventListener('contextmenu', event => event.preventDefault());
+
+</script>
+
+
+    </div>
+</body>
+
+<script src="assets/js/main.js"></script>
+<!-- Tailwind -->
+<script src="https://unpkg.com/flowbite@1.5.5/dist/flowbite.js"></script>
+<!-- AOS -->
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script src="./assets/js/AOS.js"></script>
+
+</html>
