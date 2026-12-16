@@ -1,0 +1,135 @@
+<?php
+require_once __DIR__ . '/includes/bootstrap.php';
+
+$pageTitle       = 'Faculty & Staff Achievements - PCCOE E&TC | Excellence';
+$pageDescription = 'Product developments, startups, PhD awards, and books published by E&TC faculty.';
+$pageKeywords    = 'faculty achievements, startups, books published, PCCOE E&TC';
+$sidebarSection  = 'people';
+?>
+<!DOCTYPE html>
+<html lang="en">
+<?php include __DIR__ . '/partials/head.php'; ?>
+<body>
+<?php include __DIR__ . '/partials/header.php'; ?>
+<section aria-label="Page Title &amp; Hierarchy" class="page-header-banner">
+<div class="elem-container">
+<nav aria-label="Breadcrumbs" class="breadcrumbs-nav"><a href="index.php"><i class="fa-solid fa-house"></i> Home</a> <i class="fa-solid fa-chevron-right fa-2xs mx-1"></i> <span>People</span> <i class="fa-solid fa-chevron-right fa-2xs mx-1"></i> <span class="current-page">Faculty &amp; Staff Achievements</span></nav>
+<h1 class="page-title">Faculty &amp; Staff Achievements</h1>
+<p class="page-subtitle">Product development, start-ups registered, special leadership recognitions, Ph.D. awards, and books published</p>
+</div>
+</section>
+<div class="elem-container">
+<div class="internal-page-grid">
+<?php include __DIR__ . '/partials/sidebar.php'; ?>
+<main class="page-article" id="main-content" tabindex="-1">
+<section class="content-card">
+<div class="content-card-header">
+<h2 class="content-card-title"><i class="fa-solid fa-lightbulb"></i> Research: Product Development / Start-up Registered</h2>
+</div>
+<div class="bos-table-wrap">
+<table class="bos-table"><caption class="visually-hidden">Research: Product Development / Start-up Registered (Sr. No, Name of Faculty, Details)</caption>
+<thead><tr><th>Sr. No</th><th>Name of Faculty</th><th>Details</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Dr. N. B. Chopade, Mr. Ujwal Shirode and Mr. Ajay Gadhe</td><td>Developed the product named “Contactless Hand Sanitizer Dispenser” designed &amp; developed at Mechatronics and Embedded Lab in E&amp;TC Dept, PCCOE.</td></tr>
+<tr><td>2</td><td>Mrs. M. S. Bhandarkar, Mrs. S. I. Shirke, Mrs. I. B. Vyas</td><td>Product Development Under PCCoE CIIL (Registered Partnership firm) “SIM ElectroConnect” with a product of “Deep prabha LED lighting Series”.</td></tr>
+<tr><td>3</td><td>Dr. Rajani P. K. along with TE E&amp;TC students Mr. Jayesh Kolhe, Guruprasad Deshpande &amp; Vishal Khandagle</td><td>Registered a start-up "ElectroLaxme Technology LLP" with a product of "Automatic Sanitary Napkin Vending Machine”.</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section class="content-card">
+<div class="content-card-header">
+<h2 class="content-card-title"><i class="fa-solid fa-award"></i> Special Recognition</h2>
+</div>
+<div class="bos-table-wrap">
+<table class="bos-table"><caption class="visually-hidden">Special Recognition (Sr. No, Name of Faculty/Staff, Achievement)</caption>
+<thead><tr><th>Sr. No</th><th>Name of Faculty/Staff</th><th>Achievement</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Dr. Sheetal Bhandari</td><td>Selected for AICTE-UKIERI Technical Leadership Development Program to be conducted by Dudley College, UK for Level 5 certification of Chartered Management Institute (CMI).<br/>Selected as Subject Matter Expert for SLA-Student Learning Assessment Program organized by AICTE-Stanford University.</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section class="content-card">
+<div class="content-card-header">
+<h2 class="content-card-title"><i class="fa-solid fa-user-graduate"></i> Academics: Qualification Improvement (Ph.D. Awarded)</h2>
+</div>
+<div class="bos-table-wrap">
+<table class="bos-table"><caption class="visually-hidden">Academics: Qualification Improvement (Ph.D. Awarded) (Sr. No, Name of Faculty, University, Date of Award of Ph.D)</caption>
+<thead><tr><th>Sr. No</th><th>Name of Faculty</th><th>University</th><th>Date of Award of Ph.D</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Dr. D. S. Khurge</td><td>RTMNU, Nagpur</td><td>9th September 2019</td></tr>
+<tr><td>2</td><td>Dr. V. K. Harpale</td><td>Savitribai Phule Pune University, Pune</td><td>16th December 2019</td></tr>
+<tr><td>3</td><td>Dr. V. S. Bendre</td><td>Savitribai Phule Pune University, Pune</td><td>18th January 2020</td></tr>
+<tr><td>4</td><td>Dr. Rajani P. K.</td><td>Savitribai Phule Pune University, Pune</td><td>29th August 2020</td></tr>
+<tr><td>5</td><td>Dr. S. L. Tade</td><td>Savitribai Phule Pune University, Pune</td><td>3rd March 2021</td></tr>
+<tr><td>6</td><td>Dr. J. S. Kulkarni</td><td>Savitribai Phule Pune University, Pune</td><td>10th December 2021</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section class="content-card">
+<div class="content-card-header">
+<h2 class="content-card-title"><i class="fa-solid fa-book-open"></i> Academics: Books Published</h2>
+</div>
+<div class="bos-table-wrap">
+<table class="bos-table"><caption class="visually-hidden">Academics: Books Published (Sr. No., Name of the Faculty, Title, Publication)</caption>
+<thead><tr><th>Sr. No.</th><th>Name of the Faculty</th><th>Title</th><th>Publication</th><th>Year</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Dr. K. S. Kinage, Prof. M. M. Narkhede</td><td>Microcontroller Architecture and Programming</td><td>Success Publications</td><td>2020-21</td></tr>
+<tr><td>2</td><td>Dr. K. S. Kinage</td><td>Semiconductor Devices and Basic Electronic Systems</td><td>Success Publications</td><td>2020-21</td></tr>
+<tr><td>3</td><td>Dr. Varsha K. Harpale</td><td>Research Methodology</td><td>CRC Press</td><td>2020-21</td></tr>
+<tr><td>4</td><td>Dr. Varsha K. Harpale</td><td>Brain Seizure Detection and Classification using Electroencephalographic (EEG) Signals</td><td>Elsevier</td><td>2021-22</td></tr>
+<tr><td>5</td><td>Dr. D. S. Khurge</td><td>Quaternary Lookup Table Memory Structures for High Speed Low Power Applications</td><td>Kindle Edition, Sold by: Amazon.com Services LLC</td><td>2021-22</td></tr>
+<tr><td>6</td><td>Dr. M. T. Kolte</td><td>Experimental Evaluation Using Signal Processing Techniques for Aids Used by Hearing Impaired</td><td>Kindle Edition, Sold by: Amazon.com Services LLC</td><td>2021-22</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section class="content-card">
+<div class="content-card-header">
+<h2 class="content-card-title"><i class="fa-solid fa-images"></i> Recognition &amp; Award Gallery</h2>
+</div>
+<div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
+<div class="col">
+<div class="gallery-card" data-lightbox-caption="Faculty Achievement Recognition" data-lightbox-src="assets/images/achievements/achievement_urs_asg.webp">
+<img alt="Faculty Achievement" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/achievements/achievement_urs_asg.webp" style="object-fit: contain; background: #f8fafc;"/>
+</div>
+</div>
+<div class="col">
+<div class="gallery-card" data-lightbox-caption="Faculty Achievement Recognition" data-lightbox-src="assets/images/achievements/achievement_sis.webp">
+<img alt="Faculty Achievement" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/achievements/achievement_sis.webp" style="object-fit: contain; background: #f8fafc;"/>
+</div>
+</div>
+<div class="col">
+<div class="gallery-card" data-lightbox-caption="Faculty Achievement Recognition" data-lightbox-src="assets/images/achievements/achievement_sub.webp">
+<img alt="Faculty Achievement" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/achievements/achievement_sub.webp" style="object-fit: contain; background: #f8fafc;"/>
+</div>
+</div>
+<div class="col">
+<div class="gallery-card" data-lightbox-caption="Faculty Achievement Recognition" data-lightbox-src="assets/images/achievements/achievement_vkh.webp">
+<img alt="Faculty Achievement" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/achievements/achievement_vkh.webp" style="object-fit: contain; background: #f8fafc;"/>
+</div>
+</div>
+<div class="col">
+<div class="gallery-card" data-lightbox-caption="Faculty Achievement Recognition" data-lightbox-src="assets/images/achievements/achievement_vsb.webp">
+<img alt="Faculty Achievement" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/achievements/achievement_vsb.webp" style="object-fit: contain; background: #f8fafc;"/>
+</div>
+</div>
+<div class="col">
+<div class="gallery-card" data-lightbox-caption="Faculty Achievement Recognition" data-lightbox-src="assets/images/achievements/achievement_ksk.webp">
+<img alt="Faculty Achievement" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/achievements/achievement_ksk.webp" style="object-fit: contain; background: #f8fafc;"/>
+</div>
+</div>
+<div class="col">
+<div class="gallery-card" data-lightbox-caption="Faculty Achievement Recognition" data-lightbox-src="assets/images/achievements/achievement_vkh1.webp">
+<img alt="Faculty Achievement" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/achievements/achievement_vkh1.webp" style="object-fit: contain; background: #f8fafc;"/>
+</div>
+</div></div>
+</section>
+</main>
+</div>
+</div>
+<?php include __DIR__ . '/partials/footer.php'; ?>
+</body>
+</html>
