@@ -10,10 +10,7 @@ if (!function_exists('e')) {
         <!-- Col 1: Campus Address & Contact -->
         <div class="col-lg-3 col-md-6">
           <div class="footer-menu-heading"><i class="fa-solid fa-address-card"></i> Contact E&amp;TC Dept</div>
-          <div class="footer-counter-wrap mt-2">
-            <span class="footer-counter-label"><i class="fa-solid fa-tower-broadcast"></i> Department Portal</span>
-          </div>
-          <ul class="footer-contact-list">
+          <ul class="footer-contact-list mt-2">
             <li class="footer-contact-item">
               <i class="fa-solid fa-location-dot"></i>
               <span>Pimpri Chinchwad College Of Engineering, Sector - 26, Pradhikaran, Nigdi, Near Akurdi Railway Station, Pune - 411 044.</span>
