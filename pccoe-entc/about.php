@@ -47,7 +47,7 @@ $sidebarSection  = 'about';
 <div class="content-card-header">
 <h2 class="content-card-title"><i class="fa-solid fa-circle-info"></i> Overview of Department</h2>
 </div>
-<div class="dab-table-wrap">
+<div class="dab-table-wrap table-responsive">
 <table class="dab-table">
 <caption class="visually-hidden">Department Overview and Accreditation Details</caption>
 <thead class="visually-hidden"><tr><th scope="col">Attribute</th><th scope="col">Details</th></tr></thead>
@@ -145,7 +145,7 @@ $sidebarSection  = 'about';
 <div class="content-card-header">
 <h2 class="content-card-title"><i class="fa-solid fa-users-gear"></i> Academic Advisory Committee</h2>
 </div>
-<div class="dab-table-wrap">
+<div class="dab-table-wrap table-responsive">
 <table class="dab-table"><caption class="visually-hidden">Academic Advisory Committee (Role, Member Details)</caption>
 <thead><tr><th>Role</th><th>Member Details</th></tr></thead>
 <tbody>

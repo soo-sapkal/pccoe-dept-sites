@@ -26,7 +26,7 @@ $sidebarSection  = 'people';
 <div class="content-card-header">
 <h2 class="content-card-title"><i class="fa-solid fa-lightbulb"></i> Research: Product Development / Start-up Registered</h2>
 </div>
-<div class="bos-table-wrap">
+<div class="bos-table-wrap table-responsive">
 <table class="bos-table"><caption class="visually-hidden">Research: Product Development / Start-up Registered (Sr. No, Name of Faculty, Details)</caption>
 <thead><tr><th>Sr. No</th><th>Name of Faculty</th><th>Details</th></tr></thead>
 <tbody>
@@ -41,7 +41,7 @@ $sidebarSection  = 'people';
 <div class="content-card-header">
 <h2 class="content-card-title"><i class="fa-solid fa-award"></i> Special Recognition</h2>
 </div>
-<div class="bos-table-wrap">
+<div class="bos-table-wrap table-responsive">
 <table class="bos-table"><caption class="visually-hidden">Special Recognition (Sr. No, Name of Faculty/Staff, Achievement)</caption>
 <thead><tr><th>Sr. No</th><th>Name of Faculty/Staff</th><th>Achievement</th></tr></thead>
 <tbody>
@@ -54,7 +54,7 @@ $sidebarSection  = 'people';
 <div class="content-card-header">
 <h2 class="content-card-title"><i class="fa-solid fa-user-graduate"></i> Academics: Qualification Improvement (Ph.D. Awarded)</h2>
 </div>
-<div class="bos-table-wrap">
+<div class="bos-table-wrap table-responsive">
 <table class="bos-table"><caption class="visually-hidden">Academics: Qualification Improvement (Ph.D. Awarded) (Sr. No, Name of Faculty, University, Date of Award of Ph.D)</caption>
 <thead><tr><th>Sr. No</th><th>Name of Faculty</th><th>University</th><th>Date of Award of Ph.D</th></tr></thead>
 <tbody>
@@ -72,7 +72,7 @@ $sidebarSection  = 'people';
 <div class="content-card-header">
 <h2 class="content-card-title"><i class="fa-solid fa-book-open"></i> Academics: Books Published</h2>
 </div>
-<div class="bos-table-wrap">
+<div class="bos-table-wrap table-responsive">
 <table class="bos-table"><caption class="visually-hidden">Academics: Books Published (Sr. No., Name of the Faculty, Title, Publication)</caption>
 <thead><tr><th>Sr. No.</th><th>Name of the Faculty</th><th>Title</th><th>Publication</th><th>Year</th></tr></thead>
 <tbody>

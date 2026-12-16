@@ -52,7 +52,7 @@ $sidebarSection  = 'portal';
 <div class="row g-4">
 <div class="col-12 col-xl-6">
 <h3 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy);">E&amp;TC Department-wise PCCOE Patent</h3>
-<div class="bos-table-wrap"><table class="bos-table"><caption class="visually-hidden">E&amp;TC Department-wise PCCOE Patent (Academic Year, Patents Filed &amp; Published, Patents Granted)</caption>
+<div class="bos-table-wrap table-responsive"><table class="bos-table"><caption class="visually-hidden">E&amp;TC Department-wise PCCOE Patent (Academic Year, Patents Filed &amp; Published, Patents Granted)</caption>
 <thead><tr><th>Academic Year</th><th>Patents Filed &amp; Published</th><th>Patents Granted</th></tr></thead>
 <tbody>
 <tr><td>2020-21</td><td>4</td><td>1</td></tr>
@@ -67,7 +67,7 @@ $sidebarSection  = 'portal';
 </div>
 <div class="col-12 col-xl-6">
 <h3 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy);">PCCOE: Patent Statistics</h3>
-<div class="bos-table-wrap"><table class="bos-table"><caption class="visually-hidden">PCCOE: Patent Statistics (Academic Year, Filed, Published, Granted)</caption>
+<div class="bos-table-wrap table-responsive"><table class="bos-table"><caption class="visually-hidden">PCCOE: Patent Statistics (Academic Year, Filed, Published, Granted)</caption>
 <thead><tr><th>Academic Year</th><th>Filed</th><th>Published</th><th>Granted</th></tr></thead>
 <tbody>
 <tr><td>2021-22</td><td>15</td><td>15</td><td>12</td></tr>

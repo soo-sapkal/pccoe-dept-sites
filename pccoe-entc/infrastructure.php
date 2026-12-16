@@ -107,7 +107,7 @@ $sidebarSection  = 'about';
 </section>
 <section class="content-card">
 <div class="content-card-header">
-<h2 class="content-card-title"><i class="fa-solid fa-microchip"></i> Research Facilities Available in the Department</h2>
+<h2 class="content-card-title">Research Facilities Available in the Department</h2>
 </div>
 <p class="text-secondary small mb-3">Following state-of-the-art facilities are available:</p>
 <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4 g-3 mb-4">
@@ -203,7 +203,7 @@ $sidebarSection  = 'about';
 <div class="row g-4 mb-4">
 <div class="col-12 col-xl-6">
 <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">Books Collection</h3>
-<div class="bos-table-wrap">
+<div class="bos-table-wrap table-responsive">
 <table class="infra-table"><caption class="visually-hidden">Books Collection (Sr. No., Branch, Titles, Volumes)</caption>
 <thead><tr><th>Sr. No.</th><th>Branch</th><th>Titles</th><th>Volumes</th></tr></thead>
 <tbody>
@@ -217,7 +217,7 @@ $sidebarSection  = 'about';
 </div>
 <div class="col-12 col-xl-6">
 <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">Print Journals &amp; E-Journals</h3>
-<div class="bos-table-wrap mb-3">
+<div class="bos-table-wrap mb-3 table-responsive">
 <table class="infra-table"><caption class="visually-hidden">Print Journals &amp; E-Journals (Sr. No., Branch, No. of Journals)</caption>
 <thead><tr><th>Sr. No.</th><th>Branch</th><th>No. of Journals</th></tr></thead>
 <tbody>
@@ -242,7 +242,7 @@ $sidebarSection  = 'about';
 <div class="faculty-search-bar">
 <div class="faculty-search-box"><i aria-hidden="true" class="fa-solid fa-magnifying-glass"></i><input class="faculty-search-input" data-filter-input="#journalsTable tbody tr" placeholder="Filter journals..." type="text"/><button aria-label="Clear search" class="faculty-search-clear" type="button"><i class="fa-solid fa-xmark"></i></button></div>
 </div>
-<div aria-label="Subscribed Print Journals" class="bos-table-wrap journals-scroll-wrap" data-expanded="false" id="journalsScrollWrap" role="region" tabindex="0">
+<div aria-label="Subscribed Print Journals" class="bos-table-wrap journals-scroll-wrap table-responsive" data-expanded="false" id="journalsScrollWrap" role="region" tabindex="0">
 <table class="infra-table" id="journalsTable"><caption class="visually-hidden">List of Journals (Indian &amp; International) (Sr. No., Journal Title)</caption>
 <thead><tr><th style="width: 80px;">Sr. No.</th><th>Journal Title</th></tr></thead>
 <tbody><tr><td>1</td><td>Journal of Electrical and Electronic Engineering</td></tr><tr><td>2</td><td>Indian Journal of Electronics, Circuits and Systems</td></tr><tr><td>3</td><td>Indian Journal of Semiconductors and Science Technology</td></tr><tr><td>4</td><td>Indian Journal of Nanotechnology</td></tr><tr><td>5</td><td>International Journal of Power Electronics &amp; Technology</td></tr><tr><td>6</td><td>International Journal of Aerospace &amp; Electronics Systems</td></tr><tr><td>7</td><td>International Journal of Microcircuits &amp; Electronics</td></tr><tr><td>8</td><td>International Journal of Electronic Networks Devices &amp; Fields</td></tr><tr><td>9</td><td>International Journal of Electronic &amp; Communication Research</td></tr><tr><td>10</td><td>Indian Journal of VLSI Design</td></tr><tr><td>11</td><td>International Journal of VLSI Design &amp; Communication Technology</td></tr><tr><td>12</td><td>International Journal of Advances in Power Electronics</td></tr><tr><td>13</td><td>Indian Journal of Electronics Systems &amp; Control</td></tr><tr><td>14</td><td>Indian Journal of Mechatronics and Applications</td></tr><tr><td>15</td><td>Indian Journal of Sensors</td></tr><tr><td>16</td><td>International Journal of Electronics &amp; Communication Engineering</td></tr><tr><td>17</td><td>International Journal of Communication Engineering &amp; Technology</td></tr><tr><td>18</td><td>International Journal of Electronics Electrical &amp; Communication Engineering</td></tr><tr><td>19</td><td>International Journal of Industrial Electronics &amp; Control</td></tr><tr><td>20</td><td>International Journal of Real Time Systems</td></tr><tr><td>21</td><td>International Journal of Embedded Systems &amp; Computer Engineering</td></tr><tr><td>22</td><td>International Journal of VLSI Design</td></tr><tr><td>23</td><td>International Journal of VLSI and Signal Processing Application</td></tr><tr><td>24</td><td>International Journal of Microelectronics &amp; Information Technology</td></tr><tr><td>25</td><td>International Journal of Multimedia Technology &amp; Application</td></tr><tr><td>26</td><td>Global Journal of Embedded System in Engineering Research</td></tr><tr><td>27</td><td>International Journal of Analogue Circuits, VLSI and Bioelectronics</td></tr></tbody>

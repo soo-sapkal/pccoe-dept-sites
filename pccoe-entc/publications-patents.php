@@ -26,7 +26,7 @@ $sidebarSection  = 'research';
 <div class="content-card-header">
 <h2 class="content-card-title"><i class="fa-solid fa-chart-bar"></i> Publication Summary</h2>
 </div>
-<div class="bos-table-wrap mb-4">
+<div class="bos-table-wrap mb-4 table-responsive">
 <table class="bos-table"><caption class="visually-hidden">Publication Summary (AY, International Journals, International Conference, Book Chapter)</caption>
 <thead><tr><th>AY</th><th>International Journals</th><th>International Conference</th><th>Book Chapter</th><th>Book</th></tr></thead>
 <tbody>
@@ -40,7 +40,7 @@ $sidebarSection  = 'research';
 </table>
 </div>
 <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">Quartile-Wise Journal Distribution (Q1 - Q4)</h3>
-<div class="bos-table-wrap mb-4">
+<div class="bos-table-wrap mb-4 table-responsive">
 <table class="bos-table"><caption class="visually-hidden">Quartile-Wise Journal Distribution (Q1 - Q4) (Year, Q1, Q2, Q3)</caption>
 <thead><tr><th>Year</th><th>Q1</th><th>Q2</th><th>Q3</th><th>Q4</th></tr></thead>
 <tbody>

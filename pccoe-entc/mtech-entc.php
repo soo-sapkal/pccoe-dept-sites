@@ -24,7 +24,7 @@ $sidebarSection  = 'academics';
 <main class="page-article" id="main-content" tabindex="-1">
 <section class="content-card">
 <div class="content-card-header">
-<h2 class="content-card-title"><i class="fa-solid fa-microchip"></i> About M.Tech. VLSI And Embedded Systems</h2>
+<h2 class="content-card-title">About M.Tech. VLSI And Embedded Systems</h2>
 </div>
 <div class="d-flex flex-column gap-3 text-secondary" style="text-align: justify;">
 <p>The field of VLSI and Embedded Systems is at the core of modern technological advancements, driving innovations in areas such as space technology, defense, communication, instrumentation, medical electronics, computing, the Internet, and automation across various industries.</p>
@@ -96,7 +96,7 @@ $sidebarSection  = 'academics';
 <div class="content-card-header">
 <h2 class="content-card-title"><i class="fa-solid fa-circle-info"></i> Overview of Program</h2>
 </div>
-<div class="bos-table-wrap mb-4">
+<div class="bos-table-wrap mb-4 table-responsive">
 <table class="bos-table">
 <caption class="visually-hidden">M.Tech VLSI and Embedded Systems Program Overview</caption>
 <thead class="visually-hidden"><tr><th scope="col">Attribute</th><th scope="col">Details</th></tr></thead>

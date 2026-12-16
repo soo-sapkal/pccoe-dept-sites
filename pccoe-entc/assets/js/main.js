@@ -25,7 +25,8 @@ document.addEventListener('DOMContentLoaded', () => {
    0. AUTO ACTIVE NAV & SIDEBAR HIGHLIGHTING + ACCORDION
    -------------------------------------------------------------------------- */
 function initActiveNav() {
-  const current = (window.location.pathname.split('/').pop() || 'index.html').toLowerCase();
+  const raw = (window.location.pathname.split('/').pop() || 'index.php').split('?')[0].split('#')[0].toLowerCase();
+  const current = raw === '' ? 'index.php' : (raw.includes('.') ? raw : `${raw}.php`);
   document.querySelectorAll('.nav-item a[href], .sidebar-nav-item a[href], .sidebar-top-link[href], .sidebar-menu li a[href]').forEach(a => {
     const href = (a.getAttribute('href') || '').toLowerCase();
     if (href === current) {
@@ -81,9 +82,9 @@ function initStickyNav() {
 
   if (navContainer && !navContainer.querySelector('.mobile-nav-brand')) {
     const mobileBrand = document.createElement('a');
-    mobileBrand.href = 'index.html';
+    mobileBrand.href = 'index.php';
     mobileBrand.className = 'mobile-nav-brand';
-    mobileBrand.innerHTML = '<i class="fa-solid fa-microchip" aria-hidden="true"></i><span>PCCOE E&amp;TC</span>';
+    mobileBrand.innerHTML = '<span>PCCOE E&amp;TC</span>';
     navContainer.prepend(mobileBrand);
   }
 
@@ -110,7 +111,7 @@ function initStickyNav() {
     const drawerHeader = document.createElement('div');
     drawerHeader.className = 'mobile-drawer-header';
     drawerHeader.innerHTML =
-      '<span class="mobile-drawer-title"><i class="fa-solid fa-microchip" aria-hidden="true"></i> E&amp;TC Engg.</span>' +
+      '<span class="mobile-drawer-title">E&amp;TC Engg.</span>' +
       '<button type="button" class="mobile-drawer-close" aria-label="Close Navigation Menu">' +
       '<i class="fa-solid fa-xmark" aria-hidden="true"></i></button>';
     navLinks.prepend(drawerHeader);
@@ -131,7 +132,8 @@ function initStickyNav() {
     navLinks.classList.toggle('open', open);
     if (nav) nav.classList.toggle('drawer-open', open);
     if (backdrop) backdrop.style.display = open ? 'block' : 'none';
-    document.body.style.overflow = open ? 'hidden' : '';
+    // Keep the sticky navigation attached to the viewport while the drawer is open.
+    document.documentElement.classList.toggle('nav-drawer-open', open);
     toggleBtn.setAttribute('aria-expanded', String(open));
     const icon = toggleBtn.querySelector('i');
     if (icon) {

@@ -26,7 +26,7 @@ $sidebarSection  = 'research';
 <div class="content-card-header">
 <h2 class="content-card-title"><i class="fa-solid fa-sack-dollar"></i> E&amp;TC Department: Proposals and Funding</h2>
 </div>
-<div class="bos-table-wrap mb-4">
+<div class="bos-table-wrap mb-4 table-responsive">
 <table class="bos-table"><caption class="visually-hidden">E&amp;TC Department: Proposals and Funding (Sr. No., Title of Project, Name of Faculty, Sponsoring Agency)</caption>
 <thead><tr><th>Sr. No.</th><th>Title of Project</th><th>Name of Faculty</th><th>Sponsoring Agency</th><th>Revenue Generated (₹)</th></tr></thead>
 <tbody>
@@ -37,7 +37,7 @@ $sidebarSection  = 'research';
 </div>
 <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">Proposal Grants: Research Funding Received Through External Agencies</h3>
 <div class="alert alert-info py-2 small fw-bold">Total Proposal Sanctioned (AICTE / BCUD): 52.57 Lakhs</div>
-<div class="bos-table-wrap mb-4">
+<div class="bos-table-wrap mb-4 table-responsive">
 <table class="bos-table"><caption class="visually-hidden">Proposal Grants: Research Funding Received Through External Agencies</caption>
 <thead><tr><th>Title of Proposal</th><th>Funding Agency</th><th>Name of Faculty</th><th>Grant in Rs.</th></tr></thead>
 <tbody>
@@ -50,7 +50,7 @@ $sidebarSection  = 'research';
 </div>
 <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">Research and Consultancy</h3>
 <p class="small text-secondary mb-2"><strong>Consultancy:</strong> Mahindra &amp; Mahindra Truck division &amp; KWatt Solutions Private Limited • <strong>Revenue generated through consultancy = Rs. 1,27,680/-</strong></p>
-<div class="bos-table-wrap">
+<div class="bos-table-wrap table-responsive">
 <table class="bos-table"><caption class="visually-hidden">Research and Consultancy (Sr. No., Title of Project, Name of Faculty, Sponsoring Agency)</caption>
 <thead><tr><th>Sr. No.</th><th>Title of Project</th><th>Name of Faculty</th><th>Sponsoring Agency</th><th>Revenue Generated in Rs.</th></tr></thead>
 <tbody>
