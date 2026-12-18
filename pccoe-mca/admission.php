@@ -58,7 +58,7 @@ Many graduates begin their career at a junior level but are not in a position to
               <a href="https://cetcell.mahacet.org/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm rounded-pill px-4">
                 <i class="fa-solid fa-arrow-up-right-from-square me-1"></i> Visit CET CELL Home
               </a>
-              <a href="https://mca.pccoepune.com/assets/pdf/MCA-Cut-Off-2025-26.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm rounded-pill px-4">
+              <a href="assets/pdf/MCA-Cut-Off-2025-26.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm rounded-pill px-4">
                 <i class="fa-solid fa-file-pdf me-1"></i> MCA CAP - 1 Cut Off (AY 2025-26)
               </a>
             </div>
@@ -94,7 +94,7 @@ Many graduates begin their career at a junior level but are not in a position to
               </a>
             </div>
             <div class="col-md-4">
-              <a href="https://mca.pccoepune.com/assets/pdf/MCA-Cut-Off-2025-26.pdf" target="_blank" rel="noopener noreferrer" class="metric-card accent-cyan h-100 text-decoration-none">
+              <a href="assets/pdf/MCA-Cut-Off-2025-26.pdf" target="_blank" rel="noopener noreferrer" class="metric-card accent-cyan h-100 text-decoration-none">
                 <div class="metric-icon-box"><i class="fa-solid fa-award"></i></div>
                 <div>
                   <div class="fw-bold" style="color: var(--pccoe-navy-darkest);">CAP - 1 Cut Off PDF</div>
@@ -225,10 +225,10 @@ Many graduates begin their career at a junior level but are not in a position to
             </div>
 
             <div class="d-flex flex-wrap gap-2 mb-4">
-              <a href="https://mca.pccoepune.com/assets/pdf/Prospectus/Boys-Hostel-prospectus-2019-20.pdf" target="_blank" rel="noopener" class="btn btn-outline-primary btn-sm rounded-pill px-3">
+              <a href="assets/pdf/Prospectus/Boys-Hostel-prospectus-2019-20.pdf" target="_blank" rel="noopener" class="btn btn-outline-primary btn-sm rounded-pill px-3">
                 <i class="fa-solid fa-file-pdf me-1"></i> Download Boys Hostel Prospectus
               </a>
-              <a href="https://mca.pccoepune.com/assets/pdf/Prospectus/Girls-Hostel.pdf" target="_blank" rel="noopener" class="btn btn-outline-primary btn-sm rounded-pill px-3">
+              <a href="assets/pdf/Prospectus/Girls-Hostel.pdf" target="_blank" rel="noopener" class="btn btn-outline-primary btn-sm rounded-pill px-3">
                 <i class="fa-solid fa-file-pdf me-1"></i> Download Girls Hostel Prospectus
               </a>
             </div>

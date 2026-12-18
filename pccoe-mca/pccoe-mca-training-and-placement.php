@@ -44,8 +44,8 @@ $ogUrl = 'https://mca.pccoepune.com/pccoe-mca-training-and-placement.php';
               <div class="col-md-4 text-center">
                 <div class="p-3 rounded-3 border bg-light h-100">
                   <div class="small fw-bold text-uppercase mb-2" style="color: var(--pccoe-navy);">Training And Placement Officer</div>
-                  <div data-lightbox-src="https://mca.pccoepune.com/assets/img/staff/R.%20C.%20Sangole.jpg" data-lightbox-caption="Prof. Rajkamal Sangole — Training &amp; Placement Officer, PCCOE MCA" style="cursor: zoom-in;">
-                    <img src="https://mca.pccoepune.com/assets/img/staff/R.%20C.%20Sangole.jpg" alt="Prof. Rajkamal Sangole" class="img-fluid rounded-3 shadow-sm mx-auto mb-3" style="max-height: 230px; object-fit: cover; object-position: center top;">
+                  <div data-lightbox-src="assets/images/faculty-rajkamal-c-sangole.jpg" data-lightbox-caption="Prof. Rajkamal Sangole — Training &amp; Placement Officer, PCCOE MCA" style="cursor: zoom-in;">
+                    <img src="assets/images/faculty-rajkamal-c-sangole.jpg" alt="Prof. Rajkamal Sangole" class="img-fluid rounded-3 shadow-sm mx-auto mb-3" style="max-height: 230px; object-fit: cover; object-position: center top;">
                   </div>
                   <h3 class="h5 fw-bold mb-1" style="color: var(--pccoe-navy-darkest);">Prof. Rajkamal Sangole</h3>
                   <p class="small text-muted mb-3"><i class="fa-solid fa-envelope me-1"></i> <a href="mailto:rajkamal.sangole@pccoepune.org">rajkamal.sangole@pccoepune.org</a></p>
@@ -118,8 +118,8 @@ $ogUrl = 'https://mca.pccoepune.com/pccoe-mca-training-and-placement.php';
                 </div>
               </div>
             </div>
-            <div class="text-center p-3 bg-light rounded border" data-lightbox-src="https://mca.pccoepune.com/assets/img/placement/plaement-students-stats.JPG" data-lightbox-caption="PCCOE MCA Five-Year Placement Statistics Summary" style="cursor: zoom-in;">
-              <img src="https://mca.pccoepune.com/assets/img/placement/plaement-students-stats.JPG" alt="PCCOE MCA Placement Statistics Chart" class="img-fluid rounded shadow-sm" style="max-height: 460px;">
+            <div class="text-center p-3 bg-light rounded border" data-lightbox-src="assets/images/placement-statistics.jpg" data-lightbox-caption="PCCOE MCA Five-Year Placement Statistics Summary" style="cursor: zoom-in;">
+              <img src="assets/images/placement-statistics.jpg" alt="PCCOE MCA Placement Statistics Chart" class="img-fluid rounded shadow-sm" style="max-height: 460px;">
               <p class="small text-muted mt-2 mb-0"><i class="fa-solid fa-magnifying-glass-plus me-1"></i> Click infographic to enlarge placement statistics chart.</p>
             </div>
           </section>
@@ -242,103 +242,103 @@ $ogUrl = 'https://mca.pccoepune.com/pccoe-mca-training-and-placement.php';
               <div class="carousel-inner">
                 
                   <div class="carousel-item active">
-                    <div data-lightbox-src="https://mca.pccoepune.com/assets/img/tnpactivities/17.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (1/20)" style="cursor: zoom-in;">
-                      <img src="https://mca.pccoepune.com/assets/img/tnpactivities/17.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 1" style="height: 360px; object-fit: cover;">
+                    <div data-lightbox-src="assets/images/training-and-placement-17.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (1/20)" style="cursor: zoom-in;">
+                      <img src="assets/images/training-and-placement-17.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 1" style="height: 360px; object-fit: cover;">
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div data-lightbox-src="https://mca.pccoepune.com/assets/img/tnpactivities/18.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (2/20)" style="cursor: zoom-in;">
-                      <img src="https://mca.pccoepune.com/assets/img/tnpactivities/18.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 2" style="height: 360px; object-fit: cover;">
+                    <div data-lightbox-src="assets/images/training-and-placement-18.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (2/20)" style="cursor: zoom-in;">
+                      <img src="assets/images/training-and-placement-18.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 2" style="height: 360px; object-fit: cover;">
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div data-lightbox-src="https://mca.pccoepune.com/assets/img/tnpactivities/19.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (3/20)" style="cursor: zoom-in;">
-                      <img src="https://mca.pccoepune.com/assets/img/tnpactivities/19.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 3" style="height: 360px; object-fit: cover;">
+                    <div data-lightbox-src="assets/images/training-and-placement-19.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (3/20)" style="cursor: zoom-in;">
+                      <img src="assets/images/training-and-placement-19.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 3" style="height: 360px; object-fit: cover;">
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div data-lightbox-src="https://mca.pccoepune.com/assets/img/tnpactivities/20.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (4/20)" style="cursor: zoom-in;">
-                      <img src="https://mca.pccoepune.com/assets/img/tnpactivities/20.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 4" style="height: 360px; object-fit: cover;">
+                    <div data-lightbox-src="assets/images/training-and-placement-20.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (4/20)" style="cursor: zoom-in;">
+                      <img src="assets/images/training-and-placement-20.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 4" style="height: 360px; object-fit: cover;">
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div data-lightbox-src="https://mca.pccoepune.com/assets/img/tnpactivities/1.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (5/20)" style="cursor: zoom-in;">
-                      <img src="https://mca.pccoepune.com/assets/img/tnpactivities/1.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 5" style="height: 360px; object-fit: cover;">
+                    <div data-lightbox-src="assets/images/industry-visit-2020-01.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (5/20)" style="cursor: zoom-in;">
+                      <img src="assets/images/industry-visit-2020-01.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 5" style="height: 360px; object-fit: cover;">
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div data-lightbox-src="https://mca.pccoepune.com/assets/img/tnpactivities/2.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (6/20)" style="cursor: zoom-in;">
-                      <img src="https://mca.pccoepune.com/assets/img/tnpactivities/2.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 6" style="height: 360px; object-fit: cover;">
+                    <div data-lightbox-src="assets/images/industry-visit-2020-02.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (6/20)" style="cursor: zoom-in;">
+                      <img src="assets/images/industry-visit-2020-02.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 6" style="height: 360px; object-fit: cover;">
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div data-lightbox-src="https://mca.pccoepune.com/assets/img/tnpactivities/3.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (7/20)" style="cursor: zoom-in;">
-                      <img src="https://mca.pccoepune.com/assets/img/tnpactivities/3.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 7" style="height: 360px; object-fit: cover;">
+                    <div data-lightbox-src="assets/images/industry-visit-2020-03.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (7/20)" style="cursor: zoom-in;">
+                      <img src="assets/images/industry-visit-2020-03.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 7" style="height: 360px; object-fit: cover;">
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div data-lightbox-src="https://mca.pccoepune.com/assets/img/tnpactivities/4.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (8/20)" style="cursor: zoom-in;">
-                      <img src="https://mca.pccoepune.com/assets/img/tnpactivities/4.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 8" style="height: 360px; object-fit: cover;">
+                    <div data-lightbox-src="assets/images/industry-visit-2020-04.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (8/20)" style="cursor: zoom-in;">
+                      <img src="assets/images/industry-visit-2020-04.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 8" style="height: 360px; object-fit: cover;">
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div data-lightbox-src="https://mca.pccoepune.com/assets/img/tnpactivities/5.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (9/20)" style="cursor: zoom-in;">
-                      <img src="https://mca.pccoepune.com/assets/img/tnpactivities/5.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 9" style="height: 360px; object-fit: cover;">
+                    <div data-lightbox-src="assets/images/mock-recruitment-drive-01.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (9/20)" style="cursor: zoom-in;">
+                      <img src="assets/images/mock-recruitment-drive-01.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 9" style="height: 360px; object-fit: cover;">
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div data-lightbox-src="https://mca.pccoepune.com/assets/img/tnpactivities/6.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (10/20)" style="cursor: zoom-in;">
-                      <img src="https://mca.pccoepune.com/assets/img/tnpactivities/6.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 10" style="height: 360px; object-fit: cover;">
+                    <div data-lightbox-src="assets/images/mock-recruitment-drive-02.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (10/20)" style="cursor: zoom-in;">
+                      <img src="assets/images/mock-recruitment-drive-02.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 10" style="height: 360px; object-fit: cover;">
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div data-lightbox-src="https://mca.pccoepune.com/assets/img/tnpactivities/7.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (11/20)" style="cursor: zoom-in;">
-                      <img src="https://mca.pccoepune.com/assets/img/tnpactivities/7.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 11" style="height: 360px; object-fit: cover;">
+                    <div data-lightbox-src="assets/images/mock-recruitment-drive-03.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (11/20)" style="cursor: zoom-in;">
+                      <img src="assets/images/mock-recruitment-drive-03.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 11" style="height: 360px; object-fit: cover;">
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div data-lightbox-src="https://mca.pccoepune.com/assets/img/tnpactivities/8.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (12/20)" style="cursor: zoom-in;">
-                      <img src="https://mca.pccoepune.com/assets/img/tnpactivities/8.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 12" style="height: 360px; object-fit: cover;">
+                    <div data-lightbox-src="assets/images/campus-recruitment-training-01.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (12/20)" style="cursor: zoom-in;">
+                      <img src="assets/images/campus-recruitment-training-01.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 12" style="height: 360px; object-fit: cover;">
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div data-lightbox-src="https://mca.pccoepune.com/assets/img/tnpactivities/9.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (13/20)" style="cursor: zoom-in;">
-                      <img src="https://mca.pccoepune.com/assets/img/tnpactivities/9.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 13" style="height: 360px; object-fit: cover;">
+                    <div data-lightbox-src="assets/images/campus-recruitment-training-02.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (13/20)" style="cursor: zoom-in;">
+                      <img src="assets/images/campus-recruitment-training-02.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 13" style="height: 360px; object-fit: cover;">
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div data-lightbox-src="https://mca.pccoepune.com/assets/img/tnpactivities/10.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (14/20)" style="cursor: zoom-in;">
-                      <img src="https://mca.pccoepune.com/assets/img/tnpactivities/10.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 14" style="height: 360px; object-fit: cover;">
+                    <div data-lightbox-src="assets/images/internet-of-things-workshop-01.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (14/20)" style="cursor: zoom-in;">
+                      <img src="assets/images/internet-of-things-workshop-01.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 14" style="height: 360px; object-fit: cover;">
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div data-lightbox-src="https://mca.pccoepune.com/assets/img/tnpactivities/11.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (15/20)" style="cursor: zoom-in;">
-                      <img src="https://mca.pccoepune.com/assets/img/tnpactivities/11.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 15" style="height: 360px; object-fit: cover;">
+                    <div data-lightbox-src="assets/images/internet-of-things-workshop-02.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (15/20)" style="cursor: zoom-in;">
+                      <img src="assets/images/internet-of-things-workshop-02.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 15" style="height: 360px; object-fit: cover;">
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div data-lightbox-src="https://mca.pccoepune.com/assets/img/tnpactivities/12.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (16/20)" style="cursor: zoom-in;">
-                      <img src="https://mca.pccoepune.com/assets/img/tnpactivities/12.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 16" style="height: 360px; object-fit: cover;">
+                    <div data-lightbox-src="assets/images/alumni-interaction-angular-js-01.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (16/20)" style="cursor: zoom-in;">
+                      <img src="assets/images/alumni-interaction-angular-js-01.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 16" style="height: 360px; object-fit: cover;">
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div data-lightbox-src="https://mca.pccoepune.com/assets/img/tnpactivities/13.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (17/20)" style="cursor: zoom-in;">
-                      <img src="https://mca.pccoepune.com/assets/img/tnpactivities/13.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 17" style="height: 360px; object-fit: cover;">
+                    <div data-lightbox-src="assets/images/alumni-interaction-angular-js-02.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (17/20)" style="cursor: zoom-in;">
+                      <img src="assets/images/alumni-interaction-angular-js-02.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 17" style="height: 360px; object-fit: cover;">
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div data-lightbox-src="https://mca.pccoepune.com/assets/img/tnpactivities/14.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (18/20)" style="cursor: zoom-in;">
-                      <img src="https://mca.pccoepune.com/assets/img/tnpactivities/14.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 18" style="height: 360px; object-fit: cover;">
+                    <div data-lightbox-src="assets/images/industry-visit-adlabs-imagica-01.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (18/20)" style="cursor: zoom-in;">
+                      <img src="assets/images/industry-visit-adlabs-imagica-01.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 18" style="height: 360px; object-fit: cover;">
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div data-lightbox-src="https://mca.pccoepune.com/assets/img/tnpactivities/15.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (19/20)" style="cursor: zoom-in;">
-                      <img src="https://mca.pccoepune.com/assets/img/tnpactivities/15.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 19" style="height: 360px; object-fit: cover;">
+                    <div data-lightbox-src="assets/images/industry-visit-adlabs-imagica-02.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (19/20)" style="cursor: zoom-in;">
+                      <img src="assets/images/industry-visit-adlabs-imagica-02.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 19" style="height: 360px; object-fit: cover;">
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div data-lightbox-src="https://mca.pccoepune.com/assets/img/tnpactivities/16.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (20/20)" style="cursor: zoom-in;">
-                      <img src="https://mca.pccoepune.com/assets/img/tnpactivities/16.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 20" style="height: 360px; object-fit: cover;">
+                    <div data-lightbox-src="assets/images/industrial-talk-sudhir-jadhav-02.jpg" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (20/20)" style="cursor: zoom-in;">
+                      <img src="assets/images/industrial-talk-sudhir-jadhav-02.jpg" class="d-block w-100 rounded" alt="Training and Placement Activity 20" style="height: 360px; object-fit: cover;">
                     </div>
                   </div>
               </div>
@@ -364,8 +364,8 @@ $ogUrl = 'https://mca.pccoepune.com/pccoe-mca-training-and-placement.php';
               
                   <div class="col-sm-6 col-lg-3">
                     <div class="card border shadow-sm h-100 text-center p-3">
-                      <div class="mx-auto mb-3 mca-gallery-thumb" style="width: 110px; height: 110px; border-radius: 50%; overflow: hidden; cursor: zoom-in;" data-lightbox-src="https://mca.pccoepune.com/assets/img/team/shreyashka-mishra.jpg" data-lightbox-caption="Shreyashkar Mishra — Student T&amp;P Coordinator">
-                        <img src="https://mca.pccoepune.com/assets/img/team/shreyashka-mishra.jpg" alt="Shreyashkar Mishra" class="w-100 h-100 object-fit-cover border border-2 border-primary-subtle rounded-circle">
+                      <div class="mx-auto mb-3 mca-gallery-thumb" style="width: 110px; height: 110px; border-radius: 50%; overflow: hidden; cursor: zoom-in;" data-lightbox-src="assets/images/placement-team-shreyashkar-mishra.jpg" data-lightbox-caption="Shreyashkar Mishra — Student T&amp;P Coordinator">
+                        <img src="assets/images/placement-team-shreyashkar-mishra.jpg" alt="Shreyashkar Mishra" class="w-100 h-100 object-fit-cover border border-2 border-primary-subtle rounded-circle">
                       </div>
                       <h6 class="fw-bold text-primary mb-1">Shreyashkar Mishra</h6>
                       <p class="small text-muted mb-2">Student T&amp;P Coordinator</p>
@@ -377,8 +377,8 @@ $ogUrl = 'https://mca.pccoepune.com/pccoe-mca-training-and-placement.php';
                   </div>
                   <div class="col-sm-6 col-lg-3">
                     <div class="card border shadow-sm h-100 text-center p-3">
-                      <div class="mx-auto mb-3 mca-gallery-thumb" style="width: 110px; height: 110px; border-radius: 50%; overflow: hidden; cursor: zoom-in;" data-lightbox-src="https://mca.pccoepune.com/assets/img/team/chirag-gajare.jpg" data-lightbox-caption="Chirag Gajare — Student T&amp;P Coordinator">
-                        <img src="https://mca.pccoepune.com/assets/img/team/chirag-gajare.jpg" alt="Chirag Gajare" class="w-100 h-100 object-fit-cover border border-2 border-primary-subtle rounded-circle">
+                      <div class="mx-auto mb-3 mca-gallery-thumb" style="width: 110px; height: 110px; border-radius: 50%; overflow: hidden; cursor: zoom-in;" data-lightbox-src="assets/images/placement-team-chirag-gajare.jpg" data-lightbox-caption="Chirag Gajare — Student T&amp;P Coordinator">
+                        <img src="assets/images/placement-team-chirag-gajare.jpg" alt="Chirag Gajare" class="w-100 h-100 object-fit-cover border border-2 border-primary-subtle rounded-circle">
                       </div>
                       <h6 class="fw-bold text-primary mb-1">Chirag Gajare</h6>
                       <p class="small text-muted mb-2">Student T&amp;P Coordinator</p>
@@ -390,8 +390,8 @@ $ogUrl = 'https://mca.pccoepune.com/pccoe-mca-training-and-placement.php';
                   </div>
                   <div class="col-sm-6 col-lg-3">
                     <div class="card border shadow-sm h-100 text-center p-3">
-                      <div class="mx-auto mb-3 mca-gallery-thumb" style="width: 110px; height: 110px; border-radius: 50%; overflow: hidden; cursor: zoom-in;" data-lightbox-src="https://mca.pccoepune.com/assets/img/team/ansh-gupta.jpg" data-lightbox-caption="Ansh Gupta — Student T&amp;P Coordinator">
-                        <img src="https://mca.pccoepune.com/assets/img/team/ansh-gupta.jpg" alt="Ansh Gupta" class="w-100 h-100 object-fit-cover border border-2 border-primary-subtle rounded-circle">
+                      <div class="mx-auto mb-3 mca-gallery-thumb" style="width: 110px; height: 110px; border-radius: 50%; overflow: hidden; cursor: zoom-in;" data-lightbox-src="assets/images/placement-team-ansh-gupta.jpg" data-lightbox-caption="Ansh Gupta — Student T&amp;P Coordinator">
+                        <img src="assets/images/placement-team-ansh-gupta.jpg" alt="Ansh Gupta" class="w-100 h-100 object-fit-cover border border-2 border-primary-subtle rounded-circle">
                       </div>
                       <h6 class="fw-bold text-primary mb-1">Ansh Gupta</h6>
                       <p class="small text-muted mb-2">Student T&amp;P Coordinator</p>
@@ -403,8 +403,8 @@ $ogUrl = 'https://mca.pccoepune.com/pccoe-mca-training-and-placement.php';
                   </div>
                   <div class="col-sm-6 col-lg-3">
                     <div class="card border shadow-sm h-100 text-center p-3">
-                      <div class="mx-auto mb-3 mca-gallery-thumb" style="width: 110px; height: 110px; border-radius: 50%; overflow: hidden; cursor: zoom-in;" data-lightbox-src="https://mca.pccoepune.com/assets/img/team/rohan-paramanad.jpg" data-lightbox-caption="Rohan Paramanand — Student T&amp;P Coordinator">
-                        <img src="https://mca.pccoepune.com/assets/img/team/rohan-paramanad.jpg" alt="Rohan Paramanand" class="w-100 h-100 object-fit-cover border border-2 border-primary-subtle rounded-circle">
+                      <div class="mx-auto mb-3 mca-gallery-thumb" style="width: 110px; height: 110px; border-radius: 50%; overflow: hidden; cursor: zoom-in;" data-lightbox-src="assets/images/placement-team-rohan-paramanand.jpg" data-lightbox-caption="Rohan Paramanand — Student T&amp;P Coordinator">
+                        <img src="assets/images/placement-team-rohan-paramanand.jpg" alt="Rohan Paramanand" class="w-100 h-100 object-fit-cover border border-2 border-primary-subtle rounded-circle">
                       </div>
                       <h6 class="fw-bold text-primary mb-1">Rohan Paramanand</h6>
                       <p class="small text-muted mb-2">Student T&amp;P Coordinator</p>
@@ -416,8 +416,8 @@ $ogUrl = 'https://mca.pccoepune.com/pccoe-mca-training-and-placement.php';
                   </div>
                   <div class="col-sm-6 col-lg-3">
                     <div class="card border shadow-sm h-100 text-center p-3">
-                      <div class="mx-auto mb-3 mca-gallery-thumb" style="width: 110px; height: 110px; border-radius: 50%; overflow: hidden; cursor: zoom-in;" data-lightbox-src="https://mca.pccoepune.com/assets/img/team/swati-sharm.jpeg" data-lightbox-caption="Swati Sharma — Student T&amp;P Coordinator">
-                        <img src="https://mca.pccoepune.com/assets/img/team/swati-sharm.jpeg" alt="Swati Sharma" class="w-100 h-100 object-fit-cover border border-2 border-primary-subtle rounded-circle">
+                      <div class="mx-auto mb-3 mca-gallery-thumb" style="width: 110px; height: 110px; border-radius: 50%; overflow: hidden; cursor: zoom-in;" data-lightbox-src="assets/images/placement-team-swati-sharma.jpeg" data-lightbox-caption="Swati Sharma — Student T&amp;P Coordinator">
+                        <img src="assets/images/placement-team-swati-sharma.jpeg" alt="Swati Sharma" class="w-100 h-100 object-fit-cover border border-2 border-primary-subtle rounded-circle">
                       </div>
                       <h6 class="fw-bold text-primary mb-1">Swati Sharma</h6>
                       <p class="small text-muted mb-2">Student T&amp;P Coordinator</p>
@@ -429,8 +429,8 @@ $ogUrl = 'https://mca.pccoepune.com/pccoe-mca-training-and-placement.php';
                   </div>
                   <div class="col-sm-6 col-lg-3">
                     <div class="card border shadow-sm h-100 text-center p-3">
-                      <div class="mx-auto mb-3 mca-gallery-thumb" style="width: 110px; height: 110px; border-radius: 50%; overflow: hidden; cursor: zoom-in;" data-lightbox-src="https://mca.pccoepune.com/assets/img/team/najmunnisa-jamadar.jpg" data-lightbox-caption="Najmunnisa Jamadar — Student T&amp;P Coordinator">
-                        <img src="https://mca.pccoepune.com/assets/img/team/najmunnisa-jamadar.jpg" alt="Najmunnisa Jamadar" class="w-100 h-100 object-fit-cover border border-2 border-primary-subtle rounded-circle">
+                      <div class="mx-auto mb-3 mca-gallery-thumb" style="width: 110px; height: 110px; border-radius: 50%; overflow: hidden; cursor: zoom-in;" data-lightbox-src="assets/images/placement-team-najmunnisa-jamadar.jpg" data-lightbox-caption="Najmunnisa Jamadar — Student T&amp;P Coordinator">
+                        <img src="assets/images/placement-team-najmunnisa-jamadar.jpg" alt="Najmunnisa Jamadar" class="w-100 h-100 object-fit-cover border border-2 border-primary-subtle rounded-circle">
                       </div>
                       <h6 class="fw-bold text-primary mb-1">Najmunnisa Jamadar</h6>
                       <p class="small text-muted mb-2">Student T&amp;P Coordinator</p>
@@ -442,8 +442,8 @@ $ogUrl = 'https://mca.pccoepune.com/pccoe-mca-training-and-placement.php';
                   </div>
                   <div class="col-sm-6 col-lg-3">
                     <div class="card border shadow-sm h-100 text-center p-3">
-                      <div class="mx-auto mb-3 mca-gallery-thumb" style="width: 110px; height: 110px; border-radius: 50%; overflow: hidden; cursor: zoom-in;" data-lightbox-src="https://mca.pccoepune.com/assets/img/team/sohel-shaikh.jpg" data-lightbox-caption="Sohel Shaikh — Student T&amp;P Coordinator">
-                        <img src="https://mca.pccoepune.com/assets/img/team/sohel-shaikh.jpg" alt="Sohel Shaikh" class="w-100 h-100 object-fit-cover border border-2 border-primary-subtle rounded-circle">
+                      <div class="mx-auto mb-3 mca-gallery-thumb" style="width: 110px; height: 110px; border-radius: 50%; overflow: hidden; cursor: zoom-in;" data-lightbox-src="assets/images/placement-team-sohel-shaikh.jpg" data-lightbox-caption="Sohel Shaikh — Student T&amp;P Coordinator">
+                        <img src="assets/images/placement-team-sohel-shaikh.jpg" alt="Sohel Shaikh" class="w-100 h-100 object-fit-cover border border-2 border-primary-subtle rounded-circle">
                       </div>
                       <h6 class="fw-bold text-primary mb-1">Sohel Shaikh</h6>
                       <p class="small text-muted mb-2">Student T&amp;P Coordinator</p>
@@ -455,8 +455,8 @@ $ogUrl = 'https://mca.pccoepune.com/pccoe-mca-training-and-placement.php';
                   </div>
                   <div class="col-sm-6 col-lg-3">
                     <div class="card border shadow-sm h-100 text-center p-3">
-                      <div class="mx-auto mb-3 mca-gallery-thumb" style="width: 110px; height: 110px; border-radius: 50%; overflow: hidden; cursor: zoom-in;" data-lightbox-src="https://mca.pccoepune.com/assets/img/team/bhakti-agrawal.jpg" data-lightbox-caption="Bhakti Agrawal — Student T&amp;P Coordinator">
-                        <img src="https://mca.pccoepune.com/assets/img/team/bhakti-agrawal.jpg" alt="Bhakti Agrawal" class="w-100 h-100 object-fit-cover border border-2 border-primary-subtle rounded-circle">
+                      <div class="mx-auto mb-3 mca-gallery-thumb" style="width: 110px; height: 110px; border-radius: 50%; overflow: hidden; cursor: zoom-in;" data-lightbox-src="assets/images/placement-team-bhakti-agrawal.jpg" data-lightbox-caption="Bhakti Agrawal — Student T&amp;P Coordinator">
+                        <img src="assets/images/placement-team-bhakti-agrawal.jpg" alt="Bhakti Agrawal" class="w-100 h-100 object-fit-cover border border-2 border-primary-subtle rounded-circle">
                       </div>
                       <h6 class="fw-bold text-primary mb-1">Bhakti Agrawal</h6>
                       <p class="small text-muted mb-2">Student T&amp;P Coordinator</p>
@@ -478,40 +478,40 @@ $ogUrl = 'https://mca.pccoepune.com/pccoe-mca-training-and-placement.php';
             <div class="mca-recruiter-grid">
               
                   <div class="mca-recruiter-logo-card" title="KPIT">
-                    <img src="https://mca.pccoepune.com/assets/img/company-logos/KPIT.png" alt="KPIT logo" loading="lazy">
+                    <img src="assets/images/recruiter-kpit.png" alt="KPIT logo" loading="lazy">
                   </div>
                   <div class="mca-recruiter-logo-card" title="IBM">
-                    <img src="https://mca.pccoepune.com/assets/img/company-logos/IBM.png" alt="IBM logo" loading="lazy">
+                    <img src="assets/images/recruiter-ibm.png" alt="IBM logo" loading="lazy">
                   </div>
                   <div class="mca-recruiter-logo-card" title="MICROSOFT">
-                    <img src="https://mca.pccoepune.com/assets/img/company-logos/Microsoft.png" alt="MICROSOFT logo" loading="lazy">
+                    <img src="assets/images/recruiter-microsoft.png" alt="MICROSOFT logo" loading="lazy">
                   </div>
                   <div class="mca-recruiter-logo-card" title="INFOSYS">
-                    <img src="https://mca.pccoepune.com/assets/img/company-logos/infosys.png" alt="INFOSYS logo" loading="lazy">
+                    <img src="assets/images/recruiter-infosys.png" alt="INFOSYS logo" loading="lazy">
                   </div>
                   <div class="mca-recruiter-logo-card" title="WIPRO">
-                    <img src="https://mca.pccoepune.com/assets/img/company-logos/wipro.png" alt="WIPRO logo" loading="lazy">
+                    <img src="assets/images/recruiter-wipro.png" alt="WIPRO logo" loading="lazy">
                   </div>
                   <div class="mca-recruiter-logo-card" title="ZENSAR">
-                    <img src="https://mca.pccoepune.com/assets/img/company-logos/zensar.png" alt="ZENSAR logo" loading="lazy">
+                    <img src="assets/images/recruiter-zensar.png" alt="ZENSAR logo" loading="lazy">
                   </div>
                   <div class="mca-recruiter-logo-card" title="SYNECHRON">
-                    <img src="https://mca.pccoepune.com/assets/img/company-logos/synechron.png" alt="SYNECHRON logo" loading="lazy">
+                    <img src="assets/images/recruiter-synechron.png" alt="SYNECHRON logo" loading="lazy">
                   </div>
                   <div class="mca-recruiter-logo-card" title="NVIDIA">
-                    <img src="https://mca.pccoepune.com/assets/img/company-logos/nvidia.png" alt="NVIDIA logo" loading="lazy">
+                    <img src="assets/images/recruiter-nvidia.png" alt="NVIDIA logo" loading="lazy">
                   </div>
                   <div class="mca-recruiter-logo-card" title="INTEGRICHAIN">
-                    <img src="https://mca.pccoepune.com/assets/img/company-logos/integrichain-logo.png" alt="INTEGRICHAIN logo" loading="lazy">
+                    <img src="assets/images/recruiter-integrichain.png" alt="INTEGRICHAIN logo" loading="lazy">
                   </div>
                   <div class="mca-recruiter-logo-card" title="IVALUA">
-                    <img src="https://mca.pccoepune.com/assets/img/company-logos/ivalua-logo.png" alt="IVALUA logo" loading="lazy">
+                    <img src="assets/images/recruiter-ivalua.png" alt="IVALUA logo" loading="lazy">
                   </div>
                   <div class="mca-recruiter-logo-card" title="TCS">
-                    <img src="https://mca.pccoepune.com/assets/img/company-logos/tcs.png" alt="TCS logo" loading="lazy">
+                    <img src="assets/images/recruiter-tcs.png" alt="TCS logo" loading="lazy">
                   </div>
                   <div class="mca-recruiter-logo-card" title="CAPGEMINI">
-                    <img src="https://mca.pccoepune.com/assets/img/company-logos/capgemini.png" alt="CAPGEMINI logo" loading="lazy">
+                    <img src="assets/images/recruiter-capgemini.png" alt="CAPGEMINI logo" loading="lazy">
                   </div>
             </div>
           </section>

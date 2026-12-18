@@ -27,7 +27,7 @@ $ogUrl = 'https://mca.pccoepune.com/';
   <!-- ========================================================================
        5. MCA HERO STAGE
        ======================================================================== -->
-  <section class="mca-hero-stage" style="background-image: url('https://mca.pccoepune.com/assets/img/hero-bg.jpg');" aria-label="PCCOE MCA Department Hero">
+  <section class="mca-hero-stage" style="background-image: url('assets/images/home-mca-hero.jpg');" aria-label="PCCOE MCA Department Hero">
     <div class="container">
       <div class="mca-hero-content">
         <div class="mca-hero-kicker">
@@ -120,7 +120,7 @@ $ogUrl = 'https://mca.pccoepune.com/';
             <div class="row g-4 align-items-center">
               <div class="col-md-4 text-center">
                 <div class="p-3 rounded-3 border bg-light">
-                  <img src="https://mca.pccoepune.com/assets/img/staff/HOD-Dr-Anjana-Arakerimath.webp"
+                  <img src="assets/images/faculty-anjana-arakerimath.webp"
                     alt="Dr. Anjana Arakerimath - Head of MCA Department"
                     class="img-fluid rounded-3 shadow-sm mx-auto mb-3" style="max-height: 240px; object-fit: cover;">
                   <h3 class="h5 fw-bold mb-1" style="color: var(--pccoe-navy-darkest);">Dr. Anjana Arakerimath</h3>
@@ -160,48 +160,48 @@ $ogUrl = 'https://mca.pccoepune.com/';
                   <div class="carousel-inner">
                     
                   <div class="carousel-item active">
-                    <div class="mca-gallery-card border-0 rounded-0" data-lightbox-src="https://mca.pccoepune.com/data1/images/ataglance.jpg" data-lightbox-caption="MCA Department">
-                      <img src="https://mca.pccoepune.com/data1/images/ataglance.jpg" class="d-block w-100" alt="MCA Department" style="height: 360px; object-fit: cover;">
+                    <div class="mca-gallery-card border-0 rounded-0" data-lightbox-src="assets/images/home-department-at-a-glance.jpg" data-lightbox-caption="MCA Department">
+                      <img src="assets/images/home-department-at-a-glance.jpg" class="d-block w-100" alt="MCA Department" style="height: 360px; object-fit: cover;">
                     </div>
                     <div class="carousel-caption d-block bg-dark bg-opacity-75 rounded px-3 py-2 mb-2">
                       <h5 class="mb-0 fs-6 fw-bold text-warning">MCA Department</h5>
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div class="mca-gallery-card border-0 rounded-0" data-lightbox-src="https://mca.pccoepune.com/data1/images/state_level_event____xbing.jpg" data-lightbox-caption="Insperia — State Level Event">
-                      <img src="https://mca.pccoepune.com/data1/images/state_level_event____xbing.jpg" class="d-block w-100" alt="Insperia — State Level Event" style="height: 360px; object-fit: cover;">
+                    <div class="mca-gallery-card border-0 rounded-0" data-lightbox-src="assets/images/home-insperia-state-level-event.jpg" data-lightbox-caption="Insperia — State Level Event">
+                      <img src="assets/images/home-insperia-state-level-event.jpg" class="d-block w-100" alt="Insperia — State Level Event" style="height: 360px; object-fit: cover;">
                     </div>
                     <div class="carousel-caption d-block bg-dark bg-opacity-75 rounded px-3 py-2 mb-2">
                       <h5 class="mb-0 fs-6 fw-bold text-warning">Insperia — State Level Event</h5>
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div class="mca-gallery-card border-0 rounded-0" data-lightbox-src="https://mca.pccoepune.com/data1/images/pccoe_mca_students_p_r57xg.jpg" data-lightbox-caption="Our Students">
-                      <img src="https://mca.pccoepune.com/data1/images/pccoe_mca_students_p_r57xg.jpg" class="d-block w-100" alt="Our Students" style="height: 360px; object-fit: cover;">
+                    <div class="mca-gallery-card border-0 rounded-0" data-lightbox-src="assets/images/home-mca-students.jpg" data-lightbox-caption="Our Students">
+                      <img src="assets/images/home-mca-students.jpg" class="d-block w-100" alt="Our Students" style="height: 360px; object-fit: cover;">
                     </div>
                     <div class="carousel-caption d-block bg-dark bg-opacity-75 rounded px-3 py-2 mb-2">
                       <h5 class="mb-0 fs-6 fw-bold text-warning">Our Students</h5>
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div class="mca-gallery-card border-0 rounded-0" data-lightbox-src="https://mca.pccoepune.com/data1/images/industry_visit.jpg" data-lightbox-caption="Industry Visit">
-                      <img src="https://mca.pccoepune.com/data1/images/industry_visit.jpg" class="d-block w-100" alt="Industry Visit" style="height: 360px; object-fit: cover;">
+                    <div class="mca-gallery-card border-0 rounded-0" data-lightbox-src="assets/images/home-industry-visit.jpg" data-lightbox-caption="Industry Visit">
+                      <img src="assets/images/home-industry-visit.jpg" class="d-block w-100" alt="Industry Visit" style="height: 360px; object-fit: cover;">
                     </div>
                     <div class="carousel-caption d-block bg-dark bg-opacity-75 rounded px-3 py-2 mb-2">
                       <h5 class="mb-0 fs-6 fw-bold text-warning">Industry Visit</h5>
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div class="mca-gallery-card border-0 rounded-0" data-lightbox-src="https://mca.pccoepune.com/data1/images/pccoe_mca_faculties__tbacz.jpg" data-lightbox-caption="Our Staff">
-                      <img src="https://mca.pccoepune.com/data1/images/pccoe_mca_faculties__tbacz.jpg" class="d-block w-100" alt="Our Staff" style="height: 360px; object-fit: cover;">
+                    <div class="mca-gallery-card border-0 rounded-0" data-lightbox-src="assets/images/home-mca-faculty.jpg" data-lightbox-caption="Our Staff">
+                      <img src="assets/images/home-mca-faculty.jpg" class="d-block w-100" alt="Our Staff" style="height: 360px; object-fit: cover;">
                     </div>
                     <div class="carousel-caption d-block bg-dark bg-opacity-75 rounded px-3 py-2 mb-2">
                       <h5 class="mb-0 fs-6 fw-bold text-warning">Our Staff</h5>
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div class="mca-gallery-card border-0 rounded-0" data-lightbox-src="https://mca.pccoepune.com/data1/images/felicitation_of_achi_cblth.jpg" data-lightbox-caption="Felicitation of Achievers">
-                      <img src="https://mca.pccoepune.com/data1/images/felicitation_of_achi_cblth.jpg" class="d-block w-100" alt="Felicitation of Achievers" style="height: 360px; object-fit: cover;">
+                    <div class="mca-gallery-card border-0 rounded-0" data-lightbox-src="assets/images/home-felicitation-of-achievers.jpg" data-lightbox-caption="Felicitation of Achievers">
+                      <img src="assets/images/home-felicitation-of-achievers.jpg" class="d-block w-100" alt="Felicitation of Achievers" style="height: 360px; object-fit: cover;">
                     </div>
                     <div class="carousel-caption d-block bg-dark bg-opacity-75 rounded px-3 py-2 mb-2">
                       <h5 class="mb-0 fs-6 fw-bold text-warning">Felicitation of Achievers</h5>
@@ -251,7 +251,7 @@ $ogUrl = 'https://mca.pccoepune.com/';
               <div class="col-md-6">
                 <div class="testimonial-modern-card h-100">
                   <div class="testi-avatar-frame">
-                    <img src="https://mca.pccoepune.com/assets/img/testimonials/anupam-sharma.jpg" alt="Anupam Sharma" class="testi-avatar-img">
+                    <img src="assets/images/testimonial-anupam-sharma.jpg" alt="Anupam Sharma" class="testi-avatar-img">
                   </div>
                   <h3 class="testi-name">Anupam Sharma</h3>
                   <div class="testi-role">Alumni</div>
@@ -266,7 +266,7 @@ $ogUrl = 'https://mca.pccoepune.com/';
               <div class="col-md-6">
                 <div class="testimonial-modern-card h-100">
                   <div class="testi-avatar-frame">
-                    <img src="https://mca.pccoepune.com/assets/img/testimonials/ajinkya-pathak.jpg" alt="Ajinkya Pathak" class="testi-avatar-img">
+                    <img src="assets/images/testimonial-ajinkya-pathak.jpg" alt="Ajinkya Pathak" class="testi-avatar-img">
                   </div>
                   <h3 class="testi-name">Ajinkya Pathak</h3>
                   <div class="testi-role">Alumni</div>

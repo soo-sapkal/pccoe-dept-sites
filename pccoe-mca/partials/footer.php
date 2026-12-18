@@ -54,7 +54,7 @@
             <li><a href="student-development.php">Student Development</a></li>
             <li><a href="syllabus.php">Syllabus</a></li>
             <li><a href="notices.php">Notices</a></li>
-            <li><a href="https://mca.pccoepune.com/infrastructure.php" target="_blank" rel="noopener noreferrer">Infrastructure</a></li>
+            <li><a href="infrastructure.php">Infrastructure</a></li>
             <li><a href="http://www.pccoepune.com" target="_blank" rel="noopener noreferrer">PCCOE</a></li>
             <li><a href="http://pcet.org.in" target="_blank" rel="noopener noreferrer">PCET</a></li>
           </ul>

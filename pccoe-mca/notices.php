@@ -47,7 +47,7 @@ $ogUrl = 'https://mca.pccoepune.com/notices.php';
           </div>
           <div class="pdf-grid" id="noticesGrid">
             
-            <a class="pdf-card" href="https://mca.pccoepune.com/assets/pdf/notices/%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE%20-%E0%A4%95%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%9A%E0%A5%8D%E0%A4%AF%E0%A4%BE%20%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%82%E0%A4%A8%E0%A4%BE%20%20(VJNT,SBC%20%26OBC)%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A5%E0%A4%AE%20%E0%A4%A4%E0%A5%87%20%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE%20%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%B7%20%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%82%E0%A4%B8%E0%A4%BE%E0%A4%A0%E0%A5%80.pdf" target="_blank" rel="noopener noreferrer" data-notice-item>
+            <a class="pdf-card" href="assets/pdf/notices/vjnt-sbc-obc-scholarship.pdf" target="_blank" rel="noopener noreferrer" data-notice-item>
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -58,7 +58,7 @@ $ogUrl = 'https://mca.pccoepune.com/notices.php';
               <div class="pdf-download-btn" title="Open Notice PDF"><i class="fa-solid fa-arrow-down"></i></div>
             </a>
 
-            <a class="pdf-card" href="https://mca.pccoepune.com/assets/pdf/notices/OPAC%20(Online%20Public%20Access%20Catalogue).pdf" target="_blank" rel="noopener noreferrer" data-notice-item>
+            <a class="pdf-card" href="assets/pdf/notices/OPAC%20%28Online%20Public%20Access%20Catalogue%29.pdf" target="_blank" rel="noopener noreferrer" data-notice-item>
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -69,7 +69,7 @@ $ogUrl = 'https://mca.pccoepune.com/notices.php';
               <div class="pdf-download-btn" title="Open Notice PDF"><i class="fa-solid fa-arrow-down"></i></div>
             </a>
 
-            <a class="pdf-card" href="https://mca.pccoepune.com/assets/pdf/notices/Dr.Panjabrao%20Deshmukh%20Vastigruh%20Nirvah%20Bhatta%20Yojna%20-Notice.pdf" target="_blank" rel="noopener noreferrer" data-notice-item>
+            <a class="pdf-card" href="assets/pdf/notices/Dr.Panjabrao%20Deshmukh%20Vastigruh%20Nirvah%20Bhatta%20Yojna%20-Notice.pdf" target="_blank" rel="noopener noreferrer" data-notice-item>
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -80,7 +80,7 @@ $ogUrl = 'https://mca.pccoepune.com/notices.php';
               <div class="pdf-download-btn" title="Open Notice PDF"><i class="fa-solid fa-arrow-down"></i></div>
             </a>
 
-            <a class="pdf-card" href="https://mca.pccoepune.com/assets/pdf/notices/%E0%A4%85%E0%A4%B2%E0%A5%8D%E0%A4%AA%E0%A4%B8%E0%A4%82%E0%A4%96%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%82%E0%A4%95%20%E0%A4%B6%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%B5%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A5%80%E0%A4%B8%E0%A4%BE%E0%A4%A0%E0%A5%80%20-%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE.pdf" target="_blank" rel="noopener noreferrer" data-notice-item>
+            <a class="pdf-card" href="assets/pdf/notices/minority-scholarship.pdf" target="_blank" rel="noopener noreferrer" data-notice-item>
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -91,7 +91,7 @@ $ogUrl = 'https://mca.pccoepune.com/notices.php';
               <div class="pdf-download-btn" title="Open Notice PDF"><i class="fa-solid fa-arrow-down"></i></div>
             </a>
 
-            <a class="pdf-card" href="https://mca.pccoepune.com/assets/pdf/notices/%E0%A4%95%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%9A%E0%A5%8D%E0%A4%AF%E0%A4%BE%20%20%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%82%E0%A4%A8%E0%A4%BE%20%E0%A4%85%E0%A4%A4%E0%A4%BF%E0%A4%AE%E0%A4%B9%E0%A4%A4%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%9A%E0%A5%80%20%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE%20.pdf" target="_blank" rel="noopener noreferrer" data-notice-item>
+            <a class="pdf-card" href="assets/pdf/notices/caste-validity.pdf" target="_blank" rel="noopener noreferrer" data-notice-item>
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -102,7 +102,7 @@ $ogUrl = 'https://mca.pccoepune.com/notices.php';
               <div class="pdf-download-btn" title="Open Notice PDF"><i class="fa-solid fa-arrow-down"></i></div>
             </a>
 
-            <a class="pdf-card" href="https://mca.pccoepune.com/assets/pdf/notices/%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE-(EWS,EBC,Open)%20%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A5%80%20%E0%A4%9B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%A4%E0%A5%80%20%E0%A4%B6%E0%A4%BE%E0%A4%B9%E0%A5%82%20%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A4%BE%E0%A4%9C%20%E0%A4%B6%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A3%20%E0%A4%B6%E0%A5%81%E0%A4%B2%E0%A5%8D%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A5%80%20%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE%20(EBC).pdf" target="_blank" rel="noopener noreferrer" data-notice-item>
+            <a class="pdf-card" href="assets/pdf/notices/ews-ebc-open-scholarship.pdf" target="_blank" rel="noopener noreferrer" data-notice-item>
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -113,7 +113,7 @@ $ogUrl = 'https://mca.pccoepune.com/notices.php';
               <div class="pdf-download-btn" title="Open Notice PDF"><i class="fa-solid fa-arrow-down"></i></div>
             </a>
 
-            <a class="pdf-card" href="https://mca.pccoepune.com/assets/pdf/notices/Notice%20-%20Commencement%20of%20Academic%20Session%20(A.Y.%202024-25%20Sem%20-%20II).PDF" target="_blank" rel="noopener noreferrer" data-notice-item>
+            <a class="pdf-card" href="assets/pdf/notices/Notice%20-%20Commencement%20of%20Academic%20Session%20%28A.Y.%202024-25%20Sem%20-%20II%29.PDF" target="_blank" rel="noopener noreferrer" data-notice-item>
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">

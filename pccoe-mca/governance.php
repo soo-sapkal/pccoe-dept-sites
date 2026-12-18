@@ -270,7 +270,7 @@ $ogUrl = 'https://mca.pccoepune.com/governance.php';
           </div>
           <div class="pdf-grid">
             
-            <a class="pdf-card" href="https://mca.pccoepune.com/assets/pdf/MoM%207th%20Meeting%20of%20BoS.docx.pdf" target="_blank" rel="noopener noreferrer">
+            <a class="pdf-card" href="assets/pdf/MoM%207th%20Meeting%20of%20BoS.docx.pdf" target="_blank" rel="noopener noreferrer">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -281,7 +281,7 @@ $ogUrl = 'https://mca.pccoepune.com/governance.php';
               <div class="pdf-download-btn" title="Open PDF"><i class="fa-solid fa-arrow-down"></i></div>
             </a>
 
-            <a class="pdf-card" href="https://mca.pccoepune.com/assets/pdf/MoM%206th%20Meeting%20of%20BoS.pdf" target="_blank" rel="noopener noreferrer">
+            <a class="pdf-card" href="assets/pdf/MoM%206th%20Meeting%20of%20BoS.pdf" target="_blank" rel="noopener noreferrer">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -292,7 +292,7 @@ $ogUrl = 'https://mca.pccoepune.com/governance.php';
               <div class="pdf-download-btn" title="Open PDF"><i class="fa-solid fa-arrow-down"></i></div>
             </a>
 
-            <a class="pdf-card" href="https://mca.pccoepune.com/assets/pdf/MoM%205th%20Meeting%20of%20BoS.pdf" target="_blank" rel="noopener noreferrer">
+            <a class="pdf-card" href="assets/pdf/MoM%205th%20Meeting%20of%20BoS.pdf" target="_blank" rel="noopener noreferrer">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -303,7 +303,7 @@ $ogUrl = 'https://mca.pccoepune.com/governance.php';
               <div class="pdf-download-btn" title="Open PDF"><i class="fa-solid fa-arrow-down"></i></div>
             </a>
 
-            <a class="pdf-card" href="https://mca.pccoepune.com/assets/pdf/MCA-MoM-Second_BoS-23.06.2021.pdf" target="_blank" rel="noopener noreferrer">
+            <a class="pdf-card" href="assets/pdf/MCA-MoM-Second_BoS-23.06.2021.pdf" target="_blank" rel="noopener noreferrer">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -314,7 +314,7 @@ $ogUrl = 'https://mca.pccoepune.com/governance.php';
               <div class="pdf-download-btn" title="Open PDF"><i class="fa-solid fa-arrow-down"></i></div>
             </a>
 
-            <a class="pdf-card" href="https://mca.pccoepune.com/assets/pdf/MOM-MCA.pdf" target="_blank" rel="noopener noreferrer">
+            <a class="pdf-card" href="assets/pdf/MOM-MCA.pdf" target="_blank" rel="noopener noreferrer">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -326,8 +326,8 @@ $ogUrl = 'https://mca.pccoepune.com/governance.php';
             </a>
           </div>
           <!-- Preserved Commented MoM List from source governance:
-          https://mca.pccoepune.com/assets/pdf/MCA-MoM-Second_BoS-23.06.2021.pdf (Dt. 23 June 2021)
-          https://mca.pccoepune.com/assets/pdf/MOM-MCA.pdf (Dt. 6 Jan 2021)
+          assets/pdf/MCA-MoM-Second_BoS-23.06.2021.pdf (Dt. 23 June 2021)
+          assets/pdf/MOM-MCA.pdf (Dt. 6 Jan 2021)
           -->
         </section>
 

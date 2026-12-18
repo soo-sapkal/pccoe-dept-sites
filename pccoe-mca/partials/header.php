@@ -87,7 +87,7 @@ $mcaIsActive = static function (array $pages) use ($mcaCurrentPage): bool {
       <div class="brand-logo-left">
         <a href="http://www.pccoepune.com/" target="_blank" rel="noopener noreferrer" class="logo-link"
           title="PCCOE Official Portal">
-          <img src="https://mca.pccoepune.com/assets/img/pccoe-logo-new.png" alt="PCCOE LOGO" class="main-logo-img">
+          <img src="assets/images/pccoe-logo.png" alt="PCCOE LOGO" class="main-logo-img">
         </a>
       </div>
 
@@ -133,7 +133,7 @@ $mcaIsActive = static function (array $pages) use ($mcaCurrentPage): bool {
       <div class="brand-logo-right">
         <a href="http://pcet.org.in/" class="logo-link" title="PCET Trust Portal" target="_blank"
           rel="noopener noreferrer">
-          <img src="https://mca.pccoepune.com/assets/img/pcet-trust-logo-new.png" alt="PCET TRUST LOGO"
+          <img src="assets/images/pcet-trust-logo.png" alt="PCET TRUST LOGO"
             class="trust-logo-img">
         </a>
       </div>
@@ -173,7 +173,7 @@ $mcaIsActive = static function (array $pages) use ($mcaCurrentPage): bool {
         </li>
 
         <!-- ABOUT US -->
-        <?php $aboutActive = $mcaIsActive(['about-mca.php', 'vision-mission-peo.php', 'governance.php', 'faculty.php']); ?>
+        <?php $aboutActive = $mcaIsActive(['about-mca.php', 'vision-mission-peo.php', 'governance.php', 'newsandmedia.php', 'infrastructure.php', 'faculty.php']); ?>
         <li class="nav-item<?php echo $aboutActive ? ' active' : ''; ?>">
           <a href="about-mca.php" class="nav-link-btn<?php echo $aboutActive ? ' active' : ''; ?>" role="button" aria-haspopup="true" aria-expanded="false">
             About Us <i class="fa-solid fa-chevron-down dropdown-chevron" aria-hidden="true"></i>
@@ -183,11 +183,13 @@ $mcaIsActive = static function (array $pages) use ($mcaCurrentPage): bool {
             <li><a class="dropdown-item-link<?php echo $mcaIsActive(['vision-mission-peo.php']) ? ' active' : ''; ?>" href="vision-mission-peo.php"><i class="fa-solid fa-angle-right"></i> Vision Mission PEO</a></li>
             <li><a class="dropdown-item-link<?php echo $mcaIsActive(['governance.php']) ? ' active' : ''; ?>" href="governance.php"><i class="fa-solid fa-angle-right"></i> Governance</a></li>
             <li><a class="dropdown-item-link<?php echo $mcaIsActive(['faculty.php']) ? ' active' : ''; ?>" href="faculty.php"><i class="fa-solid fa-angle-right"></i> Faculty</a></li>
+            <li><a class="dropdown-item-link<?php echo $mcaIsActive(['newsandmedia.php']) ? ' active' : ''; ?>" href="newsandmedia.php"><i class="fa-solid fa-angle-right"></i> News &amp; Media</a></li>
+            <li><a class="dropdown-item-link<?php echo $mcaIsActive(['infrastructure.php']) ? ' active' : ''; ?>" href="infrastructure.php"><i class="fa-solid fa-angle-right"></i> Infrastructure</a></li>
           </ul>
         </li>
 
         <!-- ACADEMICS -->
-        <?php $acadActive = $mcaIsActive(['academics.php', 'learning-resources.php']); ?>
+        <?php $acadActive = $mcaIsActive(['academics.php', 'learning-resources.php', 'academics-administration.php', 'academics-activities.php', 'academics-nep.php', 'academics-res1.php', 'academics-res2.php', 'academics-res3.php', 'fymca-calendar.php', 'symca-calendar.php', 'gynotsav-2025.php']); ?>
         <li class="nav-item<?php echo $acadActive ? ' active' : ''; ?>">
           <a href="academics.php" class="nav-link-btn<?php echo $acadActive ? ' active' : ''; ?>" role="button" aria-haspopup="true" aria-expanded="false">
             Academics <i class="fa-solid fa-chevron-down dropdown-chevron" aria-hidden="true"></i>
@@ -204,13 +206,14 @@ $mcaIsActive = static function (array $pages) use ($mcaCurrentPage): bool {
         </li>
 
         <!-- STUDENT CORNER -->
-        <?php $studentActive = $mcaIsActive(['student-development.php', 'notices.php', 'pma-student-chapter.php', 'syllabus.php', 'event-calendar.php']); ?>
+        <?php $studentActive = $mcaIsActive(['student-development.php', 'insperia.php', 'notices.php', 'pma-student-chapter.php', 'syllabus.php', 'event-calendar.php']); ?>
         <li class="nav-item<?php echo $studentActive ? ' active' : ''; ?>">
           <a href="student-development.php" class="nav-link-btn<?php echo $studentActive ? ' active' : ''; ?>" role="button" aria-haspopup="true" aria-expanded="false">
             Student Corner <i class="fa-solid fa-chevron-down dropdown-chevron" aria-hidden="true"></i>
           </a>
           <ul class="nav-dropdown">
             <li><a class="dropdown-item-link<?php echo $mcaIsActive(['student-development.php']) ? ' active' : ''; ?>" href="student-development.php"><i class="fa-solid fa-angle-right"></i> Student Development</a></li>
+            <li><a class="dropdown-item-link<?php echo $mcaIsActive(['insperia.php']) ? ' active' : ''; ?>" href="insperia.php"><i class="fa-solid fa-angle-right"></i> Insperia 2017</a></li>
             <li><a class="dropdown-item-link<?php echo $mcaIsActive(['notices.php']) ? ' active' : ''; ?>" href="notices.php"><i class="fa-solid fa-angle-right"></i> Notices</a></li>
             <li><a class="dropdown-item-link<?php echo $mcaIsActive(['pma-student-chapter.php']) ? ' active' : ''; ?>" href="pma-student-chapter.php"><i class="fa-solid fa-angle-right"></i> PMA Student Chapter</a></li>
             <li><a class="dropdown-item-link<?php echo $mcaIsActive(['syllabus.php']) ? ' active' : ''; ?>" href="syllabus.php"><i class="fa-solid fa-angle-right"></i> Syllabus</a></li>

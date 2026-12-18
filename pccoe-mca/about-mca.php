@@ -127,7 +127,7 @@ $ogUrl = 'https://mca.pccoepune.com/about-mca.php';
           <div class="row g-4 align-items-start">
             <div class="col-md-4 text-center">
               <div class="p-3 rounded-3 border bg-light">
-                <img src="https://mca.pccoepune.com/assets/img/staff/HOD-Dr-Anjana-Arakerimath.webp" alt="Dr. Anjana Arakerimath"
+                <img src="assets/images/faculty-anjana-arakerimath.webp" alt="Dr. Anjana Arakerimath"
                   class="img-fluid rounded-3 shadow-sm mx-auto mb-3" style="max-height: 260px; object-fit: cover;">
                 <h3 class="h5 fw-bold mb-1" style="color: var(--pccoe-navy-darkest);">Dr. Anjana Arakerimath</h3>
                 <p class="small fw-semibold text-muted mb-0">(Head of Department)</p>

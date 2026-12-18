@@ -65,79 +65,79 @@ $ogUrl = 'https://mca.pccoepune.com/alumni.php';
             </div>
             <div class="mca-gallery-grid">
               
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="https://mca.pccoepune.com/assets/img/alumnimeet24/AM24-1.jpg" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 1">
+              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2024-01.jpg" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 1">
                 <div class="mca-gallery-thumb">
-                  <img src="https://mca.pccoepune.com/assets/img/alumnimeet24/AM24-1.jpg" alt="MCA Alumni Meet 2024 — Photo 1" loading="lazy">
+                  <img src="assets/images/alumni-meet-2024-01.jpg" alt="MCA Alumni Meet 2024 — Photo 1" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2024 — Photo 1</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="https://mca.pccoepune.com/assets/img/alumnimeet24/AM24-2.jpg" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 2">
+              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2024-02.jpg" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 2">
                 <div class="mca-gallery-thumb">
-                  <img src="https://mca.pccoepune.com/assets/img/alumnimeet24/AM24-2.jpg" alt="MCA Alumni Meet 2024 — Photo 2" loading="lazy">
+                  <img src="assets/images/alumni-meet-2024-02.jpg" alt="MCA Alumni Meet 2024 — Photo 2" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2024 — Photo 2</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="https://mca.pccoepune.com/assets/img/alumnimeet24/AM24-3.jpg" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 3">
+              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2024-03.jpg" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 3">
                 <div class="mca-gallery-thumb">
-                  <img src="https://mca.pccoepune.com/assets/img/alumnimeet24/AM24-3.jpg" alt="MCA Alumni Meet 2024 — Photo 3" loading="lazy">
+                  <img src="assets/images/alumni-meet-2024-03.jpg" alt="MCA Alumni Meet 2024 — Photo 3" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2024 — Photo 3</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="https://mca.pccoepune.com/assets/img/alumnimeet24/AM24-4.jpg" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 4">
+              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2024-04.jpg" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 4">
                 <div class="mca-gallery-thumb">
-                  <img src="https://mca.pccoepune.com/assets/img/alumnimeet24/AM24-4.jpg" alt="MCA Alumni Meet 2024 — Photo 4" loading="lazy">
+                  <img src="assets/images/alumni-meet-2024-04.jpg" alt="MCA Alumni Meet 2024 — Photo 4" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2024 — Photo 4</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="https://mca.pccoepune.com/assets/img/alumnimeet24/AM24-5.jpg" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 5">
+              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2024-05.jpg" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 5">
                 <div class="mca-gallery-thumb">
-                  <img src="https://mca.pccoepune.com/assets/img/alumnimeet24/AM24-5.jpg" alt="MCA Alumni Meet 2024 — Photo 5" loading="lazy">
+                  <img src="assets/images/alumni-meet-2024-05.jpg" alt="MCA Alumni Meet 2024 — Photo 5" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2024 — Photo 5</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="https://mca.pccoepune.com/assets/img/alumnimeet24/AM24-6.jpg" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 6">
+              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2024-06.jpg" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 6">
                 <div class="mca-gallery-thumb">
-                  <img src="https://mca.pccoepune.com/assets/img/alumnimeet24/AM24-6.jpg" alt="MCA Alumni Meet 2024 — Photo 6" loading="lazy">
+                  <img src="assets/images/alumni-meet-2024-06.jpg" alt="MCA Alumni Meet 2024 — Photo 6" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2024 — Photo 6</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="https://mca.pccoepune.com/assets/img/alumnimeet24/AM24-7.jpg" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 7">
+              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2024-07.jpg" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 7">
                 <div class="mca-gallery-thumb">
-                  <img src="https://mca.pccoepune.com/assets/img/alumnimeet24/AM24-7.jpg" alt="MCA Alumni Meet 2024 — Photo 7" loading="lazy">
+                  <img src="assets/images/alumni-meet-2024-07.jpg" alt="MCA Alumni Meet 2024 — Photo 7" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2024 — Photo 7</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="https://mca.pccoepune.com/assets/img/alumnimeet24/AM24-8.jpg" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 8">
+              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2024-08.jpg" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 8">
                 <div class="mca-gallery-thumb">
-                  <img src="https://mca.pccoepune.com/assets/img/alumnimeet24/AM24-8.jpg" alt="MCA Alumni Meet 2024 — Photo 8" loading="lazy">
+                  <img src="assets/images/alumni-meet-2024-08.jpg" alt="MCA Alumni Meet 2024 — Photo 8" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2024 — Photo 8</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="https://mca.pccoepune.com/assets/img/alumnimeet24/AM24-9.jpg" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 9">
+              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2024-09.jpg" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 9">
                 <div class="mca-gallery-thumb">
-                  <img src="https://mca.pccoepune.com/assets/img/alumnimeet24/AM24-9.jpg" alt="MCA Alumni Meet 2024 — Photo 9" loading="lazy">
+                  <img src="assets/images/alumni-meet-2024-09.jpg" alt="MCA Alumni Meet 2024 — Photo 9" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2024 — Photo 9</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="https://mca.pccoepune.com/assets/img/alumnimeet24/AM24-10.jpg" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 10">
+              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2024-10.jpg" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 10">
                 <div class="mca-gallery-thumb">
-                  <img src="https://mca.pccoepune.com/assets/img/alumnimeet24/AM24-10.jpg" alt="MCA Alumni Meet 2024 — Photo 10" loading="lazy">
+                  <img src="assets/images/alumni-meet-2024-10.jpg" alt="MCA Alumni Meet 2024 — Photo 10" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2024 — Photo 10</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="https://mca.pccoepune.com/assets/img/alumnimeet24/AM24-11.jpg" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 11">
+              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2024-11.jpg" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 11">
                 <div class="mca-gallery-thumb">
-                  <img src="https://mca.pccoepune.com/assets/img/alumnimeet24/AM24-11.jpg" alt="MCA Alumni Meet 2024 — Photo 11" loading="lazy">
+                  <img src="assets/images/alumni-meet-2024-11.jpg" alt="MCA Alumni Meet 2024 — Photo 11" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2024 — Photo 11</figcaption>
@@ -153,58 +153,58 @@ $ogUrl = 'https://mca.pccoepune.com/alumni.php';
             </div>
             <div class="mca-gallery-grid">
               
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="https://mca.pccoepune.com/assets/img/alumnimeet23/AM23-1.png" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 1">
+              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2023-01.png" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 1">
                 <div class="mca-gallery-thumb">
-                  <img src="https://mca.pccoepune.com/assets/img/alumnimeet23/AM23-1.png" alt="MCA Alumni Meet 2023 — Photo 1" loading="lazy">
+                  <img src="assets/images/alumni-meet-2023-01.png" alt="MCA Alumni Meet 2023 — Photo 1" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2023 — Photo 1</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="https://mca.pccoepune.com/assets/img/alumnimeet23/AM23-2.png" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 2">
+              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2023-02.png" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 2">
                 <div class="mca-gallery-thumb">
-                  <img src="https://mca.pccoepune.com/assets/img/alumnimeet23/AM23-2.png" alt="MCA Alumni Meet 2023 — Photo 2" loading="lazy">
+                  <img src="assets/images/alumni-meet-2023-02.png" alt="MCA Alumni Meet 2023 — Photo 2" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2023 — Photo 2</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="https://mca.pccoepune.com/assets/img/alumnimeet23/AM23-3.png" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 3">
+              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2023-03.png" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 3">
                 <div class="mca-gallery-thumb">
-                  <img src="https://mca.pccoepune.com/assets/img/alumnimeet23/AM23-3.png" alt="MCA Alumni Meet 2023 — Photo 3" loading="lazy">
+                  <img src="assets/images/alumni-meet-2023-03.png" alt="MCA Alumni Meet 2023 — Photo 3" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2023 — Photo 3</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="https://mca.pccoepune.com/assets/img/alumnimeet23/AM23-4.png" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 4">
+              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2023-04.png" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 4">
                 <div class="mca-gallery-thumb">
-                  <img src="https://mca.pccoepune.com/assets/img/alumnimeet23/AM23-4.png" alt="MCA Alumni Meet 2023 — Photo 4" loading="lazy">
+                  <img src="assets/images/alumni-meet-2023-04.png" alt="MCA Alumni Meet 2023 — Photo 4" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2023 — Photo 4</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="https://mca.pccoepune.com/assets/img/alumnimeet23/AM23-5.png" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 5">
+              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2023-05.png" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 5">
                 <div class="mca-gallery-thumb">
-                  <img src="https://mca.pccoepune.com/assets/img/alumnimeet23/AM23-5.png" alt="MCA Alumni Meet 2023 — Photo 5" loading="lazy">
+                  <img src="assets/images/alumni-meet-2023-05.png" alt="MCA Alumni Meet 2023 — Photo 5" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2023 — Photo 5</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="https://mca.pccoepune.com/assets/img/alumnimeet23/AM23-6.png" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 6">
+              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2023-06.png" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 6">
                 <div class="mca-gallery-thumb">
-                  <img src="https://mca.pccoepune.com/assets/img/alumnimeet23/AM23-6.png" alt="MCA Alumni Meet 2023 — Photo 6" loading="lazy">
+                  <img src="assets/images/alumni-meet-2023-06.png" alt="MCA Alumni Meet 2023 — Photo 6" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2023 — Photo 6</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="https://mca.pccoepune.com/assets/img/alumnimeet23/AM23-7.png" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 7">
+              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2023-07.png" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 7">
                 <div class="mca-gallery-thumb">
-                  <img src="https://mca.pccoepune.com/assets/img/alumnimeet23/AM23-7.png" alt="MCA Alumni Meet 2023 — Photo 7" loading="lazy">
+                  <img src="assets/images/alumni-meet-2023-07.png" alt="MCA Alumni Meet 2023 — Photo 7" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2023 — Photo 7</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="https://mca.pccoepune.com/assets/img/alumnimeet23/AM23-8.png" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 8">
+              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2023-08.png" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 8">
                 <div class="mca-gallery-thumb">
-                  <img src="https://mca.pccoepune.com/assets/img/alumnimeet23/AM23-8.png" alt="MCA Alumni Meet 2023 — Photo 8" loading="lazy">
+                  <img src="assets/images/alumni-meet-2023-08.png" alt="MCA Alumni Meet 2023 — Photo 8" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2023 — Photo 8</figcaption>

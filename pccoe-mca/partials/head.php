@@ -18,7 +18,7 @@ $pageDescription = $pageDescription ?? '';
 $pageKeywords = $pageKeywords ?? '';
 $pageAuthor = $pageAuthor ?? 'Pimpri Chinchwad College of Engineering - Department of MCA';
 $ogUrl = $ogUrl ?? '';
-$ogImage = $ogImage ?? 'https://mca.pccoepune.com/assets/img/pccoe-logo-new.png';
+$ogImage = $ogImage ?? 'https://mca.pccoepune.com/assets/images/pccoe-logo.png';
 ?>
 <head>
   <meta charset="UTF-8">
@@ -49,7 +49,7 @@ $ogImage = $ogImage ?? 'https://mca.pccoepune.com/assets/img/pccoe-logo-new.png'
 <?php endif; ?>
 
   <!-- Favicons -->
-  <link href="https://mca.pccoepune.com/assets/img/favicon.png" rel="icon">
+  <link href="assets/images/favicon.png" rel="icon">
 
   <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">

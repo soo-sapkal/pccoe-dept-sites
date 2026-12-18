@@ -22,7 +22,7 @@ $mcaSideActive = static function (array $pages) use ($mcaCurrentPage): bool {
         </a>
       </div>
 
-      <?php $sAbout = $mcaSideActive(['about-mca.php', 'vision-mission-peo.php', 'governance.php', 'faculty.php']); ?>
+      <?php $sAbout = $mcaSideActive(['about-mca.php', 'vision-mission-peo.php', 'governance.php', 'newsandmedia.php', 'infrastructure.php', 'faculty.php']); ?>
       <div class="sitemap-group<?php echo $sAbout ? ' open active' : ''; ?>">
         <button type="button" class="sitemap-group-btn" aria-expanded="<?php echo $sAbout ? 'true' : 'false'; ?>">
           <span class="sitemap-group-label"><i class="fa-solid fa-building-columns"></i> About Us</span>
@@ -33,10 +33,12 @@ $mcaSideActive = static function (array $pages) use ($mcaCurrentPage): bool {
           <li><a href="vision-mission-peo.php" class="sitemap-sublink<?php echo $mcaSideActive(['vision-mission-peo.php']) ? ' active' : ''; ?>"><i class="fa-solid fa-angle-right"></i> Vision Mission PEO</a></li>
           <li><a href="governance.php" class="sitemap-sublink<?php echo $mcaSideActive(['governance.php']) ? ' active' : ''; ?>"><i class="fa-solid fa-angle-right"></i> Governance</a></li>
           <li><a href="faculty.php" class="sitemap-sublink<?php echo $mcaSideActive(['faculty.php']) ? ' active' : ''; ?>"><i class="fa-solid fa-angle-right"></i> Faculty</a></li>
+          <li><a href="newsandmedia.php" class="sitemap-sublink<?php echo $mcaSideActive(['newsandmedia.php']) ? ' active' : ''; ?>"><i class="fa-solid fa-angle-right"></i> News &amp; Media</a></li>
+          <li><a href="infrastructure.php" class="sitemap-sublink<?php echo $mcaSideActive(['infrastructure.php']) ? ' active' : ''; ?>"><i class="fa-solid fa-angle-right"></i> Infrastructure</a></li>
         </ul>
       </div>
 
-      <?php $sAcad = $mcaSideActive(['academics.php', 'learning-resources.php']); ?>
+      <?php $sAcad = $mcaSideActive(['academics.php', 'learning-resources.php', 'academics-administration.php', 'academics-activities.php', 'academics-nep.php', 'academics-res1.php', 'academics-res2.php', 'academics-res3.php', 'fymca-calendar.php', 'symca-calendar.php', 'gynotsav-2025.php']); ?>
       <div class="sitemap-group<?php echo $sAcad ? ' open active' : ''; ?>">
         <button type="button" class="sitemap-group-btn" aria-expanded="<?php echo $sAcad ? 'true' : 'false'; ?>">
           <span class="sitemap-group-label"><i class="fa-solid fa-book-open"></i> Academics</span>
@@ -54,7 +56,7 @@ $mcaSideActive = static function (array $pages) use ($mcaCurrentPage): bool {
         </a>
       </div>
 
-      <?php $sStud = $mcaSideActive(['student-development.php', 'notices.php', 'pma-student-chapter.php', 'syllabus.php', 'event-calendar.php']); ?>
+      <?php $sStud = $mcaSideActive(['student-development.php', 'insperia.php', 'notices.php', 'pma-student-chapter.php', 'syllabus.php', 'event-calendar.php']); ?>
       <div class="sitemap-group<?php echo $sStud ? ' open active' : ''; ?>">
         <button type="button" class="sitemap-group-btn" aria-expanded="<?php echo $sStud ? 'true' : 'false'; ?>">
           <span class="sitemap-group-label"><i class="fa-solid fa-user-graduate"></i> Student Corner</span>
@@ -62,6 +64,7 @@ $mcaSideActive = static function (array $pages) use ($mcaCurrentPage): bool {
         </button>
         <ul class="sitemap-sublist">
           <li><a href="student-development.php" class="sitemap-sublink<?php echo $mcaSideActive(['student-development.php']) ? ' active' : ''; ?>"><i class="fa-solid fa-angle-right"></i> Student Development</a></li>
+          <li><a href="insperia.php" class="sitemap-sublink<?php echo $mcaSideActive(['insperia.php']) ? ' active' : ''; ?>"><i class="fa-solid fa-angle-right"></i> Insperia 2017</a></li>
           <li><a href="notices.php" class="sitemap-sublink<?php echo $mcaSideActive(['notices.php']) ? ' active' : ''; ?>"><i class="fa-solid fa-angle-right"></i> Notices</a></li>
           <li><a href="pma-student-chapter.php" class="sitemap-sublink<?php echo $mcaSideActive(['pma-student-chapter.php']) ? ' active' : ''; ?>"><i class="fa-solid fa-angle-right"></i> PMA Student Chapter</a></li>
           <li><a href="syllabus.php" class="sitemap-sublink<?php echo $mcaSideActive(['syllabus.php']) ? ' active' : ''; ?>"><i class="fa-solid fa-angle-right"></i> Syllabus</a></li>
@@ -106,22 +109,22 @@ $mcaSideActive = static function (array $pages) use ($mcaCurrentPage): bool {
       <a href="https://www.pceterp.in" target="_blank" rel="noopener noreferrer">Faculty Login</a>
       <a href="https://learner.pceterp.in" target="_blank" rel="noopener noreferrer">Student Login</a>
       -->
-      <a href="https://mca.pccoepune.com/infrastructure.php" target="_blank" rel="noopener noreferrer"
+      <a href="infrastructure.php"
         class="important-link-item">
         <span>Infrastructure</span>
-        <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
       </a>
-      <a href="https://mca.pccoepune.com/assets/pdf/academics-download/MCA-R%26R%202023.pdf" target="_blank"
+      <a href="assets/pdf/academics-download/MCA-R%26R%202023.pdf" target="_blank"
         rel="noopener noreferrer" class="important-link-item">
         <span>MCA Rules &amp; Regulations (2023-24)</span>
         <i class="fa-solid fa-file-pdf text-danger" aria-hidden="true"></i>
       </a>
-      <a href="https://mca.pccoepune.com/assets/pdf/academics-download/MCA_RR_2024_V2_29_July_2024.pdf" target="_blank"
+      <a href="assets/pdf/academics-download/MCA_RR_2024_V2_29_July_2024.pdf" target="_blank"
         rel="noopener noreferrer" class="important-link-item">
         <span>MCA Rules &amp; Regulations (2024-25)</span>
         <i class="fa-solid fa-file-pdf text-danger" aria-hidden="true"></i>
       </a>
-      <a href="https://mca.pccoepune.com/assets/img/timetable/FYMCA-Time-Table.jpeg" target="_blank"
+      <a href="assets/images/fymca-timetable-2025-26.jpeg" target="_blank"
         rel="noopener noreferrer" class="important-link-item">
         <span>Time Table for 2025-2026</span>
         <i class="fa-solid fa-calendar-days" aria-hidden="true"></i>
@@ -131,12 +134,12 @@ $mcaSideActive = static function (array $pages) use ($mcaCurrentPage): bool {
         <span>Downloads</span>
         <i class="fa-solid fa-download" aria-hidden="true"></i>
       </a>
-      <a href="https://mca.pccoepune.com/newsandmedia.php" target="_blank" rel="noopener noreferrer"
+      <a href="newsandmedia.php"
         class="important-link-item">
         <span>News and Media</span>
         <i class="fa-solid fa-newspaper" aria-hidden="true"></i>
       </a>
-      <a href="https://mca.pccoepune.com/assets/pdf/MCA%20Brochure%202023-24.pdf" target="_blank"
+      <a href="assets/pdf/MCA%20Brochure%202023-24.pdf" target="_blank"
         rel="noopener noreferrer" class="important-link-item">
         <span>Department Brochure (2023-24)</span>
         <i class="fa-solid fa-file-pdf text-danger" aria-hidden="true"></i>
@@ -156,7 +159,7 @@ $mcaSideActive = static function (array $pages) use ($mcaCurrentPage): bool {
     <div class="notice-feed">
       <div class="notice-item">
         <div class="notice-date"><i class="fa-regular fa-clock"></i> Academic Results</div>
-        <a href="https://mca.pccoepune.com/assets/pdf/List-of-MCA-Toppers-24-25.PDF" target="_blank"
+        <a href="assets/pdf/List-of-MCA-Toppers-24-25.PDF" target="_blank"
           rel="noopener noreferrer" class="notice-link">Congratulations to FYMCA and SYMCA MCA TOPPERS (2024-25)</a>
       </div>
       <div class="notice-item">
