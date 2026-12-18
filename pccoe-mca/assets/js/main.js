@@ -4,23 +4,23 @@
  */
 
 const MCA_PAGES_INDEX = [
-  { title: 'Home', url: 'index.html', category: 'Home', keywords: 'mca home overview hod desk at a glance testimonials quick links notices' },
-  { title: 'About MCA', url: 'about-mca.html', category: 'About Us', keywords: 'about mca overview 2007 intake 60 dte code 6175 sppu hod desk anjana arakerimath' },
-  { title: 'Vision, Mission & PEOs', url: 'vision-mission-peo.html', category: 'About Us', keywords: 'vision mission peo program educational objectives program outcomes pos' },
-  { title: 'Governance (Board of Studies)', url: 'governance.html', category: 'About Us', keywords: 'governance bos board of studies members functions minutes of meetings mom pdf' },
-  { title: 'Faculty & Admin Staff', url: 'faculty.html', category: 'About Us', keywords: 'faculty teaching staff admin staff professors hod anjana arakerimath sangole chormale khurana jain borkar ukhalkar' },
-  { title: 'Academics at MCA', url: 'academics.html', category: 'Academics', keywords: 'academics coordinator suchita borkar curriculum outcomes timetable mooc seminar project calendar' },
-  { title: 'Learning Resources', url: 'learning-resources.html', category: 'Academics', keywords: 'learning resources videos artificial intelligence cloud computing android lectures' },
-  { title: 'Research & Development', url: 'research.html', category: 'Research', keywords: 'research r&d philosophy paper publication book isbn copyright patent project smart city coursera sig data management' },
-  { title: 'Student Development & Welfare', url: 'student-development.html', category: 'Student Corner', keywords: 'sdw avinash chormale psc mcasa insperia 2026 2025 2023 2020 student activities achievements satisfaction index ssi' },
-  { title: 'Notices & Circulars', url: 'notices.html', category: 'Student Corner', keywords: 'notices circulars scholarship vjnt sbc obc ebc ews opac library academic session' },
-  { title: 'PMA Student Chapter', url: 'pma-student-chapter.html', category: 'Student Corner', keywords: 'pma pune management association mou signing student chapter activities' },
-  { title: 'Syllabus', url: 'syllabus.html', category: 'Student Corner', keywords: 'syllabus batch fymca symca regulations 2023 2024 2026 pdf download' },
-  { title: 'Event Calendar', url: 'event-calendar.html', category: 'Student Corner', keywords: 'event calendar symca semester academic schedule dates fa sa exam' },
-  { title: 'Training & Placement', url: 'pccoe-mca-training-and-placement.html', category: 'Placements', keywords: 'training placement tpo rajkamal sangole workday 20 lpa recruiters stats team' },
-  { title: 'Alumni', url: 'alumni.html', category: 'Placements', keywords: 'alumni meet 2024 2023 photos placement coordinator contact' },
-  { title: 'Admission', url: 'admission.html', category: 'Admission', keywords: 'admission dte code 6175 cet cell eligibility cutoff documents required fee structure hostel dd details' },
-  { title: 'Contact Us', url: 'contact-us.html', category: 'Contact Us', keywords: 'contact address email mcadept phone 020-27653168 map inquiry form' }
+  { title: 'Home', url: 'index.php', category: 'Home', keywords: 'mca home overview hod desk at a glance testimonials quick links notices' },
+  { title: 'About MCA', url: 'about-mca.php', category: 'About Us', keywords: 'about mca overview 2007 intake 60 dte code 6175 sppu hod desk anjana arakerimath' },
+  { title: 'Vision, Mission & PEOs', url: 'vision-mission-peo.php', category: 'About Us', keywords: 'vision mission peo program educational objectives program outcomes pos' },
+  { title: 'Governance (Board of Studies)', url: 'governance.php', category: 'About Us', keywords: 'governance bos board of studies members functions minutes of meetings mom pdf' },
+  { title: 'Faculty & Admin Staff', url: 'faculty.php', category: 'About Us', keywords: 'faculty teaching staff admin staff professors hod anjana arakerimath sangole chormale khurana jain borkar ukhalkar' },
+  { title: 'Academics at MCA', url: 'academics.php', category: 'Academics', keywords: 'academics coordinator suchita borkar curriculum outcomes timetable mooc seminar project calendar' },
+  { title: 'Learning Resources', url: 'learning-resources.php', category: 'Academics', keywords: 'learning resources videos artificial intelligence cloud computing android lectures' },
+  { title: 'Research & Development', url: 'research.php', category: 'Research', keywords: 'research r&d philosophy paper publication book isbn copyright patent project smart city coursera sig data management' },
+  { title: 'Student Development & Welfare', url: 'student-development.php', category: 'Student Corner', keywords: 'sdw avinash chormale psc mcasa insperia 2026 2025 2023 2020 student activities achievements satisfaction index ssi' },
+  { title: 'Notices & Circulars', url: 'notices.php', category: 'Student Corner', keywords: 'notices circulars scholarship vjnt sbc obc ebc ews opac library academic session' },
+  { title: 'PMA Student Chapter', url: 'pma-student-chapter.php', category: 'Student Corner', keywords: 'pma pune management association mou signing student chapter activities' },
+  { title: 'Syllabus', url: 'syllabus.php', category: 'Student Corner', keywords: 'syllabus batch fymca symca regulations 2023 2024 2026 pdf download' },
+  { title: 'Event Calendar', url: 'event-calendar.php', category: 'Student Corner', keywords: 'event calendar symca semester academic schedule dates fa sa exam' },
+  { title: 'Training & Placement', url: 'pccoe-mca-training-and-placement.php', category: 'Placements', keywords: 'training placement tpo rajkamal sangole workday 20 lpa recruiters stats team' },
+  { title: 'Alumni', url: 'alumni.php', category: 'Placements', keywords: 'alumni meet 2024 2023 photos placement coordinator contact' },
+  { title: 'Admission', url: 'admission.php', category: 'Admission', keywords: 'admission dte code 6175 cet cell eligibility cutoff documents required fee structure hostel dd details' },
+  { title: 'Contact Us', url: 'contact-us.php', category: 'Contact Us', keywords: 'contact address email mcadept phone 020-27653168 map inquiry form' }
 ];
 
 function initPortalInteractions() {
@@ -253,7 +253,7 @@ function initMobileNav() {
   const siteNav = document.querySelector('.site-navigation');
   const toggleBtn = document.querySelector('.mobile-menu-toggle');
   const closeBtn = document.querySelector('.mobile-drawer-close');
-  const navDrawer = document.querySelector('.nav-links-wrapper');
+  const navDrawer = document.getElementById('mobileNavDrawer') || document.getElementById('navLinksWrapper') || document.querySelector('.nav-links-wrapper');
   const navItems = document.querySelectorAll('.nav-item');
 
   if (!toggleBtn || !navDrawer) return;
@@ -332,21 +332,21 @@ function initMobileNav() {
 }
 
 /* ==========================================================================
-   6. ACTIVE ROUTE HIGHLIGHTER & ACCORDION SIDEBAR (HTML + PHP Compatible)
+   6. ACTIVE ROUTE HIGHLIGHTER & ACCORDION SIDEBAR (PHP + HTML Compatible)
    ========================================================================== */
 function normalizeRouteName(href) {
   if (!href) return '';
   const cleaned = href.split('#')[0].split('?')[0].trim().toLowerCase();
-  if (!cleaned || cleaned === './' || cleaned === '/' || cleaned === 'index.php') return 'index.html';
-  const file = cleaned.split('/').pop() || 'index.html';
-  return file.replace(/\.php$/i, '.html');
+  if (!cleaned || cleaned === './' || cleaned === '/' || cleaned === 'index.html') return 'index.php';
+  const file = cleaned.split('/').pop() || 'index.php';
+  return file.replace(/\.html$/i, '.php');
 }
 
 function initActiveNavAndSidebar() {
   const pathParts = decodeURIComponent(window.location.pathname).split('/').filter(Boolean);
-  let currentFile = (pathParts.pop() || 'index.html').toLowerCase();
-  if (!currentFile || !currentFile.includes('.')) currentFile = 'index.html';
-  const currentPage = currentFile.replace(/\.php$/i, '.html');
+  let currentFile = (pathParts.pop() || 'index.php').toLowerCase();
+  if (!currentFile || !currentFile.includes('.')) currentFile = 'index.php';
+  const currentPage = currentFile.replace(/\.html$/i, '.php');
 
   document.querySelectorAll('.site-navigation a.nav-link-btn, .site-navigation a.dropdown-item-link').forEach((link) => {
     const href = link.getAttribute('href');
@@ -390,7 +390,7 @@ function initActiveNavAndSidebar() {
    7. BACK TO TOP BUTTON
    ========================================================================== */
 function initBackToTop() {
-  const btn = document.querySelector('.back-to-top-btn');
+  const btn = document.getElementById('backToTop') || document.querySelector('.back-to-top-btn');
   if (!btn) return;
 
   window.addEventListener('scroll', () => {
@@ -429,6 +429,7 @@ function initAccessibility() {
 
   function applyContrast(enabled) {
     document.body.classList.toggle('contrast-high', enabled);
+    document.body.classList.toggle('high-contrast', enabled);
     if (contrastToggle) {
       contrastToggle.classList.toggle('active', enabled);
       contrastToggle.setAttribute('aria-pressed', enabled ? 'true' : 'false');
@@ -449,7 +450,8 @@ function initAccessibility() {
   }
   if (contrastToggle) {
     contrastToggle.addEventListener('click', () => {
-      applyContrast(!document.body.classList.contains('contrast-high'));
+      const currentlyOn = document.body.classList.contains('contrast-high') || document.body.classList.contains('high-contrast');
+      applyContrast(!currentlyOn);
     });
   }
 }

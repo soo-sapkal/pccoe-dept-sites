@@ -1,28 +1,32 @@
 # Pagewise Resources Inventory — PCCOE Department of MCA Portal
 
-> Auto-verified resource manifest across all **17 sitemap HTML pages** and **3 PHP-ready shared partials** in `d:/INTERNSHIP/pccoe-dept-sites/pccoe-mca/`.
+> Auto-verified resource manifest across all **17 PHP pages** and **5 shared PHP partials** in `d:/INTERNSHIP/pccoe-dept-sites/pccoe-mca/`.
 >
-> All legacy relative media, PDFs, and non-sitemap `.php` endpoints resolve directly to the official live server `https://mca.pccoepune.com/` with percent-encoding and zero external dependencies on the Computer Engineering portal.
+> All legacy relative media, PDFs, and non-sitemap `.php` endpoints resolve directly to the official live server `https://mca.pccoepune.com/` with percent-encoding and zero external dependencies on Computer Engineering or AIML portals.
 
-## Global Typography, Frameworks & Icon Libraries (Used Across All Pages)
+## Global Typography, Frameworks & Icon Libraries (Included via `partials/head.php` & `partials/footer.php`)
 - **Bootstrap 5.3.3 CSS & JS Bundle:** `https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css`, `https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js`
 - **Font Awesome 6.5.1 Icons:** `https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css`
 - **Google Fonts (`Outfit` & `Plus Jakarta Sans`):** `https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap`
 - **Favicon:** `https://mca.pccoepune.com/assets/img/favicon.png`
 - **Analytics:** Google Tag Manager (`https://www.googletagmanager.com/gtag/js?id=G-NCCK4V72EF`)
-- **Local Stylesheet & Scripts:** `assets/css/style.css` (8,232 lines), `assets/js/main.js` (751 lines)
+- **Local Stylesheet & Scripts:** `assets/css/style.css` (8,593 lines), `assets/js/main.js` (753 lines)
 
-## Shared Partial: Header, Top Utility Bar, Brand Strip, Navbar & Spotlight Ticker
-**File:** `partials/header.html`
+## Shared Partial: Document Head, Meta Tags, Fonts, CSS & Analytics
+**File:** `partials/head.php`
+
+*No page-specific external images, PDFs, or embeds beyond shared partials & global icons.*
+
+---
+
+## Shared Partial: Header, Top Utility Bar, Brand Strip & Navbar
+**File:** `partials/header.php`
 
 ### Images & Visual Media (2 unique)
 - `https://mca.pccoepune.com/assets/img/pccoe-logo-new.png` — *PCCOE LOGO*
 - `https://mca.pccoepune.com/assets/img/pcet-trust-logo-new.png` — *PCET TRUST LOGO*
 
-### PDFs & Downloadable Circulars (1 unique)
-- `https://mca.pccoepune.com/assets/pdf/List-of-MCA-Toppers-24-25.PDF` — Congratulations to FYMCA and SYMCA MCA TOPPERS (2024-25) →
-
-### External & Email Links (14 unique)
+### External & Email Links (13 unique)
 - `mailto:pccoeadmin@gmail.com` — pccoeadmin@gmail.com
 - `https://www.facebook.com/pages/PCCOE/725095680876531` — https://www.facebook.com/pages/PCCOE/725095680876531
 - `https://www.linkedin.com/company/pccoe-pune?trk=biz-companies-cym` — https://www.linkedin.com/company/pccoe-pune?trk=biz-companies-cym
@@ -36,18 +40,34 @@
 - `http://www.pccoepune.com/scholarship-details.php` — Scholarships
 - `http://www.pccoepune.com/` — http://www.pccoepune.com/
 - `http://pcet.org.in/` — http://pcet.org.in/
+
+### Icon Classes Used (21)
+`fa-angle-right, fa-award, fa-bars, fa-bolt, fa-brands, fa-building-columns, fa-check-double, fa-chevron-down, fa-circle-half-stroke, fa-envelope, fa-facebook-f, fa-house-chimney, fa-instagram, fa-linkedin-in, fa-phone-volume, fa-solid, fa-star, fa-university, fa-x-twitter, fa-xmark, fa-youtube`
+
+### Preserved Commented-Out Source Blocks & URLs (2 HTML comment block(s))
+- Preserved commented source blocks with historical cards/tables/notes inline in HTML comments.
+
+---
+
+## Shared Partial: Spotlight Highlights Ticker
+**File:** `partials/spotlight.php`
+
+### PDFs & Downloadable Circulars (1 unique)
+- `https://mca.pccoepune.com/assets/pdf/List-of-MCA-Toppers-24-25.PDF` — Congratulations to FYMCA and SYMCA MCA TOPPERS (2024-25) →
+
+### External & Email Links (1 unique)
 - `https://mca.pccoepune.com/assets/img/Topper_Card.jpg` — Congratulations to PCCOE MCA TOPPERS →
 
-### Icon Classes Used (25)
-`fa-angle-right, fa-award, fa-bars, fa-bolt, fa-brands, fa-building-columns, fa-bullhorn, fa-check-double, fa-chevron-down, fa-circle-half-stroke, fa-envelope, fa-facebook-f, fa-graduation-cap, fa-house-chimney, fa-instagram, fa-laptop-code, fa-linkedin-in, fa-magnifying-glass, fa-phone-volume, fa-solid, fa-star, fa-university, fa-x-twitter, fa-xmark, fa-youtube`
+### Icon Classes Used (2)
+`fa-bullhorn, fa-solid`
 
-### Preserved Commented-Out Source Blocks & URLs (3 HTML comment block(s))
+### Preserved Commented-Out Source Blocks & URLs (1 HTML comment block(s))
 - *Commented URL:* `https://mca.pccoepune.com/assets/pdf/Commencement%20of%20Academic%20Session%20of%20MCA%20A.Y.2024-25.pdf`
 
 ---
 
 ## Shared Partial: Full-Sitemap Accordion, Important Links & Announcements Sidebar
-**File:** `partials/sidebar.html`
+**File:** `partials/sidebar.php`
 
 ### PDFs & Downloadable Circulars (4 unique)
 - `https://mca.pccoepune.com/assets/pdf/academics-download/MCA-R%26R%202023.pdf` — MCA Rules & Regulations (2023-24)
@@ -76,8 +96,8 @@
 
 ---
 
-## Shared Partial: 4-Column Portal Footer, Modals & Global Scripts
-**File:** `partials/footer.html`
+## Shared Partial: Mayur-Aligned 4-Column Portal Footer, Useful Links Strip, Lightbox Modal & Scripts
+**File:** `partials/footer.php`
 
 ### Images & Visual Media (1 unique)
 - `https://hitwebcounter.com/counter/counter.php?page=7913467&style=0025&nbdigits=6&type=ip&initCount=0` — *Visitors Counter*
@@ -85,27 +105,31 @@
 ### Embedded Video / Map Iframes (1)
 - `https://maps.google.co.in/maps?f=q&source=s_q&hl=en&geocode=&q=Pimpri+Chinchwad+College+Of+Engineering,+Sector+No.+26,+Pimpri+Chinchwad,+Maharashtra&aq=0&oq=pccoe+pune&sll=18.815427,76.775144&sspn=12.002265,14.128418&ie=UTF8&hq=&hnear=&ll=18.658505,73.769374&spn=0.006295,0.006295&t=m&iwloc=A&output=embed` — *PCCOE Akurdi Campus Map Location*
 
-### External & Email Links (12 unique)
+### External & Email Links (16 unique)
 - `mailto:mcadept@pccoepune.org` — mcadept@pccoepune.org
 - `https://mca.pccoepune.com/infrastructure.php` — Infrastructure
 - `http://www.pccoepune.com` — PCCOE
 - `http://pcet.org.in` — PCET
-- `http://www.unipune.ac.in` — SPPU (Savitribai Phule Pune University)
-- `https://www.aicte-india.org` — AICTE
-- `http://www.dtemaharashtra.gov.in/index.html` — DTE Maharashtra
 - `https://www.facebook.com/pages/PCCOE/725095680876531` — https://www.facebook.com/pages/PCCOE/725095680876531
 - `https://www.instagram.com/pccoepune/` — https://www.instagram.com/pccoepune/
 - `https://www.linkedin.com/company/pccoe-pune?trk=biz-companies-cym` — https://www.linkedin.com/company/pccoe-pune?trk=biz-companies-cym
 - `https://www.youtube.com/channel/UCQiPDETOiteTLmAvvPk1WjA` — https://www.youtube.com/channel/UCQiPDETOiteTLmAvvPk1WjA
+- `http://www.unipune.ac.in` — SPPU
+- `https://www.aicte-india.org` — AICTE
+- `http://www.dtemaharashtra.gov.in/index.html` — DTE
+- `http://www.ugc.ac.in` — UGC
+- `https://mahaeschol.maharashtra.gov.in/MahaEschol/Scholarships` — Samaj Kalyan Vibhag
+- `http://antiragging.in/site/affidavits_registration_form.aspx` — Anti Ragging
+- `http://www.nbaind.org` — NBA
 - `https://pcet.org.in/digital-marketing-team/` — Digital Marketing Team, PCET
 
-### Icon Classes Used (12)
-`fa-brands, fa-chevron-up, fa-envelope, fa-facebook-f, fa-instagram, fa-linkedin-in, fa-location-dot, fa-magnifying-glass, fa-phone, fa-search, fa-solid, fa-youtube`
+### Icon Classes Used (11)
+`fa-address-book, fa-brands, fa-chevron-up, fa-envelope, fa-facebook-f, fa-instagram, fa-linkedin-in, fa-location-dot, fa-phone, fa-solid, fa-youtube`
 
 ---
 
 ## Home (Department of MCA Portal)
-**File:** `index.html`
+**File:** `index.php`
 
 ### Images & Visual Media (9 unique)
 - `https://mca.pccoepune.com/assets/img/staff/HOD-Dr-Anjana-Arakerimath.webp` — *Dr. Anjana Arakerimath - Head of MCA Department*
@@ -127,28 +151,28 @@
 ---
 
 ## About Us — About MCA & HOD Desk
-**File:** `about-mca.html`
+**File:** `about-mca.php`
 
 ### Images & Visual Media (1 unique)
 - `https://mca.pccoepune.com/assets/img/staff/HOD-Dr-Anjana-Arakerimath.webp` — *Dr. Anjana Arakerimath*
 
-### Icon Classes Used (13)
-`fa-align-justify, fa-building, fa-building-columns, fa-chevron-right, fa-circle-info, fa-handshake, fa-house, fa-key, fa-laptop-code, fa-magnifying-glass, fa-solid, fa-user-shield, fa-user-tie`
+### Icon Classes Used (11)
+`fa-align-justify, fa-building, fa-building-columns, fa-circle-info, fa-handshake, fa-house-chimney, fa-key, fa-magnifying-glass, fa-solid, fa-user-shield, fa-user-tie`
 
 ---
 
 ## About Us — Vision, Mission, PEOs & POs
-**File:** `vision-mission-peo.html`
+**File:** `vision-mission-peo.php`
 
-### Icon Classes Used (13)
-`fa-angles-down, fa-angles-up, fa-bullseye, fa-chevron-down, fa-chevron-right, fa-eye, fa-graduation-cap, fa-house, fa-layer-group, fa-list-check, fa-paper-plane, fa-solid, fa-tasks`
+### Icon Classes Used (12)
+`fa-angles-down, fa-angles-up, fa-bullseye, fa-chevron-down, fa-eye, fa-graduation-cap, fa-house-chimney, fa-layer-group, fa-list-check, fa-paper-plane, fa-solid, fa-tasks`
 
 *No page-specific external images, PDFs, or embeds beyond shared partials & global icons.*
 
 ---
 
 ## About Us — Governance (Board of Studies & MoM)
-**File:** `governance.html`
+**File:** `governance.php`
 
 ### PDFs & Downloadable Circulars (5 unique)
 - `https://mca.pccoepune.com/assets/pdf/MoM%207th%20Meeting%20of%20BoS.docx.pdf` — 7th Meeting of Board of Studies Date : 11 May 2024
@@ -157,13 +181,13 @@
 - `https://mca.pccoepune.com/assets/pdf/MCA-MoM-Second_BoS-23.06.2021.pdf` — 2nd Meeting of Board of Studies Date : 23 June 2021
 - `https://mca.pccoepune.com/assets/pdf/MOM-MCA.pdf` — 1st Meeting of Board of Studies Date : 6 Jan 2021
 
-### Icon Classes Used (14)
-`fa-arrow-down, fa-bullseye, fa-calendar-days, fa-chevron-right, fa-cogs, fa-file-pdf, fa-gears, fa-house, fa-landmark, fa-magnifying-glass, fa-pencil-alt, fa-regular, fa-solid, fa-users`
+### Icon Classes Used (13)
+`fa-arrow-down, fa-bullseye, fa-calendar-days, fa-cogs, fa-file-pdf, fa-gears, fa-house-chimney, fa-landmark, fa-magnifying-glass, fa-pencil-alt, fa-regular, fa-solid, fa-users`
 
 ---
 
 ## About Us — Faculty & Admin Staff
-**File:** `faculty.html`
+**File:** `faculty.php`
 
 ### Images & Visual Media (10 unique)
 - `https://mca.pccoepune.com/assets/img/staff/HOD-Dr-Anjana-Arakerimath.webp` — *Dr. Anjana R. Arakerimath*
@@ -178,35 +202,35 @@
 - `https://mca.pccoepune.com/assets/img/staff/admin-staff/abhishek-gudhekar.png` — *Abhishek Gudhekar*
 
 ### External & Email Links (21 unique)
-- `mailto:a.anjana@pccoepune.org` — a.anjana@pccoepune.org
-- `https://dranjana.vercel.app/` — Personal Website
-- `mailto:rajkamal.sangole@pccoepune.org` — rajkamal.sangole@pccoepune.org
-- `https://rajkamalsangole.weebly.com/` — Personal Website
-- `mailto:avinash.chormale@pccoepune.org` — avinash.chormale@pccoepune.org
+- `mailto:a.anjana@pccoepune.org` — Email
+- `https://dranjana.vercel.app/` — Website
+- `mailto:rajkamal.sangole@pccoepune.org` — Email
+- `https://rajkamalsangole.weebly.com/` — Website
+- `mailto:avinash.chormale@pccoepune.org` — Email
 - `https://dravinashchormale.weebly.com/` — Personal Website
 - `https://scholar.google.com/citations?user=KkiIhk8AAAAJ&hl` — Google Scholar
 - `https://orcid.org/0009-0007-7792-4542` — ORCID Profile
-- `mailto:bali.khurana@pccoepune.org` — bali.khurana@pccoepune.org
-- `https://sites.google.com/pccoepune.org/baliskhurana/home` — Personal Website
-- `mailto:anand.jain@pccoepune.org` — anand.jain@pccoepune.org
-- `https://anandkumarjain.netlify.app/` — Personal Website
-- `mailto:suchita.borkar@pccoepune.org` — suchita.borkar@pccoepune.org
+- `mailto:bali.khurana@pccoepune.org` — Email
+- `https://sites.google.com/pccoepune.org/baliskhurana/home` — Website
+- `mailto:anand.jain@pccoepune.org` — Email
+- `https://anandkumarjain.netlify.app/` — Website
+- `mailto:suchita.borkar@pccoepune.org` — Email
 - `https://sites.google.com/pccoepune.org/suchita-nilesh-borkar/home` — Personal Website
 - `https://scholar.google.com/citations?user=zEuKW9gAAAAJ&hl=en` — Google Scholar
-- `mailto:prakash.ukhalkar@pccoepune.org` — prakash.ukhalkar@pccoepune.org
+- `mailto:prakash.ukhalkar@pccoepune.org` — Email
 - `https://sites.google.com/view/prakashu` — Personal Website
 - `https://scholar.google.com/citations?user=aA9xbwIAAAAJ&hl=en` — Google Scholar
-- `mailto:ballal.prachiti79@gmail.com` — ballal.prachiti79@gmail.com
-- `mailto:sandesh.mhaske@gmail.com` — sandesh.mhaske@gmail.com
-- `mailto:abhishek.gudhekar@pccoepune.org` — abhishek.gudhekar@pccoepune.org
+- `mailto:ballal.prachiti79@gmail.com` — Email
+- `mailto:sandesh.mhaske@gmail.com` — Email
+- `mailto:abhishek.gudhekar@pccoepune.org` — Email
 
-### Icon Classes Used (19)
-`fa-angles-down, fa-angles-up, fa-bars-staggered, fa-brands, fa-chalkboard-user, fa-chevron-down, fa-chevron-right, fa-circle-exclamation, fa-clock-rotate-left, fa-globe, fa-graduation-cap, fa-grip, fa-house, fa-magnifying-glass, fa-orcid, fa-solid, fa-table-list, fa-users, fa-users-gear`
+### Icon Classes Used (14)
+`fa-arrow-up-right-from-square, fa-briefcase, fa-chalkboard-user, fa-clock-rotate-left, fa-envelope, fa-globe, fa-graduation-cap, fa-house-chimney, fa-link, fa-magnifying-glass, fa-rotate-left, fa-solid, fa-users-gear, fa-xmark`
 
 ---
 
 ## Academics — Academics at MCA & Coordinator Desk
-**File:** `academics.html`
+**File:** `academics.php`
 
 ### Images & Visual Media (17 unique)
 - `https://mca.pccoepune.com/assets/img/academic-coordinator.jpg` — *Prof. Suchita N. Borkar*
@@ -245,12 +269,12 @@
 - `https://mca.pccoepune.com/assets/img/timetable/FYMCA-Time-Table.jpeg` — Time Table (FYMCA)
 
 ### Icon Classes Used (19)
-`fa-angle-right, fa-arrow-up-right-from-square, fa-award, fa-calendar, fa-chart-column, fa-chevron-right, fa-diagram-project, fa-file-pdf, fa-folder-open, fa-globe, fa-graduation-cap, fa-house, fa-images, fa-laptop-code, fa-magnifying-glass-plus, fa-solid, fa-table, fa-user-gear, fa-video`
+`fa-angle-right, fa-arrow-up-right-from-square, fa-award, fa-calendar, fa-calendar-check, fa-chart-column, fa-diagram-project, fa-file-pdf, fa-folder-open, fa-globe, fa-graduation-cap, fa-house, fa-house-chimney, fa-images, fa-magnifying-glass-plus, fa-solid, fa-table, fa-user-gear, fa-video`
 
 ---
 
 ## Academics — Learning Resources (Video Lectures)
-**File:** `learning-resources.html`
+**File:** `learning-resources.php`
 
 ### Embedded Video / Map Iframes (18)
 - `https://www.youtube.com/embed/nBxL1WgfpgY` — *AI Lecture Session 1*
@@ -272,13 +296,13 @@
 - `https://www.youtube.com/embed/tQGs68lbLOs` — *Android Session 2*
 - `https://www.youtube.com/embed/SW-q0mdTSoU` — *Android Session 3*
 
-### Icon Classes Used (8)
-`fa-android, fa-brands, fa-chevron-right, fa-cloud, fa-house, fa-robot, fa-solid, fa-youtube`
+### Icon Classes Used (7)
+`fa-android, fa-brands, fa-cloud, fa-house-chimney, fa-robot, fa-solid, fa-youtube`
 
 ---
 
 ## Research — R&D, Publications, Books, Patents, Projects & SIG
-**File:** `research.html`
+**File:** `research.php`
 
 ### Images & Visual Media (10 unique)
 - `https://mca.pccoepune.com/assets/img/R%26D%20resources/book%20publication/Advanced%20DBMS(Prof.%20Bali%20S.%20Khurana).jpg` — *Data warehouse and data mining(Prof. Bali S. Khurana)*
@@ -292,13 +316,13 @@
 - `https://mca.pccoepune.com/assets/img/R%26D%20resources/book%20publication/web-technology(Prof.%20Rajkaml%20Sangole).jpg` — *web-technology(Prof. Rajkaml Sangole)*
 - `https://mca.pccoepune.com/assets/img/R%26D%20resources/book%20publication/programming-with-dot-net(Prof.%20Anand%20Jain).jpg` — *programming-with-dot-net(Prof. Anand Jain)*
 
-### Icon Classes Used (14)
-`fa-award, fa-book, fa-book-open, fa-brain, fa-certificate, fa-chevron-right, fa-copyright, fa-diagram-project, fa-file-lines, fa-house, fa-lightbulb, fa-magnifying-glass, fa-solid, fa-users`
+### Icon Classes Used (13)
+`fa-award, fa-book, fa-book-open, fa-brain, fa-certificate, fa-copyright, fa-diagram-project, fa-file-lines, fa-house-chimney, fa-lightbulb, fa-magnifying-glass, fa-solid, fa-users`
 
 ---
 
 ## Student Corner — Student Development & Welfare (SDW, PSC, MCASA, Insperia, Activities, Achievements, SSI)
-**File:** `student-development.html`
+**File:** `student-development.php`
 
 ### Images & Visual Media (195 unique)
 - `https://mca.pccoepune.com/assets/img/activitiespage/17.jpg` — *PCCOE MCA Student Activity*
@@ -502,13 +526,13 @@
 - `https://dravinashchormale.weebly.com/` — Website
 - `https://mca.pccoepune.com/insperia.php` — Explore More
 
-### Icon Classes Used (18)
-`fa-arrow-up-right-from-square, fa-calendar-check, fa-calendar-days, fa-chart-pie, fa-chevron-right, fa-circle-check, fa-globe, fa-handshake, fa-house, fa-images, fa-layer-group, fa-magnifying-glass, fa-magnifying-glass-plus, fa-medal, fa-people-group, fa-solid, fa-trophy, fa-users-rectangle`
+### Icon Classes Used (17)
+`fa-arrow-up-right-from-square, fa-calendar-check, fa-calendar-days, fa-chart-pie, fa-circle-check, fa-globe, fa-handshake, fa-house-chimney, fa-images, fa-layer-group, fa-magnifying-glass, fa-magnifying-glass-plus, fa-medal, fa-people-group, fa-solid, fa-trophy, fa-users-rectangle`
 
 ---
 
 ## Student Corner — Notices & Circulars
-**File:** `notices.html`
+**File:** `notices.php`
 
 ### PDFs & Downloadable Circulars (7 unique)
 - `https://mca.pccoepune.com/assets/pdf/notices/%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE%20-%E0%A4%95%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%9A%E0%A5%8D%E0%A4%AF%E0%A4%BE%20%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%82%E0%A4%A8%E0%A4%BE%20%20(VJNT,SBC%20%26OBC)%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A5%E0%A4%AE%20%E0%A4%A4%E0%A5%87%20%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE%20%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%B7%20%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%82%E0%A4%B8%E0%A4%BE%E0%A4%A0%E0%A5%80.pdf` — सूचना -कास्टच्या विद्यार्थ्यांना (VJNT,SBC &OBC) प्रथम ते अंतिम वर्ष सर्वांसाठी Scholarship Circular
@@ -519,13 +543,13 @@
 - `https://mca.pccoepune.com/assets/pdf/notices/%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE-(EWS,EBC,Open)%20%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A5%80%20%E0%A4%9B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%A4%E0%A5%80%20%E0%A4%B6%E0%A4%BE%E0%A4%B9%E0%A5%82%20%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A4%BE%E0%A4%9C%20%E0%A4%B6%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A3%20%E0%A4%B6%E0%A5%81%E0%A4%B2%E0%A5%8D%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A5%80%20%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE%20(EBC).pdf` — सूचना-(EWS,EBC,Open) राजर्षी छत्रपती शाहू महाराज शिक्षण शुल्क प्रतिपूर्ती योजना (EBC) EBC / EWS Scheme
 - `https://mca.pccoepune.com/assets/pdf/notices/Notice%20-%20Commencement%20of%20Academic%20Session%20(A.Y.%202024-25%20Sem%20-%20II).PDF` — Commencement of Academic Session (A.Y. 2024-25 Sem - II) Academic Circular
 
-### Icon Classes Used (8)
-`fa-arrow-down, fa-bell, fa-chevron-right, fa-file-pdf, fa-house, fa-magnifying-glass, fa-solid, fa-tag`
+### Icon Classes Used (7)
+`fa-arrow-down, fa-bell, fa-file-pdf, fa-house-chimney, fa-magnifying-glass, fa-solid, fa-tag`
 
 ---
 
 ## Student Corner — PMA Student Chapter
-**File:** `pma-student-chapter.html`
+**File:** `pma-student-chapter.php`
 
 ### Images & Visual Media (17 unique)
 - `https://mca.pccoepune.com/assets/img/pma/pma.png` — *PMA Logo*
@@ -550,13 +574,13 @@
 - `https://punemanagementassociation.org/` — Visit PMA Website
 - `https://www.youtube.com/watch?v=MI1fzta6abA` — Campus Tour Video
 
-### Icon Classes Used (13)
-`fa-brands, fa-camera, fa-chevron-right, fa-circle-check, fa-globe, fa-handshake, fa-house, fa-images, fa-magnifying-glass-plus, fa-rocket, fa-solid, fa-user-tie, fa-youtube`
+### Icon Classes Used (12)
+`fa-brands, fa-camera, fa-circle-check, fa-globe, fa-handshake, fa-house-chimney, fa-images, fa-magnifying-glass-plus, fa-rocket, fa-solid, fa-user-tie, fa-youtube`
 
 ---
 
 ## Student Corner — Syllabus (Batches 2020-2022 to 2026-2028)
-**File:** `syllabus.html`
+**File:** `syllabus.php`
 
 ### PDFs & Downloadable Circulars (12 unique)
 - `https://mca.pccoepune.com/assets/pdf/syllabus/FYMCA_Syllabus_2026-2027-(Regulations-2026).pdf` — FYMCA Syllabus 2026-2027 (Regulations 2026) Batch 2026-2028
@@ -572,23 +596,23 @@
 - `https://mca.pccoepune.com/assets/pdf/syllabus/SYMCA%20Syllabus%202022-2023.pdf` — SYMCA Syllabus 2022-2023 Batch 2021-2023
 - `https://mca.pccoepune.com/assets/pdf/syllabus/FYMCA%20Syllabus%202020-2021.pdf` — FYMCA Syllabus 2020-2021 Batch 2020-2022
 
-### Icon Classes Used (8)
-`fa-arrow-down, fa-book, fa-chevron-right, fa-file-pdf, fa-folder-open, fa-house, fa-regular, fa-solid`
+### Icon Classes Used (7)
+`fa-arrow-down, fa-book, fa-file-pdf, fa-folder-open, fa-house-chimney, fa-regular, fa-solid`
 
 ---
 
 ## Student Corner — Event Calendar (SYMCA AY 2025-26)
-**File:** `event-calendar.html`
+**File:** `event-calendar.php`
 
-### Icon Classes Used (5)
-`fa-calendar-days, fa-chevron-right, fa-house, fa-magnifying-glass, fa-solid`
+### Icon Classes Used (4)
+`fa-calendar-days, fa-house-chimney, fa-magnifying-glass, fa-solid`
 
 *No page-specific external images, PDFs, or embeds beyond shared partials & global icons.*
 
 ---
 
 ## Placements — Training & Placement Cell
-**File:** `pccoe-mca-training-and-placement.html`
+**File:** `pccoe-mca-training-and-placement.php`
 
 ### Images & Visual Media (42 unique)
 - `https://mca.pccoepune.com/assets/img/staff/R.%20C.%20Sangole.jpg` — *Prof. Rajkamal Sangole*
@@ -654,13 +678,13 @@
 - `mailto:bhakti.agrawal25@pccoepune.org` — mailto:bhakti.agrawal25@pccoepune.org
 - `https://www.linkedin.com/in/bhakti-agrawal-776197263/` — https://www.linkedin.com/in/bhakti-agrawal-776197263/
 
-### Icon Classes Used (15)
-`fa-brands, fa-briefcase, fa-building, fa-calendar-check, fa-chart-line, fa-chevron-right, fa-envelope, fa-globe, fa-house, fa-images, fa-indian-rupee-sign, fa-linkedin-in, fa-magnifying-glass, fa-magnifying-glass-plus, fa-solid`
+### Icon Classes Used (19)
+`fa-brands, fa-briefcase, fa-building, fa-building-columns, fa-bullhorn, fa-calendar-check, fa-chart-column, fa-chart-line, fa-envelope, fa-globe, fa-handshake, fa-house-chimney, fa-images, fa-indian-rupee-sign, fa-linkedin-in, fa-magnifying-glass, fa-magnifying-glass-plus, fa-solid, fa-users`
 
 ---
 
 ## Placements — Alumni Meets & Coordinator
-**File:** `alumni.html`
+**File:** `alumni.php`
 
 ### Images & Visual Media (19 unique)
 - `https://mca.pccoepune.com/assets/img/alumnimeet24/AM24-1.jpg` — *MCA Alumni Meet 2024 — Photo 1*
@@ -686,13 +710,13 @@
 ### External & Email Links (1 unique)
 - `http://www.pccoepune.com/AlmaConnect.php` — PCET AlmaConnect
 
-### Icon Classes Used (8)
-`fa-arrow-right, fa-arrow-up-right-from-square, fa-chevron-right, fa-expand, fa-house, fa-id-badge, fa-phone, fa-solid`
+### Icon Classes Used (9)
+`fa-arrow-right, fa-arrow-up-right-from-square, fa-expand, fa-house-chimney, fa-id-badge, fa-images, fa-phone, fa-solid, fa-user-graduate`
 
 ---
 
 ## Admission — MCA Admission (DTE 6175, Eligibility, Documents, Fees, Hostel)
-**File:** `admission.html`
+**File:** `admission.php`
 
 ### PDFs & Downloadable Circulars (3 unique)
 - `https://mca.pccoepune.com/assets/pdf/MCA-Cut-Off-2025-26.pdf` — MCA CAP - 1 Cut Off (AY 2025-26)
@@ -706,8 +730,8 @@
 - `http://www.dtemaharashtra.gov.in/mca2016/StaticPages/HomePage.aspx?did=842` — DTE Maharashtra website
 - `https://learner.pceterp.in` — learner.pceterp.in
 
-### Icon Classes Used (13)
-`fa-arrow-up-right-from-square, fa-award, fa-chevron-right, fa-circle-check, fa-circle-info, fa-envelope, fa-file-lines, fa-file-pdf, fa-headset, fa-house, fa-magnifying-glass, fa-phone, fa-solid`
+### Icon Classes Used (15)
+`fa-arrow-up-right-from-square, fa-award, fa-building-user, fa-circle-check, fa-circle-info, fa-envelope, fa-file-lines, fa-file-pdf, fa-graduation-cap, fa-headset, fa-house-chimney, fa-indian-rupee-sign, fa-magnifying-glass, fa-phone, fa-solid`
 
 ### Preserved Commented-Out Source Blocks & URLs (8 HTML comment block(s))
 - *Commented URL:* `#about`
@@ -716,8 +740,8 @@
 
 ---
 
-## Contact Us — Campus Map, Contact Info & Message Form
-**File:** `contact-us.html`
+## Contact Us — Campus Map, Contact Info & PHP Contact Form
+**File:** `contact-us.php`
 
 ### Embedded Video / Map Iframes (1)
 - `https://maps.google.co.in/maps?f=q&source=s_q&hl=en&geocode=&q=Pimpri+Chinchwad+College+Of+Engineering,+Sector+No.+26,+Pimpri+Chinchwad,+Maharashtra&aq=0&oq=pccoe+pune&sll=18.815427,76.775144&sspn=12.002265,14.128418&ie=UTF8&hq=&hnear=&ll=18.658505,73.769374&spn=0.006295,0.006295&t=m&iwloc=A&output=embed` — *PCCOE Campus Google Map*
@@ -727,7 +751,7 @@
 - `https://www.youtube.com/watch?v=MI1fzta6abA` — Watch PCCOE Campus Tour
 
 ### Icon Classes Used (9)
-`fa-brands, fa-chevron-right, fa-envelope, fa-house, fa-location-dot, fa-paper-plane, fa-phone, fa-solid, fa-youtube`
+`fa-address-book, fa-brands, fa-envelope, fa-house-chimney, fa-location-dot, fa-paper-plane, fa-phone, fa-solid, fa-youtube`
 
 ### Preserved Commented-Out Source Blocks & URLs (1 HTML comment block(s))
 - *Commented URL:* `#about`

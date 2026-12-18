@@ -1,3 +1,12 @@
+<?php
+$mcaCurrentPage = basename(parse_url($_SERVER['REQUEST_URI'] ?? $_SERVER['PHP_SELF'] ?? 'index.php', PHP_URL_PATH) ?: 'index.php');
+if ($mcaCurrentPage === '' || $mcaCurrentPage === '/') {
+  $mcaCurrentPage = 'index.php';
+}
+$mcaIsActive = static function (array $pages) use ($mcaCurrentPage): bool {
+  return in_array($mcaCurrentPage, $pages, true);
+};
+?>
 <!-- ==========================================================================
      1. TOP UTILITY STRIP (Direct Contact, Quick Links & Accessibility)
      ========================================================================== -->
@@ -86,10 +95,9 @@
       <div class="brand-text-center">
         <div class="trust-title">PIMPRI CHINCHWAD EDUCATION TRUST's (PCET)</div>
         <div class="college-name">PIMPRI CHINCHWAD COLLEGE OF ENGINEERING</div>
-        <div class="dept-title-text">
-          <i class="fa-solid fa-laptop-code" aria-hidden="true"></i>
+        <h2 class="dept-title-text">
           <span>DEPARTMENT OF <span class="dept-highlight-name">MASTER OF COMPUTER APPLICATION</span></span>
-        </div>
+        </h2>
 
         <!-- Accreditation Ribbon -->
         <div class="accreditation-ribbon">
@@ -141,8 +149,7 @@
   <div class="container nav-container">
 
     <!-- Mobile Brand Label (visible <= 992px) -->
-    <a href="index.html" class="mobile-nav-brand">
-      <i class="fa-solid fa-laptop-code" aria-hidden="true"></i>
+    <a href="index.php" class="mobile-nav-brand">
       <span>PCCOE MCA</span>
     </a>
 
@@ -150,7 +157,7 @@
     <div class="nav-links-wrapper" id="mobileNavDrawer">
       <div class="mobile-drawer-header">
         <span class="mobile-drawer-title">
-          <i class="fa-solid fa-laptop-code" aria-hidden="true"></i> MCA Department
+          MCA Department
         </span>
         <button type="button" class="mobile-drawer-close" aria-label="Close Navigation Menu">
           <i class="fa-solid fa-xmark"></i>
@@ -159,74 +166,78 @@
       <ul class="nav-list">
 
         <!-- HOME -->
-        <li class="nav-item">
-          <a href="index.html" class="nav-link-btn">
+        <li class="nav-item<?php echo $mcaIsActive(['index.php']) ? ' active' : ''; ?>">
+          <a href="index.php" class="nav-link-btn<?php echo $mcaIsActive(['index.php']) ? ' active' : ''; ?>">
             <i class="fa-solid fa-house-chimney" aria-hidden="true"></i> Home
           </a>
         </li>
 
         <!-- ABOUT US -->
-        <li class="nav-item">
-          <a href="about-mca.html" class="nav-link-btn" role="button" aria-haspopup="true" aria-expanded="false">
+        <?php $aboutActive = $mcaIsActive(['about-mca.php', 'vision-mission-peo.php', 'governance.php', 'faculty.php']); ?>
+        <li class="nav-item<?php echo $aboutActive ? ' active' : ''; ?>">
+          <a href="about-mca.php" class="nav-link-btn<?php echo $aboutActive ? ' active' : ''; ?>" role="button" aria-haspopup="true" aria-expanded="false">
             About Us <i class="fa-solid fa-chevron-down dropdown-chevron" aria-hidden="true"></i>
           </a>
           <ul class="nav-dropdown">
-            <li><a class="dropdown-item-link" href="about-mca.html"><i class="fa-solid fa-angle-right"></i> About MCA</a></li>
-            <li><a class="dropdown-item-link" href="vision-mission-peo.html"><i class="fa-solid fa-angle-right"></i> Vision Mission PEO</a></li>
-            <li><a class="dropdown-item-link" href="governance.html"><i class="fa-solid fa-angle-right"></i> Governance</a></li>
-            <li><a class="dropdown-item-link" href="faculty.html"><i class="fa-solid fa-angle-right"></i> Faculty</a></li>
+            <li><a class="dropdown-item-link<?php echo $mcaIsActive(['about-mca.php']) ? ' active' : ''; ?>" href="about-mca.php"><i class="fa-solid fa-angle-right"></i> About MCA</a></li>
+            <li><a class="dropdown-item-link<?php echo $mcaIsActive(['vision-mission-peo.php']) ? ' active' : ''; ?>" href="vision-mission-peo.php"><i class="fa-solid fa-angle-right"></i> Vision Mission PEO</a></li>
+            <li><a class="dropdown-item-link<?php echo $mcaIsActive(['governance.php']) ? ' active' : ''; ?>" href="governance.php"><i class="fa-solid fa-angle-right"></i> Governance</a></li>
+            <li><a class="dropdown-item-link<?php echo $mcaIsActive(['faculty.php']) ? ' active' : ''; ?>" href="faculty.php"><i class="fa-solid fa-angle-right"></i> Faculty</a></li>
           </ul>
         </li>
 
         <!-- ACADEMICS -->
-        <li class="nav-item">
-          <a href="academics.html" class="nav-link-btn" role="button" aria-haspopup="true" aria-expanded="false">
+        <?php $acadActive = $mcaIsActive(['academics.php', 'learning-resources.php']); ?>
+        <li class="nav-item<?php echo $acadActive ? ' active' : ''; ?>">
+          <a href="academics.php" class="nav-link-btn<?php echo $acadActive ? ' active' : ''; ?>" role="button" aria-haspopup="true" aria-expanded="false">
             Academics <i class="fa-solid fa-chevron-down dropdown-chevron" aria-hidden="true"></i>
           </a>
           <ul class="nav-dropdown">
-            <li><a class="dropdown-item-link" href="academics.html"><i class="fa-solid fa-angle-right"></i> Academics at MCA</a></li>
-            <li><a class="dropdown-item-link" href="learning-resources.html"><i class="fa-solid fa-angle-right"></i> Learning Resources</a></li>
+            <li><a class="dropdown-item-link<?php echo $mcaIsActive(['academics.php']) ? ' active' : ''; ?>" href="academics.php"><i class="fa-solid fa-angle-right"></i> Academics at MCA</a></li>
+            <li><a class="dropdown-item-link<?php echo $mcaIsActive(['learning-resources.php']) ? ' active' : ''; ?>" href="learning-resources.php"><i class="fa-solid fa-angle-right"></i> Learning Resources</a></li>
           </ul>
         </li>
 
         <!-- RESEARCH -->
-        <li class="nav-item">
-          <a href="research.html" class="nav-link-btn">Research</a>
+        <li class="nav-item<?php echo $mcaIsActive(['research.php']) ? ' active' : ''; ?>">
+          <a href="research.php" class="nav-link-btn<?php echo $mcaIsActive(['research.php']) ? ' active' : ''; ?>">Research</a>
         </li>
 
         <!-- STUDENT CORNER -->
-        <li class="nav-item">
-          <a href="student-development.html" class="nav-link-btn" role="button" aria-haspopup="true" aria-expanded="false">
+        <?php $studentActive = $mcaIsActive(['student-development.php', 'notices.php', 'pma-student-chapter.php', 'syllabus.php', 'event-calendar.php']); ?>
+        <li class="nav-item<?php echo $studentActive ? ' active' : ''; ?>">
+          <a href="student-development.php" class="nav-link-btn<?php echo $studentActive ? ' active' : ''; ?>" role="button" aria-haspopup="true" aria-expanded="false">
             Student Corner <i class="fa-solid fa-chevron-down dropdown-chevron" aria-hidden="true"></i>
           </a>
           <ul class="nav-dropdown">
-            <li><a class="dropdown-item-link" href="student-development.html"><i class="fa-solid fa-angle-right"></i> Student Development</a></li>
-            <li><a class="dropdown-item-link" href="notices.html"><i class="fa-solid fa-angle-right"></i> Notices</a></li>
-            <li><a class="dropdown-item-link" href="pma-student-chapter.html"><i class="fa-solid fa-angle-right"></i> PMA Student Chapter</a></li>
-            <li><a class="dropdown-item-link" href="syllabus.html"><i class="fa-solid fa-angle-right"></i> Syllabus</a></li>
-            <li><a class="dropdown-item-link" href="event-calendar.html"><i class="fa-solid fa-angle-right"></i> Event Calendar</a></li>
+            <li><a class="dropdown-item-link<?php echo $mcaIsActive(['student-development.php']) ? ' active' : ''; ?>" href="student-development.php"><i class="fa-solid fa-angle-right"></i> Student Development</a></li>
+            <li><a class="dropdown-item-link<?php echo $mcaIsActive(['notices.php']) ? ' active' : ''; ?>" href="notices.php"><i class="fa-solid fa-angle-right"></i> Notices</a></li>
+            <li><a class="dropdown-item-link<?php echo $mcaIsActive(['pma-student-chapter.php']) ? ' active' : ''; ?>" href="pma-student-chapter.php"><i class="fa-solid fa-angle-right"></i> PMA Student Chapter</a></li>
+            <li><a class="dropdown-item-link<?php echo $mcaIsActive(['syllabus.php']) ? ' active' : ''; ?>" href="syllabus.php"><i class="fa-solid fa-angle-right"></i> Syllabus</a></li>
+            <li><a class="dropdown-item-link<?php echo $mcaIsActive(['event-calendar.php']) ? ' active' : ''; ?>" href="event-calendar.php"><i class="fa-solid fa-angle-right"></i> Event Calendar</a></li>
           </ul>
         </li>
 
         <!-- PLACEMENTS -->
-        <li class="nav-item">
-          <a href="pccoe-mca-training-and-placement.html" class="nav-link-btn" role="button" aria-haspopup="true" aria-expanded="false">
+        <?php $placeActive = $mcaIsActive(['pccoe-mca-training-and-placement.php', 'alumni.php']); ?>
+        <li class="nav-item<?php echo $placeActive ? ' active' : ''; ?>">
+          <a href="pccoe-mca-training-and-placement.php" class="nav-link-btn<?php echo $placeActive ? ' active' : ''; ?>" role="button" aria-haspopup="true" aria-expanded="false">
             Placements <i class="fa-solid fa-chevron-down dropdown-chevron" aria-hidden="true"></i>
           </a>
           <ul class="nav-dropdown">
-            <li><a class="dropdown-item-link" href="pccoe-mca-training-and-placement.html"><i class="fa-solid fa-angle-right"></i> Training &amp; Placement</a></li>
-            <li><a class="dropdown-item-link" href="alumni.html"><i class="fa-solid fa-angle-right"></i> Alumni</a></li>
+            <li><a class="dropdown-item-link<?php echo $mcaIsActive(['pccoe-mca-training-and-placement.php']) ? ' active' : ''; ?>" href="pccoe-mca-training-and-placement.php"><i class="fa-solid fa-angle-right"></i> Training &amp; Placement</a></li>
+            <li><a class="dropdown-item-link<?php echo $mcaIsActive(['alumni.php']) ? ' active' : ''; ?>" href="alumni.php"><i class="fa-solid fa-angle-right"></i> Alumni</a></li>
           </ul>
         </li>
 
         <!-- ADMISSION -->
-        <li class="nav-item">
-          <a href="admission.html" class="nav-link-btn">Admission</a>
+        <li class="nav-item<?php echo $mcaIsActive(['admission.php']) ? ' active' : ''; ?>">
+          <a href="admission.php" class="nav-link-btn<?php echo $mcaIsActive(['admission.php']) ? ' active' : ''; ?>">Admission</a>
         </li>
 
         <!-- CONTACT US -->
-        <li class="nav-item">
-          <a href="contact-us.html" class="nav-link-btn">Contact Us</a>
+        <li class="nav-item<?php echo $mcaIsActive(['contact-us.php']) ? ' active' : ''; ?>">
+          <a href="contact-us.php" class="nav-link-btn<?php echo $mcaIsActive(['contact-us.php']) ? ' active' : ''; ?>">Contact Us</a>
         </li>
 
       </ul>
@@ -234,14 +245,6 @@
 
     <!-- Quick Nav Actions -->
     <div class="nav-actions">
-      <button type="button" class="nav-search-btn trigger-search-modal" title="Quick Search Portal (Ctrl+K)"
-        aria-label="Quick Search Portal">
-        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
-        <span class="d-none d-xl-inline">Search</span>
-      </button>
-      <a href="admission.html" class="nav-cta-apply d-none d-md-inline-flex">
-        <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Apply Now
-      </a>
       <button type="button" class="mobile-menu-toggle" aria-label="Open Navigation Menu" aria-expanded="false">
         <i class="fa-solid fa-bars"></i>
       </button>
@@ -250,59 +253,4 @@
   </div>
 </nav>
 
-<!-- ==========================================================================
-     4. SPOTLIGHT BREAKING UPDATES TICKER
-     ========================================================================== -->
-<div class="container spotlight-container">
-  <div class="spotlight-wrapper">
-    <div class="spotlight-badge">
-      <i class="fa-solid fa-bullhorn" aria-hidden="true"></i> Spotlight
-    </div>
-    <div class="spotlight-ticker-viewport">
-      <div class="spotlight-marquee">
-
-        <div class="ticker-item">
-          <span class="ticker-tag">Toppers 2024-25</span>
-          <a href="https://mca.pccoepune.com/assets/pdf/List-of-MCA-Toppers-24-25.PDF" target="_blank"
-            rel="noopener noreferrer">
-            <strong>Congratulations to FYMCA and SYMCA MCA TOPPERS (2024-25)</strong> &rarr;
-          </a>
-        </div>
-
-        <div class="ticker-item">
-          <span class="ticker-tag">Achievers</span>
-          <a href="https://mca.pccoepune.com/assets/img/Topper_Card.jpg" target="_blank" rel="noopener noreferrer">
-            <strong>Congratulations to PCCOE MCA TOPPERS</strong> &rarr;
-          </a>
-        </div>
-
-        <!-- Preserved Commented Ticker Item:
-        <div class="ticker-item">
-          <span class="ticker-tag">Academic</span>
-          <a href="https://mca.pccoepune.com/assets/pdf/Commencement%20of%20Academic%20Session%20of%20MCA%20A.Y.2024-25.pdf" target="_blank" rel="noopener noreferrer">
-            Commencement of SYMCA from 1 August 2024
-          </a>
-        </div>
-        -->
-
-        <!-- Smooth Infinite Loop Duplicate -->
-        <div class="ticker-item" aria-hidden="true">
-          <span class="ticker-tag">Toppers 2024-25</span>
-          <a href="https://mca.pccoepune.com/assets/pdf/List-of-MCA-Toppers-24-25.PDF" target="_blank"
-            rel="noopener noreferrer" tabindex="-1">
-            <strong>Congratulations to FYMCA and SYMCA MCA TOPPERS (2024-25)</strong> &rarr;
-          </a>
-        </div>
-
-        <div class="ticker-item" aria-hidden="true">
-          <span class="ticker-tag">Achievers</span>
-          <a href="https://mca.pccoepune.com/assets/img/Topper_Card.jpg" target="_blank" rel="noopener noreferrer"
-            tabindex="-1">
-            <strong>Congratulations to PCCOE MCA TOPPERS</strong> &rarr;
-          </a>
-        </div>
-
-      </div>
-    </div>
-  </div>
-</div>
+<?php require __DIR__ . '/spotlight.php'; ?>

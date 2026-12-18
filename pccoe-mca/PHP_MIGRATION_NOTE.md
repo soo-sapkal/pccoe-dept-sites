@@ -1,80 +1,61 @@
-# PHP Migration Guide — PCCOE Department of MCA Portal
+# PHP Architecture & Implementation Guide — PCCOE Department of MCA Portal
 
-> Handover instructions for converting the static HTML5 + Bootstrap 5.3.3 prototype into a dynamic PHP application (`*.php`) with shared partials (`partials/*.php`).
+> All **17 sitemap pages** and **5 shared partials** in `d:/INTERNSHIP/pccoe-dept-sites/pccoe-mca/` are native PHP (`*.php`) files ready for direct deployment on PHP 8+.
 
 ---
 
-## 1. Architecture Overview
-Every generated page in `d:/INTERNSHIP/pccoe-dept-sites/pccoe-mca/` is self-contained for direct local browser preview (`file://` or `http://localhost`) while wrapping the shared shell regions inside explicit PHP migration delimiters:
+## 1. Shared PHP Partial Layout (`partials/`)
+Each root `.php` page sets per-page metadata variables and includes the shared modular partials via `__DIR__ . '/partials/...'`:
 
-```html
-<!-- PHP_INCLUDE_START: partials/header.php -->
-...
-<!-- PHP_INCLUDE_END: partials/header.php -->
+```php
+<?php
+$pageTitle = 'About MCA Department – PCCOE Pune | Vision & Faculty';
+$pageDescription = '...';
+$pageKeywords = '...';
+$ogUrl = 'https://mca.pccoepune.com/about-mca.php';
+?>
+<!DOCTYPE html>
+<html lang="en">
+<?php include __DIR__ . '/partials/head.php'; ?>
 
-<!-- PHP_INCLUDE_START: partials/sidebar.php -->
-...
-<!-- PHP_INCLUDE_END: partials/sidebar.php -->
+<body>
 
-<!-- PHP_INCLUDE_START: partials/footer.php -->
-...
-<!-- PHP_INCLUDE_END: partials/footer.php -->
+<?php include __DIR__ . '/partials/header.php'; ?>
+  <!-- Page banner & content with <?php include __DIR__ . '/partials/sidebar.php'; ?> -->
+<?php include __DIR__ . '/partials/footer.php'; ?>
+</body>
+
+</html>
 ```
 
-**Included Pages Using Shared Partials:**
-- `partials/header.php`, `partials/sidebar.php` & `partials/footer.php`: Included across all **17 sitemap pages** (`index.html`, `about-mca.html`, `vision-mission-peo.html`, `governance.html`, `faculty.html`, `academics.html`, `learning-resources.html`, `research.html`, `student-development.html`, `notices.html`, `pma-student-chapter.html`, `syllabus.html`, `event-calendar.html`, `pccoe-mca-training-and-placement.html`, `alumni.html`, `admission.html`, `contact-us.html`).
+### Partial Roles
+- `partials/head.php`: Centralized `<head>` rendering `$pageTitle`, `$pageDescription`, `$pageKeywords`, `$pageAuthor`, `$ogUrl`, `$ogTitle`, `$ogDescription`, `$ogImage`, `$extraHead`, fonts, Font Awesome `6.5.1`, Bootstrap `5.3.3` CSS, `assets/css/style.css?v=20261218-mayur`, and Google Analytics (`G-NCCK4V72EF`).
+- `partials/header.php`: Top utility bar, brand identity & accreditation strip, 8-branch sticky sitemap navigation bar (with server-side `$mcaIsActive` highlighting + mobile drawer `#mobileNavDrawer`), and `<?php require __DIR__ . '/spotlight.php'; ?>`.
+- `partials/spotlight.php`: Shared MCA Spotlight breaking updates ticker rendered below the navigation bar across all pages.
+- `partials/sidebar.php`: Full-sitemap accordion sidebar (with server-side `open active` expansion via `$mcaSideActive`), Quick Links, Announcements, and MCA Helpdesk.
+- `partials/footer.php`: Mayur-aligned 4-column footer (`GET IN TOUCH`, `Important Links`, `Quick Links`, `LOCATION` map iframe + visitor counter `page=7913467` & social links), `.footer-useful-links` strip, legal strip, `#lightboxModal`, `#backToTop`, Bootstrap `5.3.3` JS Bundle, and `assets/js/main.js?v=20261218-mayur`.
 
 ---
 
-## 2. Step-by-Step PHP Conversion
-
-### Step 1: Convert Partials to PHP
-1. Rename or copy the three HTML partials in `partials/` to PHP:
-   - `partials/header.html` -> `partials/header.php`
-   - `partials/sidebar.html` -> `partials/sidebar.php`
-   - `partials/footer.html` -> `partials/footer.php`
-2. Inside `partials/header.php`, replace the static `<title>`, `<meta name="description">`, and `<meta name="keywords">` values at the top of `<head>` (or inject before `header.php`) with PHP variables:
-   ```php
-   <title><?php echo htmlspecialchars($pageTitle ?? 'Department of MCA | PCCOE Pune'); ?></title>
-   <meta name="description" content="<?php echo htmlspecialchars($pageDescription ?? 'PCCOE MCA Department, Nigdi, Pune'); ?>">
-   <meta name="keywords" content="<?php echo htmlspecialchars($pageKeywords ?? 'PCCOE MCA Pune'); ?>">
-   ```
-3. Update internal `.html` navigation links in `partials/header.php`, `partials/sidebar.php`, `partials/footer.php`, `assets/js/main.js` (`MCA_PAGES_INDEX`), and page bodies to `.php` **if** your PHP routes end in `.php` (note: `normalizeRouteName()` in `assets/js/main.js` already normalizes routes consistently; update `.html` references cleanly across links or configure URL rewrite rules in `.htaccess` so both `.html` and `.php` resolve seamlessly!).
-
-### Step 2: Convert Each Page (`*.html` -> `*.php`)
-On each page:
-1. Rename `<page>.html` to `<page>.php` (for example, `contact-us.html` -> `contactus.php` or `contact-us.php`, matching your server route table or Apache rewrite).
-2. Define `$pageTitle`, `$pageDescription`, and `$pageKeywords` at the very top above the DOCTYPE / header include.
-3. Replace each marker block:
-   - Replace everything from `<!-- PHP_INCLUDE_START: partials/header.php -->` through `<!-- PHP_INCLUDE_END: partials/header.php -->` (keeping the `<head>` meta setup in `header.php`) with:
-     ```php
-     <?php include __DIR__ . '/partials/header.php'; ?>
-     ```
-   - Replace `<!-- PHP_INCLUDE_START: partials/sidebar.php --> ... <!-- PHP_INCLUDE_END: partials/sidebar.php -->` with:
-     ```php
-     <?php include __DIR__ . '/partials/sidebar.php'; ?>
-     ```
-   - Replace `<!-- PHP_INCLUDE_START: partials/footer.php --> ... <!-- PHP_INCLUDE_END: partials/footer.php -->` with:
-     ```php
-     <?php include __DIR__ . '/partials/footer.php'; ?>
-     ```
-
-### Step 3: Preserve Active Nav & Sidebar Highlighting
-No server-side hardcoded `active` class hacks are required! `initActiveNavAndSidebar()` in `assets/js/main.js` inspects `window.location.pathname.split('/').pop()` at runtime and automatically highlights both the top navigation button and the corresponding sidebar accordion group & link. If converting to `.php` URLs, ensure `MCA_PAGES_INDEX` and nav `href`s match the deployed `.php` filenames (or add `.html` -> `.php` fallback normalization inside `normalizeRouteName()`).
+## 2. Converted Pages (`*.php`)
+- `index.php`, `about-mca.php`, `vision-mission-peo.php`, `governance.php`, `faculty.php`, `academics.php`, `learning-resources.php`, `research.php`, `student-development.php`, `notices.php`, `pma-student-chapter.php`, `syllabus.php`, `event-calendar.php`, `pccoe-mca-training-and-placement.php`, `alumni.php`, `admission.php`, `contact-us.php`.
+- Page-specific inline `<script>` helpers are preserved cleanly after `include __DIR__ . '/partials/footer.php';` on `faculty.php`, `notices.php`, and `student-development.php`.
 
 ---
 
-## 3. Contact Form Backend Integration (`contact-us.html`)
-In `contact-us.html`:
-- The form has `id="contact-form"`, `action="contactus.php"`, `method="post"`, inputs named `name`, `email`, `subject`, `message`, and submit button `name="submit"`.
-- On static HTML, `initContactForm()` in `assets/js/main.js` intercepts `submit` and displays a confirmation banner inside `#contact-status`.
-- **When enabling live PHP server form processing (`POST`):**
-  1. Add `data-php-submit="true"` to `<form id="contact-form" ...>` (lines 668–671 of `assets/js/main.js` explicitly bypass JS interception when `form.dataset.phpSubmit === 'true'`).
-  2. Sanitize and process `$_POST['name']`, `$_POST['email']`, `$_POST['subject']`, and `$_POST['message']` on submit, send mail to `mcadept@pccoepune.org` via PHPMailer / SMTP, add CSRF token validation, and echo a Bootstrap alert inside `<div id="contact-status">`.
+## 3. Active Route Highlighting & Search Index
+- Both PHP partials (`header.php` & `sidebar.php`) and `assets/js/main.js` (`initActiveNavAndSidebar()` & `MCA_PAGES_INDEX`) use `.php` routes cleanly.
+- `normalizeRouteName()` normalizes `/`, `./`, and any `.html` requests cleanly to `.php`.
 
 ---
 
-## 4. Media & External Asset Routing
-- All department images, PDFs, student photos, recruiter logos, charts, and non-sitemap legacy departmental links (such as `infrastructure.php`, `gynotsav-2025.php`, `insperia.php`, `achievements.php`, `downloads.php`) currently resolve to `https://mca.pccoepune.com/`.
-- Once deployed alongside the existing `assets/` directory on `mca.pccoepune.com`, relative `assets/...` paths can optionally be kept or pointed to `/` root-relative paths.
-- Historical commented-out blocks from original pages (e.g., former staff cards, 2020-21 fee tables, archived CAP-1 2023-24 cutoff links, 2014 paper lists) remain inline as `<!-- PRESERVED SOURCE COMMENT ... -->` blocks for effortless restoration when needed.
+## 4. Contact Form Server-Side Handling (`contact-us.php`)
+- `contact-us.php` starts a PHP session for CSRF token verification (`$_SESSION['mca_contact_csrf']`), validates `name`, `email` (`FILTER_VALIDATE_EMAIL`), `subject` (min length 4), and `message` on HTTP `POST`, preserves field values on validation error, dispatches mail to `mcadept@pccoepune.org`, rotates the CSRF token, and outputs a Bootstrap status alert inside `#contact-status`.
+- `data-php-submit="true"` on `<form id="contact-form">` disables client-side static form interception in `assets/js/main.js`.
+- For production environments using authenticated SMTP relays (e.g., PHPMailer/SMTP), replace the `@mail(...)` call at lines 36–43 of `contact-us.php` with your SMTP mailer credentials.
+
+---
+
+## 5. Media & Asset Routing
+- Media images, student photos, recruiter logos, PDFs, and legacy non-sitemap links (such as `infrastructure.php` and `newsandmedia.php`) reference `https://mca.pccoepune.com/`.
+- Historical commented-out source blocks remain preserved cleanly inside HTML comments (`<!-- PRESERVED SOURCE COMMENT ... -->`).

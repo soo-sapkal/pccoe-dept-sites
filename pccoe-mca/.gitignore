@@ -1,0 +1,8 @@
+qa-evidence/
+/dist/
+/debug.log
+
+# Ignore assets folder contents (images, pdfs, etc.) except css/ and js/
+/assets/*
+!/assets/css/
+!/assets/js/
