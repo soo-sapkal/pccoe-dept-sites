@@ -297,8 +297,8 @@ $ogImage = 'assets/images/Student%20Achievements/team-matru-seva-koita-health-a-
                       <p class="small text-muted mb-3">Invitation: &ldquo;Advanced Computing for Industry 4.0&rdquo; at PCCOE Pune.</p>
                     </div>
                     <div>
-                      <a target="_blank" rel="noopener noreferrer" href="https://aiml.pccoepune.com/advanced-computing-industry" class="btn btn-primary btn-sm">
-                        View Details <i class="fa-solid fa-arrow-up-right-from-square ms-1"></i>
+                      <a href="advanced-computing-industry.php" class="btn btn-primary btn-sm">
+                        View Details <i class="fa-solid fa-arrow-right ms-1"></i>
                       </a>
                     </div>
                   </div>

@@ -48,14 +48,14 @@ $pageKeywords = 'industry collaborations, NVIDIA partnership, Quantiphi analytic
             <!-- 1. Dolphin Labs -->
             <div class="col">
               <div class="faculty-card profile-card h-100 d-flex flex-column text-start p-0 overflow-hidden">
-                <a href="https://aiml.pccoepune.com/dolphinlabs" target="_blank" rel="noopener"
+                <a href="dolphinlabs.php"
                   class="d-flex align-items-center justify-content-center p-3 bg-white border-bottom" style="height: 200px;">
                   <img src="assets/images/Industry%20Interaction/dolphin-labs-logo.png"
                     alt="Dolphin Labs Pvt Ltd, Pune" class="img-fluid" style="max-height: 170px; object-fit: contain;" loading="lazy">
                 </a>
                 <div class="p-3 d-flex flex-column flex-grow-1">
                   <h3 class="faculty-card-name text-start mb-2">
-                    <a href="https://aiml.pccoepune.com/dolphinlabs" target="_blank" rel="noopener" class="text-reset text-decoration-none">
+                    <a href="dolphinlabs.php" class="text-reset text-decoration-none">
                       Dolphin Labs Pvt Ltd, Pune
                     </a>
                   </h3>
@@ -64,7 +64,7 @@ $pageKeywords = 'industry collaborations, NVIDIA partnership, Quantiphi analytic
                     vision of making technology accessible, practical, and impactful, we specialize in designing,
                     developing, and implementing embedded systems across diverse industries.
                   </p>
-                  <a href="https://aiml.pccoepune.com/dolphinlabs" target="_blank" rel="noopener" class="btn btn-sm btn-primary align-self-start">
+                  <a href="dolphinlabs.php" class="btn btn-sm btn-primary align-self-start">
                     Read more <i class="fa-solid fa-arrow-right ms-1"></i>
                   </a>
                 </div>
@@ -74,14 +74,14 @@ $pageKeywords = 'industry collaborations, NVIDIA partnership, Quantiphi analytic
             <!-- 2. Hematite Infotech -->
             <div class="col">
               <div class="faculty-card profile-card h-100 d-flex flex-column text-start p-0 overflow-hidden">
-                <a href="https://aiml.pccoepune.com/hematite" target="_blank" rel="noopener"
+                <a href="hematite.php"
                   class="d-flex align-items-center justify-content-center p-3 bg-white border-bottom" style="height: 200px;">
                   <img src="assets/images/Industry%20Interaction/hematite-infotech-logo.png"
                     alt="Hematite Infotech Pvt. Ltd., Pune" class="img-fluid" style="max-height: 170px; object-fit: contain;" loading="lazy">
                 </a>
                 <div class="p-3 d-flex flex-column flex-grow-1">
                   <h3 class="faculty-card-name text-start mb-2">
-                    <a href="https://aiml.pccoepune.com/hematite" target="_blank" rel="noopener" class="text-reset text-decoration-none">
+                    <a href="hematite.php" class="text-reset text-decoration-none">
                       Hematite Infotech Pvt. Ltd., Pune
                     </a>
                   </h3>
@@ -89,7 +89,7 @@ $pageKeywords = 'industry collaborations, NVIDIA partnership, Quantiphi analytic
                     Hematite Infotech Pvt. Ltd, represents the highest level of competence and expertise in delivering
                     technology training along with application development through multiple learning methodologies worldwide.
                   </p>
-                  <a href="https://aiml.pccoepune.com/hematite" target="_blank" rel="noopener" class="btn btn-sm btn-primary align-self-start">
+                  <a href="hematite.php" class="btn btn-sm btn-primary align-self-start">
                     Read more <i class="fa-solid fa-arrow-right ms-1"></i>
                   </a>
                 </div>
@@ -99,14 +99,14 @@ $pageKeywords = 'industry collaborations, NVIDIA partnership, Quantiphi analytic
             <!-- 3. Switch Climate Tech -->
             <div class="col">
               <div class="faculty-card profile-card h-100 d-flex flex-column text-start p-0 overflow-hidden">
-                <a href="https://aiml.pccoepune.com/switch" target="_blank" rel="noopener"
+                <a href="switch.php"
                   class="d-flex align-items-center justify-content-center p-3 bg-white border-bottom" style="height: 200px;">
                   <img src="assets/images/Industry%20Interaction/switch-climate-tech-logo.png"
                     alt="Switch Climate Tech Private Limited Logo" class="img-fluid" style="max-height: 170px; object-fit: contain;" loading="lazy">
                 </a>
                 <div class="p-3 d-flex flex-column flex-grow-1">
                   <h3 class="faculty-card-name text-start mb-2">
-                    <a href="https://aiml.pccoepune.com/switch" target="_blank" rel="noopener" class="text-reset text-decoration-none">
+                    <a href="switch.php" class="text-reset text-decoration-none">
                       Switch Climate Tech Private Limited
                     </a>
                   </h3>
@@ -114,7 +114,7 @@ $pageKeywords = 'industry collaborations, NVIDIA partnership, Quantiphi analytic
                     Collaboration for Climate Action. Switch Climate Tech Private Limited focuses on climate action,
                     sustainability education, ESG strategy, assurance, and carbon accounting.
                   </p>
-                  <a href="https://aiml.pccoepune.com/switch" target="_blank" rel="noopener" class="btn btn-sm btn-primary align-self-start">
+                  <a href="switch.php" class="btn btn-sm btn-primary align-self-start">
                     Read more <i class="fa-solid fa-arrow-right ms-1"></i>
                   </a>
                 </div>
@@ -124,14 +124,14 @@ $pageKeywords = 'industry collaborations, NVIDIA partnership, Quantiphi analytic
             <!-- 4. Adyra ESG -->
             <div class="col">
               <div class="faculty-card profile-card h-100 d-flex flex-column text-start p-0 overflow-hidden">
-                <a href="https://aiml.pccoepune.com/adyra" target="_blank" rel="noopener"
+                <a href="adyra.php"
                   class="d-flex align-items-center justify-content-center p-3 bg-white border-bottom" style="height: 200px;">
                   <img src="assets/images/Industry%20Interaction/adyra-esg-logo.png"
                     alt="Adyra ESG Technologies Logo" class="img-fluid" style="max-height: 170px; object-fit: contain;" loading="lazy">
                 </a>
                 <div class="p-3 d-flex flex-column flex-grow-1">
                   <h3 class="faculty-card-name text-start mb-2">
-                    <a href="https://aiml.pccoepune.com/adyra" target="_blank" rel="noopener" class="text-reset text-decoration-none">
+                    <a href="adyra.php" class="text-reset text-decoration-none">
                       Adyra ESG Technologies LLP
                     </a>
                   </h3>
@@ -139,7 +139,7 @@ $pageKeywords = 'industry collaborations, NVIDIA partnership, Quantiphi analytic
                     Adyra ESG Technologies LLP focuses on sustainability education, climate action, ESG strategy,
                     assurance, and carbon accounting.
                   </p>
-                  <a href="https://aiml.pccoepune.com/adyra" target="_blank" rel="noopener" class="btn btn-sm btn-primary align-self-start">
+                  <a href="adyra.php" class="btn btn-sm btn-primary align-self-start">
                     Read more <i class="fa-solid fa-arrow-right ms-1"></i>
                   </a>
                 </div>
@@ -149,21 +149,21 @@ $pageKeywords = 'industry collaborations, NVIDIA partnership, Quantiphi analytic
             <!-- 5. Quantiphi -->
             <div class="col">
               <div class="faculty-card profile-card h-100 d-flex flex-column text-start p-0 overflow-hidden">
-                <a href="https://aiml.pccoepune.com/quantiphi" target="_blank" rel="noopener"
+                <a href="quantiphi.php"
                   class="d-flex align-items-center justify-content-center p-3 bg-white border-bottom" style="height: 200px;">
                   <img src="assets/images/Industry%20Interaction/quantiphi-logo.png"
                     alt="Quantiphi Analytics Solution Private Limited" class="img-fluid" style="max-height: 170px; object-fit: contain;" loading="lazy">
                 </a>
                 <div class="p-3 d-flex flex-column flex-grow-1">
                   <h3 class="faculty-card-name text-start mb-2">
-                    <a href="https://aiml.pccoepune.com/quantiphi" target="_blank" rel="noopener" class="text-reset text-decoration-none">
+                    <a href="quantiphi.php" class="text-reset text-decoration-none">
                       Association with Quantiphi Analytics Solution Private Limited
                     </a>
                   </h3>
                   <p class="small text-secondary flex-grow-1 mb-3">
                     Quantiphi-mentored &quot;AI-ML Skill Enhancement Program&quot; is developed at department.
                   </p>
-                  <a href="https://aiml.pccoepune.com/quantiphi" target="_blank" rel="noopener" class="btn btn-sm btn-primary align-self-start">
+                  <a href="quantiphi.php" class="btn btn-sm btn-primary align-self-start">
                     Read more <i class="fa-solid fa-arrow-right ms-1"></i>
                   </a>
                 </div>
@@ -173,21 +173,21 @@ $pageKeywords = 'industry collaborations, NVIDIA partnership, Quantiphi analytic
             <!-- 6. NVIDIA -->
             <div class="col">
               <div class="faculty-card profile-card h-100 d-flex flex-column text-start p-0 overflow-hidden">
-                <a href="https://aiml.pccoepune.com/nvidia" target="_blank" rel="noopener"
+                <a href="nvidia.php"
                   class="d-flex align-items-center justify-content-center p-3 bg-white border-bottom" style="height: 200px;">
                   <img src="assets/images/Industry%20Interaction/nvidia-logo.png"
                     alt="NVIDIA Graphics Pvt. Limited" class="img-fluid" style="max-height: 170px; object-fit: contain;" loading="lazy">
                 </a>
                 <div class="p-3 d-flex flex-column flex-grow-1">
                   <h3 class="faculty-card-name text-start mb-2">
-                    <a href="https://aiml.pccoepune.com/nvidia" target="_blank" rel="noopener" class="text-reset text-decoration-none">
+                    <a href="nvidia.php" class="text-reset text-decoration-none">
                       Association with NVIDIA Graphics Pvt. Limited
                     </a>
                   </h3>
                   <p class="small text-secondary flex-grow-1 mb-3">
                     Industry associated &ldquo;NVIDIA&reg; AI/DL Embedded Laboratory&rdquo; is developed at department.
                   </p>
-                  <a href="https://aiml.pccoepune.com/nvidia" target="_blank" rel="noopener" class="btn btn-sm btn-primary align-self-start">
+                  <a href="nvidia.php" class="btn btn-sm btn-primary align-self-start">
                     Read more <i class="fa-solid fa-arrow-right ms-1"></i>
                   </a>
                 </div>
@@ -197,21 +197,21 @@ $pageKeywords = 'industry collaborations, NVIDIA partnership, Quantiphi analytic
             <!-- 7. Muks Robotics -->
             <div class="col">
               <div class="faculty-card profile-card h-100 d-flex flex-column text-start p-0 overflow-hidden">
-                <a href="https://aiml.pccoepune.com/muksrobotics" target="_blank" rel="noopener"
+                <a href="muksrobotics.php"
                   class="d-flex align-items-center justify-content-center p-3 bg-white border-bottom" style="height: 200px;">
                   <img src="assets/images/Industry%20Interaction/muks-robotics-logo.png"
                     alt="Muks Robotics" class="img-fluid" style="max-height: 170px; object-fit: contain;" loading="lazy">
                 </a>
                 <div class="p-3 d-flex flex-column flex-grow-1">
                   <h3 class="faculty-card-name text-start mb-2">
-                    <a href="https://aiml.pccoepune.com/muksrobotics" target="_blank" rel="noopener" class="text-reset text-decoration-none">
+                    <a href="muksrobotics.php" class="text-reset text-decoration-none">
                       Collaboration with Muks Robotics
                     </a>
                   </h3>
                   <p class="small text-secondary flex-grow-1 mb-3">
                     AI and Robotics Lab is developed at department.
                   </p>
-                  <a href="https://aiml.pccoepune.com/muksrobotics" target="_blank" rel="noopener" class="btn btn-sm btn-primary align-self-start">
+                  <a href="muksrobotics.php" class="btn btn-sm btn-primary align-self-start">
                     Read more <i class="fa-solid fa-arrow-right ms-1"></i>
                   </a>
                 </div>
@@ -221,21 +221,21 @@ $pageKeywords = 'industry collaborations, NVIDIA partnership, Quantiphi analytic
             <!-- 8. Industry Expert Session -->
             <div class="col">
               <div class="faculty-card profile-card h-100 d-flex flex-column text-start p-0 overflow-hidden">
-                <a href="https://aiml.pccoepune.com/industry-expert" target="_blank" rel="noopener"
+                <a href="industry-expert.php"
                   class="d-flex align-items-center justify-content-center p-3 bg-white border-bottom" style="height: 200px;">
                   <img src="assets/images/Industry%20Interaction/industry-expert-session.jpg"
                     alt="Industry Expert Session" class="img-fluid" style="max-height: 170px; object-fit: contain;" loading="lazy">
                 </a>
                 <div class="p-3 d-flex flex-column flex-grow-1">
                   <h3 class="faculty-card-name text-start mb-2">
-                    <a href="https://aiml.pccoepune.com/industry-expert" target="_blank" rel="noopener" class="text-reset text-decoration-none">
+                    <a href="industry-expert.php" class="text-reset text-decoration-none">
                       Industry Expert Session
                     </a>
                   </h3>
                   <p class="small text-secondary flex-grow-1 mb-3">
                     Interaction with different Industry Experts around the field of AI-ML.
                   </p>
-                  <a href="https://aiml.pccoepune.com/industry-expert" target="_blank" rel="noopener" class="btn btn-sm btn-primary align-self-start">
+                  <a href="industry-expert.php" class="btn btn-sm btn-primary align-self-start">
                     Read more <i class="fa-solid fa-arrow-right ms-1"></i>
                   </a>
                 </div>
@@ -245,19 +245,19 @@ $pageKeywords = 'industry collaborations, NVIDIA partnership, Quantiphi analytic
             <!-- 9. Bharat Software Solution -->
             <div class="col">
               <div class="faculty-card profile-card h-100 d-flex flex-column text-start p-0 overflow-hidden">
-                <a href="https://aiml.pccoepune.com/industry-expert" target="_blank" rel="noopener"
+                <a href="bharat-software.php"
                   class="d-flex align-items-center justify-content-center p-3 bg-white border-bottom" style="height: 200px;">
                   <img src="assets/images/Industry%20Interaction/bharat-software-solution-logo.png"
                     alt="Bharat Software Solution" class="img-fluid" style="max-height: 170px; object-fit: contain;" loading="lazy">
                 </a>
                 <div class="p-3 d-flex flex-column flex-grow-1">
                   <h3 class="faculty-card-name text-start mb-2">
-                    <a href="https://aiml.pccoepune.com/industry-expert" target="_blank" rel="noopener" class="text-reset text-decoration-none">
+                    <a href="bharat-software.php" class="text-reset text-decoration-none">
                       Association with Bharat Software Solution
                     </a>
                   </h3>
                   <p class="small text-secondary flex-grow-1 mb-3"></p>
-                  <a href="https://aiml.pccoepune.com/bharat-software" target="_blank" rel="noopener" class="btn btn-sm btn-primary align-self-start">
+                  <a href="bharat-software.php" class="btn btn-sm btn-primary align-self-start">
                     Read more <i class="fa-solid fa-arrow-right ms-1"></i>
                   </a>
                 </div>

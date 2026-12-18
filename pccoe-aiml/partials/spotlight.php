@@ -8,7 +8,7 @@
       <div class="spotlight-marquee">
         <div class="ticker-item">
           <span class="ticker-tag">Workshop</span>
-          <a href="https://aiml.pccoepune.com/advanced-computing-industry" target="_blank" rel="noopener noreferrer">
+          <a href="advanced-computing-industry.php">
             <strong>Invitation:</strong> AICTE VAANI Sponsored Workshop on &ldquo;Advanced Computing for Industry 4.0&rdquo; at PCCOE Pune &rarr;
           </a>
         </div>
@@ -40,7 +40,7 @@
         <!-- Duplicate track for continuous marquee -->
         <div class="ticker-item" aria-hidden="true">
           <span class="ticker-tag">Workshop</span>
-          <a href="https://aiml.pccoepune.com/advanced-computing-industry" target="_blank" rel="noopener noreferrer" tabindex="-1">
+          <a href="advanced-computing-industry.php" tabindex="-1">
             <strong>Invitation:</strong> AICTE VAANI Sponsored Workshop on &ldquo;Advanced Computing for Industry 4.0&rdquo; at PCCOE Pune &rarr;
           </a>
         </div>
