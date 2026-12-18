@@ -301,7 +301,10 @@ $ogUrl = 'https://mca.pccoepune.com/insperia.php';
           </div>
         </section>
 
-        <a class="btn btn-outline-primary" href="https://youtu.be/FKXRu9yoPh4" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-video"></i> Campus tour</a>
+        <div class="d-flex flex-wrap gap-2">
+          <a class="btn btn-outline-primary" href="insperia_registration.php"><i class="fa-solid fa-file-lines"></i> Insperia 2023 Details &amp; Rulebooks</a>
+          <a class="btn btn-outline-primary" href="https://youtu.be/FKXRu9yoPh4" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-video"></i> Campus tour</a>
+        </div>
 
       </article>
     </div>

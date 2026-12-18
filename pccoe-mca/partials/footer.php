@@ -52,8 +52,10 @@
             <li><a href="#" class="footer-menu-heading">Quick Links</a></li>
             <li><a href="faculty.php">Faculty &amp; Staff</a></li>
             <li><a href="student-development.php">Student Development</a></li>
+            <li><a href="student-corner.php">Student Corner</a></li>
             <li><a href="syllabus.php">Syllabus</a></li>
             <li><a href="notices.php">Notices</a></li>
+            <li><a href="downloads.php">Downloads</a></li>
             <li><a href="infrastructure.php">Infrastructure</a></li>
             <li><a href="http://www.pccoepune.com" target="_blank" rel="noopener noreferrer">PCCOE</a></li>
             <li><a href="http://pcet.org.in" target="_blank" rel="noopener noreferrer">PCET</a></li>

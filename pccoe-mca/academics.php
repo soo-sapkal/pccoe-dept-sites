@@ -149,6 +149,20 @@ $ogUrl = 'https://mca.pccoepune.com/academics.php';
             </div>
 
             <div class="col-sm-6 col-lg-4">
+              <a href="academics-results.php" class="important-link-item h-100">
+                <span><i class="fa-solid fa-ranking-star me-2"></i>Results Summary (2021–23)</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+
+            <div class="col-sm-6 col-lg-4">
+              <a href="academics-calendar.php" class="important-link-item h-100">
+                <span><i class="fa-regular fa-calendar-check me-2"></i>Academics Calendar &amp; Archive</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+
+            <div class="col-sm-6 col-lg-4">
               <a href="academics-nep.php" class="important-link-item h-100">
                 <span><i class="fa-solid fa-diagram-project me-2"></i>NEP Projection</span>
                 <i class="fa-solid fa-arrow-right"></i>
@@ -158,6 +172,13 @@ $ogUrl = 'https://mca.pccoepune.com/academics.php';
             <div class="col-sm-6 col-lg-4">
               <a href="assets/images/fymca-timetable-2025-26.jpeg" target='_blank' rel='noopener noreferrer' class="important-link-item h-100">
                 <span><i class="fa-solid fa-table me-2"></i>Time Table (FYMCA)</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+
+            <div class="col-sm-6 col-lg-4">
+              <a href="assets/pdf/SYMCA%20Time%20Table%202024-2025%20Sem%20I.pdf" target="_blank" rel="noopener noreferrer" class="important-link-item h-100">
+                <span><i class="fa-solid fa-table me-2"></i>SYMCA Time Table (2024–25)</span>
                 <i class="fa-solid fa-arrow-up-right-from-square"></i>
               </a>
             </div>

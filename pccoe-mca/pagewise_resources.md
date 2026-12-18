@@ -1,8 +1,8 @@
 # Pagewise Resources Inventory — PCCOE Department of MCA Portal
 
-> Auto-verified resource manifest across all **17 PHP pages** and **5 shared PHP partials** in `d:/INTERNSHIP/pccoe-dept-sites/pccoe-mca/`.
+> Resource manifest covering all **34 PHP pages** (`index.php` plus departmental, academic archive, and legacy subpages) and **5 shared PHP partials** in `d:/INTERNSHIP/pccoe-dept-sites/pccoe-mca/`.
 >
-> All legacy relative media, PDFs, and non-sitemap `.php` endpoints resolve directly to the official live server `https://mca.pccoepune.com/` with percent-encoding and zero external dependencies on Computer Engineering or AIML portals.
+> Page media and PDFs resolve locally under `assets/images/` and `assets/pdf/` (excluded from Git via `.gitignore`, while `assets/css/` and `assets/js/` remain tracked) with zero dependencies on Computer Engineering or AIML servers.
 
 ## Global Typography, Frameworks & Icon Libraries (Included via `partials/head.php` & `partials/footer.php`)
 - **Bootstrap 5.3.3 CSS & JS Bundle:** `https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css`, `https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js`
@@ -757,3 +757,82 @@
 - *Commented URL:* `#about`
 
 ---
+
+
+## Student Downloads & Application Forms
+**File:** `downloads.php`
+
+### PDFs & Downloadable Circulars (10 unique)
+- `assets/pdf/downloads/BonafideCerttificate.pdf` — Bonafide Certificate
+- `assets/pdf/downloads/Transcript.Pdf` — Transcript Application
+- `assets/pdf/downloads/L.C.-Application.Pdf` — L.C. Application
+- `assets/pdf/downloads/L.C.-for-Migration.Pdf` — L.C. For Migration
+- `assets/pdf/downloads/L.C.-without-completing-course.Pdf` — L.C. Without Completing Course
+- `assets/pdf/downloads/railway_consession_form.pdf` — Railway Concession Form
+- `assets/pdf/downloads/anti_ragging_affidavit_1_.pdf` — Anti-Ragging Affidavit
+- `assets/pdf/downloads/T.C.-Application.Pdf` — T.C. Application
+- `assets/pdf/downloads/T.C.-for-Migration.Pdf` — T.C. For Migration
+- `assets/pdf/downloads/T.C.-Without-Completing-Course.Pdf` — T.C. Without Completing Course
+
+### External & Video Links (2 unique)
+- `http://www.pccoepune.com/direct-downloads.php` — PCCOE Central Downloads
+- `https://youtu.be/FKXRu9yoPh4` — Campus Tour
+
+---
+
+## Student Corner — Time Tables, Calendar & Mini Project Guide Allocation
+**File:** `student-corner.php`
+
+### PDFs & Local Schedules (6 unique)
+- `assets/pdf/timetables/TIME%20TABLE_2021-2022%28Term-I%29Final.pdf` — Master Time Table
+- `assets/pdf/timetables/ACAD-R-13%28CLASS%20TIME%20TABLE%20MCA-II%29.pdf` — Class Time Table MCA-II
+- `assets/pdf/timetables/ACAD-R-13%28CLASS%20TIME%20TABLE%20MCA-III%29.pdf` — Class Time Table MCA-III
+- `assets/pdf/SYMCA%20Time%20Table%202024-2025%20Sem%20I.pdf` — SYMCA Time Table (2024–25 Sem I)
+- `assets/pdf/academics-download/Academic%20calendar%20F.Y.B.Tech%2CF.Y.M.Tech%20and%20FY%20MCA%20%28Academic%20Year%202023-24%29.pdf` — Calendar Year 2023–24
+- `assets/pdf/mini-project/2021-2022%20Sem%20I%20SYMCA%20Mini%20Project%20Guide%20Allocation.pdf` — Second Year Project Guide Allocation
+
+### Images & Internal Links
+- `assets/images/fymca-timetable-2025-26.jpeg` — FYMCA Time Table (2025–26)
+- *Commented URLs preserved:* `https://youtu.be/FKXRu9yoPh4`, `assets/pdf/academics/TYMCA%20Semester%20I%20Event%20calendar%202021-22%20%282%29.pdf`
+
+---
+
+## Academics — Results Summary (2021–23)
+**File:** `academics-results.php`
+
+### PDFs & Sub-Portals
+- `assets/pdf/SYMCA%20Time%20Table%202024-2025%20Sem%20I.pdf` — SYMCA Time Table (2024–25 Sem I)
+
+---
+
+## Academics — Academic Calendar & Historical Archive
+**File:** `academics-calendar.php`
+
+### Images & Visual Media (2 unique)
+- `assets/images/academics-calendar-page-1.jpg` — *Academic Calendar — Page 1*
+- `assets/images/academics-calendar-page-2.jpg` — *Academic Calendar — Page 2*
+
+### PDFs & Downloadable Archive (4 unique)
+- `assets/pdf/academics-download/MCA%20Rules%20and%20Regulations%202020-2021.pdf` — MCA Rules and Regulations (2020–2021)
+- `assets/pdf/academics-download/MCA%20Syllabus%202020-2021.pdf` — MCA Syllabus for 2020–2021
+- `assets/pdf/academics-download/MCA%20Syllabus%202021-2022.pdf` — MCA Syllabus for 2021–2022
+- `assets/pdf/academics-download/Time%20Table%202021-2022%20Sem-I.pdf` — Time Table for 2021–2022 (Sem I)
+
+---
+
+## Student Corner — Insperia 2023 Registration & Rulebooks
+**File:** `insperia_registration.php`
+
+### Images & Visual Media (1 unique)
+- `assets/images/insperia-2023-main-poster.png` — *Insperia – 2023 Main Promotional Poster*
+
+### PDFs & Downloadable Rulebooks (4 unique)
+- `assets/pdf/INSPERIA-2023-Code-Scuffle-Rules.pdf` — Code Scuffle Guide & Rulebook
+- `assets/pdf/INSPERIA-2023-IdeaIgnition-X-Rules.pdf` — Idea X Ignition Guide & Rulebook
+- `assets/pdf/INSPERIA-2023-Valorant-Rules.pdf` — Magicians Ashes (Valorant) Rulebook
+- `assets/pdf/Valorant_challangermode-guide-book.pdf` — ChallengerMode Guide
+
+### External Registration Links (3 unique)
+- `https://forms.gle/HMUtWp1tfEYLBEXn9` — Code Scuffle Registration Form
+- `https://forms.gle/BBuREaRNkyYzML596` — Idea X Ignition Registration Form
+- `https://forms.gle/Fx7JW6uk6gxLv1nd9` — Magicians Ashes Registration Form

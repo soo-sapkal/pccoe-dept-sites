@@ -5,10 +5,10 @@
 ---
 
 ## 1. Full-Sitemap Accordion Sidebar
-- **Purpose:** Provides persistent vertical navigation covering all **8 branches** and **17 pages** from `pages_to_work_on\sitemap` with automatic route highlighting (`active` + auto-expanded accordion branch for the active page).
+- **Purpose:** Provides persistent vertical navigation covering all **8 branches** and department/legacy subpages with automatic route highlighting (`active` + auto-expanded accordion branch for the active page).
 - **CSS Classes (`assets/css/style.css` lines 7801–7931):** `.sitemap-sidebar-card`, `.sitemap-accordion`, `.sitemap-group`, `.sitemap-group-btn`, `.sitemap-direct-link`, `.sitemap-group-label`, `.sitemap-chevron`, `.sitemap-sublist`, `.sitemap-sublink` (+ `.contrast-high` high-contrast overrides at lines 8342–8369).
 - **JavaScript (`assets/js/main.js` lines 337–391):** `normalizeRouteName()`, `initActiveNavAndSidebar()` — highlights active desktop/mobile nav buttons and expands matching `.sitemap-group` entries.
-- **Definition & Where Used:** Defined in [sidebar.php](file:///d:/INTERNSHIP/pccoe-dept-sites/pccoe-mca/partials/sidebar.php) (with progressive SSR active state + JS fallback); included across all **17 pages** (`index.php` through `contact-us.php`).
+- **Definition & Where Used:** Defined in [sidebar.php](file:///d:/INTERNSHIP/pccoe-dept-sites/pccoe-mca/partials/sidebar.php) (with progressive SSR active state + JS fallback); included across all department PHP pages (`index.php`, core sitemap pages, and legacy subpages including `downloads.php`, `student-corner.php`, `academics-results.php`, `academics-calendar.php`, `insperia_registration.php`).
 
 ---
 
@@ -39,8 +39,8 @@
 - **CSS Classes (`assets/css/style.css` lines 8013–8088):** `.mca-gallery-grid`, `.mca-gallery-card`, `.mca-gallery-thumb`, `.mca-gallery-zoom`, `.mca-gallery-caption`.
 - **JavaScript & Markup (`assets/js/main.js` lines 596–622; `partials/footer.php`):** `initLightbox()` listening for clicks on `.mca-gallery-card` and `[data-lightbox-src]` triggers to populate `#lightboxModal`, `#lightboxImage`, and `#lightboxCaption`.
 - **Where Used:**
-  - `.mca-gallery-grid` (4 pages): `academics.php`, `alumni.php`, `pma-student-chapter.php`, `student-development.php`.
-  - `[data-lightbox-src]` triggers (7 pages total): `index.php`, `academics.php`, `research.php`, `student-development.php`, `pma-student-chapter.php`, `pccoe-mca-training-and-placement.php`, `alumni.php`. (`#lightboxModal` shell is included on all 17 pages via `partials/footer.php`.)
+  - `.mca-gallery-grid`: `academics.php`, `academics-calendar.php`, `alumni.php`, `infrastructure.php`, `insperia.php`, `pma-student-chapter.php`, `student-development.php`.
+  - `[data-lightbox-src]` triggers: `index.php`, `academics.php`, `academics-calendar.php`, `academics-activities.php`, `insperia_registration.php`, `newsandmedia.php`, `research.php`, `student-development.php`, `pma-student-chapter.php`, `pccoe-mca-training-and-placement.php`, `alumni.php`, `infrastructure.php`, `insperia.php`. (`#lightboxModal` shell is included on all pages via `partials/footer.php`.)
 
 ---
 
