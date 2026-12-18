@@ -4,7 +4,7 @@ require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle       = 'M.Tech VLSI & Embedded Systems - PCCOE Overview | PCET';
 $pageDescription = 'Overview, curriculum strengths, POs and PEOs of M.Tech VLSI & Embedded Systems at PCCOE Pune.';
 $pageKeywords    = 'M.Tech VLSI, Embedded Systems, PCCOE E&TC';
-$sidebarSection  = 'academics';
+$sidebarSection  = 'mtech';
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -13,7 +13,7 @@ $sidebarSection  = 'academics';
 <?php include __DIR__ . '/partials/header.php'; ?>
 <section aria-label="Page Title &amp; Hierarchy" class="page-header-banner">
 <div class="elem-container">
-<nav aria-label="Breadcrumbs" class="breadcrumbs-nav"><a href="index.php"><i class="fa-solid fa-house"></i> Home</a> <i class="fa-solid fa-chevron-right fa-2xs mx-1"></i> <a href="btech-entc.php">Academics</a> <i class="fa-solid fa-chevron-right fa-2xs mx-1"></i> <span class="current-page">M.Tech E&amp;TC Engineering</span></nav>
+<nav class="breadcrumbs-nav" aria-label="Breadcrumb"><a href="index.php"><i class="fa-solid fa-house-chimney"></i> Home</a> <span class="breadcrumb-sep">/</span> <a href="btech-entc.php">Academics</a> <span class="breadcrumb-sep">/</span> <span class="breadcrumb-current">M.Tech E&amp;TC Engineering</span></nav>
 <h1 class="page-title">M.Tech VLSI &amp; Embedded Systems</h1>
 <p class="page-subtitle">Postgraduate Specialization established in 2012-13 preparing specialists in EDA, VLSI Design &amp; Embedded Systems</p>
 </div>

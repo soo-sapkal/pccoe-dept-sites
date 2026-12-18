@@ -13,7 +13,7 @@ $sidebarSection  = 'research';
 <?php include __DIR__ . '/partials/header.php'; ?>
 <section aria-label="Page Title &amp; Hierarchy" class="page-header-banner">
 <div class="elem-container">
-<nav aria-label="Breadcrumbs" class="breadcrumbs-nav"><a href="index.php"><i class="fa-solid fa-house"></i> Home</a> <i class="fa-solid fa-chevron-right fa-2xs mx-1"></i> <span>Research</span> <i class="fa-solid fa-chevron-right fa-2xs mx-1"></i> <span class="current-page">Research and Innovation</span></nav>
+<nav class="breadcrumbs-nav" aria-label="Breadcrumb"><a href="index.php"><i class="fa-solid fa-house-chimney"></i> Home</a> <span class="breadcrumb-sep">/</span> <span>Research</span> <span class="breadcrumb-sep">/</span> <span class="breadcrumb-current">Research and Innovation</span></nav>
 <h1 class="page-title">Research and Innovation</h1>
 <p class="page-subtitle">Innovate, Implement, Impact — R&amp;D Cell, Coordinators, Vision/Mission and 2024-26 R&amp;D Events</p>
 </div>
@@ -34,7 +34,7 @@ $sidebarSection  = 'research';
 <div class="p-4 rounded-3 border bg-light">
 <div class="row g-4 align-items-center">
 <div class="col-md-3 text-center">
-<div class="faculty-avatar-wrap mx-auto"><img alt="Dr. Swati P. Jagtap" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/jagtap.webp"/></div>
+<div class="faculty-avatar-wrap mx-auto"><img alt="Dr. Swati P. Jagtap" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/swati-p-jagtap.webp"/></div>
 <h3 class="faculty-name mt-2 mb-0">Dr. Swati P. Jagtap</h3>
 <small class="fw-bold" style="color: var(--pccoe-gold-dark);">R&amp;D Coordinator</small>
 </div>
@@ -50,42 +50,42 @@ $sidebarSection  = 'research';
 <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-3 g-3">
 <div class="col">
 <article class="faculty-card h-100">
-<div class="faculty-avatar-wrap"><img alt="Dr. Swati P. Jagtap" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/jagtap.webp"/></div>
+<div class="faculty-avatar-wrap"><img alt="Dr. Swati P. Jagtap" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/swati-p-jagtap.webp"/></div>
 <h3 class="faculty-name">Dr. Swati P. Jagtap</h3>
 <div class="faculty-designation">Overall R&amp;D Coordinator</div>
 </article>
 </div>
 <div class="col">
 <article class="faculty-card h-100">
-<div class="faculty-avatar-wrap"><img alt="Mr. S. S. Ayane" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/avane.webp"/></div>
+<div class="faculty-avatar-wrap"><img alt="Mr. S. S. Ayane" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/s-s-ayane.webp"/></div>
 <h3 class="faculty-name">Mr. S. S. Ayane</h3>
 <div class="faculty-designation">R-1: Research &amp; Innovation Committee / Funding Proposals Coordinator</div>
 </article>
 </div>
 <div class="col">
 <article class="faculty-card h-100">
-<div class="faculty-avatar-wrap"><img alt="Mr. Ajjay Gaadhe" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/gadhe.webp"/></div>
+<div class="faculty-avatar-wrap"><img alt="Mr. Ajjay Gaadhe" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/a-s-gaadhe.webp"/></div>
 <h3 class="faculty-name">Mr. Ajjay Gaadhe</h3>
 <div class="faculty-designation">R-2: Quality Publications, Consultancy, Sponsored Research</div>
 </article>
 </div>
 <div class="col">
 <article class="faculty-card h-100">
-<div class="faculty-avatar-wrap"><img alt="Dr. U. R. Shirode" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/shirode.webp"/></div>
+<div class="faculty-avatar-wrap"><img alt="Dr. U. R. Shirode" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/u-r-shirode.webp"/></div>
 <h3 class="faculty-name">Dr. U. R. Shirode</h3>
 <div class="faculty-designation">R-3: Patents and IPR</div>
 </article>
 </div>
 <div class="col">
 <article class="faculty-card h-100">
-<div class="faculty-avatar-wrap"><img alt="Dr. Rajani P.K" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/rajani.webp"/></div>
+<div class="faculty-avatar-wrap"><img alt="Dr. Rajani P.K" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/p-k-rajani.webp"/></div>
 <h3 class="faculty-name">Dr. Rajani P.K</h3>
 <div class="faculty-designation">R-4: Board of Innovation, Incubation and Enterprise (IIC Coordinator)</div>
 </article>
 </div>
 <div class="col">
 <article class="faculty-card h-100">
-<div class="faculty-avatar-wrap"><img alt="Mrs. A. V. Bhamare" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/bhamare.webp"/></div>
+<div class="faculty-avatar-wrap"><img alt="Mrs. A. V. Bhamare" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/archana-bhamare.webp"/></div>
 <h3 class="faculty-name">Mrs. A. V. Bhamare</h3>
 <div class="faculty-designation">R &amp; D Workshops / FDP / STTP organized &amp; Attended</div>
 </article>
@@ -114,9 +114,8 @@ $sidebarSection  = 'research';
 <div class="row row-cols-1 row-cols-md-2 g-4">
 <div class="col">
 <article class="glance-card h-100">
-<div class="glance-media-box">
-<span class="glance-badge-tag">12-17 Jul 2025</span>
-<img alt="One Week BTP Mela" class="glance-img" data-lightbox-caption="One Week BTP Mela" data-lightbox-src="assets/images/one-week-btp-mela.jpg" decoding="async" loading="lazy" src="assets/images/one-week-btp-mela.jpg" style="cursor: zoom-in;"/>
+<div class="glance-media-box glance-media-contain">
+<img alt="One Week BTP Mela" class="glance-img" data-lightbox-caption="One Week BTP Mela" data-lightbox-src="assets/images/btp-mela-2025.jpg" decoding="async" loading="lazy" src="assets/images/btp-mela-2025.jpg" style="cursor: zoom-in;"/>
 </div>
 <div class="glance-content">
 <h3 class="glance-title">One Week BTP Mela</h3>
@@ -126,9 +125,8 @@ $sidebarSection  = 'research';
 </div>
 <div class="col">
 <article class="glance-card h-100">
-<div class="glance-media-box">
-<span class="glance-badge-tag">2025-26</span>
-<img alt="Awareness about Product Development" class="glance-img" data-lightbox-caption="Awareness about Product Development" data-lightbox-src="assets/images/awareness-about-product-development.webp" decoding="async" loading="lazy" src="assets/images/awareness-about-product-development.webp" style="cursor: zoom-in;"/>
+<div class="glance-media-box glance-media-contain">
+<img alt="Awareness about Product Development" class="glance-img" data-lightbox-caption="Awareness about Product Development" data-lightbox-src="assets/images/product-development-awareness-2025-26.webp" decoding="async" loading="lazy" src="assets/images/product-development-awareness-2025-26.webp" style="cursor: zoom-in;"/>
 </div>
 <div class="glance-content">
 <h3 class="glance-title">Awareness about Product Development</h3>
@@ -138,9 +136,8 @@ $sidebarSection  = 'research';
 </div>
 <div class="col">
 <article class="glance-card h-100">
-<div class="glance-media-box">
-<span class="glance-badge-tag">13 Nov 2024</span>
-<img alt="CEP Project Competition" class="glance-img" data-lightbox-caption="CEP Project Competition" data-lightbox-src="assets/images/cep-project-competition.webp" decoding="async" loading="lazy" src="assets/images/cep-project-competition.webp" style="cursor: zoom-in;"/>
+<div class="glance-media-box glance-media-contain">
+<img alt="CEP Project Competition" class="glance-img" data-lightbox-caption="CEP Project Competition" data-lightbox-src="assets/images/cep-project-competition-2024.webp" decoding="async" loading="lazy" src="assets/images/cep-project-competition-2024.webp" style="cursor: zoom-in;"/>
 </div>
 <div class="glance-content">
 <h3 class="glance-title">CEP Project Competition</h3>
@@ -150,8 +147,7 @@ $sidebarSection  = 'research';
 </div>
 <div class="col">
 <article class="glance-card h-100">
-<div class="glance-media-box">
-<span class="glance-badge-tag">21-22 Mar 2025</span>
+<div class="glance-media-box glance-media-contain">
 <img alt="Abhiyantrix 2025" class="glance-img" data-lightbox-caption="Abhiyantrix 2025" data-lightbox-src="assets/images/abhiyantrix-2025.webp" decoding="async" loading="lazy" src="assets/images/abhiyantrix-2025.webp" style="cursor: zoom-in;"/>
 </div>
 <div class="glance-content">

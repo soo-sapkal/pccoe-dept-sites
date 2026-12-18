@@ -13,7 +13,7 @@ $sidebarSection  = 'academics';
 <?php include __DIR__ . '/partials/header.php'; ?>
 <section aria-label="Page Title &amp; Hierarchy" class="page-header-banner">
 <div class="elem-container">
-<nav aria-label="Breadcrumbs" class="breadcrumbs-nav"><a href="index.php"><i class="fa-solid fa-house"></i> Home</a> <i class="fa-solid fa-chevron-right fa-2xs mx-1"></i> <a href="btech-entc.php">Academics</a> <i class="fa-solid fa-chevron-right fa-2xs mx-1"></i> <span class="current-page">Syllabi</span></nav>
+<nav class="breadcrumbs-nav" aria-label="Breadcrumb"><a href="index.php"><i class="fa-solid fa-house-chimney"></i> Home</a> <span class="breadcrumb-sep">/</span> <a href="btech-entc.php">Academics</a> <span class="breadcrumb-sep">/</span> <span class="breadcrumb-current">Syllabi</span></nav>
 <h1 class="page-title">Autonomous Syllabi &amp; Exit Policy</h1>
 <p class="page-subtitle">Complete batch-wise B.Tech, Honors, Minors, M.Tech Syllabi PDFs and NEP 2020 Exit Policy</p>
 </div>

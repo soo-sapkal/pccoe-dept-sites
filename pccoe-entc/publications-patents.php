@@ -13,7 +13,7 @@ $sidebarSection  = 'research';
 <?php include __DIR__ . '/partials/header.php'; ?>
 <section aria-label="Page Title &amp; Hierarchy" class="page-header-banner">
 <div class="elem-container">
-<nav aria-label="Breadcrumbs" class="breadcrumbs-nav"><a href="index.php"><i class="fa-solid fa-house"></i> Home</a> <i class="fa-solid fa-chevron-right fa-2xs mx-1"></i> <a href="research-innovation.php">Research</a> <i class="fa-solid fa-chevron-right fa-2xs mx-1"></i> <span class="current-page">Publications and Patents</span></nav>
+<nav class="breadcrumbs-nav" aria-label="Breadcrumb"><a href="index.php"><i class="fa-solid fa-house-chimney"></i> Home</a> <span class="breadcrumb-sep">/</span> <a href="research-innovation.php">Research</a> <span class="breadcrumb-sep">/</span> <span class="breadcrumb-current">Publications and Patents</span></nav>
 <h1 class="page-title">Publications and Patents</h1>
 <p class="page-subtitle">5-year journal &amp; conference publication summary, quartile breakdown (Q1-Q4), and IPR patent links</p>
 </div>
@@ -27,7 +27,7 @@ $sidebarSection  = 'research';
 <h2 class="content-card-title"><i class="fa-solid fa-chart-bar"></i> Publication Summary</h2>
 </div>
 <div class="bos-table-wrap mb-4 table-responsive">
-<table class="bos-table"><caption class="visually-hidden">Publication Summary (AY, International Journals, International Conference, Book Chapter)</caption>
+<table class="bos-table pub-table"><caption class="visually-hidden">Publication Summary (AY, International Journals, International Conference, Book Chapter)</caption>
 <thead><tr><th>AY</th><th>International Journals</th><th>International Conference</th><th>Book Chapter</th><th>Book</th></tr></thead>
 <tbody>
 <tr><td>2025-2026</td><td>12</td><td>4</td><td>-</td><td>-</td></tr>
@@ -41,7 +41,7 @@ $sidebarSection  = 'research';
 </div>
 <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">Quartile-Wise Journal Distribution (Q1 - Q4)</h3>
 <div class="bos-table-wrap mb-4 table-responsive">
-<table class="bos-table"><caption class="visually-hidden">Quartile-Wise Journal Distribution (Q1 - Q4) (Year, Q1, Q2, Q3)</caption>
+<table class="bos-table pub-table"><caption class="visually-hidden">Quartile-Wise Journal Distribution (Q1 - Q4) (Year, Q1, Q2, Q3)</caption>
 <thead><tr><th>Year</th><th>Q1</th><th>Q2</th><th>Q3</th><th>Q4</th></tr></thead>
 <tbody>
 <tr><td>2021-2022</td><td>2</td><td>1</td><td>1</td><td>1</td></tr>

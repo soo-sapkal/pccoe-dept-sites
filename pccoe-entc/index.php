@@ -11,32 +11,11 @@ $sidebarSection  = 'home';
 <?php include __DIR__ . '/partials/head.php'; ?>
 <body>
 <?php include __DIR__ . '/partials/header.php'; ?>
-<div class="ticker-component-wrap">
-<div aria-label="Department Highlights Ticker" class="spotlight-wrapper" role="region">
-<div class="spotlight-badge"><i class="fa-solid fa-bolt"></i> Highlights</div>
-<div class="spotlight-ticker-viewport">
-<div class="spotlight-marquee">
-<span class="ticker-item"><span class="ticker-tag urgent">CONFERENCE</span><a href="assets/images/abhiyantrix-2026.webp" rel="noopener" target="_blank">Fourth Student-Led Conference - Abhiyantrix 2026 - For the students, by the students</a></span>
-<span class="ticker-item"><span class="ticker-tag">IEEE YP GRANT</span><a href="assets/images/ieee-pune-awards.webp" rel="noopener" target="_blank">PCCOE IEEE SPS Student Branch Chapter received 250$ funding from IEEE YP for Young Professionals in the Making</a></span>
-<span class="ticker-item"><span class="ticker-tag">STTP</span><a href="assets/images/sttp-adas.jpg" rel="noopener" target="_blank">Online STTP on Advancing Autonomous Mobility through ADAS (June 30 - July 04, 2025)</a></span>
-<span class="ticker-item"><span class="ticker-tag urgent">TECHFEST</span><a href="assets/pdf/Abhiyantrix25%20Invitation.pdf" rel="noopener" target="_blank">E&amp;TC Department TechFest - Nexus 2025</a></span>
-<span class="ticker-item"><span class="ticker-tag">EVENT</span><a href="https://etsaiete.github.io/FestX3.0/" rel="noopener" target="_blank">FESTX 3.0 - 18, 19 January 2024</a></span>
-<span class="ticker-item"><span class="ticker-tag">NPTEL</span><a href="assets/images/nptel-elite.png" rel="noopener" target="_blank">7 Students Scored Elite / Elite + Silver Medal in NPTEL MOOC Courses</a></span>
-<span class="ticker-item"><span class="ticker-tag urgent">PATENTS</span><a href="assets/pdf/Letter%20of%20Appreciation-for%20Australian%20Innovation%20patents%20Grant%20certificate.pdf" rel="noopener" target="_blank">E&amp;TC Department Granted 3 Australian International Patents</a></span>
-<!-- Duplicate set for continuous marquee -->
-<span class="ticker-item"><span class="ticker-tag urgent">CONFERENCE</span><a href="assets/images/abhiyantrix-2026.webp" rel="noopener" target="_blank">Fourth Student-Led Conference - Abhiyantrix 2026 - For the students, by the students</a></span>
-<span class="ticker-item"><span class="ticker-tag">IEEE YP GRANT</span><a href="assets/images/ieee-pune-awards.webp" rel="noopener" target="_blank">PCCOE IEEE SPS Student Branch Chapter received 250$ funding from IEEE YP for Young Professionals in the Making</a></span>
-<span class="ticker-item"><span class="ticker-tag">STTP</span><a href="assets/images/sttp-adas.jpg" rel="noopener" target="_blank">Online STTP on Advancing Autonomous Mobility through ADAS (June 30 - July 04, 2025)</a></span>
-<span class="ticker-item"><span class="ticker-tag urgent">TECHFEST</span><a href="assets/pdf/Abhiyantrix25%20Invitation.pdf" rel="noopener" target="_blank">E&amp;TC Department TechFest - Nexus 2025</a></span>
-</div>
-</div>
-</div>
-</div>
 <section aria-label="Department Hero Slideshow" class="broad-hero-section">
 <div class="broad-slider-container">
 <div aria-label="E&amp;TC Department Hero Slideshow" class="hero-slider">
 <div class="slide-item active">
-<img alt="PCCOE Campus" class="broad-slide-img" decoding="async" loading="lazy" src="assets/images/clg2.webp">
+<img alt="PCCOE Campus" class="broad-slide-img" decoding="async" loading="lazy" src="assets/images/pccoe-campus-home-banner.webp">
 <div class="slide-caption-overlay">
 <span class="slide-caption-tag"><i class="fa-solid fa-award"></i> NBA &amp; NAAC 'A' Accredited Autonomous Dept</span>
 <h1 class="slide-caption-title">Welcome to Department of Electronics &amp; Telecommunication Engineering</h1>
@@ -50,7 +29,7 @@ $sidebarSection  = 'home';
 </div>
 </img></div>
 <div class="slide-item">
-<img alt="Excellence at its Best" class="broad-slide-img" decoding="async" loading="lazy" src="assets/images/new3.webp">
+<img alt="Excellence at its Best" class="broad-slide-img" decoding="async" loading="lazy" src="assets/images/home-banner-excellence.webp">
 <div class="slide-caption-overlay">
 <span class="slide-caption-tag"><i class="fa-solid fa-microchip"></i> VLSI, Signal Processing &amp; Embedded Excellence</span>
 <h2 class="slide-caption-title">The Excellence at its Best!</h2>
@@ -169,11 +148,11 @@ $sidebarSection  = 'home';
 <div class="highlight-meta-row"><span class="highlight-tag urgent">Conference 2026</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
 <div class="highlight-title">Fourth Student-Led Conference - Abhiyantrix 2026 - For the students, by the students.</div>
 </a>
-<a class="highlight-item" href="assets/images/ieee-pune-awards.webp" rel="noopener" target="_blank">
+<a class="highlight-item" href="assets/images/ieee-young-professionals-tinyml-funding-2026.webp" rel="noopener" target="_blank">
 <div class="highlight-meta-row"><span class="highlight-tag">IEEE YP Grant • $250</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
 <div class="highlight-title">PCCOE IEEE SPS Student Branch Chapter got funding of 250$ from IEEE YP for Young Professionals in the Making.</div>
 </a>
-<a class="highlight-item" href="assets/images/sttp-adas.jpg" rel="noopener" target="_blank">
+<a class="highlight-item" href="assets/images/adas-sttp-announcement-2025.jpg" rel="noopener" target="_blank">
 <div class="highlight-meta-row"><span class="highlight-tag">STTP • Jun-Jul 2025</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
 <div class="highlight-title">Online STTP on Advancing Autonomous Mobility through ADAS (June 30 - July 04, 2025).</div>
 </a>
@@ -185,7 +164,7 @@ $sidebarSection  = 'home';
 <div class="highlight-meta-row"><span class="highlight-tag">Event • Jan 2024</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
 <div class="highlight-title">Event Announcement - FESTX 3.0 - 18, 19 January 2024. Reserve Your Spots Now.</div>
 </a>
-<a class="highlight-item" href="assets/images/nptel-elite.png" rel="noopener" target="_blank">
+<a class="highlight-item" href="assets/images/nptel-elite-medals-2023.png" rel="noopener" target="_blank">
 <div class="highlight-meta-row"><span class="highlight-tag">NPTEL • 7 Medals</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
 <div class="highlight-title">7 Students Scored Elite, Elite + Silver Medal in NPTEL MOOC Courses (July - Oct 2023).</div>
 </a>
@@ -208,31 +187,31 @@ $sidebarSection  = 'home';
 <div class="row row-cols-2 row-cols-md-5 g-3 text-center">
 <div class="col">
 <div class="p-3 rounded-3 border h-100 bg-light">
-<img alt="Project-based Learning" class="mb-2" decoding="async" height="56" loading="lazy" src="assets/images/values/ranking.webp" width="56"/>
+<img alt="Project-based Learning" class="mb-2" decoding="async" height="56" loading="lazy" src="assets/images/values/project-based-learning.webp" width="56"/>
 <div class="fw-bold small" style="color: var(--pccoe-navy);">Project-based Learning</div>
 </div>
 </div>
 <div class="col">
 <div class="p-3 rounded-3 border h-100 bg-light">
-<img alt="Excellent Academics" class="mb-2" decoding="async" height="56" loading="lazy" src="assets/images/values/academic.webp" width="56"/>
+<img alt="Excellent Academics" class="mb-2" decoding="async" height="56" loading="lazy" src="assets/images/values/excellent-academics.webp" width="56"/>
 <div class="fw-bold small" style="color: var(--pccoe-navy);">Excellent Academics</div>
 </div>
 </div>
 <div class="col">
 <div class="p-3 rounded-3 border h-100 bg-light">
-<img alt="Research Orientation" class="mb-2" decoding="async" height="56" loading="lazy" src="assets/images/values/research.webp" width="56"/>
+<img alt="Research Orientation" class="mb-2" decoding="async" height="56" loading="lazy" src="assets/images/values/research-orientation.webp" width="56"/>
 <div class="fw-bold small" style="color: var(--pccoe-navy);">Research Orientation</div>
 </div>
 </div>
 <div class="col">
 <div class="p-3 rounded-3 border h-100 bg-light">
-<img alt="Good Infrastructure" class="mb-2" decoding="async" height="56" loading="lazy" src="assets/images/values/bulding.webp" width="56"/>
+<img alt="Good Infrastructure" class="mb-2" decoding="async" height="56" loading="lazy" src="assets/images/values/infrastructure.webp" width="56"/>
 <div class="fw-bold small" style="color: var(--pccoe-navy);">Good Infrastructure</div>
 </div>
 </div>
 <div class="col col-12">
 <div class="p-3 rounded-3 border h-100 bg-light">
-<img alt="Top Placements" class="mb-2" decoding="async" height="56" loading="lazy" src="assets/images/values/graduated.webp" width="56"/>
+<img alt="Top Placements" class="mb-2" decoding="async" height="56" loading="lazy" src="assets/images/values/placements.webp" width="56"/>
 <div class="fw-bold small" style="color: var(--pccoe-navy);">Top Placements</div>
 </div>
 </div>
@@ -280,30 +259,30 @@ $sidebarSection  = 'home';
 </div>
 <div class="glance-showcase">
 <div aria-label="Department Highlights Selector" class="glance-nav-list" role="tablist">
-<button aria-controls="glanceStagePanel" aria-selected="true" class="glance-nav-item active" data-glance-desc="The influence of good Teacher can never be Erased. Connect with 41 experienced professors, deans, and domain researchers." data-glance-href="faculty-profile.php" data-glance-img="assets/images/faculty.webp" data-glance-title="Meet Our Team" role="tab" type="button">
+<button aria-controls="glanceStagePanel" aria-selected="true" class="glance-nav-item active" data-glance-desc="The influence of good Teacher can never be Erased. Connect with 41 experienced professors, deans, and domain researchers." data-glance-href="faculty-profile.php" data-glance-img="assets/images/department-faculty-team.webp" data-glance-title="Meet Our Team" role="tab" type="button">
 <span class="glance-nav-icon"><i class="fa-solid fa-chalkboard-user"></i></span>
 <div><div class="fw-bold small" style="color: var(--pccoe-navy);">Meet Our Team</div><small class="text-muted">41 Qualified Faculty</small></div>
 </button>
-<button aria-controls="glanceStagePanel" aria-selected="false" class="glance-nav-item" data-glance-desc="Our department organizes various technical, cultural, and professional chapter activities for active involvement of students." data-glance-href="etsa-isf-activities.php" data-glance-img="assets/images/entcevents1.webp" data-glance-title="Student Activities" role="tab" type="button">
+<button aria-controls="glanceStagePanel" aria-selected="false" class="glance-nav-item" data-glance-desc="Our department organizes various technical, cultural, and professional chapter activities for active involvement of students." data-glance-href="etsa-isf-activities.php" data-glance-img="assets/images/student-activities.webp" data-glance-title="Student Activities" role="tab" type="button">
 <span class="glance-nav-icon"><i class="fa-solid fa-calendar-check"></i></span>
 <div><div class="fw-bold small" style="color: var(--pccoe-navy);">Student Activities</div><small class="text-muted">ETSA, ISF &amp; IEEE SPS</small></div>
 </button>
-<button aria-controls="glanceStagePanel" aria-selected="false" class="glance-nav-item" data-glance-desc="The Goal of Education is advancement of knowledge. Read Dr. Ajit Patil's vision for E&amp;TC students." data-glance-href="hod-desk.php" data-glance-img="assets/images/ABP-homepage.webp" data-glance-title="From HOD's Desk" role="tab" type="button">
+<button aria-controls="glanceStagePanel" aria-selected="false" class="glance-nav-item" data-glance-desc="The Goal of Education is advancement of knowledge. Read Dr. Ajit Patil's vision for E&amp;TC students." data-glance-href="hod-desk.php" data-glance-img="assets/images/ajit-patil-homepage.webp" data-glance-title="From HOD's Desk" role="tab" type="button">
 <span class="glance-nav-icon"><i class="fa-solid fa-user-tie"></i></span>
 <div><div class="fw-bold small" style="color: var(--pccoe-navy);">From HOD's Desk</div><small class="text-muted">Leadership Message</small></div>
 </button>
-<button aria-controls="glanceStagePanel" aria-selected="false" class="glance-nav-item" data-glance-desc="Research papers published in IEEE, Scopus indexed journals, funded grants, and granted international patents." data-glance-href="research-innovation.php" data-glance-img="assets/images/research.webp" data-glance-title="Research" role="tab" type="button">
+<button aria-controls="glanceStagePanel" aria-selected="false" class="glance-nav-item" data-glance-desc="Research papers published in IEEE, Scopus indexed journals, funded grants, and granted international patents." data-glance-href="research-innovation.php" data-glance-img="assets/images/department-research.webp" data-glance-title="Research" role="tab" type="button">
 <span class="glance-nav-icon"><i class="fa-solid fa-microscope"></i></span>
 <div><div class="fw-bold small" style="color: var(--pccoe-navy);">Research</div><small class="text-muted">IEEE &amp; Scopus Output</small></div>
 </button>
-<button aria-controls="glanceStagePanel" aria-selected="false" class="glance-nav-item" data-glance-desc="Students have participated and won national and international competitions globally including Avishkar, SIH, Robocon, and SAE Aero." data-glance-href="student-achievements.php" data-glance-img="assets/images/achievements.webp" data-glance-title="Student Achievements" role="tab" type="button">
+<button aria-controls="glanceStagePanel" aria-selected="false" class="glance-nav-item" data-glance-desc="Students have participated and won national and international competitions globally including Avishkar, SIH, Robocon, and SAE Aero." data-glance-href="student-achievements.php" data-glance-img="assets/images/student-achievements.webp" data-glance-title="Student Achievements" role="tab" type="button">
 <span class="glance-nav-icon"><i class="fa-solid fa-trophy"></i></span>
 <div><div class="fw-bold small" style="color: var(--pccoe-navy);">Student Achievements</div><small class="text-muted">Global Competitions</small></div>
 </button>
 </div>
 <div class="glance-stage" id="glanceStagePanel" role="tabpanel">
 <div class="glance-stage-media">
-<img alt="Meet Our Team" decoding="async" id="glanceStageImg" loading="lazy" src="assets/images/faculty.webp"/>
+<img alt="Meet Our Team" decoding="async" id="glanceStageImg" loading="lazy" src="assets/images/department-faculty-team.webp"/>
 </div>
 <div class="glance-stage-body">
 <h3 class="glance-title glance-title-lg" id="glanceStageTitle">Meet Our Team</h3>
@@ -379,21 +358,21 @@ $sidebarSection  = 'home';
 <div class="testimonial-track">
 <div class="testimonial-slide-page">
 <article class="testimonial-modern-card">
-<div class="testi-avatar-frame"><img alt="Hiral Bhuptani" class="testi-avatar-img" decoding="async" loading="lazy" src="assets/images/testimonial/1.webp"/></div>
+<div class="testi-avatar-frame"><img alt="Hiral Bhuptani" class="testi-avatar-img" decoding="async" loading="lazy" src="assets/images/testimonial/hiral-bhuptani.webp"/></div>
 <h3 class="testi-name">Hiral Bhuptani</h3>
 <div class="testi-role">ENTC Engineering</div>
 <p class="testi-quote">"I am extremely grateful and fortunate to be the part of Pimpri Chinchwad College of Engineering where I can grow. The entire faculty and department leaves no stone unturned to shape one's future. My three years at PCCOE have been a wonderful experience of learning with prolific exposure."</p>
 <div class="testi-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
 </article>
 <article class="testimonial-modern-card">
-<div class="testi-avatar-frame"><img alt="Darshan Khope" class="testi-avatar-img" decoding="async" loading="lazy" src="assets/images/testimonial/2.webp"/></div>
+<div class="testi-avatar-frame"><img alt="Darshan Khope" class="testi-avatar-img" decoding="async" loading="lazy" src="assets/images/testimonial/darshan-khope.webp"/></div>
 <h3 class="testi-name">Darshan Khope</h3>
 <div class="testi-role">ENTC Engineering</div>
 <p class="testi-quote">"It was a great experience studying at Pimpri Chinchwad College of Engineering. My experience here was full of learning and grooming. The faculty helped me not only academically but also in shaping my personality."</p>
 <div class="testi-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
 </article>
 <article class="testimonial-modern-card">
-<div class="testi-avatar-frame"><img alt="Madhav Pujari" class="testi-avatar-img" decoding="async" loading="lazy" src="assets/images/testimonial/3.webp"/></div>
+<div class="testi-avatar-frame"><img alt="Madhav Pujari" class="testi-avatar-img" decoding="async" loading="lazy" src="assets/images/testimonial/madhav-pujari.webp"/></div>
 <h3 class="testi-name">Madhav Pujari</h3>
 <div class="testi-role">ENTC Engineering</div>
 <p class="testi-quote">"I am very grateful to study at PCCOE, one of the esteemed colleges of Maharashtra. I gained great opportunities to build both academic and co-curricular skills. It has been an amazing learning experience."</p>

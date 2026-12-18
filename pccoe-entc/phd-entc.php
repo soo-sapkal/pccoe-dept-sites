@@ -4,7 +4,7 @@ require_once __DIR__ . '/includes/bootstrap.php';
 $pageTitle       = 'Ph.D in E&TC Engineering - Admissions & Research | PCCoE';
 $pageDescription = 'Ph.D. research program in E&TC Engineering at PCCOE Pune.';
 $pageKeywords    = 'Ph.D E&TC, PCCOE research center, doctoral program';
-$sidebarSection  = 'academics';
+$sidebarSection  = 'phd';
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -13,7 +13,7 @@ $sidebarSection  = 'academics';
 <?php include __DIR__ . '/partials/header.php'; ?>
 <section aria-label="Page Title &amp; Hierarchy" class="page-header-banner">
 <div class="elem-container">
-<nav aria-label="Breadcrumbs" class="breadcrumbs-nav"><a href="index.php"><i class="fa-solid fa-house"></i> Home</a> <i class="fa-solid fa-chevron-right fa-2xs mx-1"></i> <a href="btech-entc.php">Academics</a> <i class="fa-solid fa-chevron-right fa-2xs mx-1"></i> <span class="current-page">Ph.D E&amp;TC Engineering</span></nav>
+<nav class="breadcrumbs-nav" aria-label="Breadcrumb"><a href="index.php"><i class="fa-solid fa-house-chimney"></i> Home</a> <span class="breadcrumb-sep">/</span> <a href="btech-entc.php">Academics</a> <span class="breadcrumb-sep">/</span> <span class="breadcrumb-current">Ph.D E&amp;TC Engineering</span></nav>
 <h1 class="page-title">Ph.D. in E&amp;TC Engineering</h1>
 <p class="page-subtitle">SPPU Recognized Doctoral Research Center empowering advanced research in VLSI, Communication, Signal Processing &amp; AI</p>
 </div>

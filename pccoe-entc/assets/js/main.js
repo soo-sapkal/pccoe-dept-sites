@@ -76,8 +76,8 @@ function initStickyNav() {
   const nav = document.querySelector('.site-navigation');
   const navContainer = nav ? nav.querySelector('.nav-container') : null;
   const navActions = navContainer ? navContainer.querySelector('.nav-actions') : null;
-  const toggleBtn = document.getElementById('mobileMenuToggle');
-  const navLinks = document.getElementById('navLinksWrapper');
+  const toggleBtn = document.getElementById('mobileMenuToggle') || document.querySelector('.mobile-menu-toggle');
+  const navLinks = document.getElementById('mobileNavDrawer') || document.getElementById('navLinksWrapper');
   const isMobileViewport = () => window.innerWidth <= 991.98;
 
   if (navContainer && !navContainer.querySelector('.mobile-nav-brand')) {
@@ -493,16 +493,20 @@ function initTableFilters() {
       if (resetBtn) {
         resetBtn.style.display = (state.query || state.category !== 'all') ? 'inline-flex' : 'none';
       }
-      let emptyBanner = container.querySelector('.filter-empty-state');
+      const targetKey = targetSelector.replace(/[^a-z0-9_-]/gi, '');
+      let emptyBanner = container.querySelector(`.filter-empty-state[data-empty-for="${targetKey}"]`) || container.querySelector('.filter-empty-state');
       if (visibleCount === 0) {
         if (!emptyBanner) {
           emptyBanner = document.createElement('div');
           emptyBanner.className = 'filter-empty-state alert alert-light border text-muted text-center py-3 mt-3 mb-0 small';
           emptyBanner.setAttribute('role', 'status');
+          emptyBanner.setAttribute('data-empty-for', targetKey);
           emptyBanner.innerHTML = '<i class="fa-solid fa-magnifying-glass me-2"></i>No matching records found. Clear search or choose another filter.';
-          const refTable = container.querySelector('.bos-table-wrap, .dab-table-wrap, .entc-table-card, .pdf-grid, .pdf-download-grid, .row');
-          if (refTable && refTable.parentNode) {
-            refTable.parentNode.insertBefore(emptyBanner, refTable.nextSibling);
+          const itemWrap = items[0].closest('.journals-scroll-wrap, .bos-table-wrap, .dab-table-wrap, .entc-table-card, .pdf-grid, .pdf-download-grid, .row, table');
+          const searchBar = anchorEl ? anchorEl.closest('.faculty-search-bar, .faculty-toolbar-card') : null;
+          const refEl = itemWrap || searchBar;
+          if (refEl && refEl.parentNode) {
+            refEl.parentNode.insertBefore(emptyBanner, refEl.nextSibling);
           } else {
             container.appendChild(emptyBanner);
           }
@@ -629,7 +633,7 @@ function initVideoModal() {
    10. BACK TO TOP BUTTON
    -------------------------------------------------------------------------- */
 function initBackToTop() {
-  const btn = document.getElementById('backToTop');
+  const btn = document.getElementById('backToTop') || document.querySelector('.back-to-top-btn');
   if (!btn) return;
   window.addEventListener('scroll', () => {
     btn.classList.toggle('visible', window.scrollY > 300);

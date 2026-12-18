@@ -5,10 +5,10 @@
  */
 
 define('SITE_BASE_URL', 'https://entc.pccoepune.com');
-define('ASSET_VERSION', '20261216a');
+define('ASSET_VERSION', '20261218c');
 define('DEPT_EMAIL', 'hod.entc@pccoepune.org');
 define('ADMIN_EMAIL', 'pccoeadmin@gmail.com');
-define('DEFAULT_OG_IMAGE', SITE_BASE_URL . '/assets/images/clg2.png');
+define('DEFAULT_OG_IMAGE', SITE_BASE_URL . '/assets/images/pccoe-campus-social-preview.png');
 define('DEFAULT_FAVICON', 'assets/images/pccoe-logo.png');
 
 /**
@@ -146,7 +146,36 @@ $ENTC_SIDEBAR_SECTIONS = [
             ['href' => 'phd-entc.php',   'label' => 'Ph.D E&TC Engineering'],
             ['href' => 'syllabi.php',    'label' => 'Syllabi'],
         ],
-        'show_quick_links' => true,
+    ],
+    'mtech' => [
+        'title' => 'M.Tech E&TC',
+        'icon'  => 'fa-solid fa-graduation-cap',
+        'items' => [
+            ['href' => 'mtech-entc.php',                 'label' => 'About M.Tech'],
+            ['href' => 'mtech-coordinator-desk.php',     'label' => "Coordinator's Desk"],
+            ['href' => 'mtech-staff.php',                'label' => 'M.Tech Faculty & Staff'],
+            ['href' => 'mtech-academics.php',            'label' => 'Academics & Toppers'],
+            ['href' => 'mtech-research.php',             'label' => 'Research & Development'],
+            ['href' => 'mtech-industry-interaction.php', 'label' => 'Industry Interaction'],
+            ['href' => 'mtech-activities.php',           'label' => 'M.Tech Activities'],
+            ['href' => 'mtech-infrastructure.php',       'label' => 'Infrastructure & Facilities'],
+            ['href' => 'mtech-achievements.php',         'label' => 'Achievements'],
+            ['href' => 'mtech-student-satisfaction.php', 'label' => 'Student Satisfaction Index'],
+            ['href' => 'mtech-testimonials.php',         'label' => 'Feedback & Testimonials'],
+        ],
+    ],
+    'phd' => [
+        'title' => 'Ph.D. Research Centre',
+        'icon'  => 'fa-solid fa-atom',
+        'items' => [
+            ['href' => 'phd-entc.php',             'label' => 'Ph.D. Home'],
+            ['href' => 'phd-center.php',           'label' => 'E&TC Engineering Ph.D.'],
+            ['href' => 'phd-coordinator-desk.php', 'label' => 'Coordinator Desk'],
+            ['href' => 'phd-guides.php',           'label' => 'Ph.D. Guides & Vacancy'],
+            ['href' => 'phd-coursework.php',       'label' => 'Coursework Details'],
+            ['href' => 'phd-infrastructure.php',   'label' => 'Infrastructure & Facilities'],
+            ['href' => 'downloads.php',            'label' => 'Downloads & Notices'],
+        ],
     ],
     'research' => [
         'title' => 'Research',
@@ -185,11 +214,4 @@ $ENTC_SIDEBAR_SECTIONS = [
         ],
         'show_quick_links' => false,
     ],
-];
-
-$ENTC_PORTAL_QUICK_LINKS = [
-    ['href' => 'downloads.php',       'label' => 'Downloads & Calendars'],
-    ['href' => 'syllabi.php',         'label' => 'Autonomous Syllabi'],
-    ['href' => 'faculty-profile.php', 'label' => 'Faculty Directory'],
-    ['href' => 'contact.php',         'label' => 'Contact Us'],
 ];

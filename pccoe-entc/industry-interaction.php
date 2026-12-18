@@ -13,7 +13,7 @@ $sidebarSection  = 'portal';
 <?php include __DIR__ . '/partials/header.php'; ?>
 <section aria-label="Page Title &amp; Hierarchy" class="page-header-banner">
 <div class="elem-container">
-<nav aria-label="Breadcrumbs" class="breadcrumbs-nav"><a href="index.php"><i class="fa-solid fa-house"></i> Home</a> <i class="fa-solid fa-chevron-right fa-2xs mx-1"></i> <span class="current-page">Industry Interaction</span></nav>
+<nav class="breadcrumbs-nav" aria-label="Breadcrumb"><a href="index.php"><i class="fa-solid fa-house-chimney"></i> Home</a> <span class="breadcrumb-sep">/</span> <span class="breadcrumb-current">Industry Interaction</span></nav>
 <h1 class="page-title">Industry Institute Interaction</h1>
 <p class="page-subtitle">Centres of Excellence, 13+ Active MoUs, Industrial Visits &amp; Faculty Training, and Campus Placement Records</p>
 </div>
@@ -153,7 +153,9 @@ $sidebarSection  = 'portal';
 </div>
 </div>
 </div></div>
-<h3 class="h6 fw-bold mb-3" style="color: var(--pccoe-navy);">Centres Of Excellence Partners</h3>
+</section>
+<section class="content-card">
+<div class="content-card-header"><h2 class="content-card-title"><i class="fa-solid fa-award"></i> Centres Of Excellence Partners</h2></div>
 <div class="row row-cols-1 row-cols-md-2 g-2"><div class="col"><div class="coe-card"><i class="fa-solid fa-award text-warning"></i><span>CoreEL Technologies (I) Pvt. Ltd., Pune</span></div></div><div class="col"><div class="coe-card"><i class="fa-solid fa-award text-warning"></i><span>Xilinx CoreEL FPGA Center of Excellence</span></div></div><div class="col"><div class="coe-card"><i class="fa-solid fa-award text-warning"></i><span>Mentor Graphics CoreEL Center of Excellence</span></div></div><div class="col"><div class="coe-card"><i class="fa-solid fa-award text-warning"></i><span>Eduvance (Arm of Vanmat Technologies Pvt. Ltd., Mumbai)</span></div></div><div class="col"><div class="coe-card"><i class="fa-solid fa-award text-warning"></i><span>Cypress Semiconductors University Alliance (CUA)</span></div></div><div class="col"><div class="coe-card"><i class="fa-solid fa-award text-warning"></i><span>ARM University Program (AUP)</span></div></div></div>
 </section>
 <section class="content-card">
@@ -188,7 +190,7 @@ $sidebarSection  = 'portal';
 </table>
 </div>
 <div class="text-center">
-<img alt="Placement statistics" class="img-fluid rounded-3 border shadow-sm" data-lightbox-caption="Average Package (E&amp;TC) In Lakhs per annum" data-lightbox-src="assets/images/placement-stat.webp" decoding="async" loading="lazy" src="assets/images/placement-stat.webp" style="cursor: zoom-in;"/>
+<img alt="Placement statistics" class="img-fluid rounded-3 border shadow-sm" data-lightbox-caption="Average Package (E&amp;TC) In Lakhs per annum" data-lightbox-src="assets/images/industry-placement-statistics.webp" decoding="async" loading="lazy" src="assets/images/industry-placement-statistics.webp" style="cursor: zoom-in;"/>
 </div>
 </section>
 </main>

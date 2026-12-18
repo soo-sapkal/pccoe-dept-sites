@@ -15,8 +15,8 @@ $pageNoOg        = true;
 <?php include __DIR__ . '/partials/header.php'; ?>
 <section aria-label="Page Title &amp; Hierarchy" class="page-header-banner">
 <div class="elem-container">
-<nav aria-label="Breadcrumbs" class="breadcrumbs-nav">
-<a href="index.php"><i class="fa-solid fa-house"></i> Home</a> <i class="fa-solid fa-chevron-right mx-2 small"></i> <span class="current-page">404 Not Found</span>
+<nav class="breadcrumbs-nav" aria-label="Breadcrumb">
+<a href="index.php"><i class="fa-solid fa-house-chimney"></i> Home</a> <span class="breadcrumb-sep">/</span> <span class="breadcrumb-current">404 Not Found</span>
 </nav>
 <h1 class="page-title">404 — Page Not Found</h1>
 <p class="page-subtitle">The requested department page or document could not be located on this server.</p>

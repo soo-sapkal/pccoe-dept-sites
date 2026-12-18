@@ -70,13 +70,6 @@ $sectionKey = $sidebarSection ?? 'about';
         <i class="fa-solid fa-chevron-right fa-xs"></i>
       </a>
     </div>
-    <div class="sidebar-helpdesk-mini">
-      <div class="d-flex justify-content-between align-items-center mb-1">
-        <span class="fw-bold" style="color: var(--pccoe-navy);"><i class="fa-solid fa-headset text-warning me-1"></i> HoD Office</span>
-        <span class="text-muted">020-27600000-2101</span>
-      </div>
-      <a class="small text-decoration-none d-block text-truncate" href="mailto:<?= e(DEPT_EMAIL) ?>"><?= e(DEPT_EMAIL) ?></a>
-    </div>
   </div>
 </aside>
 <?php else:
@@ -96,25 +89,6 @@ $sectionKey = $sidebarSection ?? 'about';
         </li>
       <?php endforeach; ?>
     </ul>
-  </div>
-
-  <?php if (!empty($section['show_quick_links'])): ?>
-    <div class="sidebar-box">
-      <div class="sidebar-heading"><i class="fa-solid fa-link"></i> Portal Quick Links</div>
-      <ul class="sidebar-menu">
-        <?php foreach ($ENTC_PORTAL_QUICK_LINKS as $qLink): ?>
-          <li>
-            <a href="<?= e($qLink['href']) ?>"><i class="fa-solid fa-chevron-right"></i> <?= e($qLink['label']) ?></a>
-          </li>
-        <?php endforeach; ?>
-      </ul>
-    </div>
-  <?php endif; ?>
-
-  <div class="sidebar-info-card">
-    <h4><i class="fa-solid fa-headset text-warning"></i> HoD Office</h4>
-    <p class="mb-1">Phone: 020-27600000-2101</p>
-    <a class="small text-decoration-none fw-semibold d-block text-truncate" href="mailto:<?= e(DEPT_EMAIL) ?>"><?= e(DEPT_EMAIL) ?></a>
   </div>
 </aside>
 <?php endif; ?>

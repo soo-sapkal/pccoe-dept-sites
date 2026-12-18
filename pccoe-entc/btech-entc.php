@@ -13,7 +13,7 @@ $sidebarSection  = 'academics';
 <?php include __DIR__ . '/partials/header.php'; ?>
 <section aria-label="Page Title &amp; Hierarchy" class="page-header-banner">
 <div class="elem-container">
-<nav aria-label="Breadcrumbs" class="breadcrumbs-nav"><a href="index.php"><i class="fa-solid fa-house"></i> Home</a> <i class="fa-solid fa-chevron-right fa-2xs mx-1"></i> <span>Academics</span> <i class="fa-solid fa-chevron-right fa-2xs mx-1"></i> <span class="current-page">B.Tech E&amp;TC Engineering</span></nav>
+<nav class="breadcrumbs-nav" aria-label="Breadcrumb"><a href="index.php"><i class="fa-solid fa-house-chimney"></i> Home</a> <span class="breadcrumb-sep">/</span> <span>Academics</span> <span class="breadcrumb-sep">/</span> <span class="breadcrumb-current">B.Tech E&amp;TC Engineering</span></nav>
 <h1 class="page-title">B.Tech E&amp;TC Engineering</h1>
 <p class="page-subtitle">Outcome-Based NEP 2020 Curriculum, Academic Coordinators, Result Toppers, 5-Year Result Trends &amp; Industry Co-Teaching</p>
 </div>
@@ -39,7 +39,7 @@ $sidebarSection  = 'academics';
 <div class="coordinator-list">
 <article class="coordinator-list-item">
 <div class="coordinator-list-main">
-<div class="coordinator-avatar-wrap"><img alt="Dr. A. S. Pawar" decoding="async" loading="lazy" src="assets/images/teachers/pawar.webp"/></div>
+<div class="coordinator-avatar-wrap"><img alt="Dr. A. S. Pawar" decoding="async" loading="lazy" src="assets/images/teachers/a-s-pawar.webp"/></div>
 <div class="coordinator-info">
 <div><span class="badge bg-warning text-dark fw-bold">Overall Academic Coordinator</span></div>
 <h3 class="faculty-name mb-0">Dr. A. S. Pawar</h3>
@@ -53,7 +53,7 @@ $sidebarSection  = 'academics';
 </article>
 <article class="coordinator-list-item">
 <div class="coordinator-list-main">
-<div class="coordinator-avatar-wrap"><img alt="Mrs. S. U. Deoghare" decoding="async" loading="lazy" src="assets/images/teachers/deoghare.webp"/></div>
+<div class="coordinator-avatar-wrap"><img alt="Mrs. S. U. Deoghare" decoding="async" loading="lazy" src="assets/images/teachers/s-u-deoghare.webp"/></div>
 <div class="coordinator-info">
 <div><span class="badge bg-warning text-dark fw-bold">SY Academic Coordinator</span></div>
 <h3 class="faculty-name mb-0">Mrs. S. U. Deoghare</h3>
@@ -67,7 +67,7 @@ $sidebarSection  = 'academics';
 </article>
 <article class="coordinator-list-item">
 <div class="coordinator-list-main">
-<div class="coordinator-avatar-wrap"><img alt="Mrs. M. S. Bhandarkar" decoding="async" loading="lazy" src="assets/images/teachers/bhandarkar.webp"/></div>
+<div class="coordinator-avatar-wrap"><img alt="Mrs. M. S. Bhandarkar" decoding="async" loading="lazy" src="assets/images/teachers/m-s-bhandarkar.webp"/></div>
 <div class="coordinator-info">
 <div><span class="badge bg-warning text-dark fw-bold">TY Academic Coordinator</span></div>
 <h3 class="faculty-name mb-0">Mrs. M. S. Bhandarkar</h3>
@@ -81,7 +81,7 @@ $sidebarSection  = 'academics';
 </article>
 <article class="coordinator-list-item">
 <div class="coordinator-list-main">
-<div class="coordinator-avatar-wrap"><img alt="Mrs. S. P. Kadam" decoding="async" loading="lazy" src="assets/images/teachers/gaikwad.webp"/></div>
+<div class="coordinator-avatar-wrap"><img alt="Mrs. S. P. Kadam" decoding="async" loading="lazy" src="assets/images/teachers/s-p-kadam.webp"/></div>
 <div class="coordinator-info">
 <div><span class="badge bg-warning text-dark fw-bold">B.Tech Academic Coordinator</span></div>
 <h3 class="faculty-name mb-0">Mrs. S. P. Kadam</h3>
@@ -153,7 +153,7 @@ $sidebarSection  = 'academics';
 </div>
 </div>
 <div class="text-center">
-<img alt="Result Analysis Autonomy" class="img-fluid rounded-3 border shadow-sm" data-lightbox-caption="Result Analysis (Autonomy)" data-lightbox-src="assets/images/result-analysis-autonomy.webp" decoding="async" loading="lazy" src="assets/images/result-analysis-autonomy.webp" style="cursor: zoom-in;"/>
+<img alt="Result Analysis Autonomy" class="img-fluid rounded-3 border shadow-sm" data-lightbox-caption="Result Analysis (Autonomy)" data-lightbox-src="assets/images/btech-autonomous-result-analysis.webp" decoding="async" loading="lazy" src="assets/images/btech-autonomous-result-analysis.webp" style="cursor: zoom-in;"/>
 </div>
 </section>
 <section class="content-card">

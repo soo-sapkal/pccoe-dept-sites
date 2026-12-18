@@ -13,7 +13,7 @@ $sidebarSection  = 'about';
 <?php include __DIR__ . '/partials/header.php'; ?>
 <section aria-label="Page Title &amp; Hierarchy" class="page-header-banner">
 <div class="elem-container">
-<nav aria-label="Breadcrumbs" class="breadcrumbs-nav"><a href="index.php"><i class="fa-solid fa-house"></i> Home</a> <i class="fa-solid fa-chevron-right fa-2xs mx-1"></i> <a href="about.php">About us</a> <i class="fa-solid fa-chevron-right fa-2xs mx-1"></i> <span class="current-page">HOD Desk</span></nav>
+<nav class="breadcrumbs-nav" aria-label="Breadcrumb"><a href="index.php"><i class="fa-solid fa-house-chimney"></i> Home</a> <span class="breadcrumb-sep">/</span> <a href="about.php">About us</a> <span class="breadcrumb-sep">/</span> <span class="breadcrumb-current">HOD Desk</span></nav>
 <h1 class="page-title">From HOD's Desk</h1>
 <p class="page-subtitle">Leadership vision and message from the Head of Department of Electronics &amp; Telecommunication Engineering</p>
 </div>
@@ -27,7 +27,7 @@ $sidebarSection  = 'about';
 <div class="col-lg-4">
 <article class="faculty-card">
 <div class="faculty-avatar-wrap" style="width: 160px; height: 160px;">
-<img alt="Dr. Ajit Patil" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/ABP-hod-desk.webp"/>
+<img alt="Dr. Ajit Patil" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/ajit-patil-hod-desk.webp"/>
 </div>
 <h2 class="faculty-name">Dr. Ajit Patil</h2>
 <div class="faculty-designation">Head of Department (E&amp;TC)</div>

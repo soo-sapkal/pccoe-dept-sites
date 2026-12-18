@@ -13,7 +13,7 @@ $sidebarSection  = 'student';
 <?php include __DIR__ . '/partials/header.php'; ?>
 <section aria-label="Page Title &amp; Hierarchy" class="page-header-banner">
 <div class="elem-container">
-<nav aria-label="Breadcrumbs" class="breadcrumbs-nav"><a href="index.php"><i class="fa-solid fa-house"></i> Home</a> <i class="fa-solid fa-chevron-right fa-2xs mx-1"></i> <a href="student-development-welfare.php">Student Corner</a> <i class="fa-solid fa-chevron-right fa-2xs mx-1"></i> <span class="current-page">IEEE SPS Student Branch Chapter</span></nav>
+<nav class="breadcrumbs-nav" aria-label="Breadcrumb"><a href="index.php"><i class="fa-solid fa-house-chimney"></i> Home</a> <span class="breadcrumb-sep">/</span> <a href="student-development-welfare.php">Student Corner</a> <span class="breadcrumb-sep">/</span> <span class="breadcrumb-current">IEEE SPS Student Branch Chapter</span></nav>
 <h1 class="page-title">IEEE SPS Student Branch Chapter</h1>
 <p class="page-subtitle">Award-winning Signal Processing Society Student Branch Chapter (SBC62941) fostering research &amp; innovation</p>
 </div>
@@ -29,7 +29,7 @@ $sidebarSection  = 'student';
 <div class="row g-4 align-items-stretch mb-4">
 <div class="col-md-4">
 <div class="p-4 rounded-3 border bg-light h-100 d-flex flex-column align-items-center justify-content-center text-center">
-<img alt="IEEE SPS Chapter" class="img-fluid rounded-3 border bg-white p-2 shadow-sm mb-3" decoding="async" loading="lazy" src="assets/images/ieee-sps/sps-student-branch-chapter.jpg" style="max-height: 150px;"/>
+<img alt="IEEE SPS Chapter" class="img-fluid rounded-3 border bg-white p-2 shadow-sm mb-3" decoding="async" loading="lazy" src="assets/images/ieee-sps/ieee-sps-student-branch-chapter.jpg" style="max-height: 150px;"/>
 <div class="fw-bold small" style="color: var(--pccoe-navy);">IEEE Signal Processing Society</div>
 <small class="text-muted">Student Branch Chapter • SBC62941</small>
 </div>
@@ -55,21 +55,21 @@ $sidebarSection  = 'student';
 <div class="row row-cols-1 row-cols-md-3 g-3 mb-4">
 <div class="col">
 <article class="faculty-card h-100">
-<div class="faculty-avatar-wrap"><img alt="Dr. A. B. Patil" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/ABP-profile-pic.webp"/></div>
+<div class="faculty-avatar-wrap"><img alt="Dr. A. B. Patil" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/ajit-b-patil-profile.webp"/></div>
 <h3 class="faculty-name">Dr. A. B. Patil</h3>
 <div class="faculty-designation">Head of Dept.</div>
 </article>
 </div>
 <div class="col">
 <article class="faculty-card h-100">
-<div class="faculty-avatar-wrap"><img alt="Dr. Varsha K. Harpale" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/harpale.webp"/></div>
+<div class="faculty-avatar-wrap"><img alt="Dr. Varsha K. Harpale" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/varsha-k-harpale.webp"/></div>
 <h3 class="faculty-name">Dr. Varsha K. Harpale</h3>
 <div class="faculty-designation">Faculty Advisor</div>
 </article>
 </div>
 <div class="col">
 <article class="faculty-card h-100">
-<div class="faculty-avatar-wrap"><img alt="Dr. Ashwini S. Shinde" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/shinde.webp"/></div>
+<div class="faculty-avatar-wrap"><img alt="Dr. Ashwini S. Shinde" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/ashwini-s-shinde.webp"/></div>
 <h3 class="faculty-name">Dr. Ashwini S. Shinde</h3>
 <div class="faculty-designation">Faculty Coordinator</div>
 </article>
@@ -181,184 +181,174 @@ $sidebarSection  = 'student';
 <li class="nav-item"><button class="nav-link" data-bs-target="#sps-2425" data-bs-toggle="pill" type="button">2024-25 &amp; Earlier</button></li>
 <li class="nav-item"><button class="nav-link" data-bs-target="#sps-ach" data-bs-toggle="pill" type="button">Achievements</button></li>
 </ul>
+<?php
+$renderEventGallery = static function (array $photos): void {
+    if (!$photos) return;
+    $cols = count($photos) === 1 ? 'row-cols-1' : (count($photos) === 2 ? 'row-cols-1 row-cols-md-2' : 'row-cols-1 row-cols-sm-2');
+    echo '<div class="row ' . $cols . ' g-3">';
+    foreach ($photos as $photo) {
+        $src = htmlspecialchars($photo['src'], ENT_QUOTES, 'UTF-8');
+        $cap = htmlspecialchars($photo['caption'], ENT_QUOTES, 'UTF-8');
+        echo '<div class="col"><div class="gallery-card" data-lightbox-caption="' . $cap . '" data-lightbox-src="' . $src . '">';
+        echo '<img alt="' . $cap . '" class="gallery-thumb" decoding="async" loading="lazy" src="' . $src . '"/>';
+        echo '<div class="gallery-caption">' . $cap . '</div></div></div>';
+    }
+    echo '</div>';
+};
+
+$sps2526Events = [
+    [
+        'title'  => 'One-week STTP on Edge AI Workflow Design (14–19 July 2025)',
+        'desc'   => 'A one-week short-term training program on deploying AI workflows using TensorFlow Lite and STM32, with practical applications in audio classification and gesture recognition. Mr. Chiranjeevi Guruvindapudi, Application Engineer of DigiToad Technologies, Bangalore demonstrated Edge AI applications to participants.',
+        'photos' => [
+            ['src' => 'assets/images/ieee-sps/edge-ai-workflow-training-2025-01.webp', 'caption' => 'Edge AI Workflow Design STTP (Jul 2025) - Session'],
+            ['src' => 'assets/images/ieee-sps/edge-ai-workflow-training-2025-02.webp', 'caption' => 'Edge AI Workflow Design STTP (Jul 2025) - Hands-On Demo'],
+        ],
+    ],
+    [
+        'title'  => 'DIS Session: "Easy and Lazy Technical Writing: Solid logic to invoke an Aha-Experience" (10 July 2025)',
+        'desc'   => 'Distinguished Industry Speaker (DIS) session by Dr. Akihiko Sugiyama introducing practical strategies and logical approaches to help students and professionals write technical papers more effectively and efficiently.',
+        'photos' => [
+            ['src' => 'assets/images/ieee-sps/technical-writing-akihiko-sugiyama-2025-01.webp', 'caption' => 'DIS Session by Dr. Akihiko Sugiyama (10 Jul 2025)'],
+            ['src' => 'assets/images/ieee-sps/technical-writing-akihiko-sugiyama-2025-02.webp', 'caption' => 'Dr. Akihiko Sugiyama interacting with participants'],
+        ],
+    ],
+    [
+        'title'  => 'IEEE Eu-Reka (Jun–Jul 2025), IEEE SPS DAY SIGNAL XPLORE (10–12 Jun 2025) & IEEE Membership Drive (24 Sep 2025)',
+        'bullets' => [
+            '<strong>IEEE Eu-Reka (June–July 2025):</strong> TY E&amp;TC students (Omkar Kumbhar, Janhavi Bramhe, Kaivalya Katti, Asmita Patange, Girish Kanoje, Shakti Singh Girase) demonstrated "Making Gardens Smarter using IoT and AI" to school students.',
+            '<strong>IEEE SPS DAY SIGNAL XPLORE (10–12 June 2025):</strong> Paper presentation competition — First Prize: Eshal Shaikh; Second Prize: Shreyash Desai.',
+            '<strong>IEEE Membership Drive (24 September 2025):</strong> Mr. Rakshit Jain and Mr. Mandar Khurjekar (IEEE Pune Section) guided students on IEEE membership and leadership opportunities.',
+        ],
+        'photos' => [
+            ['src' => 'assets/images/ieee-sps/ieee-membership-drive-2025.webp', 'caption' => 'IEEE Membership Drive & Chapter Activities (Sep 2025)'],
+        ],
+    ],
+];
+
+$sps2425Events = [
+    [
+        'title'  => 'Session on "Advance TCMS System Communication for Transportation" (08 August 2024)',
+        'desc'   => 'Technical industry session by Knorr Bremse Technology Centre India Pvt. Ltd. covering Train Control and Management System (TCMS) communication.',
+        'photos' => [
+            ['src' => 'assets/images/ieee-sps/tcms-transportation-communication-2024-01.webp', 'caption' => 'Advance TCMS System Communication Session (08 Aug 2024)'],
+            ['src' => 'assets/images/ieee-sps/tcms-transportation-communication-2024-02.webp', 'caption' => 'Knorr Bremse Industry Expert Interaction'],
+        ],
+    ],
+    [
+        'title'  => 'One-week Edge AI Workflow Design Training with DigiToad Technologies (22–27 July 2024)',
+        'desc'   => 'One-week Edge AI Workflow Design Training organized in association with DigiToad Technologies, conducted by Mr. Rohit Prajapati, Technical Director, DigiToad Technologies, Bangalore.',
+        'photos' => [
+            ['src' => 'assets/images/ieee-sps/edge-ai-workflow-training-2024-01.webp', 'caption' => 'Edge AI Workflow Design Training (Jul 2024)'],
+            ['src' => 'assets/images/ieee-sps/edge-ai-workflow-training-2024-02.webp', 'caption' => 'DigiToad Technologies Hands-on Training'],
+        ],
+    ],
+    [
+        'title'  => 'Try Engineering Workshop: "Hands-on Engineering: The Tech Around Us" (16 October 2024)',
+        'desc'   => 'School outreach workshop organized by IEEE SPS Student Chapter at JSPM\'s Blossom Public School demonstrating the science behind everyday devices.',
+        'photos' => [
+            ['src' => 'assets/images/ieee-sps/try-engineering-workshop-2024-01.webp', 'caption' => 'Try Engineering Workshop at Blossom Public School'],
+            ['src' => 'assets/images/ieee-sps/try-engineering-workshop-2024-02.webp', 'caption' => 'Students Hands-on Electronics Demonstration'],
+        ],
+    ],
+    [
+        'title'  => 'Session on "Big Data & Gen AI-Powered Innovation: A New Era of Possibilities" (18 October 2024)',
+        'desc'   => 'Expert session delivered by Mr. Abhishek Mittal, Senior Director at Capgemini.',
+        'photos' => [
+            ['src' => 'assets/images/ieee-sps/big-data-generative-ai-2024-01.webp', 'caption' => 'Big Data & Gen AI Session by Mr. Abhishek Mittal'],
+            ['src' => 'assets/images/ieee-sps/big-data-generative-ai-2024-02.webp', 'caption' => 'Students Attending Capgemini Expert Talk'],
+        ],
+    ],
+    [
+        'title'  => 'Online IEEE SPS Seasonal School on "Explainable AI for Signal and Image Processing" (04–09 Dec 2023)',
+        'desc'   => 'One-week Online IEEE Signal Processing Society Seasonal School supported with US$2000 funding from IEEE.',
+        'photos' => [
+            ['src' => 'assets/images/ieee-sps/explainable-ai-seasonal-school-2023.webp', 'caption' => 'IEEE SPS Seasonal School on Explainable AI (Dec 2023)'],
+        ],
+    ],
+    [
+        'title'  => 'IEEE SPS Student Branch Chapter (SBC62941) Induction Program (13 June 2023)',
+        'desc'   => 'Induction Program in the presence of IEEE Execom members (Pune Section) Dr. Rutuja Deshmukh and Dr. Sunil Somani, accompanied by student project demonstrations and PBL competition.',
+        'photos' => [
+            ['src' => 'assets/images/ieee-sps/ieee-sps-induction-2023-01.webp', 'caption' => 'IEEE SPS SBC62941 Induction Program (13 Jun 2023)'],
+            ['src' => 'assets/images/ieee-sps/ieee-sps-induction-2023-02.webp', 'caption' => 'IEEE Execom Guest Felicitation'],
+            ['src' => 'assets/images/ieee-sps/induction-project-demonstrations-2023.jpg', 'caption' => 'Students demonstrating their projects to the guests'],
+            ['src' => 'assets/images/ieee-sps/pbl-winners-team-matsya-2023.webp', 'caption' => 'PBL Competition Winners; Team Matsya'],
+        ],
+    ],
+];
+?>
 <div class="tab-content">
 <div class="tab-pane fade show active" id="sps-2627">
-<h3 class="h5 fw-bold" style="color: var(--pccoe-navy);">IEEE Young Professionals Sponsored TinyML Workshop (08 July 2026)</h3>
-<p class="text-secondary small">Successfully organized "Young Professionals in the Making: A Hands-On TinyML Workshop" in association with IEEE Pune Section and sponsored by IEEE YP. Participants from PCCOE, MIT-WPU, D. Y. Patil Pimpri, and COEP received hands-on ESP32 TinyML training, coordinated by Ms. Eshal Shaikh and organizing committee.</p>
-<div class="row row-cols-1 row-cols-md-2 g-3">
-<div class="col">
-<div class="gallery-card" data-lightbox-caption="TinyML Workshop (08 July 2026)" data-lightbox-src="assets/images/ieee-sps/activities-2026-27-1.webp">
-<img alt="TinyML Workshop (08 July 2026)" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/ieee-sps/activities-2026-27-1.webp"/>
-<div class="gallery-caption">TinyML Workshop (08 July 2026)</div>
+  <div class="p-3 rounded-3 border bg-light-subtle mb-3">
+    <h3 class="h5 fw-bold" style="color: var(--pccoe-navy);">IEEE Young Professionals Sponsored TinyML Workshop (08 July 2026)</h3>
+    <p class="text-secondary small mb-3">Successfully organized "Young Professionals in the Making: A Hands-On TinyML Workshop" in association with IEEE Pune Section and sponsored by IEEE YP. Participants from PCCOE, MIT-WPU, D. Y. Patil Pimpri, and COEP received hands-on ESP32 TinyML training, coordinated by Ms. Eshal Shaikh and organizing committee.</p>
+    <?php $renderEventGallery([
+        ['src' => 'assets/images/ieee-sps/tinyml-workshop-2026.webp', 'caption' => 'TinyML Workshop (08 July 2026)'],
+        ['src' => 'assets/images/ieee-sps/tinyml-esp32-workshop-2026.webp', 'caption' => 'Hands-On TinyML Workshop with ESP32'],
+    ]); ?>
+  </div>
 </div>
-</div>
-<div class="col">
-<div class="gallery-card" data-lightbox-caption="Hands-On TinyML Workshop with ESP32" data-lightbox-src="assets/images/ieee-sps/activities-2026-27-2.webp">
-<img alt="Hands-On TinyML Workshop with ESP32" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/ieee-sps/activities-2026-27-2.webp"/>
-<div class="gallery-caption">Hands-On TinyML Workshop with ESP32</div>
-</div>
-</div></div>
-</div>
+
 <div class="tab-pane fade" id="sps-2526">
-<div class="outcome-items-list mb-4">
-<div class="outcome-row"><span class="outcome-code-tag">Jul 25</span><div class="outcome-desc-text"><strong>One-week STTP on Edge AI Workflow Design (14-19 Jul 2025):</strong> Deploying TensorFlow Lite &amp; STM32 with Mr. Chiranjeevi Guruvindapudi (DigiToad Technologies).</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">10 Jul 25</span><div class="outcome-desc-text"><strong>DIS Session:</strong> "Easy and Lazy Technical Writing: Solid logic to invoke an Aha-Experience" by Dr. Akihiko Sugiyama.</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">Jun-Jul 25</span><div class="outcome-desc-text"><strong>IEEE Eu-Reka:</strong> TY E&amp;TC students demonstrated "Making Gardens Smarter using IoT and AI" to school students.</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">10-12 Jun 25</span><div class="outcome-desc-text"><strong>IEEE SPS DAY SIGNAL XPLORE:</strong> First Prize: Eshal Shaikh; Second Prize: Shreyash Desai.</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">24 Sep 25</span><div class="outcome-desc-text"><strong>IEEE Membership Drive:</strong> Conducted with Mr. Rakshit Jain and Mr. Mandar Khurjekar (IEEE Pune Section).</div></div>
+  <?php foreach ($sps2526Events as $ev): ?>
+    <div class="mb-4 pb-4 border-bottom">
+      <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);"><?= e($ev['title']) ?></h3>
+      <?php if (!empty($ev['desc'])): ?>
+        <p class="text-secondary small mb-3"><?= e($ev['desc']) ?></p>
+      <?php endif; ?>
+      <?php if (!empty($ev['bullets'])): ?>
+        <ul class="small text-secondary mb-3 ps-3">
+          <?php foreach ($ev['bullets'] as $b): ?><li><?= $b ?></li><?php endforeach; ?>
+        </ul>
+      <?php endif; ?>
+      <?php $renderEventGallery($ev['photos']); ?>
+    </div>
+  <?php endforeach; ?>
 </div>
-<div class="row row-cols-1 row-cols-sm-2 row-cols-md-4 g-3">
-<div class="col">
-<div class="gallery-card" data-lightbox-caption="IEEE SPS 2025-26 Activity 1" data-lightbox-src="assets/images/ieee-sps/activities-2025-26-1.webp">
-<img alt="IEEE SPS 2025-26 Activity 1" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/ieee-sps/activities-2025-26-1.webp"/>
-<div class="gallery-caption">IEEE SPS 2025-26 Activity 1</div>
-</div>
-</div>
-<div class="col">
-<div class="gallery-card" data-lightbox-caption="IEEE SPS 2025-26 Activity 2" data-lightbox-src="assets/images/ieee-sps/activities-2025-26-2.webp">
-<img alt="IEEE SPS 2025-26 Activity 2" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/ieee-sps/activities-2025-26-2.webp"/>
-<div class="gallery-caption">IEEE SPS 2025-26 Activity 2</div>
-</div>
-</div>
-<div class="col">
-<div class="gallery-card" data-lightbox-caption="IEEE SPS 2025-26 Activity 3" data-lightbox-src="assets/images/ieee-sps/activities-2025-26-3.webp">
-<img alt="IEEE SPS 2025-26 Activity 3" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/ieee-sps/activities-2025-26-3.webp"/>
-<div class="gallery-caption">IEEE SPS 2025-26 Activity 3</div>
-</div>
-</div>
-<div class="col">
-<div class="gallery-card" data-lightbox-caption="IEEE SPS 2025-26 Activity 4" data-lightbox-src="assets/images/ieee-sps/activities-2025-26-4.webp">
-<img alt="IEEE SPS 2025-26 Activity 4" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/ieee-sps/activities-2025-26-4.webp"/>
-<div class="gallery-caption">IEEE SPS 2025-26 Activity 4</div>
-</div>
-</div>
-<div class="col">
-<div class="gallery-card" data-lightbox-caption="IEEE SPS 2025-26 Activity 5" data-lightbox-src="assets/images/ieee-sps/activities-2025-26-5.webp">
-<img alt="IEEE SPS 2025-26 Activity 5" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/ieee-sps/activities-2025-26-5.webp"/>
-<div class="gallery-caption">IEEE SPS 2025-26 Activity 5</div>
-</div>
-</div>
-<div class="col">
-<div class="gallery-card" data-lightbox-caption="IEEE SPS 2025-26 Activity 6" data-lightbox-src="assets/images/ieee-sps/activities-2025-26-6.webp">
-<img alt="IEEE SPS 2025-26 Activity 6" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/ieee-sps/activities-2025-26-6.webp"/>
-<div class="gallery-caption">IEEE SPS 2025-26 Activity 6</div>
-</div>
-</div>
-<div class="col">
-<div class="gallery-card" data-lightbox-caption="IEEE SPS 2025-26 Activity 7" data-lightbox-src="assets/images/ieee-sps/activities-2025-26-7.webp">
-<img alt="IEEE SPS 2025-26 Activity 7" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/ieee-sps/activities-2025-26-7.webp"/>
-<div class="gallery-caption">IEEE SPS 2025-26 Activity 7</div>
-</div>
-</div>
-<div class="col">
-<div class="gallery-card" data-lightbox-caption="IEEE SPS 2025-26 Activity 8" data-lightbox-src="assets/images/ieee-sps/activities-2025-26-8.webp">
-<img alt="IEEE SPS 2025-26 Activity 8" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/ieee-sps/activities-2025-26-8.webp"/>
-<div class="gallery-caption">IEEE SPS 2025-26 Activity 8</div>
-</div>
-</div>
-<div class="col">
-<div class="gallery-card" data-lightbox-caption="IEEE SPS 2025-26 Activity 9" data-lightbox-src="assets/images/ieee-sps/activities-2025-26-9.webp">
-<img alt="IEEE SPS 2025-26 Activity 9" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/ieee-sps/activities-2025-26-9.webp"/>
-<div class="gallery-caption">IEEE SPS 2025-26 Activity 9</div>
-</div>
-</div>
-<div class="col">
-<div class="gallery-card" data-lightbox-caption="IEEE SPS 2025-26 Activity 10" data-lightbox-src="assets/images/ieee-sps/activities-2025-26-10.webp">
-<img alt="IEEE SPS 2025-26 Activity 10" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/ieee-sps/activities-2025-26-10.webp"/>
-<div class="gallery-caption">IEEE SPS 2025-26 Activity 10</div>
-</div>
-</div>
-<div class="col">
-<div class="gallery-card" data-lightbox-caption="IEEE SPS 2025-26 Activity 11" data-lightbox-src="assets/images/ieee-sps/activities-2025-26-11.webp">
-<img alt="IEEE SPS 2025-26 Activity 11" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/ieee-sps/activities-2025-26-11.webp"/>
-<div class="gallery-caption">IEEE SPS 2025-26 Activity 11</div>
-</div>
-</div>
-<div class="col">
-<div class="gallery-card" data-lightbox-caption="IEEE SPS 2025-26 Activity 12" data-lightbox-src="assets/images/ieee-sps/activities-2025-26-12.webp">
-<img alt="IEEE SPS 2025-26 Activity 12" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/ieee-sps/activities-2025-26-12.webp"/>
-<div class="gallery-caption">IEEE SPS 2025-26 Activity 12</div>
-</div>
-</div>
-<div class="col">
-<div class="gallery-card" data-lightbox-caption="IEEE SPS 2025-26 Activity 13" data-lightbox-src="assets/images/ieee-sps/activities-2025-26-13.webp">
-<img alt="IEEE SPS 2025-26 Activity 13" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/ieee-sps/activities-2025-26-13.webp"/>
-<div class="gallery-caption">IEEE SPS 2025-26 Activity 13</div>
-</div>
-</div>
-<div class="col">
-<div class="gallery-card" data-lightbox-caption="IEEE SPS 2025-26 Activity 14" data-lightbox-src="assets/images/ieee-sps/activities-2025-26-14.webp">
-<img alt="IEEE SPS 2025-26 Activity 14" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/ieee-sps/activities-2025-26-14.webp"/>
-<div class="gallery-caption">IEEE SPS 2025-26 Activity 14</div>
-</div>
-</div>
-<div class="col">
-<div class="gallery-card" data-lightbox-caption="IEEE SPS 2025-26 Activity 15" data-lightbox-src="assets/images/ieee-sps/activities-2025-26-15.webp">
-<img alt="IEEE SPS 2025-26 Activity 15" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/ieee-sps/activities-2025-26-15.webp"/>
-<div class="gallery-caption">IEEE SPS 2025-26 Activity 15</div>
-</div>
-</div>
-<div class="col">
-<div class="gallery-card" data-lightbox-caption="IEEE SPS 2025-26 Activity 16" data-lightbox-src="assets/images/ieee-sps/activities-2025-26-16.webp">
-<img alt="IEEE SPS 2025-26 Activity 16" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/ieee-sps/activities-2025-26-16.webp"/>
-<div class="gallery-caption">IEEE SPS 2025-26 Activity 16</div>
-</div>
-</div>
-<div class="col">
-<div class="gallery-card" data-lightbox-caption="Students demonstrating their projects to the guests" data-lightbox-src="assets/images/ieee-sps/activities-2025-26-17.jpg">
-<img alt="Students demonstrating their projects to the guests" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/ieee-sps/activities-2025-26-17.jpg"/>
-<div class="gallery-caption">Students demonstrating their projects to the guests</div>
-</div>
-</div>
-<div class="col">
-<div class="gallery-card" data-lightbox-caption="PBL Competition Winners; Team Matsya" data-lightbox-src="assets/images/ieee-sps/activities-2025-26-18.webp">
-<img alt="PBL Competition Winners; Team Matsya" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/ieee-sps/activities-2025-26-18.webp"/>
-<div class="gallery-caption">PBL Competition Winners; Team Matsya</div>
-</div>
-</div>
-<div class="col">
-<div class="gallery-card" data-lightbox-caption="IEEE SPS 2025-26 Activity 19" data-lightbox-src="assets/images/ieee-sps/activities-2025-26-19.webp">
-<img alt="IEEE SPS 2025-26 Activity 19" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/ieee-sps/activities-2025-26-19.webp"/>
-<div class="gallery-caption">IEEE SPS 2025-26 Activity 19</div>
-</div>
-</div>
-<div class="col">
-<div class="gallery-card" data-lightbox-caption="IEEE SPS 2025-26 Activity 20" data-lightbox-src="assets/images/ieee-sps/activities-2025-26-20.webp">
-<img alt="IEEE SPS 2025-26 Activity 20" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/ieee-sps/activities-2025-26-20.webp"/>
-<div class="gallery-caption">IEEE SPS 2025-26 Activity 20</div>
-</div>
-</div>
-<div class="col">
-<div class="gallery-card" data-lightbox-caption="IEEE SPS 2025-26 Activity 21" data-lightbox-src="assets/images/ieee-sps/activities-2025-26-21.webp">
-<img alt="IEEE SPS 2025-26 Activity 21" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/ieee-sps/activities-2025-26-21.webp"/>
-<div class="gallery-caption">IEEE SPS 2025-26 Activity 21</div>
-</div>
-</div>
-<div class="col">
-<div class="gallery-card" data-lightbox-caption="IEEE SPS 2025-26 Activity 22" data-lightbox-src="assets/images/ieee-sps/activities-2025-26-22.webp">
-<img alt="IEEE SPS 2025-26 Activity 22" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/ieee-sps/activities-2025-26-22.webp"/>
-<div class="gallery-caption">IEEE SPS 2025-26 Activity 22</div>
-</div>
-</div></div>
-</div>
+
 <div class="tab-pane fade" id="sps-2425">
-<div class="outcome-items-list">
-<div class="outcome-row"><span class="outcome-code-tag">08 Aug 24</span><div class="outcome-desc-text">Session on “Advance TCMS System Communication for Transportation” by Knorr Bremse Technology Centre India Pvt. Ltd.</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">22-27 Jul 24</span><div class="outcome-desc-text">One-week Edge AI Workflow Design Training with DigiToad Technologies by Mr. Rohit Prajapati.</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">16 Oct 24</span><div class="outcome-desc-text">Try Engineering Workshop: "Hands-on Engineering: The Tech Around Us" at JSPM's Blossom Public School.</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">18 Oct 24</span><div class="outcome-desc-text">Session on "Big Data &amp; Gen AI-Powered Innovation" by Abhishek Mittal, Senior Director at Capgemini.</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">Dec 2023</span><div class="outcome-desc-text">Online IEEE SPS Seasonal School on 'Explainable AI for Signal and Image Processing' (04-09 Dec 2023).</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">13 Jun 23</span><div class="outcome-desc-text">IEEE SPS Student Branch Chapter (SBC62941) Induction Program with Dr. Rutuja Deshmukh &amp; Dr. Sunil Somani.</div></div>
+  <?php foreach ($sps2425Events as $idx => $ev): ?>
+    <div class="<?= $idx < count($sps2425Events) - 1 ? 'mb-4 pb-4 border-bottom' : '' ?>">
+      <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);"><?= e($ev['title']) ?></h3>
+      <p class="text-secondary small mb-3"><?= e($ev['desc']) ?></p>
+      <?php $renderEventGallery($ev['photos']); ?>
+    </div>
+  <?php endforeach; ?>
 </div>
-</div>
+
 <div class="tab-pane fade" id="sps-ach">
-<div class="outcome-items-list">
-<div class="outcome-row"><span class="outcome-code-tag">Best 2025</span><div class="outcome-desc-text">Won IEEE Best Student Chapter Award of the Year 2025.</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">$2000</span><div class="outcome-desc-text">Received funding of US$2000 from IEEE for 2023 IEEE SPS Seasonal School on “Explainable AI for Signal and Image Processing”.</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">$250</span><div class="outcome-desc-text">Student Branch Chapter Growth Reward ($250) for 2024 and 2025.</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">SSR 2024</span><div class="outcome-desc-text">Vibhav J. Dalvi selected as Student Section Representative (SSR) in IEEE Pune Section SAC 2024; coordinated Student Congress (300+ attendees), Kshiteej Talk Series, and webinars.</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">Lead</span><div class="outcome-desc-text">Pradeep Saptasagar (T.Y. B.Tech E&amp;TC) selected as Team Lead (Member Relations Team) in IEEE Pune Section SAC 2024.</div></div>
-</div>
+  <div class="outcome-items-list mb-4">
+    <div class="outcome-row"><span class="outcome-code-tag">Best 2025</span><div class="outcome-desc-text">PCCOE IEEE Signal Processing Society (SPS) Student Branch Chapter formed by E&amp;TC Department won <strong>IEEE Best Student Chapter Award of the Year 2025</strong>.</div></div>
+    <div class="outcome-row"><span class="outcome-code-tag">$2000</span><div class="outcome-desc-text">Received funding of US$2000 from IEEE for 2023 IEEE SPS Seasonal School on “Explainable AI for Signal and Image Processing”.</div></div>
+    <div class="outcome-row"><span class="outcome-code-tag">$250</span><div class="outcome-desc-text">Student Branch Chapter Growth Reward: Received $250 growth reward for recruiting new Student/Graduate Student members for 2024 and 2025.</div></div>
+    <div class="outcome-row"><span class="outcome-code-tag">SSR 2024</span><div class="outcome-desc-text">Vibhav J. Dalvi (Final Year, B.Tech E&amp;TC) selected as Student Section Representative (SSR) in IEEE Pune Section Student Activities Committee 2024.</div></div>
+    <div class="outcome-row"><span class="outcome-code-tag">Lead</span><div class="outcome-desc-text">Pradeep Saptasagar (T.Y. B.Tech E&amp;TC) selected as Team Lead (Member Relations Team) in IEEE Pune Section Student Activities Committee 2024.</div></div>
+  </div>
+
+  <div class="mb-4 pb-4 border-bottom">
+    <h3 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy);">IEEE Pune Section Student Congress 2024 (28 September 2024)</h3>
+    <p class="small text-secondary mb-3">Vibhav J. Dalvi collaborated with a team of 50 members from SAC and IEEE MIT WPU Student Branch to organize a one-day event focused on Industry Insights, attended by 300+ students.</p>
+    <?php $renderEventGallery([['src' => 'assets/images/ieee-sps/ieee-pune-student-congress-2024.webp', 'caption' => 'IEEE Pune Section Student Congress 2024']]); ?>
+  </div>
+
+  <div class="mb-4 pb-4 border-bottom">
+    <h3 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy);">Kshiteej Talk Series — Digital India Infrastructure</h3>
+    <p class="small text-secondary mb-3">Vibhav J. Dalvi coordinated sessions on Digital India Infrastructure with Mr. Dinanath Kholkar alongside IEEE Student Branch Pune teams.</p>
+    <?php $renderEventGallery([['src' => 'assets/images/ieee-sps/kshiteej-talk-series-digital-india.webp', 'caption' => 'Kshiteej Talk Series on Digital India Infrastructure']]); ?>
+  </div>
+
+  <div>
+    <h3 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy);">Volunteering of Webinars on Emerging Topics</h3>
+    <ul class="small text-secondary mb-3 ps-3">
+      <li>Cryogenics and Superconductivity by Ajit Nandawadekar.</li>
+      <li>Women in Smart Cities with Dr. Surekha Deshmukh and IEEE President-Elect Kathleen Kramer.</li>
+    </ul>
+    <?php $renderEventGallery([
+        ['src' => 'assets/images/ieee-sps/emerging-technologies-webinar-01.webp', 'caption' => 'Cryogenics and Superconductivity Webinar'],
+        ['src' => 'assets/images/ieee-sps/emerging-technologies-webinar-02.webp', 'caption' => 'Women in Smart Cities Webinar'],
+    ]); ?>
+  </div>
 </div>
 </div>
 </section>

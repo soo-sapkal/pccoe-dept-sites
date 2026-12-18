@@ -13,7 +13,7 @@ $sidebarSection  = 'about';
 <?php include __DIR__ . '/partials/header.php'; ?>
 <section aria-label="Page Title &amp; Hierarchy" class="page-header-banner">
 <div class="elem-container">
-<nav aria-label="Breadcrumbs" class="breadcrumbs-nav"><a href="index.php"><i class="fa-solid fa-house"></i> Home</a> <i class="fa-solid fa-chevron-right fa-2xs mx-1"></i> <a href="about.php">About us</a> <i class="fa-solid fa-chevron-right fa-2xs mx-1"></i> <span class="current-page">Infrastructure</span></nav>
+<nav class="breadcrumbs-nav" aria-label="Breadcrumb"><a href="index.php"><i class="fa-solid fa-house-chimney"></i> Home</a> <span class="breadcrumb-sep">/</span> <a href="about.php">About us</a> <span class="breadcrumb-sep">/</span> <span class="breadcrumb-current">Infrastructure</span></nav>
 <h1 class="page-title">Infrastructure &amp; Laboratories</h1>
 <p class="page-subtitle">Smart classrooms, 15+ specialized hardware &amp; simulation labs, IIT Bombay e-Yantra robotics lab, and departmental library</p>
 </div>
@@ -33,7 +33,7 @@ $sidebarSection  = 'about';
             </p>
 </div>
 <div class="col-lg-5">
-<img alt="Infrastructure" class="img-fluid rounded-3 shadow-sm border" decoding="async" loading="lazy" src="assets/images/new4.webp"/>
+<img alt="Infrastructure" class="img-fluid rounded-3 shadow-sm border" decoding="async" loading="lazy" src="assets/images/department-infrastructure.webp"/>
 </div>
 </div>
 </section>
@@ -186,7 +186,7 @@ $sidebarSection  = 'about';
 <div class="p-4 rounded-3 border bg-light">
 <div class="row g-4 align-items-center">
 <div class="col-md-4 text-center">
-<img alt="e-Yantra Lab Setup Initiative" class="img-fluid rounded-3 shadow-sm" decoding="async" loading="lazy" src="assets/images/elsi.webp"/>
+<img alt="e-Yantra Lab Setup Initiative" class="img-fluid rounded-3 shadow-sm" decoding="async" loading="lazy" src="assets/images/e-yantra-lab-setup.webp"/>
 </div>
 <div class="col-md-8">
 <span class="badge bg-primary mb-2">IIT Bombay Initiative</span>
@@ -200,7 +200,7 @@ $sidebarSection  = 'about';
 <div class="content-card-header">
 <h2 class="content-card-title"><i class="fa-solid fa-book"></i> Library Details</h2>
 </div>
-<div class="row g-4 mb-4">
+<div class="row g-4 mb-3">
 <div class="col-12 col-xl-6">
 <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">Books Collection</h3>
 <div class="bos-table-wrap table-responsive">
@@ -217,7 +217,7 @@ $sidebarSection  = 'about';
 </div>
 <div class="col-12 col-xl-6">
 <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">Print Journals &amp; E-Journals</h3>
-<div class="bos-table-wrap mb-3 table-responsive">
+<div class="bos-table-wrap table-responsive">
 <table class="infra-table"><caption class="visually-hidden">Print Journals &amp; E-Journals (Sr. No., Branch, No. of Journals)</caption>
 <thead><tr><th>Sr. No.</th><th>Branch</th><th>No. of Journals</th></tr></thead>
 <tbody>
@@ -228,13 +228,13 @@ $sidebarSection  = 'about';
 </tbody>
 </table>
 </div>
-<div class="row row-cols-2 g-2">
+</div>
+</div>
+<div class="row row-cols-1 row-cols-sm-2 row-cols-xl-4 g-2 mb-4">
 <div class="col"><div class="ejournal-card"><i class="fa-solid fa-database"></i><div><div class="fw-bold small" style="color: var(--pccoe-navy);">IEL / IEEE</div><small class="text-muted ejournal-sublabel">Subscribed E-Journal</small></div></div></div>
 <div class="col"><div class="ejournal-card"><i class="fa-solid fa-book-journal-whills"></i><div><div class="fw-bold small" style="color: var(--pccoe-navy);">ASME</div><small class="text-muted ejournal-sublabel">Subscribed E-Journal</small></div></div></div>
 <div class="col"><div class="ejournal-card"><i class="fa-solid fa-flask"></i><div><div class="fw-bold small" style="color: var(--pccoe-navy);">ELSEVIER (Science Direct)</div><small class="text-muted ejournal-sublabel">Subscribed E-Journal</small></div></div></div>
 <div class="col"><div class="ejournal-card"><i class="fa-solid fa-building-columns"></i><div><div class="fw-bold small" style="color: var(--pccoe-navy);">ASCE</div><small class="text-muted ejournal-sublabel">Subscribed E-Journal</small></div></div></div>
-</div>
-</div>
 </div>
 <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
 <h3 class="h5 fw-bold mb-0" style="color: var(--pccoe-navy);">List of Journals (Indian &amp; International)</h3>

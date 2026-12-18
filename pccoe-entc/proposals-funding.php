@@ -13,7 +13,7 @@ $sidebarSection  = 'research';
 <?php include __DIR__ . '/partials/header.php'; ?>
 <section aria-label="Page Title &amp; Hierarchy" class="page-header-banner">
 <div class="elem-container">
-<nav aria-label="Breadcrumbs" class="breadcrumbs-nav"><a href="index.php"><i class="fa-solid fa-house"></i> Home</a> <i class="fa-solid fa-chevron-right fa-2xs mx-1"></i> <a href="research-innovation.php">Research</a> <i class="fa-solid fa-chevron-right fa-2xs mx-1"></i> <span class="current-page">Proposals and Funding</span></nav>
+<nav class="breadcrumbs-nav" aria-label="Breadcrumb"><a href="index.php"><i class="fa-solid fa-house-chimney"></i> Home</a> <span class="breadcrumb-sep">/</span> <a href="research-innovation.php">Research</a> <span class="breadcrumb-sep">/</span> <span class="breadcrumb-current">Proposals and Funding</span></nav>
 <h1 class="page-title">Proposals and Funding</h1>
 <p class="page-subtitle">External research grants (AICTE MODROB, FDP, BCUD/ASPIRE), funded projects, and industrial consultancy revenue</p>
 </div>
@@ -49,7 +49,10 @@ $sidebarSection  = 'research';
 </table>
 </div>
 <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">Research and Consultancy</h3>
-<p class="small text-secondary mb-2"><strong>Consultancy:</strong> Mahindra &amp; Mahindra Truck division &amp; KWatt Solutions Private Limited • <strong>Revenue generated through consultancy = Rs. 1,27,680/-</strong></p>
+<ul class="small text-secondary mb-3 ps-3">
+  <li><strong>Consultancy:</strong> Mahindra &amp; Mahindra Truck division &amp; KWatt Solutions Private Limited</li>
+  <li><strong>Revenue generated through consultancy = Rs. 1,27,680/-</strong></li>
+</ul>
 <div class="bos-table-wrap table-responsive">
 <table class="bos-table"><caption class="visually-hidden">Research and Consultancy (Sr. No., Title of Project, Name of Faculty, Sponsoring Agency)</caption>
 <thead><tr><th>Sr. No.</th><th>Title of Project</th><th>Name of Faculty</th><th>Sponsoring Agency</th><th>Revenue Generated in Rs.</th></tr></thead>

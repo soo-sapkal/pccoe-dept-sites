@@ -13,7 +13,7 @@ $sidebarSection  = 'research';
 <?php include __DIR__ . '/partials/header.php'; ?>
 <section aria-label="Page Title &amp; Hierarchy" class="page-header-banner">
 <div class="elem-container">
-<nav aria-label="Breadcrumbs" class="breadcrumbs-nav"><a href="index.php"><i class="fa-solid fa-house"></i> Home</a> <i class="fa-solid fa-chevron-right fa-2xs mx-1"></i> <a href="research-innovation.php">Research</a> <i class="fa-solid fa-chevron-right fa-2xs mx-1"></i> <span class="current-page">Workshops</span></nav>
+<nav class="breadcrumbs-nav" aria-label="Breadcrumb"><a href="index.php"><i class="fa-solid fa-house-chimney"></i> Home</a> <span class="breadcrumb-sep">/</span> <a href="research-innovation.php">Research</a> <span class="breadcrumb-sep">/</span> <span class="breadcrumb-current">Workshops</span></nav>
 <h1 class="page-title">Workshops, STTP &amp; FDP</h1>
 <p class="page-subtitle">STTP, Workshop, FDP, Webinars, Guest Lectures organized and attended by E&amp;TC faculty</p>
 </div>
@@ -46,7 +46,7 @@ $sidebarSection  = 'research';
 <tr><td>4</td><td class="col-year">2022-23</td><td>9</td><td>—</td><td>4</td><td>—</td><td class="fw-bold">13</td></tr>
 <tr><td>5</td><td class="col-year">2021-22</td><td>11</td><td>—</td><td>4</td><td>—</td><td class="fw-bold">15</td></tr>
 <tr><td>6</td><td class="col-year">2020-21</td><td>13</td><td>—</td><td>1</td><td>—</td><td class="fw-bold">14</td></tr>
-<tr class="fw-bold table-primary"><td class="text-end" colspan="6">Total Events Organized</td><td>89</td></tr>
+<tr class="fw-bold table-primary"><td class="text-center" colspan="6">Total Events Organized</td><td>89</td></tr>
 </tbody>
 </table>
 </div>
@@ -60,7 +60,7 @@ $sidebarSection  = 'research';
 <article class="glance-card h-100">
 <div class="glance-media-box">
 <span class="glance-badge-tag">30/06/2025 – 05/07/2025</span>
-<img alt="STTP: Advancing Autonomous Mobility (ADAS)" class="glance-img" data-lightbox-caption="STTP: Advancing Autonomous Mobility (ADAS)" data-lightbox-src="assets/images/event-adas.webp" decoding="async" loading="lazy" src="assets/images/event-adas.webp" style="cursor: zoom-in;"/>
+<img alt="STTP: Advancing Autonomous Mobility (ADAS)" class="glance-img" data-lightbox-caption="STTP: Advancing Autonomous Mobility (ADAS)" data-lightbox-src="assets/images/adas-sttp-2025.webp" decoding="async" loading="lazy" src="assets/images/adas-sttp-2025.webp" style="cursor: zoom-in;"/>
 </div>
 <div class="glance-content">
 <h3 class="glance-title">STTP: Advancing Autonomous Mobility (ADAS)</h3>
@@ -72,7 +72,7 @@ $sidebarSection  = 'research';
 <article class="glance-card h-100">
 <div class="glance-media-box">
 <span class="glance-badge-tag">14–19 July 2025</span>
-<img alt="STTP: Edge AI Workflow Design" class="glance-img" data-lightbox-caption="STTP: Edge AI Workflow Design" data-lightbox-src="assets/images/event-edgeai-2025.webp" decoding="async" loading="lazy" src="assets/images/event-edgeai-2025.webp" style="cursor: zoom-in;"/>
+<img alt="STTP: Edge AI Workflow Design" class="glance-img" data-lightbox-caption="STTP: Edge AI Workflow Design" data-lightbox-src="assets/images/edge-ai-workflow-sttp-2025.webp" decoding="async" loading="lazy" src="assets/images/edge-ai-workflow-sttp-2025.webp" style="cursor: zoom-in;"/>
 </div>
 <div class="glance-content">
 <h3 class="glance-title">STTP: Edge AI Workflow Design</h3>
@@ -84,7 +84,7 @@ $sidebarSection  = 'research';
 <article class="glance-card h-100">
 <div class="glance-media-box">
 <span class="glance-badge-tag">22/07/2024 – 27/07/2024</span>
-<img alt="STTP: Edge AI Workflow Design" class="glance-img" data-lightbox-caption="STTP: Edge AI Workflow Design" data-lightbox-src="assets/images/event-edgeai-2024.webp" decoding="async" loading="lazy" src="assets/images/event-edgeai-2024.webp" style="cursor: zoom-in;"/>
+<img alt="STTP: Edge AI Workflow Design" class="glance-img" data-lightbox-caption="STTP: Edge AI Workflow Design" data-lightbox-src="assets/images/edge-ai-workflow-sttp-2024.webp" decoding="async" loading="lazy" src="assets/images/edge-ai-workflow-sttp-2024.webp" style="cursor: zoom-in;"/>
 </div>
 <div class="glance-content">
 <h3 class="glance-title">STTP: Edge AI Workflow Design</h3>
@@ -96,7 +96,7 @@ $sidebarSection  = 'research';
 <article class="glance-card h-100">
 <div class="glance-media-box">
 <span class="glance-badge-tag">13/11/2024</span>
-<img alt="CEP Project Competition — “Community Connect”" class="glance-img" data-lightbox-caption="CEP Project Competition — “Community Connect”" data-lightbox-src="assets/images/event-community-connect.webp" decoding="async" loading="lazy" src="assets/images/event-community-connect.webp" style="cursor: zoom-in;"/>
+<img alt="CEP Project Competition — “Community Connect”" class="glance-img" data-lightbox-caption="CEP Project Competition — “Community Connect”" data-lightbox-src="assets/images/community-connect-cep-2024.webp" decoding="async" loading="lazy" src="assets/images/community-connect-cep-2024.webp" style="cursor: zoom-in;"/>
 </div>
 <div class="glance-content">
 <h3 class="glance-title">CEP Project Competition — “Community Connect”</h3>
@@ -108,7 +108,7 @@ $sidebarSection  = 'research';
 <article class="glance-card h-100">
 <div class="glance-media-box">
 <span class="glance-badge-tag">06/02/2024</span>
-<img alt="Session: Emotional Intelligence at Workplace" class="glance-img" data-lightbox-caption="Session: Emotional Intelligence at Workplace" data-lightbox-src="assets/images/event-emotional-intel.webp" decoding="async" loading="lazy" src="assets/images/event-emotional-intel.webp" style="cursor: zoom-in;"/>
+<img alt="Session: Emotional Intelligence at Workplace" class="glance-img" data-lightbox-caption="Session: Emotional Intelligence at Workplace" data-lightbox-src="assets/images/emotional-intelligence-workplace-2024.webp" decoding="async" loading="lazy" src="assets/images/emotional-intelligence-workplace-2024.webp" style="cursor: zoom-in;"/>
 </div>
 <div class="glance-content">
 <h3 class="glance-title">Session: Emotional Intelligence at Workplace</h3>
@@ -120,7 +120,7 @@ $sidebarSection  = 'research';
 <article class="glance-card h-100">
 <div class="glance-media-box">
 <span class="glance-badge-tag">15/01/2024 – 20/01/2024</span>
-<img alt="ATAL FDP: Emerging Trends in Semiconductors" class="glance-img" data-lightbox-caption="ATAL FDP: Emerging Trends in Semiconductors" data-lightbox-src="assets/images/event-atal-fdp.webp" decoding="async" loading="lazy" src="assets/images/event-atal-fdp.webp" style="cursor: zoom-in;"/>
+<img alt="ATAL FDP: Emerging Trends in Semiconductors" class="glance-img" data-lightbox-caption="ATAL FDP: Emerging Trends in Semiconductors" data-lightbox-src="assets/images/atal-fdp-semiconductors-2024.webp" decoding="async" loading="lazy" src="assets/images/atal-fdp-semiconductors-2024.webp" style="cursor: zoom-in;"/>
 </div>
 <div class="glance-content">
 <h3 class="glance-title">ATAL FDP: Emerging Trends in Semiconductors</h3>
@@ -155,7 +155,7 @@ $sidebarSection  = 'research';
 <tr><td>4</td><td class="col-year">2022-23</td><td>2</td><td>52</td><td>30</td><td>21</td><td>105</td><td>10</td><td class="fw-bold">115</td></tr>
 <tr><td>5</td><td class="col-year">2021-22</td><td>14</td><td>38</td><td>29</td><td>19</td><td>100</td><td>12</td><td class="fw-bold">112</td></tr>
 <tr><td>6</td><td class="col-year">2020-21</td><td>14</td><td>72</td><td>16</td><td>46</td><td>148</td><td>47</td><td class="fw-bold">195</td></tr>
-<tr class="fw-bold table-primary"><td class="text-end" colspan="8">Total Faculty Participation</td><td>712</td></tr>
+<tr class="fw-bold table-primary"><td class="text-center" colspan="8">Total Faculty Participation</td><td>712</td></tr>
 </tbody>
 </table>
 </div>

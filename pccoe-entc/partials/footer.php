@@ -6,84 +6,108 @@ if (!function_exists('e')) {
 <footer class="site-master-footer" role="contentinfo">
   <div class="footer-main-body">
     <div class="elem-container">
-      <div class="row g-4 align-items-start">
-        <!-- Col 1: Campus Address & Contact -->
-        <div class="col-lg-3 col-md-6">
-          <div class="footer-menu-heading"><i class="fa-solid fa-address-card"></i> Contact E&amp;TC Dept</div>
-          <ul class="footer-contact-list mt-2">
+      <div class="row g-4 footer-columns-grid">
+
+        <!-- Column 1: Direct Contacts -->
+        <div class="col-12 col-lg-3 col-md-6 footer-col footer-col-contact">
+          <div class="footer-location-title">
+            <i class="fa-solid fa-address-book"></i> GET IN TOUCH
+          </div>
+          <ul class="footer-contact-list">
             <li class="footer-contact-item">
               <i class="fa-solid fa-location-dot"></i>
-              <span>Pimpri Chinchwad College Of Engineering, Sector - 26, Pradhikaran, Nigdi, Near Akurdi Railway Station, Pune - 411 044.</span>
+              <span>Sector 26, Pradhikaran, Nigdi, Pune, 411044 (Near Akurdi Railway Station)</span>
             </li>
             <li class="footer-contact-item">
               <i class="fa-solid fa-phone"></i>
-              <span><a href="tel:+919960984347">+91 9960984347</a> / HoD Office: 020-27600000-2101</span>
+              <a href="tel:+919960984347">+91 9960984347</a>
             </li>
             <li class="footer-contact-item">
               <i class="fa-solid fa-envelope"></i>
-              <span><a href="mailto:<?= e(DEPT_EMAIL) ?>"><?= e(DEPT_EMAIL) ?></a> &bull; <a href="mailto:<?= e(ADMIN_EMAIL) ?>"><?= e(ADMIN_EMAIL) ?></a></span>
+              <a href="mailto:<?= e(ADMIN_EMAIL) ?>"><?= e(ADMIN_EMAIL) ?></a>
             </li>
           </ul>
         </div>
 
-        <!-- Col 2: Quicklinks -->
-        <div class="col-lg-3 col-md-6">
+        <!-- Column 2: Important Links -->
+        <div class="col-12 col-lg-3 col-md-6 footer-col">
           <ul class="footer-nav-menu">
-            <li class="footer-menu-heading"><i class="fa-solid fa-compass"></i> Quicklinks</li>
-            <li><a href="index.php"><i class="fa-solid fa-angle-right"></i> Home</a></li>
+            <li><span class="footer-menu-heading">Important Links</span></li>
             <li><a href="about.php"><i class="fa-solid fa-angle-right"></i> About Department</a></li>
-            <li><a href="hod-desk.php"><i class="fa-solid fa-angle-right"></i> HOD Desk</a></li>
+            <li><a href="btech-entc.php"><i class="fa-solid fa-angle-right"></i> B.Tech E&amp;TC</a></li>
+            <li><a href="mtech-entc.php"><i class="fa-solid fa-angle-right"></i> M.Tech E&amp;TC</a></li>
+            <li><a href="phd-entc.php"><i class="fa-solid fa-angle-right"></i> Ph.D. Research Centre</a></li>
             <li><a href="faculty-profile.php"><i class="fa-solid fa-angle-right"></i> Faculty Profile</a></li>
-            <li><a href="syllabi.php"><i class="fa-solid fa-angle-right"></i> Autonomous Syllabi</a></li>
-            <li><a href="downloads.php"><i class="fa-solid fa-angle-right"></i> Downloads</a></li>
             <li><a href="contact.php"><i class="fa-solid fa-angle-right"></i> Contact Us</a></li>
           </ul>
         </div>
 
-        <!-- Col 3: Institutional & Statutory -->
-        <div class="col-lg-3 col-md-6">
+        <!-- Column 3: Quick Links & Regulatory -->
+        <div class="col-12 col-lg-3 col-md-6 footer-col">
           <ul class="footer-nav-menu">
-            <li class="footer-menu-heading"><i class="fa-solid fa-building-columns"></i> Institutional</li>
-            <li><a href="https://www.pccoepune.com/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-angle-right"></i> PCCOE Main Website</a></li>
-            <li><a href="https://www.pccoepune.com/best-engineering-college-in-akurdi.php" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-angle-right"></i> About PCCOE</a></li>
-            <li><a href="https://pcet.org.in/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-angle-right"></i> PCET Trust</a></li>
-            <li><a href="https://www.pccoepune.com/nirf.php" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-angle-right"></i> NIRF Portal</a></li>
-            <li><a href="https://www.aicte-india.org/feedback/index.php" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-angle-right"></i> AICTE Feedback</a></li>
+            <li><span class="footer-menu-heading">Quick Links</span></li>
+            <li><a href="syllabi.php"><i class="fa-solid fa-angle-right"></i> Autonomous Syllabi</a></li>
+            <li><a href="downloads.php"><i class="fa-solid fa-angle-right"></i> Downloads &amp; Reports</a></li>
             <li><a href="ipr.php"><i class="fa-solid fa-angle-right"></i> IPR Cell</a></li>
             <li><a href="industry-interaction.php"><i class="fa-solid fa-angle-right"></i> Industry Interaction</a></li>
+            <li><a href="https://www.pccoepune.com/nirf.php" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-angle-right"></i> NIRF</a></li>
+            <li><a href="https://pcet.org.in/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-angle-right"></i> PCET</a></li>
           </ul>
         </div>
 
-        <!-- Col 4: Campus Map & Socials -->
-        <div class="col-lg-3 col-md-6">
-          <div class="footer-menu-heading"><i class="fa-solid fa-map-location-dot"></i> Location</div>
-          <div class="footer-map-container mt-2">
-            <iframe title="PCCOE Campus Map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3780.2732828065427!2d73.75945111484475!3d18.651728787332683!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2b9e76c8fa205%3A0x1b210131915734fd!2sPCCOE%20-%20Pimpri%20Chinchwad%20College%20Of%20Engineering!5e0!3m2!1sen!2sin!4v1633337820818!5m2!1sen!2sin" allowfullscreen="" loading="lazy"></iframe>
+        <!-- Column 4: Location Map -->
+        <div class="col-12 col-lg-3 col-md-6 footer-col footer-col-map">
+          <div class="footer-location-title">
+            <i class="fa-solid fa-location-dot"></i> LOCATION
           </div>
-          <div class="footer-social-row">
-            <a href="https://www.facebook.com/pages/PCCOE/725095680876531" target="_blank" rel="noopener noreferrer" class="footer-social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-            <a href="https://twitter.com/pccoe_pune" target="_blank" rel="noopener noreferrer" class="footer-social-icon" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
-            <a href="https://www.youtube.com/channel/UCQiPDETOiteTLmAvvPk1WjA" target="_blank" rel="noopener noreferrer" class="footer-social-icon" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
-            <a href="https://www.instagram.com/pccoepune/" target="_blank" rel="noopener noreferrer" class="footer-social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <div class="footer-map-container">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7560.546565048871!2d73.75211259357907!3d18.651728800000008!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2b9e76c8fa205%3A0x1b210131915734fd!2sPCCOE%20-%20Pimpri%20Chinchwad%20College%20Of%20Engineering%20%7C%20Autonomous%20Engineering%20College%20in%20Pune!5e0!3m2!1sen!2sus!4v1673342758968!5m2!1sen!2sus"
+              title="PCCOE Akurdi Campus Map Location" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"></iframe>
           </div>
         </div>
+
+      </div>
+
+      <div class="footer-useful-links text-center">
+        <p class="mb-0">
+          <strong>Useful Links :</strong>
+          <span><a href="http://www.unipune.ac.in" target="_blank" rel="noopener noreferrer">SPPU</a></span>
+          <span aria-hidden="true">|</span>
+          <span><a href="http://www.aicte-india.org" target="_blank" rel="noopener noreferrer">AICTE</a></span>
+          <span aria-hidden="true">|</span>
+          <span><a href="http://www.dtemaharashtra.gov.in" target="_blank" rel="noopener noreferrer">DTE</a></span>
+          <span aria-hidden="true">|</span>
+          <span><a href="http://www.ugc.ac.in" target="_blank" rel="noopener noreferrer">UGC</a></span>
+          <span aria-hidden="true">|</span>
+          <span><a href="https://mahaeschol.maharashtra.gov.in/MahaEschol/Scholarships" target="_blank" rel="noopener noreferrer">Samaj Kalyan Vibhag</a></span>
+          <span aria-hidden="true">|</span>
+          <span><a href="http://antiragging.in/site/affidavits_registration_form.aspx" target="_blank" rel="noopener noreferrer">Anti Ragging</a></span>
+          <span aria-hidden="true">|</span>
+          <span><a href="http://www.nbaind.org" target="_blank" rel="noopener noreferrer">NBA</a></span>
+        </p>
       </div>
     </div>
   </div>
 
+  <!-- Slim Dark Legal Bar -->
   <div class="footer-bottom-strip">
-    <div class="elem-container">
-      <div class="footer-bottom-inner">
-        <span>Copyright &copy; <?= date('Y') ?> Pimpri Chinchwad College of Engineering <strong>(PCCOE)</strong> &bull; Department of E&amp;TC Engineering</span>
-        <span>Designed &amp; Developed by <strong>Digital Marketing Team, PCET</strong></span>
+    <div class="elem-container footer-bottom-inner">
+      <div>
+        <span>Copyright &copy; <?= date('Y') ?> Pimpri Chinchwad College of Engineering <strong>(PCCOE)</strong></span>
+      </div>
+      <div>
+        <span>Designed &amp; Developed by <a href="http://pcet.org.in/digital-marketing-team/" target="_blank"
+            rel="noopener noreferrer" class="team-badge-link">Digital Marketing Team, PCET</a></span>
       </div>
     </div>
   </div>
 </footer>
 
-<!-- Back to Top -->
-<button id="backToTop" class="back-to-top-btn" type="button" aria-label="Back to top">
-  <i class="fa-solid fa-arrow-up"></i>
+<!-- Back to Top Button -->
+<button id="backToTop" class="back-to-top-btn" type="button" title="Back to top" aria-label="Back to top">
+  <i class="fa-solid fa-chevron-up"></i>
 </button>
 
 <!-- Gallery Lightbox Modal -->

@@ -111,9 +111,9 @@ $csrfToken = csrf_token();
     <?php include __DIR__ . '/partials/header.php'; ?>
     <section aria-label="Page Title &amp; Hierarchy" class="page-header-banner">
         <div class="elem-container">
-            <nav aria-label="Breadcrumbs" class="breadcrumbs-nav"><a href="index.php"><i class="fa-solid fa-house"></i>
-                    Home</a> <i class="fa-solid fa-chevron-right fa-2xs mx-1"></i> <span
-                    class="current-page">Contact</span></nav>
+            <nav class="breadcrumbs-nav" aria-label="Breadcrumb"><a href="index.php"><i class="fa-solid fa-house-chimney"></i>
+                    Home</a> <span class="breadcrumb-sep">/</span> <span
+                    class="breadcrumb-current">Contact</span></nav>
             <h1 class="page-title">Contact Us</h1>
             <p class="page-subtitle">Get in touch with the Department of Electronics &amp; Telecommunication
                 Engineering, PCCOE Pune</p>

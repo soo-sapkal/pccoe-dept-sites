@@ -13,7 +13,7 @@ $sidebarSection  = 'student';
 <?php include __DIR__ . '/partials/header.php'; ?>
 <section aria-label="Page Title &amp; Hierarchy" class="page-header-banner">
 <div class="elem-container">
-<nav aria-label="Breadcrumbs" class="breadcrumbs-nav"><a href="index.php"><i class="fa-solid fa-house"></i> Home</a> <i class="fa-solid fa-chevron-right fa-2xs mx-1"></i> <a href="student-development-welfare.php">Student Corner</a> <i class="fa-solid fa-chevron-right fa-2xs mx-1"></i> <span class="current-page">Student Satisfaction Index</span></nav>
+<nav class="breadcrumbs-nav" aria-label="Breadcrumb"><a href="index.php"><i class="fa-solid fa-house-chimney"></i> Home</a> <span class="breadcrumb-sep">/</span> <a href="student-development-welfare.php">Student Corner</a> <span class="breadcrumb-sep">/</span> <span class="breadcrumb-current">Student Satisfaction Index</span></nav>
 <h1 class="page-title">Student Satisfaction Index</h1>
 <p class="page-subtitle">Annual Student Satisfaction Index (SSI) feedback reports from 2020-21 to 2025-26</p>
 </div>
@@ -35,42 +35,42 @@ $sidebarSection  = 'student';
 <div class="collapsible-title-wrap"><div class="collapsible-icon-badge"><i class="fa-solid fa-chart-column"></i></div><h3 class="collapsible-title">Student Satisfaction Index 2025-26 (Sem I)</h3></div>
 <i class="fa-solid fa-chevron-down collapsible-chevron"></i>
 </div>
-<div class="collapsible-body"><div class="row g-3"><div class="col-md-6"><img alt="SSI 2025-26 Sem I" class="img-fluid rounded border shadow-sm" data-lightbox-caption="SSI 2025-26 Sem I" data-lightbox-src="assets/images/ssindex-25-26-sem1.png" decoding="async" loading="lazy" src="assets/images/ssindex-25-26-sem1.png" style="cursor: zoom-in;"/></div></div></div>
+<div class="collapsible-body"><div class="row g-3"><div class="col-12"><img alt="SSI 2025-26 Sem I" class="img-fluid w-100 rounded border shadow-sm" data-lightbox-caption="SSI 2025-26 Sem I" data-lightbox-src="assets/images/student-satisfaction-index-2025-26-sem-1.png" decoding="async" loading="lazy" src="assets/images/student-satisfaction-index-2025-26-sem-1.png" style="cursor: zoom-in;"/></div></div></div>
 </div>
 <div class="collapsible-card">
 <div aria-expanded="false" class="collapsible-header" role="button">
 <div class="collapsible-title-wrap"><div class="collapsible-icon-badge"><i class="fa-solid fa-chart-column"></i></div><h3 class="collapsible-title">Student Satisfaction Index 2024-25</h3></div>
 <i class="fa-solid fa-chevron-down collapsible-chevron"></i>
 </div>
-<div class="collapsible-body"><div class="row g-3"><div class="col-md-6"><img alt="SSI 2024-25 Sem I" class="img-fluid rounded border shadow-sm" data-lightbox-caption="SSI 2024-25 Sem I" data-lightbox-src="assets/images/ssi-24-25-sem1.png" decoding="async" loading="lazy" src="assets/images/ssi-24-25-sem1.png" style="cursor: zoom-in;"/></div><div class="col-md-6"><img alt="SSI 2024-25 Sem II" class="img-fluid rounded border shadow-sm" data-lightbox-caption="SSI 2024-25 Sem II" data-lightbox-src="assets/images/ssi-24-25-sem2.png" decoding="async" loading="lazy" src="assets/images/ssi-24-25-sem2.png" style="cursor: zoom-in;"/></div></div></div>
+<div class="collapsible-body"><div class="row g-3"><div class="col-12"><img alt="SSI 2024-25 Sem I" class="img-fluid w-100 rounded border shadow-sm" data-lightbox-caption="SSI 2024-25 Sem I" data-lightbox-src="assets/images/student-satisfaction-index-2024-25-sem-1.png" decoding="async" loading="lazy" src="assets/images/student-satisfaction-index-2024-25-sem-1.png" style="cursor: zoom-in;"/></div><div class="col-12"><img alt="SSI 2024-25 Sem II" class="img-fluid w-100 rounded border shadow-sm" data-lightbox-caption="SSI 2024-25 Sem II" data-lightbox-src="assets/images/student-satisfaction-index-2024-25-sem-2.png" decoding="async" loading="lazy" src="assets/images/student-satisfaction-index-2024-25-sem-2.png" style="cursor: zoom-in;"/></div></div></div>
 </div>
 <div class="collapsible-card">
 <div aria-expanded="false" class="collapsible-header" role="button">
 <div class="collapsible-title-wrap"><div class="collapsible-icon-badge"><i class="fa-solid fa-chart-column"></i></div><h3 class="collapsible-title">Student Satisfaction Index 2023-24</h3></div>
 <i class="fa-solid fa-chevron-down collapsible-chevron"></i>
 </div>
-<div class="collapsible-body"><div class="row g-3"><div class="col-md-6"><img alt="SSI 2023-24 Sem I" class="img-fluid rounded border shadow-sm" data-lightbox-caption="SSI 2023-24 Sem I" data-lightbox-src="assets/images/ssi-23-24-sem1.png" decoding="async" loading="lazy" src="assets/images/ssi-23-24-sem1.png" style="cursor: zoom-in;"/></div><div class="col-md-6"><img alt="SSI 2023-24 Sem II" class="img-fluid rounded border shadow-sm" data-lightbox-caption="SSI 2023-24 Sem II" data-lightbox-src="assets/images/ssi-23-24-sem2.png" decoding="async" loading="lazy" src="assets/images/ssi-23-24-sem2.png" style="cursor: zoom-in;"/></div></div></div>
+<div class="collapsible-body"><div class="row g-3"><div class="col-12"><img alt="SSI 2023-24 Sem I" class="img-fluid w-100 rounded border shadow-sm" data-lightbox-caption="SSI 2023-24 Sem I" data-lightbox-src="assets/images/student-satisfaction-index-2023-24-sem-1.png" decoding="async" loading="lazy" src="assets/images/student-satisfaction-index-2023-24-sem-1.png" style="cursor: zoom-in;"/></div><div class="col-12"><img alt="SSI 2023-24 Sem II" class="img-fluid w-100 rounded border shadow-sm" data-lightbox-caption="SSI 2023-24 Sem II" data-lightbox-src="assets/images/student-satisfaction-index-2023-24-sem-2.png" decoding="async" loading="lazy" src="assets/images/student-satisfaction-index-2023-24-sem-2.png" style="cursor: zoom-in;"/></div></div></div>
 </div>
 <div class="collapsible-card">
 <div aria-expanded="false" class="collapsible-header" role="button">
 <div class="collapsible-title-wrap"><div class="collapsible-icon-badge"><i class="fa-solid fa-chart-column"></i></div><h3 class="collapsible-title">Student Satisfaction Index 2022-23</h3></div>
 <i class="fa-solid fa-chevron-down collapsible-chevron"></i>
 </div>
-<div class="collapsible-body"><div class="row g-3"><div class="col-md-6"><img alt="SSI 2022-23" class="img-fluid rounded border shadow-sm" data-lightbox-caption="SSI 2022-23" data-lightbox-src="assets/images/ssindex22-23.png" decoding="async" loading="lazy" src="assets/images/ssindex22-23.png" style="cursor: zoom-in;"/></div></div></div>
+<div class="collapsible-body"><div class="row g-3"><div class="col-12"><img alt="SSI 2022-23" class="img-fluid w-100 rounded border shadow-sm" data-lightbox-caption="SSI 2022-23" data-lightbox-src="assets/images/student-satisfaction-index-2022-23.png" decoding="async" loading="lazy" src="assets/images/student-satisfaction-index-2022-23.png" style="cursor: zoom-in;"/></div></div></div>
 </div>
 <div class="collapsible-card">
 <div aria-expanded="false" class="collapsible-header" role="button">
 <div class="collapsible-title-wrap"><div class="collapsible-icon-badge"><i class="fa-solid fa-chart-column"></i></div><h3 class="collapsible-title">Student Satisfaction Index 2021-22</h3></div>
 <i class="fa-solid fa-chevron-down collapsible-chevron"></i>
 </div>
-<div class="collapsible-body"><div class="row g-3"><div class="col-md-6"><img alt="SSI 2021-22" class="img-fluid rounded border shadow-sm" data-lightbox-caption="SSI 2021-22" data-lightbox-src="assets/images/ssindex21-22.png" decoding="async" loading="lazy" src="assets/images/ssindex21-22.png" style="cursor: zoom-in;"/></div></div></div>
+<div class="collapsible-body"><div class="row g-3"><div class="col-12"><img alt="SSI 2021-22" class="img-fluid w-100 rounded border shadow-sm" data-lightbox-caption="SSI 2021-22" data-lightbox-src="assets/images/student-satisfaction-index-2021-22.png" decoding="async" loading="lazy" src="assets/images/student-satisfaction-index-2021-22.png" style="cursor: zoom-in;"/></div></div></div>
 </div>
 <div class="collapsible-card">
 <div aria-expanded="false" class="collapsible-header" role="button">
 <div class="collapsible-title-wrap"><div class="collapsible-icon-badge"><i class="fa-solid fa-chart-column"></i></div><h3 class="collapsible-title">Student Satisfaction Index 2020-21</h3></div>
 <i class="fa-solid fa-chevron-down collapsible-chevron"></i>
 </div>
-<div class="collapsible-body"><div class="row g-3"><div class="col-md-6"><img alt="SSI 2020-21" class="img-fluid rounded border shadow-sm" data-lightbox-caption="SSI 2020-21" data-lightbox-src="assets/images/ssindex20-21.png" decoding="async" loading="lazy" src="assets/images/ssindex20-21.png" style="cursor: zoom-in;"/></div></div></div>
+<div class="collapsible-body"><div class="row g-3"><div class="col-12"><img alt="SSI 2020-21" class="img-fluid w-100 rounded border shadow-sm" data-lightbox-caption="SSI 2020-21" data-lightbox-src="assets/images/student-satisfaction-index-2020-21.png" decoding="async" loading="lazy" src="assets/images/student-satisfaction-index-2020-21.png" style="cursor: zoom-in;"/></div></div></div>
 </div>
 </section>
 </main>
