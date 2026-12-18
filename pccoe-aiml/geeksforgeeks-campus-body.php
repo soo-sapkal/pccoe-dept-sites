@@ -1,0 +1,502 @@
+<?php
+$pageTitle = 'GeeksforGeeks Student Chapter - PCCOE CSE AI & ML';
+$pageDescription = 'Join PCCOE\'s GeeksforGeeks Student Chapter. Empowering students with coding skills, hackathons, and tech career guidance. NBA & NAAC accredited institution.';
+$pageKeywords = 'GeeksforGeeks PCCOE, student chapter, coding culture, hackathons, tech careers, CSE AI ML, programming community, workshops, career guidance, NAAC accredited';
+?>
+<!DOCTYPE html>
+<html lang="en">
+<?php include __DIR__ . '/partials/head.php'; ?>
+
+<body>
+
+<?php include __DIR__ . '/partials/header.php'; ?>
+
+  <section class="page-header-banner" aria-label="Page Title &amp; Hierarchy">
+    <div class="container">
+      <nav class="breadcrumbs-nav" aria-label="Breadcrumb">
+        <a href="index.php"><i class="fa-solid fa-house-chimney"></i> Home</a>
+        <span class="breadcrumb-sep">/</span>
+        <span>Student Corner</span>
+        <span class="breadcrumb-sep">/</span>
+        <span class="breadcrumb-current">GeeksforGeeks Campus Body</span>
+      </nav>
+      <h1 class="page-title">GeeksforGeeks Campus Body</h1>
+      <p class="page-subtitle">
+        Cultivating coding excellence, algorithmic problem-solving, hackathons, and industry readiness at PCCOE.
+      </p>
+    </div>
+  </section>
+
+  <main class="container py-4" id="main-content">
+    <div class="row g-4">
+
+      <aside class="col-lg-3 col-md-4 sidebar-wrapper" aria-label="Department Sitemap Navigation">
+<?php include __DIR__ . '/partials/sidebar.php'; ?>
+      </aside>
+
+      <article class="col-lg-9 col-md-8 page-article">
+
+        <!-- Vision, Mission & Leads -->
+        <section class="content-card">
+          <div class="content-card-header">
+            <h2 class="content-card-title">
+              <i class="fa-solid fa-code" aria-hidden="true"></i> GeeksforGeeks Campus Body
+            </h2>
+            <span class="content-card-badge">Student Chapter</span>
+          </div>
+
+          <!-- Preserved commented banner block from source gfg:
+          <div>
+            <img class="" src="assets/images/GeeksforGeeks/geeksforgeeks-campus-body-logo.png" align="center" alt=""/>
+          </div>
+          -->
+
+          <div class="row g-4 align-items-center mb-4">
+            <div class="col-lg-8">
+              <div class="fdp-meta-box mb-3">
+                <h3 class="h6 fw-bold text-uppercase mb-2">VISION</h3>
+                <p class="mb-0" style="text-align: justify;">
+                  Our vision is to empower GeeksforGeeks Student Chapter to become a comprehensive
+                  resource, capable of addressing every person's career-related inquiries. We aim to provide expert
+                  guidance, support, and insights to help individuals make informed career decisions and excel in
+                  their chosen paths.
+                </p>
+              </div>
+              <div class="fdp-meta-box">
+                <h3 class="h6 fw-bold text-uppercase mb-2">MISSION</h3>
+                <p class="mb-0" style="text-align: justify;">
+                  Our mission is to cultivate a thriving coding culture at PCCOE (Pimpri Chinchwad College of
+                  Engineering), enabling students to develop coding skills, foster innovation, and achieve excellence,
+                  ensuring they are well-prepared for successful tech careers.
+                  PCCOE’s GeeksforGeeks Student Chapter is a vibrant community of budding programmers and technology
+                  enthusiasts from Pimpri Chinchwad College of Engineering (PCCOE).
+                  We seek to cultivate a culture of constant learning, creativity, and cooperation among students who
+                  are passionate about coding, algorithms, and technology. Through seminars, hackathons, coding
+                  challenges, and knowledge-sharing events, we equip our members to flourish in the ever-changing digital scene.
+                  Through interactive workshops, insightful webinars, hackathons, and coding competitions, we empower
+                  students not just to write code, but to craft elegant solutions that make a tangible impact. By
+                  connecting classroom knowledge with real-world applications, we prepare everyone to excel in the
+                  ever-evolving technological landscape.
+                  Join us in this journey of sculpting minds, honing skills, and forging connections that last a
+                  lifetime.
+                  Stay tuned for our exciting events, thought-provoking discussions, and learning opportunities from
+                  industry experts.
+                </p>
+              </div>
+            </div>
+            <div class="col-lg-4 text-center">
+              <figure class="aiml-gallery-card m-0">
+                <img src="assets/images/GeeksforGeeks/geeksforgeeks-campus-body-logo.png"
+                  alt="GeeksforGeeks Campus Body Logo"
+                  data-lightbox-src="assets/images/GeeksforGeeks/geeksforgeeks-campus-body-logo.png"
+                  data-lightbox-caption="GeeksforGeeks Campus Body - PCCOE">
+                <figcaption>GeeksforGeeks Campus Body</figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <!-- Preserved commented contact block from source gfg:
+          <div class="flex flex-col mx-3 items-center">
+            <div class="h-full border border-gray-200 rounded-lg shadow-md flex p-4 sm:flex-col flex-col items-center sm:justify-start justify-center text-center sm:text-left" data-aos="zoom-in">
+              <img alt="team" class="flex-shrink-0 rounded-lg w-48 h-48 object-contain object-center sm:mb-0 mb-4" src="assets/images/pallavi-v-dhade.webp">
+              <div class="flex-grow sm:pl-8">
+                <h2 class="title-font font-medium text-lg text-gray-900">Mrs. Pallavi V. Dhade</h2>
+                <p><strong>Contact No:</strong> 9850777104</p>
+                <p><strong>Email Id:</strong> pallavi.dhade@pccoepune.org</p>
+              </div>
+            </div>
+          </div>
+          -->
+
+          <div class="row g-3 justify-content-center">
+            <div class="col-md-4 col-sm-6">
+              <article class="faculty-card profile-card text-center h-100">
+                <div class="profile-photo-wrap">
+                  <img class="profile-photo" src="assets/images/pallavi-v-dhade.webp" alt="Prof Pallavi Dhade">
+                </div>
+                <h3 class="faculty-card-name">Prof Pallavi Dhade</h3>
+                <p class="faculty-card-desig mb-0">Faculty Coordinator</p>
+              </article>
+            </div>
+            <div class="col-md-4 col-sm-6">
+              <article class="faculty-card profile-card text-center h-100">
+                <div class="profile-photo-wrap">
+                  <img class="profile-photo" src="assets/images/AIMSA-26/saish-walavalkar-2026-27.webp" alt="Saish Walavalkar">
+                </div>
+                <h3 class="faculty-card-name">Saish Walavalkar</h3>
+                <p class="faculty-card-desig mb-0">President (GFG Campus Body-PCCOE)</p>
+              </article>
+            </div>
+            <div class="col-md-4 col-sm-6">
+              <article class="faculty-card profile-card text-center h-100">
+                <div class="profile-photo-wrap">
+                  <img class="profile-photo" src="assets/images/AIMSA-26/harsh-lal-2026-27.webp" alt="Harsh Lal">
+                </div>
+                <h3 class="faculty-card-name">Harsh Lal</h3>
+                <p class="faculty-card-desig mb-0">President (GFG Campus Body- PCCOE)</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- Student Coordinators Accordions -->
+        <section class="content-card">
+          <div class="content-card-header">
+            <h2 class="content-card-title">
+              <i class="fa-solid fa-users-gear" aria-hidden="true"></i> Student Coordinators (Batch-Wise)
+            </h2>
+            <span class="content-card-badge">4 Batches</span>
+          </div>
+
+          <div class="accordion bos-accordion" id="gfgCoordAccordion">
+
+            <!-- 2026-2027 -->
+            <div class="accordion-item">
+              <h3 class="accordion-header" id="gfgHeading26">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#gfgBody26" aria-expanded="true" aria-controls="gfgBody26">
+                  Student Coordinators 2026-2027
+                </button>
+              </h3>
+              <div id="gfgBody26" class="accordion-collapse collapse show" aria-labelledby="gfgHeading26"
+                data-bs-parent="#gfgCoordAccordion">
+                <div class="accordion-body">
+                  <div class="row g-3 justify-content-center" id="gfg-grid-26"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 2025-2026 -->
+            <div class="accordion-item">
+              <h3 class="accordion-header" id="gfgHeading25">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#gfgBody25" aria-expanded="false" aria-controls="gfgBody25">
+                  Student Coordinators 2025-2026
+                </button>
+              </h3>
+              <div id="gfgBody25" class="accordion-collapse collapse" aria-labelledby="gfgHeading25"
+                data-bs-parent="#gfgCoordAccordion">
+                <div class="accordion-body">
+                  <div class="row g-3 justify-content-center" id="gfg-grid-25"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 2024-2025 -->
+            <div class="accordion-item">
+              <h3 class="accordion-header" id="gfgHeading24">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#gfgBody24" aria-expanded="false" aria-controls="gfgBody24">
+                  Student Coordinators 2024-2025
+                </button>
+              </h3>
+              <div id="gfgBody24" class="accordion-collapse collapse" aria-labelledby="gfgHeading24"
+                data-bs-parent="#gfgCoordAccordion">
+                <div class="accordion-body">
+                  <div class="row g-3 justify-content-center" id="gfg-grid-24"></div>
+                  <!-- Preserved commented blocks from source gfg 2024-25:
+                  <img src="assets/images/atharva-joshi.webp" alt="Atharva Joshi" /> President
+                  <img src="assets/images/parth-singhal.webp" alt="Parth Singhal" /> Vice President
+                  <img src="assets/images/AiMSA/harshad-gholve.webp" alt="Siddesh Pohare" /> Marketing and Publicity Head
+                  -->
+                </div>
+              </div>
+            </div>
+
+            <!-- 2022-2024 -->
+            <div class="accordion-item">
+              <h3 class="accordion-header" id="gfgHeading22">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#gfgBody22" aria-expanded="false" aria-controls="gfgBody22">
+                  Student Coordinators 2022-2024
+                </button>
+              </h3>
+              <div id="gfgBody22" class="accordion-collapse collapse" aria-labelledby="gfgHeading22"
+                data-bs-parent="#gfgCoordAccordion">
+                <div class="accordion-body">
+                  <div class="row g-3 justify-content-center" id="gfg-grid-22"></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- Event 1: ConnectWise Marketing Campaign -->
+        <section class="content-card">
+          <div class="content-card-header">
+            <h2 class="content-card-title">
+              <i class="fa-solid fa-bullhorn" aria-hidden="true"></i> Marketing Campaign for GeeksforGeeks ConnectWise Platform
+            </h2>
+            <span class="content-card-badge">120+ Participants</span>
+          </div>
+          <p class="mb-3" style="text-align: justify;">
+            An interactive offline campaign was organized at PCCOE to introduce the GeeksforGeeks ConnectWise Platform to students through a fun three-round technical challenge. With 120+ participants, the event combined quizzes, debugging tasks, and logical puzzles to encourage learning, engagement, and problem-solving while rewarding winners with exciting coupons
+          </p>
+          <div class="aiml-gallery-grid">
+            <figure class="aiml-gallery-card">
+              <img src="assets/images/AiMSA/ARTIMAS%202025/gfg-connectwise-marketing-campaign-01.jpeg" alt="GFG ConnectWise Marketing Campaign Photo 1"
+                data-lightbox-src="assets/images/AiMSA/ARTIMAS%202025/gfg-connectwise-marketing-campaign-01.jpeg"
+                data-lightbox-caption="Marketing Campaign for GeeksforGeeks ConnectWise Platform">
+            </figure>
+            <figure class="aiml-gallery-card">
+              <img src="assets/images/AiMSA/ARTIMAS%202025/gfg-connectwise-marketing-campaign-02.jpeg" alt="GFG ConnectWise Marketing Campaign Photo 2"
+                data-lightbox-src="assets/images/AiMSA/ARTIMAS%202025/gfg-connectwise-marketing-campaign-02.jpeg"
+                data-lightbox-caption="Marketing Campaign for GeeksforGeeks ConnectWise Platform">
+            </figure>
+          </div>
+        </section>
+
+        <!-- Event 2: Web Development Bootcamp -->
+        <section class="content-card">
+          <div class="content-card-header">
+            <h2 class="content-card-title">
+              <i class="fa-solid fa-laptop-code" aria-hidden="true"></i> Web Development Bootcamp
+            </h2>
+            <span class="content-card-badge">Bootcamp</span>
+          </div>
+          <p class="mb-3" style="text-align: justify;">
+            The Department of CSE (AI &amp; ML) at PCCOE organized an intensive Web Development Bootcamp focused on building modern websites and full-stack applications through hands-on learning. Using a gamified approach with levels, coding challenges, and a team-based capstone project, the program helped students gain practical experience in HTML, CSS, JavaScript, backend technologies, Git, and deployment while preparing them for real-world web development.
+          </p>
+          <div class="aiml-gallery-grid">
+            <figure class="aiml-gallery-card">
+              <img src="assets/images/AiMSA/ARTIMAS%202025/gfg-web-development-bootcamp-01.jpg" alt="Web Development Bootcamp Photo 1"
+                data-lightbox-src="assets/images/AiMSA/ARTIMAS%202025/gfg-web-development-bootcamp-01.jpg"
+                data-lightbox-caption="Web Development Bootcamp">
+            </figure>
+            <figure class="aiml-gallery-card">
+              <img src="assets/images/AiMSA/ARTIMAS%202025/gfg-web-development-bootcamp-02.jpeg" alt="Web Development Bootcamp Photo 2"
+                data-lightbox-src="assets/images/AiMSA/ARTIMAS%202025/gfg-web-development-bootcamp-02.jpeg"
+                data-lightbox-caption="Web Development Bootcamp">
+            </figure>
+            <figure class="aiml-gallery-card">
+              <img src="assets/images/AiMSA/ARTIMAS%202025/gfg-web-development-bootcamp-03.jpeg" alt="Web Development Bootcamp Photo 3"
+                data-lightbox-src="assets/images/AiMSA/ARTIMAS%202025/gfg-web-development-bootcamp-03.jpeg"
+                data-lightbox-caption="Web Development Bootcamp">
+            </figure>
+          </div>
+        </section>
+
+        <!-- Event 3: Hack Matrix 4.0 -->
+        <section class="content-card">
+          <div class="content-card-header">
+            <h2 class="content-card-title">
+              <i class="fa-solid fa-terminal" aria-hidden="true"></i> Hack Matrix 4.0 (24-hrs Hackathon) - ARTIMAS 2026
+            </h2>
+            <span class="content-card-badge">105 Teams</span>
+          </div>
+          <p class="mb-3" style="text-align: justify;">
+            Hack Matrix 4.0 was a 24-hour offline hackathon organized by the CSE (AI &amp; ML) Department and AiMSA at PCCOE in collaboration with the GeeksforGeeks Campus Body. With 105 team registrations and a two-round selection process, the event challenged participants to build innovative AI/ML solutions, culminating in an offline finale where 12 finalist teams developed and presented working prototypes before an expert judging panel
+          </p>
+          <div class="aiml-gallery-grid">
+            <figure class="aiml-gallery-card">
+              <img src="assets/images/AiMSA/ARTIMAS%202025/artimas-2026-01.jpeg" alt="Hack Matrix 4.0 Photo 1"
+                data-lightbox-src="assets/images/AiMSA/ARTIMAS%202025/artimas-2026-01.jpeg"
+                data-lightbox-caption="Hack Matrix 4.0 - ARTIMAS 2026">
+            </figure>
+            <figure class="aiml-gallery-card">
+              <img src="assets/images/AiMSA/ARTIMAS%202025/artimas-2026-02.jpeg" alt="Hack Matrix 4.0 Photo 2"
+                data-lightbox-src="assets/images/AiMSA/ARTIMAS%202025/artimas-2026-02.jpeg"
+                data-lightbox-caption="Hack Matrix 4.0 - ARTIMAS 2026">
+            </figure>
+            <figure class="aiml-gallery-card">
+              <img src="assets/images/AiMSA/ARTIMAS%202025/artimas-2026-03.jpeg" alt="Hack Matrix 4.0 Photo 3"
+                data-lightbox-src="assets/images/AiMSA/ARTIMAS%202025/artimas-2026-03.jpeg"
+                data-lightbox-caption="Hack Matrix 4.0 - ARTIMAS 2026">
+            </figure>
+            <figure class="aiml-gallery-card">
+              <img src="assets/images/AiMSA/ARTIMAS%202025/artimas-2026-04.jpeg" alt="Hack Matrix 4.0 Photo 4"
+                data-lightbox-src="assets/images/AiMSA/ARTIMAS%202025/artimas-2026-04.jpeg"
+                data-lightbox-caption="Hack Matrix 4.0 - ARTIMAS 2026">
+            </figure>
+          </div>
+        </section>
+
+        <!-- Event 4: Session by Mr. Sandeep Jain -->
+        <section class="content-card">
+          <div class="content-card-header">
+            <h2 class="content-card-title">
+              <i class="fa-solid fa-microphone-lines" aria-hidden="true"></i> Session by Mr. Sandeep Jain - Founder &amp; CEO GFG
+            </h2>
+            <span class="content-card-badge">24 Feb 2024</span>
+          </div>
+          <p class="mb-3" style="text-align: justify;">
+            On <b>February 24th 2024 , Mr. Sandeep Jain, Founder and CEO of GeeksforGeeks</b>, shared his
+            journey in building GFG. His inspiring tale of overcoming challenges resonated with attendees.
+            The session ended with an engaging Q&amp;A.
+          </p>
+          <div class="aiml-gallery-grid">
+            <figure class="aiml-gallery-card">
+              <img src="assets/images/AiMSA/ARTIMAS%202024/artimas-sandeep-jain-2024-01.webp" alt="Mr. Sandeep Jain Session Photo 1"
+                data-lightbox-src="assets/images/AiMSA/ARTIMAS%202024/artimas-sandeep-jain-2024-01.webp"
+                data-lightbox-caption="Session by Mr. Sandeep Jain - Founder &amp; CEO GFG">
+            </figure>
+            <figure class="aiml-gallery-card">
+              <img src="assets/images/AiMSA/ARTIMAS%202024/artimas-sandeep-jain-2024-02.webp" alt="Mr. Sandeep Jain Session Photo 2"
+                data-lightbox-src="assets/images/AiMSA/ARTIMAS%202024/artimas-sandeep-jain-2024-02.webp"
+                data-lightbox-caption="Session by Mr. Sandeep Jain - Founder &amp; CEO GFG">
+            </figure>
+          </div>
+        </section>
+
+        <!-- Event 5: Induction + Nested Importance of Coding -->
+        <section class="content-card">
+          <div class="content-card-header">
+            <h2 class="content-card-title">
+              <i class="fa-solid fa-handshake" aria-hidden="true"></i> Induction
+            </h2>
+            <span class="content-card-badge">5 Sep 2023</span>
+          </div>
+          <p class="mb-3" style="text-align: justify;">
+            Department of CSE (AI &amp; ML) has has successfully conducted the
+            <b>GeeksforGeeks chapter Induction</b> program on <b>5th September 2023</b>. This chapter provides an
+            invaluable platform for students to explore the fundamentals and potential applications of these
+            cutting-edge technologies, fostering a deeper understanding and passion for CSE's rapidly evolving
+            landscape.
+          </p>
+          <div class="aiml-gallery-grid mb-4">
+            <figure class="aiml-gallery-card">
+              <img src="assets/images/Students%20Activities/gfg%20induction/geeksforgeeks-induction-2023-01.jpg" alt="GeeksforGeeks Induction Photo 1"
+                data-lightbox-src="assets/images/Students%20Activities/gfg%20induction/geeksforgeeks-induction-2023-01.jpg"
+                data-lightbox-caption="GeeksforGeeks Chapter Induction - 5th September 2023">
+            </figure>
+            <figure class="aiml-gallery-card">
+              <img src="assets/images/Students%20Activities/gfg%20induction/geeksforgeeks-induction-2023-02.jpg" alt="GeeksforGeeks Induction Photo 2"
+                data-lightbox-src="assets/images/Students%20Activities/gfg%20induction/geeksforgeeks-induction-2023-02.jpg"
+                data-lightbox-caption="GeeksforGeeks Chapter Induction - 5th September 2023">
+            </figure>
+          </div>
+
+          <div class="accordion bos-accordion" id="gfgSessionAccordion">
+            <div class="accordion-item">
+              <h3 class="accordion-header" id="gfgSessionHeading">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#gfgSessionBody" aria-expanded="true" aria-controls="gfgSessionBody">
+                  Session - Importance of Coding
+                </button>
+              </h3>
+              <div id="gfgSessionBody" class="accordion-collapse collapse show" aria-labelledby="gfgSessionHeading"
+                data-bs-parent="#gfgSessionAccordion">
+                <div class="accordion-body">
+                  <div class="aiml-gallery-grid mb-3">
+                    <figure class="aiml-gallery-card">
+                      <img src="assets/images/Students%20Activities/gfg%20induction/importance-of-coding-2023-01.jpg" alt="Session Importance of Coding Photo 1"
+                        data-lightbox-src="assets/images/Students%20Activities/gfg%20induction/importance-of-coding-2023-01.jpg"
+                        data-lightbox-caption="Session - Importance of Coding by Mr. Ronald Mascarenhas">
+                    </figure>
+                    <figure class="aiml-gallery-card">
+                      <img src="assets/images/Students%20Activities/gfg%20induction/importance-of-coding-2023-02.jpg" alt="Session Importance of Coding Photo 2"
+                        data-lightbox-src="assets/images/Students%20Activities/gfg%20induction/importance-of-coding-2023-02.jpg"
+                        data-lightbox-caption="Session - Importance of Coding by Mr. Ronald Mascarenhas">
+                    </figure>
+                  </div>
+                  <!-- Preserved commented photography workshop images from source gfg:
+                  <img src="assets/images/Students%20Activities/Photography-Cell-Workshop/pixel-perfect-photography-workshop-2023-03.jpg" alt="" />
+                  <img src="assets/images/Students%20Activities/Photography-Cell-Workshop/pixel-perfect-photography-workshop-2023-04.jpg" alt="" />
+                  <img src="assets/images/Students%20Activities/Photography-Cell-Workshop/pixel-perfect-photography-workshop-2023-05.jpg" alt="" />
+                  -->
+                  <p class="mb-0" style="text-align: justify;">
+                    Guest Session on <b>"Importance of coding "</b> at the <b>GeeksforGeeks chapter Induction</b>
+                    program given by <b>Mr. Ronald Mascarenhas</b> on <b>5th september 2023</b> who is an esteemed
+                    alumni of PCCOE, who shared his invaluable experiences and expertise during the event.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </article>
+    </div>
+  </main>
+
+<?php include __DIR__ . '/partials/footer.php'; ?>
+
+  <script>
+    (function () {
+      const BASE = "assets/images/";
+      const DATA = {
+        "gfg-grid-26": [
+          ["Saish Walavalkar", "President (GFG Campus Body-PCCOE)", "AIMSA-26/saish-walavalkar-2026-27.webp"],
+          ["Harsh Lal", "President (GFG Campus Body- PCCOE)", "AIMSA-26/harsh-lal-2026-27.webp"],
+          ["Nirbhay Sanjay Gajabi", "Technical Head", "AIMSA-26/nirbhay-sanjay-gajabi-2026-27.webp"],
+          ["Meet Ramjiyani", "Technical Head", "AIMSA-26/meet-ramjiyani-2026-27.webp"],
+          ["Shamal Dighole", "Event Head", "AIMSA-26/shamal-dighole-2026-27.webp"],
+          ["Anuska Misra", "Design Head", "AIMSA-26/anuska-misra-2026-27.webp"],
+          ["Parth Bendre", "Marketing & Sponsorship Head", "AIMSA-26/parth-bendre-2026-27.webp"],
+          ["Ved Dhapodkar", "Social Media & Photography Head", "AIMSA-26/ved-dhapodkar-2026-27.webp"]
+        ],
+        "gfg-grid-25": [
+          ["Anuj Chandak", "Campus Mantri", "AIMSA-25/anuj-chandak-2025-26.png"],
+          ["Prithviraj More", "President", "AIMSA-25/prithviraj-more-2025-26.png"],
+          ["Anuj Chandak", "Vice-President", "AIMSA-25/anuj-chandak-2025-26.png"],
+          ["Digvijay Bhadgale", "Event Head", "AIMSA-25/digvijay-bhadgale-2025-26.png"],
+          ["Adinna Thaware", "Design Head", "AIMSA-25/adinna-thaware-2025-26.png"],
+          ["Siddhika Pujari", "Marketing and Sponsorship Head", "AIMSA-25/siddhika-pujari-2025-26.png"],
+          ["Ananya Rajankar", "Social Media Head", "AIMSA-25/ananya-rajankar-2025-26.png"],
+          ["Parth Kathane", "Event Head", "AIMSA-25/parth-kathane-2025-26.png"]
+        ],
+        "gfg-grid-24": [
+          ["Pratham Mali", "President", "AIMSA-24/pratham-mali-2024-25.webp"],
+          ["Sagar Karatagi", "Vice President", "AIMSA-24/soham-mhatre-2024-25.webp"],
+          ["Soham Mhatre", "Secretary", "AIMSA-24/soham-mhatre-2024-25.webp"],
+          ["Felina Mathew", "Secretary", "AIMSA-24/felina-mathew-2024-25.webp"],
+          ["Tejas Ubale", "Treasurer", "AIMSA-24/tejas-ubale-2024-25.webp"],
+          ["Namish Arora", "Treasurer", "AIMSA-24/namish-arora-2024-25.webp"],
+          ["Harshal Mali", "Technical Head", "AIMSA-24/harshal-mali-2024-25.webp"],
+          ["Atharva Kamtalwar", "Technical Head", "AIMSA-24/atharva-kamtalwar-2024-25.webp"],
+          ["Rutuj Dhongade", "Technical Head", "AIMSA-24/rutuj-dhongade-2024-25.webp"],
+          ["Anushka Patil", "Technical Head", "AIMSA-24/anushka-patil-2024-25.webp"],
+          ["Khelesh Patil", "Events Head", "AIMSA-24/khelesh-patil-2024-25.webp"],
+          ["Saniya Thigale", "Events Head", "AIMSA-24/saniya-thigale-2024-25.webp"],
+          ["Pragati Hinge", "Design head", "AIMSA-24/pragati-hinge-2024-25.webp"],
+          ["Tejashree Chougule", "Design head", "AIMSA-24/tejashree-chougule-2024-25.webp"],
+          ["Arya Singh", "Social Media Head", "AIMSA-24/arya-singh-2024-25.webp"],
+          ["Harsh Vahal", "Social Media Head", "AIMSA-24/harsh-vahal-2024-25.webp"],
+          ["Supriya Baride", "Social Media Head", "AIMSA-24/supriya-baride-2024-25.webp"],
+          ["Swetank Raut", "Social Media and Photography Head", "AIMSA-24/swetank-raut-2024-25.webp"],
+          ["Bhavesh Pagare", "Photography Head", "AIMSA-24/bhavesh-pagare-2024-25.webp"],
+          ["Yukta Joshi", "Marketing and Publicity Head", "AIMSA-24/yukta-joshi-2024-25.webp"],
+          ["Sushant Kabra", "Marketing and Publicity Head", "AIMSA-24/sushant-kabra-2024-25.webp"],
+          ["Siddhesh Pohare", "Marketing and Publicity Head", "AIMSA-24/siddhesh-pohare-2024-25.webp"],
+          ["Pranav Jagtap", "Marketing and Sponsorship Head", "AIMSA-24/pranav-jagtap-2024-25.webp"],
+          ["Nishka Salunkhe", "Membership Chairperson", "AIMSA-24/nishka-salunkhe-2024-25.webp"],
+          ["Parth Chitale", "Membership Chairperson", "AIMSA-24/parth-chitale-2024-25.webp"]
+        ],
+        "gfg-grid-22": [
+          ["Gautam Bhagat", "President", "GeeksforGeeks/gautam-bhagat.webp"],
+          ["Atharv Powalkar", "Vice President", "GeeksforGeeks/atharv-powalkar.webp"],
+          ["Pranav Kale", "Technical Head", "GeeksforGeeks/pranav-kale.webp"],
+          ["Yash Sonar", "Co-Technical Head", "GeeksforGeeks/yash-sonar.webp"],
+          ["Piyush Agarwal", "Events Head", "GeeksforGeeks/piyush-agarwal.jpg"],
+          ["Koustubh Kulkarni", "Co-Events Head", "GeeksforGeeks/koustubh-kulkarni.webp"],
+          ["Atharva Galne", "Design and Branding Head", "GeeksforGeeks/atharva-galne.jpg"],
+          ["Sayali Jadhao", "Co-Design Head", "GeeksforGeeks/sayali-jadhao.jpg"],
+          ["Sonali Mankare", "Marketing Head", "GeeksforGeeks/sonali-mankare.jpg"],
+          ["Utkarsh Patil", "Co-Marketing Head", "GeeksforGeeks/utkarsh-patil.webp"],
+          ["Santrupti Golhar", "Social Media Head", "GeeksforGeeks/santrupti-golhar.jpg"],
+          ["Vaishnavi Chopade", "Co-Social Media Head", "GeeksforGeeks/vaishnavi-chopade.jpg"],
+          ["Siddhesh Varude", "Public Relations and Outreach", "GeeksforGeeks/siddhesh-varude.webp"],
+          ["Aparna Hatte", "Co-Public Relations and Outreach", "GeeksforGeeks/aparna-hatte.jpg"]
+        ]
+      };
+      Object.entries(DATA).forEach(([id, items]) => {
+        const container = document.getElementById(id);
+        if (!container) return;
+        container.innerHTML = items.map(([name, role, img]) => `
+          <div class="col-lg-3 col-md-4 col-sm-6">
+            <article class="faculty-card profile-card text-center h-100">
+              <div class="profile-photo-wrap">
+                <img class="profile-photo" src="${BASE}${img}" alt="${name}">
+              </div>
+              <h4 class="faculty-card-name">${name}</h4>
+              <p class="faculty-card-desig mb-0">${role}</p>
+            </article>
+          </div>
+        `).join("");
+      });
+    })();
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,590 @@
+<?php
+$pageTitle = 'Student Activities & Events - CSE AI & ML Department | PCCOE';
+$pageDescription = 'Explore vibrant student activities, technical events, workshops & flagship ARTIMAS festival at PCCOE\'s AI & ML Department. Join AiMSA & GFG chapters today!';
+$pageKeywords = 'student activities, ARTIMAS, AiMSA, GeeksforGeeks chapter, technical events, workshops, hackathons, AI ML events, PCCOE';
+?>
+<!DOCTYPE html>
+<html lang="en">
+<?php include __DIR__ . '/partials/head.php'; ?>
+
+<body>
+
+<?php include __DIR__ . '/partials/header.php'; ?>
+
+  <section class="page-header-banner" aria-label="Page Title &amp; Hierarchy">
+    <div class="container">
+      <nav class="breadcrumbs-nav" aria-label="Breadcrumb">
+        <a href="index.php"><i class="fa-solid fa-house-chimney"></i> Home</a>
+        <span class="breadcrumb-sep">/</span>
+        <span>Student Corner</span>
+        <span class="breadcrumb-sep">/</span>
+        <span class="breadcrumb-current">Student Activities</span>
+      </nav>
+      <h1 class="page-title">Student Activities &amp; Events</h1>
+      <p class="page-subtitle">
+        Technical workshops, ARTIMAS flagship symposiums, Higher Studies guidance, Life Skills, NSS, and cultural celebrations.
+      </p>
+    </div>
+  </section>
+
+  <main class="container py-4" id="main-content">
+    <div class="row g-4">
+
+      <aside class="col-lg-3 col-md-4 sidebar-wrapper" aria-label="Department Sitemap Navigation">
+<?php include __DIR__ . '/partials/sidebar.php'; ?>
+      </aside>
+
+      <article class="col-lg-9 col-md-8 page-article">
+
+        <!-- EVENTS GALLERY Carousel -->
+        <section class="content-card">
+          <div class="content-card-header">
+            <h2 class="content-card-title">
+              <i class="fa-solid fa-images" aria-hidden="true"></i> EVENTS GALLERY
+            </h2>
+          </div>
+
+          <div id="eventsGalleryCarousel" class="carousel slide fdp-carousel" data-bs-ride="carousel"
+            aria-label="Events Gallery Carousel">
+            <div class="carousel-inner" id="eventsGalleryInner"></div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#eventsGalleryCarousel" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#eventsGalleryCarousel" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- Recent Event - ARTIMAS 2024 -->
+        <section class="content-card">
+          <div class="content-card-header">
+            <h2 class="content-card-title">
+              <i class="fa-solid fa-star" aria-hidden="true"></i> Recent Event - ARTIMAS 2024
+            </h2>
+            <span class="content-card-badge">1800+ Registrations</span>
+          </div>
+
+          <div class="row g-4 align-items-center">
+            <div class="col-lg-7">
+              <p class="mb-3" style="text-align: justify;">
+                The students’ association of CSE (AI &amp; ML) Department - <b>PCCOE’s AiMSA</b>
+                along with <b>PCCOE’s GFG Pccoe Student Chapter</b> had organized
+                a flagship event <b>“ARTIMAS 2024”</b> from <b>22nd February to 24th February
+                2024</b>. It is an annual technical event with various activities. It help students to enhance
+                their technical and non-technical skills.
+              </p>
+              <p class="fw-semibold mb-2">The Events of ARTIMAS 2024 were:</p>
+              <ol class="mb-3 ps-3">
+                <li>HackMatrix (Hackathon).</li>
+                <li>Neurodrain (Quiz).</li>
+                <li>Adrenaline Rush (VR Gaming)</li>
+                <li>Among Us (in Real Life)</li>
+                <li>Houdini Heist (Escape the Room).</li>
+                <li>Pixel Perfect (Photography Contest).</li>
+              </ol>
+              <span class="aiml-year-badge"><i class="fa-solid fa-users"></i> Total number of Registrations - 1800+</span>
+            </div>
+            <div class="col-lg-5 text-center">
+              <!-- Preserved commented poster from source stud-activities:
+              <img src="assets/images/unused-images/AiMSA/ARTIMAS%202024/POSTERMAIN.webp" width="300px" alt="ARTIMAS">
+              -->
+              <video class="w-100 rounded-3 border bg-dark" height="240" controls muted playsinline>
+                <source src="https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS%202024/trailer.mkv" type="video/mp4">
+              </video>
+            </div>
+          </div>
+        </section>
+
+        <!-- Student Activities by Academic Year -->
+        <section class="content-card">
+          <div class="content-card-header">
+            <h2 class="content-card-title">
+              <i class="fa-solid fa-calendar-days" aria-hidden="true"></i> Student Activities
+            </h2>
+            <span class="content-card-badge">AY 2022-26</span>
+          </div>
+
+          <!-- AY 2025-26 -->
+          <div class="mb-4">
+            <h3 class="h5 fw-bold text-center mb-3" style="color: var(--pccoe-navy-darkest);">Academic Year 2025 - 26</h3>
+            <div class="fdp-meta-box d-flex flex-wrap align-items-center justify-content-between gap-2">
+              <span class="fw-bold">SDW Activities 2025-26 :</span>
+              <a class="pdf-pill-btn" href="assets/pdf/sdw-activities-2025-26.pdf" target="_blank" rel="noopener">
+                <i class="fa-solid fa-file-pdf"></i> Click Here
+              </a>
+            </div>
+          </div>
+
+          <!-- AY 2024-25 -->
+          <div class="mb-4">
+            <h3 class="h5 fw-bold text-center mb-3" style="color: var(--pccoe-navy-darkest);">Academic Year 2024 - 25</h3>
+            <div class="accordion bos-accordion" id="actAy2425Accordion"></div>
+          </div>
+
+          <!-- AY 2023-24 -->
+          <div class="mb-4">
+            <h3 class="h5 fw-bold text-center mb-3" style="color: var(--pccoe-navy-darkest);">Academic Year 2023 - 24</h3>
+            <div class="accordion bos-accordion" id="actAy2324Accordion"></div>
+          </div>
+
+          <!-- AY 2022-23 -->
+          <div>
+            <h3 class="h5 fw-bold text-center mb-3" style="color: var(--pccoe-navy-darkest);">Academic Year 2022 - 23</h3>
+            <div class="accordion bos-accordion" id="actAy2223Accordion"></div>
+          </div>
+
+        </section>
+
+      </article>
+    </div>
+  </main>
+
+<?php include __DIR__ . '/partials/footer.php'; ?>
+
+  <script>
+    (function () {
+      const BASE = "";
+
+      const GALLERY_SLIDES = [
+        "assets/images/AiMSA/ARTIMAS%202024/artimas-neurodrain-round-1-2024.webp",
+        "assets/images/AiMSA/ARTIMAS%202024/artimas-houdini-heist-round-2-2024.webp",
+        "assets/images/AiMSA/ARTIMAS%202024/artimas-hack-matrix-2024-highlight.webp",
+        "assets/images/AiMSA/ARTIMAS%202024/artimas-inauguration-2024.webp",
+        "assets/images/AiMSA/ARTIMAS%202024/artimas-sandeep-jain-2024-01.webp",
+        "assets/images/AiMSA/ARTIMAS/artimas-highlights-01.jpg",
+        "assets/images/AiMSA/ARTIMAS/artimas-highlights-02.jpg",
+        "assets/images/AiMSA/ARTIMAS/artimas-highlights-03.jpg",
+        "assets/images/AiMSA/ARTIMAS/artimas-highlights-04.jpg",
+        "assets/images/Students%20Activities/Build%20Your%20Own%20Website/website-workshop-highlight-2023.jpeg",
+        "assets/images/Students%20Activities/Tree%20Plantation/tree-plantation-highlight-2023.jpeg",
+        "assets/images/Students%20Activities/student-activities-highlight-01.jpg",
+        "assets/images/Students%20Activities/python-data-science-highlight-2022.jpg",
+        "assets/images/Students%20Activities/student-activities-highlight-2023.jpeg",
+        "assets/images/Students%20Activities/healthcare-ai-highlight-2022.jpg"
+      ];
+
+      const galleryInner = document.getElementById("eventsGalleryInner");
+      if (galleryInner) {
+        galleryInner.innerHTML = GALLERY_SLIDES.map((p, idx) => `
+          <div class="carousel-item${idx === 0 ? " active" : ""}">
+            <img src="${BASE}${p}" class="d-block w-100" alt="Student Activity Highlight ${idx + 1}"
+              data-lightbox-src="${BASE}${p}"
+              data-lightbox-caption="Student Activities &amp; ARTIMAS Gallery - Photo ${idx + 1}">
+          </div>
+        `).join("");
+      }
+
+      function renderGallery(imgs, caption) {
+        if (!imgs || !imgs.length) return "";
+        return `<div class="aiml-gallery-grid mb-3">` + imgs.map((p, i) => `
+          <figure class="aiml-gallery-card">
+            <img src="${BASE}${p}" alt="${caption} photo ${i + 1}"
+              data-lightbox-src="${BASE}${p}"
+              data-lightbox-caption="${caption}">
+          </figure>
+        `).join("") + `</div>`;
+      }
+
+      function renderSubEvents(subEvents) {
+        return subEvents.map(ev => `
+          <div class="fdp-meta-box mb-3">
+            <div class="row g-3 align-items-center">
+              <div class="col-md-4 text-center">
+                <figure class="aiml-gallery-card m-0">
+                  <img src="${BASE}${ev.img}" alt="${ev.name}"
+                    data-lightbox-src="${BASE}${ev.img}"
+                    data-lightbox-caption="${ev.name}">
+                </figure>
+              </div>
+              <div class="col-md-8">
+                <p class="mb-3" style="text-align: justify;">${ev.desc}</p>
+                <div class="row g-2 text-center">
+                  <div class="col-4">
+                    <div class="p-2 rounded border bg-white">
+                      <div class="small text-muted">Registrations</div>
+                      <div class="fw-bold fs-5">${ev.reg}</div>
+                      <div class="small text-muted">Students</div>
+                    </div>
+                  </div>
+                  <div class="col-4">
+                    <div class="p-2 rounded border bg-white">
+                      <div class="small text-muted">Rounds</div>
+                      <div class="fw-bold">${ev.rounds}</div>
+                    </div>
+                  </div>
+                  <div class="col-4">
+                    <div class="p-2 rounded border bg-white">
+                      <div class="small text-muted">Prize Pool</div>
+                      <div class="fw-bold">${ev.prize}</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        `).join("");
+      }
+
+      const AY_24_25 = [
+        {
+          title: "Session Higher Studies Cell - Placement and Higher study opportunities through GATE and other competitive exam",
+          open: true,
+          imgs: [
+            "assets/images/Students%20Activities/Higher-Studies-Cell-Session/Placement%20opportunities%20through%20gate/gate-higher-studies-2024-01.webp",
+            "assets/images/Students%20Activities/Higher-Studies-Cell-Session/Placement%20opportunities%20through%20gate/gate-higher-studies-2024-02.webp"
+          ],
+          body: `<b>Higher studies Cell of department</b> has conducted session on <b>“Placement and Higher study opportunities through GATE and other competitive exam ”</b> by <b>Mr. Paresh Gugale from Imperial Institute of Excellence</b> , for CSE (AI &amp; ML) Students on <b>24th September 2024</b>`
+        },
+        {
+          title: "Session - “Preparing for a job in computer science - Industry Expectation”",
+          imgs: [
+            "assets/images/Students%20Activities/Prepairing%20for%20job/preparing-for-computer-science-jobs-2024-01.webp",
+            "assets/images/Students%20Activities/Prepairing%20for%20job/preparing-for-computer-science-jobs-2024-02.webp",
+            "assets/images/Students%20Activities/Prepairing%20for%20job/preparing-for-computer-science-jobs-2024-03.webp"
+          ],
+          body: `<b>AiMSA &amp; GFG Student Chapter of Department of CSE (AI &amp; ML)</b> successfully organized a Guest session on <b>“Preparing for a job in computer science - Industry Expectation”</b> on Engineer’s day Celebration on 19th September 2024 by <b>Mr. Ajay Deshpande, Senior Director, Icertis Solutions Pvt. Ltd.</b> Pune`
+        },
+        {
+          title: "FixFrenzy | Engineer’s Day",
+          imgs: [
+            "assets/images/Students%20Activities/Fixfrenzy/fixfrenzy-2024-01.webp",
+            "assets/images/Students%20Activities/Fixfrenzy/fixfrenzy-2024-02.webp"
+          ],
+          body: `<b>GFG Student Chapter of Department of CSE (AI &amp; ML)</b> successfully organized <b>“FixFrenzy” event on Engineer’s day</b> celebration 19th september 2024`
+        },
+        {
+          title: "Mindshot | Engineer’s Day",
+          imgs: [
+            "assets/images/Students%20Activities/Mindshot/mindshot-2024-01.webp",
+            "assets/images/Students%20Activities/Mindshot/mindshot-2024-02.webp"
+          ],
+          body: `<b>AiMSA Team of Department of CSE (AI &amp; ML)</b> successfully organized <b>“Mindshot” event on Engineer’s day</b> celebration 19th september 2024`
+        },
+        {
+          title: "Teachers' Day Celebration",
+          imgs: [
+            "assets/images/Students%20Activities/Teachers%20day/teachers-day-2024-01.webp",
+            "assets/images/Students%20Activities/Teachers%20day/teachers-day-2024-02.webp",
+            "assets/images/Students%20Activities/Teachers%20day/teachers-day-2024-03.webp",
+            "assets/images/Students%20Activities/Teachers%20day/teachers-day-2024-04.webp"
+          ],
+          body: `<b>AiMSA &amp; GFG Chapter of of CSE (AI &amp; ML) Department</b> organized a heartwarming <b>“Teachers' Day Celebration” on September 5th , 2024,</b> to honor the dedicated <b>Teaching and Non-teaching staff.</b>`
+        },
+        {
+          title: "Session - Future of Technology and Generative AI",
+          imgs: [
+            "assets/images/Students%20Activities/Future%20of%20Technology/future-of-technology-generative-ai-2024-01.webp",
+            "assets/images/Students%20Activities/Future%20of%20Technology/future-of-technology-generative-ai-2024-02.webp"
+          ],
+          body: `<b>AiMSA &amp; GFG Student Chapter of Department of CSE (AI &amp; ML)</b> successfully organized a Guest session on <b>“Future of Technology &amp; Generative AI”</b> in the Induction program of AiMSA &amp; GFG Student Chapter on <b>29th August 2024 by Mr. Hemant Selmokar , Delivery Manager , Infosys Pune</b>`
+        },
+        {
+          title: 'Session - "Menstrual Hygiene and Personality Development"',
+          imgs: [
+            "assets/images/Students%20Activities/Menstrual%20hygine/menstrual-hygiene-personality-development-2024-01.webp",
+            "assets/images/Students%20Activities/Menstrual%20hygine/menstrual-hygiene-personality-development-2024-02.webp"
+          ],
+          body: `A session on <b>"Menstrual Hygiene and Personality Development"</b> in collaboration with <b>Whisper's Campus Connect initiative organized on 28th August 2024</b> for the Girl students of PCCoE`
+        },
+        {
+          title: "Candle March Organised by NSS Pccoe",
+          imgs: [
+            "assets/images/Students%20Activities/Candle%20march/nss-candle-march-2024-01.webp",
+            "assets/images/Students%20Activities/Candle%20march/nss-candle-march-2024-02.webp"
+          ],
+          body: `<b>Candle March to raise awareness about sexual harassment and advocate for a safer, more respectful campus environment</b> organized by <b>NSS Team at Pimpri Chinchwad College of Engineering, Pune on 27th August 2024</b><br><br><b>Student Coordinator: Mr. Hari Padalwar , CSE (AI &amp; ML) Department<br>Faculty Coordinator: Prof. Pallavi Nikumbh (Dhade), CSE (AI &amp; ML) Department</b>`
+        },
+        {
+          title: "Full day workshop on “Learn Generative AI” - Joint initiative of Capgemini, SAP & Edubridge learning",
+          imgs: [
+            "assets/images/Students%20Activities/Learning%20Generative%20ai/generative-ai-workshop-2024-01.webp",
+            "assets/images/Students%20Activities/Learning%20Generative%20ai/generative-ai-workshop-2024-02.webp"
+          ],
+          body: `<b>Department of CSE (AI &amp; ML)</b> Conducted the Full day <b>workshop on “Learn Generative AI”</b> in association with a <b>joint initiative of Capgemini, SAP &amp; Edubridge learning Pvt. Ltd on 6th August 2024</b> for the students of CSE (AI &amp; ML)`
+        }
+      ];
+
+      const ARTIMAS_2024_EXTRA = renderGallery([
+        "assets/images/AiMSA/ARTIMAS%202024/artimas-sandeep-jain-2024-02.webp",
+        "assets/images/AiMSA/ARTIMAS%202024/artimas-sandeep-jain-2024-01.webp"
+      ], "ARTIMAS 2024 - Mr. Sandeep Jain") +
+      `<p class="mb-4" style="text-align: justify;">On <b>February 24th 2024 , Mr. Sandeep Jain, Founder and CEO of GeeksforGeeks</b>, shared his journey in building GFG. His inspiring tale of overcoming challenges resonated with attendees. The session ended with an engaging Q&amp;A followed by <b>Price Distribution</b> for the Events Conducted in ARTIMAS.</p>` +
+      renderSubEvents([
+        {
+          name: "Hack Matrix",
+          img: "assets/images/AiMSA/ARTIMAS%202024/artimas-hack-matrix-2024.webp",
+          desc: `<b>PCCOE’s GeeksforGeeks Student Chapter</b> hosted a Hackathon named <b>Hack Matrix</b> which was held on <b>17-18 February 2024 and 22-23 February 2024.</b> The event was coordinated by Gautam Bhagat and Atharv Powalkar as a part of their Annual Technical Event named ARTIMAS. The event was organized with the aim to bring people with technical backgrounds together for problem-solving and developing new ideas.`,
+          reg: "280+", rounds: "2", prize: "₹1.5 L"
+        },
+        {
+          name: "Adrenaline Rush",
+          img: "assets/images/AiMSA/ARTIMAS%202024/artimas-adrenaline-rush-2024.webp",
+          desc: `<b>PCCOE’s AiMSA</b> hosted a Gaming Event named <b>Adrenaline Rush</b> which was held on <b>February 22nd and 23rd, 2024.</b> The event was coordinated by Lokesh Kad and Parth Chitale as a part of their Annual Technical Event named ARTIMAS. The event was organized to provide the experience of virtual reality gaming, centered around the wildly popular game, Beat Saber.`,
+          reg: "230+", rounds: "Offline - 2 Days", prize: "Experience"
+        },
+        {
+          name: "Among Us in Real Life",
+          img: "assets/images/AiMSA/ARTIMAS%202024/artimas-among-us-2024.webp",
+          desc: `<b>PCCOE’s AiMSA</b> hosted an event named <b>Among Us in Real Life</b> which was held on <b>22nd February 2024</b>. The event was coordinated by Piyush Agarwal and Minal Azad as a part of their Annual Flagship Event named ARTIMAS. The final round of this event was a real life version of a popular mobile game called Among Us.`,
+          reg: "290+", rounds: "2", prize: "₹7000"
+        },
+        {
+          name: "Houdini Heist",
+          img: "assets/images/AiMSA/ARTIMAS%202024/artimas-houdini-heist-2024.webp",
+          desc: `<b>PCCOE’s AiMSA</b> hosted an Escape room named <b>Houdini Heist</b> which was held on <b>23rd February 2024</b>. The event was coordinated by Piyush Agarwal and Minal Azad as a part of their Annual Flagship Event named ARTIMAS. The final round of this event was an escape room which tests participants’ out-of-the-box thinking capability and problem solving ability.`,
+          reg: "510+", rounds: "3", prize: "Finalists’ Certificates"
+        },
+        {
+          name: "Pixel Perfect",
+          img: "assets/images/AiMSA/ARTIMAS%202024/artimas-pixel-perfect-2024.webp",
+          desc: `<b>PCCOE’s AiMSA</b> hosted a Photography Event named <b>Pixel Perfect</b> which was held from <b>February 17th to 22rd, 2024</b>. The event was coordinated by Anurag Karpe, Harshad Gholve, Tushar Mahajan and Swetank Raut as a part of their Annual Technical Event named ARTIMAS. The event was organized to provide a medium to showcase the storytelling skills and creativity using Photography.`,
+          reg: "230+", rounds: "1", prize: "₹1500"
+        },
+        {
+          name: "Neurodrain",
+          img: "assets/images/AiMSA/ARTIMAS%202024/artimas-neurodrain-2024.webp",
+          desc: `<b>PCCOE’s AiMSA</b> hosted a Quiz named <b>Neurodrain</b> which was held on <b>23rd February 2024</b>. The event was coordinated by Soham Narsale and Sayali Jadhao as a part of their Annual Technical Event named ARTIMAS. The event was organized with the aim to test the general knowledge of the participants in the fields of Artificial Intelligence (AI), Machine Learning (ML) and Data Structures.`,
+          reg: "270+", rounds: "2", prize: "₹4500"
+        }
+      ]);
+
+      const AY_23_24 = [
+        {
+          title: "Flagship Event of AiMSA - ARTIMAS 2024",
+          customHtml: ARTIMAS_2024_EXTRA
+        },
+        {
+          title: "Session Higher Studies Cell - MBA As a career after Engineering By TIME Institutes",
+          imgs: [
+            "assets/images/Students%20Activities/Higher-Studies-Cell-Session/mba-careers-session-2024-01.webp",
+            "assets/images/Students%20Activities/Higher-Studies-Cell-Session/mba-careers-session-2024-02.webp"
+          ],
+          body: `<b>Higher studies Cell of department</b> has conducted session on <b>“MBA As a career after Engineering”</b> by TIMES Institutes for CSE (AI &amp; ML) Students on <b>16th Feb 2024</b>.`
+        },
+        {
+          title: "Pccoe GFG Chapter - Three90 Challenge Kiosk",
+          imgs: [
+            "assets/images/Students%20Activities/3_90/gfg-three90-kiosk-2024-01.webp",
+            "assets/images/Students%20Activities/3_90/gfg-three90-kiosk-2024-02.webp"
+          ],
+          body: `<b>PCCOE’s GFG Chapter </b>of Department of CSE (AI &amp; ML) successfully conducted the <b>Three90 Challenge Kiosk</b> <b> on 24th January 2024</b> The event aimed to promote upskilling through <b>GeeksforGeeks</b> courses at a 90% discount. Quiz questions were asked to participants and goodies were provided to the participants and winners. In this event participants actively collaborated, enhancing the event's learning environment.`
+        },
+        {
+          title: "Session Higher Studies Cell - International Research Internships and Placement and Higher Studies",
+          imgs: [
+            "assets/images/Students%20Activities/Higher-Studies-Cell-Session/international-research-internships-2024-01.webp",
+            "assets/images/Students%20Activities/Higher-Studies-Cell-Session/international-research-internships-2024-02.webp"
+          ],
+          body: `<b>Higher studies Cell of department</b> has conducted session on <b>“International Research Internships and Opportunities”</b> by <b>Dr. Ujjwal Baid, P.hD, Assistant Research Professor</b> at Indiana University, USA , Also a session on <b>“Placement and Higher study opportunities through GATE and other competitive exam”</b> by <b>Mr. Paresh Gugale</b> from Imperial Institute , for CSE (AI &amp; ML) Students on <b>9th January 2024</b>.`
+        },
+        {
+          title: "Session - AI in Radiology",
+          imgs: [
+            "assets/images/Students%20Activities/Ai%20in%20Radiology/ai-in-radiology-2023-01.jpg",
+            "assets/images/Students%20Activities/Ai%20in%20Radiology/ai-in-radiology-2023-02.jpg",
+            "assets/images/Students%20Activities/Ai%20in%20Radiology/ai-in-radiology-2023-03.jpg",
+            "assets/images/Students%20Activities/Ai%20in%20Radiology/ai-in-radiology-2023-04.jpg",
+            "assets/images/Students%20Activities/Ai%20in%20Radiology/ai-in-radiology-2023-05.jpg",
+            "assets/images/Students%20Activities/Ai%20in%20Radiology/ai-in-radiology-2023-06.jpg"
+          ],
+          body: `<b>Team AIMSA (Artificial Intelligence and Machine learning Student’s Association) </b>of Department of CSE (AI &amp; ML) successfully celebrated <b>Engineer’s day on 15th September 2023</b>. On this occasion of Engineer’s day , we have invited <b>Dr. Abhijit Pawar, Director of Nucleus Diagnostics and Medimap Healthcare as an esteemed guest</b> in the field of Radiology who gave us an informative talk on the use of <b>“AI in Radiology.”</b>`
+        },
+        {
+          title: 'Presentations on "AI tools used in the industry and Chandrayan - 3" | Engineer’s Day',
+          imgs: [
+            "assets/images/Students%20Activities/Ai%20tools/ai-tools-chandrayaan-3-2023-01.jpg",
+            "assets/images/Students%20Activities/Ai%20tools/ai-tools-chandrayaan-3-2023-02.jpg"
+          ],
+          body: `<b>Team AIMSA (Artificial Intelligence and Machine learning Student’s Association)</b> of Department of CSE (AI &amp; ML) successfully conducted an activity on <b>“AI tools used in the industry and Chandrayan -3”</b> on the Engineer’s day 15th Sept 2023. Many teams from Institute has participated in the activity.`
+        },
+        {
+          title: "Teacher's Day Celebration",
+          imgs: [
+            "assets/images/Students%20Activities/gfg%20induction/teachers-day-2023-01.jpg",
+            "assets/images/Students%20Activities/gfg%20induction/teachers-day-2023-02.jpg"
+          ],
+          body: `Team <b>AiMSA</b> and <b>GFG</b> organized an event on <b>5th September 2023</b> in honor of <b>Teacher's Day.</b> Teacher's Day celebration was a touching tribute to our educators, featuring <b>warm messages</b>, a heartfelt <b>video greeting</b>, and a fun <b>'Guess the Link' game</b>. The highlight was a moving <b>musical performance</b>, symbolizing the enduring bond between teachers and students, showcasing their profound impact on our lives.`
+        },
+        {
+          title: "Webinar on Resume Building",
+          imgs: [
+            "assets/images/Students%20Activities/resume%20building/resume-building-webinar-2023-01.png",
+            "assets/images/Students%20Activities/resume%20building/resume-building-webinar-2023-02.png"
+          ],
+          body: `<b>GeeksForGeeks Student Chapter</b> of our college organized a highly successful webinar on the topic of <b>"Resume Building."</b> The distinguished speaker for the webinar was from GeeksforGeeks <b>“Mr. Chirag Vaishnav,”</b> that took place on <b>16th September 2023 from 3:00 PM to 4:00 PM.</b>`
+        },
+        {
+          title: "Photography Cell Workshop - Pixel Perfect",
+          imgs: [
+            "assets/images/Students%20Activities/Photography-Cell-Workshop/pixel-perfect-photography-workshop-2023-01.jpg",
+            "assets/images/Students%20Activities/Photography-Cell-Workshop/pixel-perfect-photography-workshop-2023-02.jpg",
+            "assets/images/Students%20Activities/Photography-Cell-Workshop/pixel-perfect-photography-workshop-2023-03.jpg",
+            "assets/images/Students%20Activities/Photography-Cell-Workshop/pixel-perfect-photography-workshop-2023-04.jpg",
+            "assets/images/Students%20Activities/Photography-Cell-Workshop/pixel-perfect-photography-workshop-2023-05.jpg"
+          ],
+          body: `The Photography Cell of the AiMSA conducted a workshop on <b>PixelPerfect on 25th August 2023</b> for the registered candidates. The speakers for this workshop were the Photography Cell Incharges Anurag Karpe, Harshad Golve and Tushar Mahajan`
+        },
+        {
+          title: "Higher Studies Cell Session",
+          imgs: [
+            "assets/images/Students%20Activities/Higher-Studies-Cell-Session/study-abroad-scholarships-2023-01.jpg",
+            "assets/images/Students%20Activities/Higher-Studies-Cell-Session/study-abroad-scholarships-2023-02.jpg"
+          ],
+          body: `The <b>Higher Studies Cell of the AiMSA</b> conducted a session on <b>100% scholarship to study abroad</b> by Mr. Subhash Pol ,Business Development Manager at Edwise International on <b>17th August 2023</b>`
+        }
+      ];
+
+      const ARTIMAS_2023_EXTRA = `
+        <div class="text-center mb-3">
+          <!-- Preserved commented poster from source ARTIMAS 2023:
+          <img src="assets/images/unused-images/AiMSA/ARTIMAS%202024/POSTERMAIN.webp" width="300px" alt="ARTIMAS">
+          -->
+          <video class="rounded-3 border bg-dark" style="max-width: 700px; width: 100%;" height="240" controls muted playsinline>
+            <source src="${BASE}assets/images/AiMSA/ARTIMAS/final%20bts.mp4" type="video/mp4">
+          </video>
+          <p class="fw-bold mt-2 mb-0">ARTIMAS 2023</p>
+        </div>` +
+        renderSubEvents([
+          {
+            name: "Hack Matrix (ARTIMAS 2023)",
+            img: "assets/images/AiMSA/ARTIMAS/artimas-hack-matrix-2023.jpeg",
+            desc: `PCCOE AiMSA, hosted an AI-based hackathon named <b>"Hack Matrix"</b> coordinated by Atharva Joshi, Parth Halwane and Prathmesh Kolekar as part of their Annual Technical Event named "ARTIMAS" . The hackathon comprised two rounds, the first being online and the second being offline. Participation was accepted in Teams (3-4 members per team). The objective of the hackathon was to create a chatbot which could perform basic tasks like answering questions by Round 1 and then advanced tasks like text detection by Round 2.`,
+            reg: "69", rounds: "2", prize: "₹7500"
+          },
+          {
+            name: "Adrenaline Rush (ARTIMAS 2023)",
+            img: "assets/images/AiMSA/ARTIMAS/artimas-adrenaline-rush-2023.jpeg",
+            desc: `CSE (AI&amp;ML) Department's student association (AiMSA), hosted an AI-based gaming competition named <b>"Adrenaline Rush"</b> consisting the game Valorant coordinated by Lokesh Kad, Kartik Jagtap and Ayush Dongardive as part of their Annual Technical Event named "ARTIMAS". Valorant is a team-based tactical first-person shooter game that has gained popularity in the esports community. The competition consisted of two rounds, the first being online and the second being offline`,
+            reg: "130", rounds: "2", prize: "₹7500"
+          },
+          {
+            name: "Cybernetic Visions (ARTIMAS 2023)",
+            img: "assets/images/AiMSA/ARTIMAS/artimas-cybernetic-visions-2023.jpeg",
+            desc: `<b>Cybernetic</b> Visions is a poster-making competition organized by PCCOE’s AiMSA and the event coordinators were Om Bhavsar and Tushar Garad. The competition was designed to showcase the creative talents of participants in the field of cybernetics. This event was held in two rounds, where participants were given specific topics to create a poster on.`,
+            reg: "80", rounds: "2", prize: "₹1950"
+          },
+          {
+            name: "Houdini Heist (ARTIMAS 2023)",
+            img: "assets/images/AiMSA/ARTIMAS/artimas-houdini-heist-2023.jpeg",
+            desc: `The PCCOE AiMSA's annual technical flagship event "ARTIMAS" featured an exciting and challenging escape room challenge called <b>"Houdini Heist"</b>, coordinated by Piyush Agarwal, Shubham Singh, and Parth Singhal, where teams of three participated in multiple rounds, including an aptitude test and a buzzer round called "Guess the Link," before being locked in three separate rooms simultaneously for the final round, where they had to work together to find clues, solve some puzzles and riddles and escape within an hour to win.`,
+            reg: "378", rounds: "3", prize: "Finalists’ Certificates"
+          },
+          {
+            name: "Pixel Perfect (ARTIMAS 2023)",
+            img: "assets/images/AiMSA/ARTIMAS/artimas-pixel-perfect-2023.jpeg",
+            desc: `CSE (AI&amp;ML) Department student association (AiMSA), hosted a photography competition named <b>"Pixel Perfect"</b> coordinated by Harshad Gholve, Anurag Karpe and Tushar Mahajan as part of their Annual Technical Event named "ARTIMAS". The Pixel Perfect comprised one round, which was online`,
+            reg: "124", rounds: "1", prize: "₹1950"
+          },
+          {
+            name: "Neurodrain (ARTIMAS 2023)",
+            img: "assets/images/AiMSA/ARTIMAS/artimas-neurodrain-2023.jpeg",
+            desc: `PCCOE AiMSA hosted a Quiz named <b>"Neurodrain"</b> which was held on 17th April 2023. The event was coordinated by Soham Narsale as a part of their Annual Technical Event named ARTIMAS. The event was organized with the aim to test the general knowledge of the participants in the fields of Artificial Intelligence (AI), Machine Learning (ML) and Data Structures.`,
+            reg: "137", rounds: "2", prize: "₹4500"
+          }
+        ]);
+
+      const AY_22_23 = [
+        {
+          title: "Flagship Event of AiMSA - ARTIMAS 2023",
+          customHtml: ARTIMAS_2023_EXTRA
+        },
+        {
+          title: "One day workshop - Build Your Own Website",
+          imgs: [
+            "assets/images/Students%20Activities/Build%20Your%20Own%20Website/build-your-own-website-2023-01.jpeg",
+            "assets/images/Students%20Activities/Build%20Your%20Own%20Website/build-your-own-website-2023-02.jpeg",
+            "assets/images/Students%20Activities/Build%20Your%20Own%20Website/build-your-own-website-2023-03.jpeg"
+          ],
+          body: `Our students and faculty has successfully conducted the workshop on "Build Your Own Website" on 11th March 2023 for non-teaching faculty of various departments of PCCOE and outside institutions. Total 40+ participants are benefitted from this workshop. Few participants from other institues has attended and learnt how to build their own website`
+        },
+        {
+          title: "Industry expert session - Impact of AI & ML on Future of Healthcare",
+          imgs: [
+            "assets/images/Students%20Activities/Impact%20of%20AI%20%26%20ML%20on%20Future%20of%20Healthcare/ai-ml-healthcare-2022-01.jpg",
+            "assets/images/Students%20Activities/Impact%20of%20AI%20%26%20ML%20on%20Future%20of%20Healthcare/ai-ml-healthcare-2022-02.jpg",
+            "assets/images/Students%20Activities/Impact%20of%20AI%20%26%20ML%20on%20Future%20of%20Healthcare/ai-ml-healthcare-2022-03.jpg"
+          ],
+          body: `Guest Session on "Impact of AI &amp; ML on Future of Healthcare" by Mrs Manisha Mantri, Joint Director, CDAC, Pune on 12th December 2022 at induction program of Student Association of CSE (AI &amp; ML) Department, PCCoE, Pune.`
+        },
+        {
+          title: "Two days workshop - Python for Data science",
+          imgs: [
+            "assets/images/Students%20Activities/Python%20for%20Data%20science/python-data-science-2022-01.jpg",
+            "assets/images/Students%20Activities/Python%20for%20Data%20science/python-data-science-2022-02.jpg",
+            "assets/images/Students%20Activities/Python%20for%20Data%20science/python-data-science-2022-03.jpg"
+          ],
+          body: `Two days workshop on “Python for Data science” by Mr. Vivek Deshpande and team from AI Adventures solution Pvt Ltd. Pune from 6th - 7th October 2022 for the students of S.Y.B.Tech CSE (AI &amp; ML)`
+        },
+        {
+          title: "Five days Bootcamp - Demystifying the Secret to Coding with Data and Storage Structures",
+          imgs: [
+            "assets/images/Students%20Activities/Demystifying%20the%20Secret%20to%20Coding%20with%20Data%20and%20Storage%20Structures/coding-data-structures-bootcamp-2022-01.jpg",
+            "assets/images/Students%20Activities/Demystifying%20the%20Secret%20to%20Coding%20with%20Data%20and%20Storage%20Structures/coding-data-structures-bootcamp-2022-02.jpg"
+          ],
+          body: `Five days Boot Camp on “Demystifying the Secret to Coding with Data and Storage Structures” by Prof. Anuradha Laxminarayan from Magnus Pvt Ltd. Pune dated 7th - 11th November 2022 for the students of S.Y.B.Tech CSE (AI &amp; ML)`
+        },
+        {
+          title: "Activity under Life Skills course - CPR Training",
+          imgs: [
+            "assets/images/Students%20Activities/CPR%20Training/cpr-training-2023-01.jpg",
+            "assets/images/Students%20Activities/CPR%20Training/cpr-training-2023-02.jpg",
+            "assets/images/Students%20Activities/CPR%20Training/cpr-training-2023-03.jpg"
+          ],
+          body: `Department of CSE (AI&amp;ML), Pimpri Chinchwad College of Engineering , Pune organized Expert session on <b>“CPR Training”</b> for S.Y.B.Tech students on 12th April 2023 in association with Lions club, under Life Skills Course activity . All the students enthusiastically participated in the session. They elaborated to students on CPR Guidelines, Actions and Precautions to be taken while giving CPR, Demo and Practice given on a dummy Body, many other topics related to essential life saving Activities. The session and live demo was really useful for the students. The session was conducted by Dr Sonali Vazarkar, M.B.B.S ,D.A. F.C.P.S anaesthesia, Private practising anaesthesiologist and by Dr Madhuri Ingole, Freelancer anaesthetist, also attached to Niramay hospital as a consultant.`
+        },
+        {
+          title: "Activity under Life Skills course - Organic Farming",
+          imgs: [
+            "assets/images/Students%20Activities/Organic%20Farming/organic-farming-2023-01.jpg",
+            "assets/images/Students%20Activities/Organic%20Farming/organic-farming-2023-02.jpg",
+            "assets/images/Students%20Activities/Organic%20Farming/organic-farming-2023-03.jpg"
+          ],
+          body: `Department of CSE (AI&amp;ML), Pimpri Chinchwad College of Engineering , Pune organized Expert session on <b>“Organic Farming”</b> for S.Y.B.Tech students on 21st April, 2023 in association with Lions club, under life skill event . The session was delivered by Mr Ganesh Bora, Software Engineer, Director at Rotary club of Walhekarwadi. <br>All the students enthusiastically participated in the session. He elaborated to students on Compost fertilizer, Procedure to Prepare Compost and Benefits after using Compost, Global Warming many other topics related to essential Soil conservation.`
+        },
+        {
+          title: "Activity under Life Skills course - Tree plantation",
+          imgs: [
+            "assets/images/Students%20Activities/Tree%20Plantation/WhatsApp%20Unknown%202023-03-30%20at%2011.56.46%20PM/tree-plantation-2023-01.jpeg",
+            "assets/images/Students%20Activities/Tree%20Plantation/tree-plantation-2023-02.jpeg",
+            "assets/images/Students%20Activities/Tree%20Plantation/WhatsApp%20Unknown%202023-03-30%20at%2011.56.46%20PM/tree-plantation-2023-03.jpeg"
+          ],
+          body: `The department has successfully conducted "Tree plantation" activity under Life Skills course on 30th March 2023.`
+        }
+      ];
+
+      function mountAccordion(containerId, prefix, items) {
+        const el = document.getElementById(containerId);
+        if (!el) return;
+        el.innerHTML = items.map((item, idx) => {
+          const hId = `${prefix}H${idx}`;
+          const bId = `${prefix}B${idx}`;
+          const isOpen = !!item.open;
+          const inner = item.customHtml || (renderGallery(item.imgs, item.title) + `<p class="mb-0" style="text-align: justify;">${item.body}</p>`);
+          return `
+            <div class="accordion-item">
+              <h4 class="accordion-header" id="${hId}">
+                <button class="accordion-button${isOpen ? "" : " collapsed"}" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#${bId}" aria-expanded="${isOpen}" aria-controls="${bId}">
+                  ${item.title}
+                </button>
+              </h4>
+              <div id="${bId}" class="accordion-collapse collapse${isOpen ? " show" : ""}" aria-labelledby="${hId}"
+                data-bs-parent="#${containerId}">
+                <div class="accordion-body">${inner}</div>
+              </div>
+            </div>
+          `;
+        }).join("");
+      }
+
+      mountAccordion("actAy2425Accordion", "ay24", AY_24_25);
+      mountAccordion("actAy2324Accordion", "ay23", AY_23_24);
+      mountAccordion("actAy2223Accordion", "ay22", AY_22_23);
+    })();
+  </script>
+</body>
+
+</html>

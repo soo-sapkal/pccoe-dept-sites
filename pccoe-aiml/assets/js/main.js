@@ -3,47 +3,6 @@
  * Frontend Interactions, Navigation, Filters & Accessibility Controller
  */
 
-const AIML_PAGES_INDEX = [
-  { title: 'Home', url: 'index.html', category: 'Home', keywords: 'aiml pccoe department home overview news' },
-  { title: 'About Department', url: 'about-department.html', category: 'About us', keywords: 'vision mission peo po pso program highlights quality policy' },
-  { title: 'HOD Desk', url: 'hod-desk.html', category: 'About us', keywords: 'dr anuradha thakare head of department message' },
-  { title: 'Board of Studies', url: 'board-of-studies.html', category: 'About us', keywords: 'bos committee members minutes of meeting mom' },
-  { title: 'Faculty Profile', url: 'faculty-profile.html', category: 'People', keywords: 'professors faculty directory google scholar scopus profile' },
-  { title: 'Admin Staff Profile', url: 'admin-staff-profile.html', category: 'People', keywords: 'technical administrative staff lab assistants' },
-  { title: 'Academic Coordinator', url: 'academic-coordinator.html', category: 'Academics', keywords: 'academic coordinator desk practices' },
-  { title: 'Teaching Learning', url: 'teaching-learning.html', category: 'Academics', keywords: 'pedagogy innovative teaching learning methods' },
-  { title: 'Academic Calendar', url: 'academic-calendar.html', category: 'Academics', keywords: 'semester academic calendar events schedule pdf' },
-  { title: 'Syllabus', url: 'syllabus.html', category: 'Academics', keywords: 'btech curriculum syllabus sy ty final year' },
-  { title: 'Academic Results', url: 'academic-results.html', category: 'Academics', keywords: 'result analysis toppers sgpa cgpa' },
-  { title: 'Co-Teaching Programs with Industry', url: 'co-teaching-programs-with-industry.html', category: 'Academics', keywords: 'industry experts co-teaching sessions' },
-  { title: 'Research and Innovation Coordinator', url: 'research-and-innovation-coordinator.html', category: 'Research', keywords: 'research coordinator sig innovation domains' },
-  { title: 'Research Paper Publication', url: 'research-paper-publication.html', category: 'Research', keywords: 'journal conference papers scopus scholar publications' },
-  { title: 'Book Publication', url: 'book-publication.html', category: 'Research', keywords: 'books book chapters isbn faculty authors' },
-  { title: 'Intellectual Property Rights', url: 'intellectual-property-rights.html', category: 'Research', keywords: 'ipr patents copyrights filed granted' },
-  { title: 'Research Funding', url: 'research-funding.html', category: 'Research', keywords: 'grants research funding agencies' },
-  { title: 'Consultancy / Sponsored Projects', url: 'consultancy-sponsored-projects.html', category: 'Research', keywords: 'consultancy sponsored projects industry grants' },
-  { title: 'Specialized Labs', url: 'specialized-labs.html', category: 'Research', keywords: 'nvidia lab gpu infrastructure workstations' },
-  { title: 'Student Development and Welfare', url: 'student-development-and-welfare.html', category: 'Student Corner', keywords: 'sdw cells nss cultural sports scholarship' },
-  { title: 'AiMSA (Student Association)', url: 'aimsa.html', category: 'Student Corner', keywords: 'aimsa artimas student association team events' },
-  { title: 'GeeksForGeeks Campus Body', url: 'geeksforgeeks-campus-body.html', category: 'Student Corner', keywords: 'gfg geeksforgeeks coding club chapter' },
-  { title: 'Abhyudaya E-Cell', url: 'abhyudaya-e-cell.html', category: 'Student Corner', keywords: 'entrepreneurship startup e-cell abhyudaya' },
-  { title: 'Student Activities', url: 'student-activities.html', category: 'Student Corner', keywords: 'workshops hackathons seminars events' },
-  { title: 'Student Achievement', url: 'student-achievement.html', category: 'Student Corner', keywords: 'awards winners hackathons competitions' },
-  { title: 'AI/ML Pioneer Summit', url: 'ai-ml-pioneer-summit/index.html', category: 'Student Corner', keywords: 'pioneer summit conference research tracks winners' },
-  { title: 'International Neural Network Society (INNS)', url: 'international-neural-network-society.html', category: 'Student Corner', keywords: 'inns neural network society chapter' },
-  { title: 'AAAI Student Chapter', url: 'aaai-student-chapter.html', category: 'Student Corner', keywords: 'aaai student chapter ai community' },
-  { title: 'IEEE CS Chapter', url: 'ieee-cs-chapter.html', category: 'Student Corner', keywords: 'ieee computer society chapter' },
-  { title: 'IEEE CIS Chapter', url: 'ieee-cis-chapter.html', category: 'Student Corner', keywords: 'ieee computational intelligence society chapter' },
-  { title: 'III Coordinator', url: 'iii-coordinator.html', category: 'Industry Interaction', keywords: 'industry institute interaction coordinator' },
-  { title: 'Industry Associations', url: 'industry-associations.html', category: 'Industry Interaction', keywords: 'nvidia quantiphi muks robotics mou collaborations' },
-  { title: 'Industrial Visits', url: 'industrial-visits.html', category: 'Industry Interaction', keywords: 'industrial visit field exposure' },
-  { title: 'Industry Training', url: 'industry-training.html', category: 'Industry Interaction', keywords: 'salesforce quantiphi training bootcamp' },
-  { title: 'Internships', url: 'internships.html', category: 'Industry Interaction', keywords: 'summer internship guidelines permission letters' },
-  { title: 'Placement', url: 'placement.html', category: 'Industry Interaction', keywords: 'placements salary packages recruiters' },
-  { title: 'Student Satisfaction Index', url: 'student-satisfaction-index.html', category: 'Feedback', keywords: 'ssi student satisfaction survey index' },
-  { title: 'Contact', url: 'contact.html', category: 'Contact', keywords: 'contact address phone email inquiry form map' }
-];
-
 function initPortalInteractions() {
   if (window.__pccoePortalInteractionsReady) return;
   window.__pccoePortalInteractionsReady = true;
@@ -57,7 +16,6 @@ function initPortalInteractions() {
   initAccessibility();
   initImageFallbacks();
   initPageTransitions();
-  initGlobalSearch();
   initLightbox();
   initTableFilters();
   initContactForm();
@@ -251,7 +209,7 @@ function initMobileNav() {
   const siteNav = document.querySelector('.site-navigation');
   const toggleBtn = document.querySelector('.mobile-menu-toggle');
   const closeBtn = document.querySelector('.mobile-drawer-close');
-  const navDrawer = document.querySelector('.nav-links-wrapper');
+  const navDrawer = document.getElementById('mobileNavDrawer') || document.getElementById('navLinksWrapper') || document.querySelector('.nav-links-wrapper');
   const navItems = document.querySelectorAll('.nav-item');
 
   if (!toggleBtn || !navDrawer) return;
@@ -337,7 +295,7 @@ function initActiveNavAndSidebar() {
   const lastPart = normParts[normParts.length - 1] || '';
 
   if (!normParts.length || rawPathname.endsWith('/') || lastPart === 'ai-ml-pioneer-summit') {
-    normParts.push('index.html');
+    normParts.push('index.php');
   }
   const currentLastBase = normParts[normParts.length - 1].replace(/\.(html|php)$/i, '');
   const currentParent = (normParts[normParts.length - 2] || '');
@@ -359,7 +317,7 @@ function initActiveNavAndSidebar() {
       });
     }
 
-    // Root-level links (e.g. index.html) must not match inside nested subdirectories like ai-ml-pioneer-summit/
+    // Root-level links (e.g. index.php) must not match inside nested subdirectories like ai-ml-pioneer-summit/
     if (currentParent === 'ai-ml-pioneer-summit') return false;
     return Boolean(hrefLastBase && hrefLastBase === currentLastBase);
   }
@@ -421,7 +379,7 @@ function initActiveNavAndSidebar() {
    7. BACK TO TOP BUTTON
    ========================================================================== */
 function initBackToTop() {
-  const btn = document.querySelector('.back-to-top-btn');
+  const btn = document.getElementById('backToTop') || document.querySelector('.back-to-top-btn');
   if (!btn) return;
 
   window.addEventListener('scroll', () => {
@@ -532,77 +490,46 @@ function initPageTransitions() {
 }
 
 /* ==========================================================================
-   11. GLOBAL SEARCH MODAL (#searchModal, Ctrl+K)
-   ========================================================================== */
-function initGlobalSearch() {
-  const modalEl = document.getElementById('searchModal');
-  const inputEl = document.getElementById('globalSearchInput');
-  const resultsEl = document.getElementById('globalSearchResults');
-  if (!modalEl || !inputEl || !resultsEl || typeof bootstrap === 'undefined') return;
-
-  const modalInstance = bootstrap.Modal.getOrCreateInstance(modalEl);
-
-  function renderResults(query) {
-    const q = query.toLowerCase().trim();
-    const matches = AIML_PAGES_INDEX.filter(p =>
-      !q || p.title.toLowerCase().includes(q) || p.category.toLowerCase().includes(q) || p.keywords.toLowerCase().includes(q)
-    ).slice(0, 12);
-
-    if (!matches.length) {
-      resultsEl.innerHTML = '<div class="text-center text-muted py-4"><i class="fa-solid fa-circle-info me-1"></i> No matching pages found for "' + query.replace(/</g, '&lt;') + '".</div>';
-      return;
-    }
-
-    resultsEl.innerHTML = matches.map(item => `
-      <a href="${item.url}" class="search-result-item">
-        <div>
-          <div class="fw-bold" style="color: var(--pccoe-navy-darkest); font-size: 0.92rem;">${item.title}</div>
-          <div class="small text-muted">${item.url}</div>
-        </div>
-        <span class="search-result-cat">${item.category}</span>
-      </a>
-    `).join('');
-  }
-
-  document.querySelectorAll('.trigger-search-modal').forEach(btn => {
-    btn.addEventListener('click', (e) => {
-      e.preventDefault();
-      renderResults(inputEl.value);
-      modalInstance.show();
-    });
-  });
-
-  modalEl.addEventListener('shown.bs.modal', () => {
-    inputEl.focus();
-    inputEl.select();
-  });
-
-  inputEl.addEventListener('input', () => renderResults(inputEl.value));
-
-  document.addEventListener('keydown', (e) => {
-    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
-      e.preventDefault();
-      renderResults(inputEl.value);
-      modalInstance.show();
-    }
-  });
-}
-
-/* ==========================================================================
-   12. INTERACTIVE LIGHTBOX MODAL (#lightboxModal)
+   11. INTERACTIVE LIGHTBOX MODAL (#lightboxModal)
    ========================================================================== */
 function initLightbox() {
   const modalEl = document.getElementById('lightboxModal');
   const imgEl = document.getElementById('lightboxImage');
   const captionEl = document.getElementById('lightboxCaption');
+  const zoomBtn = document.getElementById('lightboxZoomBtn');
+  const openOrigEl = document.getElementById('lightboxOpenOriginal');
   if (!modalEl || !imgEl || typeof bootstrap === 'undefined') return;
 
   const modalInstance = bootstrap.Modal.getOrCreateInstance(modalEl);
+  let isZoomed = false;
+
+  function setZoom(zoomed) {
+    isZoomed = zoomed;
+    if (zoomed) {
+      imgEl.style.maxHeight = 'none';
+      imgEl.style.width = '150%';
+      imgEl.style.maxWidth = 'none';
+      imgEl.style.cursor = 'zoom-out';
+      if (zoomBtn) zoomBtn.innerHTML = '<i class="fa-solid fa-magnifying-glass-minus me-1"></i> <span>Reset</span>';
+    } else {
+      imgEl.style.maxHeight = '76vh';
+      imgEl.style.width = '';
+      imgEl.style.maxWidth = '';
+      imgEl.style.cursor = 'zoom-in';
+      if (zoomBtn) zoomBtn.innerHTML = '<i class="fa-solid fa-magnifying-glass-plus me-1"></i> <span>Zoom</span>';
+    }
+  }
+
+  if (zoomBtn) {
+    zoomBtn.addEventListener('click', () => setZoom(!isZoomed));
+  }
+  imgEl.addEventListener('click', () => setZoom(!isZoomed));
+  modalEl.addEventListener('hidden.bs.modal', () => setZoom(false));
 
   document.addEventListener('click', (e) => {
     const trigger = e.target.closest('[data-lightbox-src], .aiml-gallery-card');
     if (!trigger) return;
-    if (e.target.closest('a[href]:not([data-lightbox-src])')) return;
+    if (e.target.closest('a[href]:not([data-lightbox-src]), button:not([data-lightbox-src])')) return;
 
     const img = trigger.querySelector('img');
     const src = trigger.getAttribute('data-lightbox-src') || (img ? img.src : '');
@@ -610,9 +537,11 @@ function initLightbox() {
     if (!src) return;
 
     e.preventDefault();
+    setZoom(false);
     imgEl.src = src;
     imgEl.alt = caption || 'Gallery preview';
     if (captionEl) captionEl.textContent = caption || '';
+    if (openOrigEl) openOrigEl.href = src;
     modalInstance.show();
   });
 }

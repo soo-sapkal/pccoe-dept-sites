@@ -1,0 +1,344 @@
+<?php
+$pageTitle = 'IEEE CS PCCOE Pune | Computer Society Activities';
+$pageDescription = 'Discover IEEE Computer Society activities at PCCOE Pune including technical events, coding sessions, innovation, and research programs.';
+$pageKeywords = 'IEEE CS PCCOE, computer society Pune, coding workshops engineering, technical events AI ML, IEEE student activities, software innovation PCCOE, engineering research Pune, technology community';
+?>
+<!DOCTYPE html>
+<html lang="en">
+<?php include __DIR__ . '/partials/head.php'; ?>
+
+<body>
+
+<?php include __DIR__ . '/partials/header.php'; ?>
+
+  <section class="page-header-banner" aria-label="Page Title &amp; Hierarchy">
+    <div class="container">
+      <nav class="breadcrumbs-nav" aria-label="Breadcrumb">
+        <a href="index.php"><i class="fa-solid fa-house-chimney"></i> Home</a>
+        <span class="breadcrumb-sep">/</span>
+        <span>Student Corner</span>
+        <span class="breadcrumb-sep">/</span>
+        <span class="breadcrumb-current">IEEE CS Chapter</span>
+      </nav>
+      <h1 class="page-title">IEEE Computer Society Chapter (IEEE CS)</h1>
+      <p class="page-subtitle">
+        Advancing computer science and engineering through coding challenges, technical symposia, and global IEEE collaboration.
+      </p>
+    </div>
+  </section>
+
+  <main class="container py-4" id="main-content">
+    <div class="row g-4">
+
+      <aside class="col-lg-3 col-md-4 sidebar-wrapper" aria-label="Department Sitemap Navigation">
+<?php include __DIR__ . '/partials/sidebar.php'; ?>
+      </aside>
+
+      <article class="col-lg-9 col-md-8 page-article">
+
+        <!-- Overview & Leadership -->
+        <section class="content-card">
+          <div class="content-card-header">
+            <h2 class="content-card-title">
+              <i class="fa-solid fa-laptop-code" aria-hidden="true"></i> IEEE Computer Society Student Branch Chapter (IEEE CS)
+            </h2>
+            <span class="content-card-badge">IEEE CS</span>
+          </div>
+
+          <p class="mb-4" style="text-align: justify;">
+            IEEE CS is the IEEE Computer Society, the world's leading membership organization for professionals in computer science and technology, dedicated to advancing the field through information sharing, networking, and career development resources.<br>
+            Our PCCOE Student Chapter serves as a bridge between academic learning and industry applications, providing students with opportunities to explore cutting-edge technologies and research in computational intelligence.
+          </p>
+
+          <div class="row g-3 justify-content-center mb-3">
+            <div class="col-md-4 col-sm-6">
+              <article class="faculty-card profile-card text-center h-100">
+                <div class="profile-photo-wrap">
+                  <img class="profile-photo" src="assets/images/faculty/santwana-gudadhe.webp" alt="Dr. Santwana Gudadhe">
+                </div>
+                <h3 class="faculty-card-name">Dr. Santwana Gudadhe</h3>
+                <p class="faculty-card-desig mb-0">IEEE CS Branch Chapter Head</p>
+              </article>
+            </div>
+            <div class="col-md-4 col-sm-6">
+              <article class="faculty-card profile-card text-center h-100">
+                <div class="profile-photo-wrap">
+                  <img class="profile-photo" src="assets/images/AIMSA-26/kshitij-jadhav-2026-27.webp" alt="Kshitij Jadhav">
+                </div>
+                <h3 class="faculty-card-name">Kshitij Jadhav</h3>
+                <p class="faculty-card-desig mb-0">CS Chairperson</p>
+              </article>
+            </div>
+            <div class="col-md-4 col-sm-6">
+              <article class="faculty-card profile-card text-center h-100">
+                <div class="profile-photo-wrap">
+                  <img class="profile-photo" src="assets/images/AIMSA-26/arya-dhumal-2026-27.webp" alt="Arya Dhumal">
+                </div>
+                <h3 class="faculty-card-name">Arya Dhumal</h3>
+                <p class="faculty-card-desig mb-0">CS Vice-Chairperson</p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Preserved commented leadership cards from source ieee-cs:
+          <div style='display:flex;flex-direction:row;flex-wrap:wrap;justify-content:space-evenly;width:100%'>
+            <div class='flex' style='padding:10px align-items:centre' data-aos="fade-down">
+              <div class="flex flex-col">
+                <img class="rounded-full" src="assets/images/unused-images/ieee-cs/ananya-rajankar.png" width="250px" alt="Ananya Rajankar" style="height: 250px;" />
+                <div class="text-center text-md font-semibold mt-2">
+                  <p>Ananya Rajankar</p>
+                  <p>Secretary,  IEEE CS </p>
+                </div>
+              </div>
+            </div>
+            <div class='flex' style='padding:10px align-items:centre' data-aos="fade-down">
+              <div class="flex flex-col">
+                <img class="rounded-full" src="assets/images/unused-images/ieee-cs/om-pangaokar.png" width="250px" alt="Om Pangaokar" style="height: 250px;" />
+                <div class="text-center text-md font-semibold mt-2">
+                  <p>Om Pangaokar</p>
+                  <p>Treasurer,  IEEE CS </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          -->
+        </section>
+
+        <!-- Student Coordinators 2026-2027 -->
+        <section class="content-card">
+          <div class="content-card-header">
+            <h2 class="content-card-title">
+              <i class="fa-solid fa-users-gear" aria-hidden="true"></i> Student Coordinators 2026 - 2027
+            </h2>
+            <span class="content-card-badge">2026 - 2027</span>
+          </div>
+
+          <div class="accordion bos-accordion" id="ieeeCsCoordAccordion">
+            <div class="accordion-item">
+              <h3 class="accordion-header" id="ieeeCsCoordHeading">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#ieeeCsCoordBody" aria-expanded="true" aria-controls="ieeeCsCoordBody">
+                  Student Coordinators 2026 - 2027
+                </button>
+              </h3>
+              <div id="ieeeCsCoordBody" class="accordion-collapse collapse show" aria-labelledby="ieeeCsCoordHeading"
+                data-bs-parent="#ieeeCsCoordAccordion">
+                <div class="accordion-body">
+                  <div class="row g-3 justify-content-center">
+                    <div class="col-md-4 col-sm-6">
+                      <article class="faculty-card profile-card text-center h-100">
+                        <div class="profile-photo-wrap">
+                          <img class="profile-photo" src="assets/images/AIMSA-26/kshitij-jadhav-2026-27.webp" alt="Kshitij Jadhav">
+                        </div>
+                        <h4 class="faculty-card-name">Kshitij Jadhav</h4>
+                        <p class="faculty-card-desig mb-0">CS Chairperson</p>
+                      </article>
+                    </div>
+                    <div class="col-md-4 col-sm-6">
+                      <article class="faculty-card profile-card text-center h-100">
+                        <div class="profile-photo-wrap">
+                          <img class="profile-photo" src="assets/images/AIMSA-26/arya-dhumal-2026-27.webp" alt="Arya Dhumal">
+                        </div>
+                        <h4 class="faculty-card-name">Arya Dhumal</h4>
+                        <p class="faculty-card-desig mb-0">CS Vice-Chairperson</p>
+                      </article>
+                    </div>
+                    <div class="col-md-4 col-sm-6">
+                      <article class="faculty-card profile-card text-center h-100">
+                        <div class="profile-photo-wrap">
+                          <img class="profile-photo" src="assets/images/AIMSA-26/shruti-jahagirdar-2026-27.webp" alt="Shruti Jahagirdar">
+                        </div>
+                        <h4 class="faculty-card-name">Shruti Jahagirdar</h4>
+                        <p class="faculty-card-desig mb-0">CS Secretary</p>
+                      </article>
+                    </div>
+                    <div class="col-md-4 col-sm-6">
+                      <article class="faculty-card profile-card text-center h-100">
+                        <div class="profile-photo-wrap">
+                          <img class="profile-photo" src="assets/images/AIMSA-26/chirag-ferwani-2026-27.webp" alt="Chirag Ferwani">
+                        </div>
+                        <h4 class="faculty-card-name">Chirag Ferwani</h4>
+                        <p class="faculty-card-desig mb-0">CS Technical Head</p>
+                      </article>
+                    </div>
+                    <div class="col-md-4 col-sm-6">
+                      <article class="faculty-card profile-card text-center h-100">
+                        <div class="profile-photo-wrap">
+                          <img class="profile-photo" src="assets/images/AIMSA-26/vrushabh-hirap-2026-27.webp" alt="Vrushabh Hirap">
+                        </div>
+                        <h4 class="faculty-card-name">Vrushabh Hirap</h4>
+                        <p class="faculty-card-desig mb-0">CS Technical Head</p>
+                      </article>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Event 1 -->
+        <section class="content-card">
+          <div class="content-card-header">
+            <h2 class="content-card-title">
+              <i class="fa-solid fa-flag-checkered" aria-hidden="true"></i> 1.) IEEE CS student chapter PCCOE conducted Capture the flag &amp; Capture the Flag 2026 on 24th and 25th Feb 2026
+            </h2>
+            <span class="content-card-badge">24-25 Feb 2026</span>
+          </div>
+
+          <!-- Preserved commented lottie block from source ieee-cs:
+          <div class="col-md-4">
+            <center>
+              <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+              <lottie-player src="https://assets10.lottiefiles.com/packages/lf20_zrqthn6o.json" background="transparent" speed="1" style="width: 300px; height: 300px;" loop autoplay></lottie-player>
+            </center>
+          </div>
+          -->
+
+          <div class="aiml-gallery-grid">
+            <figure class="aiml-gallery-card">
+              <img src="assets/images/ieee-cs/ieee-cs-capture-the-flag-2026-01.jpg" alt="Capture the Flag 2026 Photo 1"
+                data-lightbox-src="assets/images/ieee-cs/ieee-cs-capture-the-flag-2026-01.jpg"
+                data-lightbox-caption="IEEE CS Capture the Flag 2026 - 24th &amp; 25th Feb 2026">
+            </figure>
+            <figure class="aiml-gallery-card">
+              <img src="assets/images/ieee-cs/ieee-cs-capture-the-flag-2026-02.jpg" alt="Capture the Flag 2026 Photo 2"
+                data-lightbox-src="assets/images/ieee-cs/ieee-cs-capture-the-flag-2026-02.jpg"
+                data-lightbox-caption="IEEE CS Capture the Flag 2026 - 24th &amp; 25th Feb 2026">
+            </figure>
+            <figure class="aiml-gallery-card">
+              <img src="assets/images/ieee-cs/ieee-cs-capture-the-flag-2026-03.jpg" alt="Capture the Flag 2026 Photo 3"
+                data-lightbox-src="assets/images/ieee-cs/ieee-cs-capture-the-flag-2026-03.jpg"
+                data-lightbox-caption="IEEE CS Capture the Flag 2026 - 24th &amp; 25th Feb 2026">
+            </figure>
+            <figure class="aiml-gallery-card">
+              <img src="assets/images/ieee-cs/ieee-cs-capture-the-flag-2026-04.jpg" alt="Capture the Flag 2026 Photo 4"
+                data-lightbox-src="assets/images/ieee-cs/ieee-cs-capture-the-flag-2026-04.jpg"
+                data-lightbox-caption="IEEE CS Capture the Flag 2026 - 24th &amp; 25th Feb 2026">
+            </figure>
+            <figure class="aiml-gallery-card">
+              <img src="assets/images/ieee-cs/ieee-cs-capture-the-flag-2026-05.jpg" alt="Capture the Flag 2026 Photo 5"
+                data-lightbox-src="assets/images/ieee-cs/ieee-cs-capture-the-flag-2026-05.jpg"
+                data-lightbox-caption="IEEE CS Capture the Flag 2026 - 24th &amp; 25th Feb 2026">
+            </figure>
+            <figure class="aiml-gallery-card">
+              <img src="assets/images/ieee-cs/ieee-cs-capture-the-flag-2026-06.jpg" alt="Capture the Flag 2026 Photo 6"
+                data-lightbox-src="assets/images/ieee-cs/ieee-cs-capture-the-flag-2026-06.jpg"
+                data-lightbox-caption="IEEE CS Capture the Flag 2026 - 24th &amp; 25th Feb 2026">
+            </figure>
+          </div>
+        </section>
+
+        <!-- Event 2 -->
+        <section class="content-card">
+          <div class="content-card-header">
+            <h2 class="content-card-title">
+              <i class="fa-solid fa-microchip" aria-hidden="true"></i> 2.)IEEE Computer Society SYP TECHXPUNE’25:
+            </h2>
+            <span class="content-card-badge">7 Oct 2025</span>
+          </div>
+
+          <!-- Preserved commented lottie block from source ieee-cs:
+          <div class="col-md-4">
+            <center>
+              <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+              <lottie-player src="https://assets10.lottiefiles.com/packages/lf20_zrqthn6o.json" background="transparent" speed="1" style="width: 300px; height: 300px;" loop autoplay></lottie-player>
+            </center>
+          </div>
+          -->
+
+          <div class="aiml-gallery-grid mb-3">
+            <figure class="aiml-gallery-card">
+              <img src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-01.jpg" alt="SYP TECHXPUNE 25 Photo 1"
+                data-lightbox-src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-01.jpg"
+                data-lightbox-caption="IEEE Computer Society SYP TECHXPUNE'25 - 7th October 2025">
+            </figure>
+            <figure class="aiml-gallery-card">
+              <img src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-02.jpg" alt="SYP TECHXPUNE 25 Photo 2"
+                data-lightbox-src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-02.jpg"
+                data-lightbox-caption="IEEE Computer Society SYP TECHXPUNE'25 - 7th October 2025">
+            </figure>
+            <figure class="aiml-gallery-card">
+              <img src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-03.jpg" alt="SYP TECHXPUNE 25 Photo 3"
+                data-lightbox-src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-03.jpg"
+                data-lightbox-caption="IEEE Computer Society SYP TECHXPUNE'25 - 7th October 2025">
+            </figure>
+            <figure class="aiml-gallery-card">
+              <img src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-04.jpg" alt="SYP TECHXPUNE 25 Photo 4"
+                data-lightbox-src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-04.jpg"
+                data-lightbox-caption="IEEE Computer Society SYP TECHXPUNE'25 - 7th October 2025">
+            </figure>
+            <figure class="aiml-gallery-card">
+              <img src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-05.jpeg" alt="SYP TECHXPUNE 25 Photo 5"
+                data-lightbox-src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-05.jpeg"
+                data-lightbox-caption="IEEE Computer Society SYP TECHXPUNE'25 - 7th October 2025">
+            </figure>
+            <figure class="aiml-gallery-card">
+              <img src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-06.jpg" alt="SYP TECHXPUNE 25 Photo 6"
+                data-lightbox-src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-06.jpg"
+                data-lightbox-caption="IEEE Computer Society SYP TECHXPUNE'25 - 7th October 2025">
+            </figure>
+            <figure class="aiml-gallery-card">
+              <img src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-07.jpg" alt="SYP TECHXPUNE 25 Photo 7"
+                data-lightbox-src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-07.jpg"
+                data-lightbox-caption="IEEE Computer Society SYP TECHXPUNE'25 - 7th October 2025">
+            </figure>
+          </div>
+          <p class="mb-0" style="text-align: justify;">
+            <b>The IEEE Computer Society Student Chapter PCCOE, with IEEE Computer Society Pune and the IEEE Pune Section, successfully organized IEEE Computer Society SYP TECHXPUNE’25 on 7th October 2025 i.e IEEE Day</b>
+          </p>
+        </section>
+
+        <!-- Event 3 -->
+        <section class="content-card">
+          <div class="content-card-header">
+            <h2 class="content-card-title">
+              <i class="fa-solid fa-handshake" aria-hidden="true"></i> 3. IEEE Induction Program:
+            </h2>
+            <span class="content-card-badge">2025-26</span>
+          </div>
+
+          <!-- Preserved commented lottie block from source ieee-cs:
+          <div class="col-md-4">
+            <center>
+              <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+              <lottie-player src="https://assets10.lottiefiles.com/packages/lf20_zrqthn6o.json" background="transparent" speed="1" style="width: 300px; height: 300px;" loop autoplay></lottie-player>
+            </center>
+          </div>
+          -->
+
+          <div class="aiml-gallery-grid mb-3">
+            <figure class="aiml-gallery-card">
+              <img src="assets/images/ieee-cs/ieee-cis-induction-2025-26-01.jpeg" alt="IEEE Induction Program Photo 1"
+                data-lightbox-src="assets/images/ieee-cs/ieee-cis-induction-2025-26-01.jpeg"
+                data-lightbox-caption="IEEE Induction Program 2025-26">
+            </figure>
+            <figure class="aiml-gallery-card">
+              <img src="assets/images/ieee-cs/ieee-cis-induction-2025-26-02.jpeg" alt="IEEE Induction Program Photo 2"
+                data-lightbox-src="assets/images/ieee-cs/ieee-cis-induction-2025-26-02.jpeg"
+                data-lightbox-caption="IEEE Induction Program 2025-26">
+            </figure>
+            <figure class="aiml-gallery-card">
+              <img src="assets/images/ieee-cs/ieee-cis-induction-2025-26-03.jpeg" alt="IEEE Induction Program Photo 3"
+                data-lightbox-src="assets/images/ieee-cs/ieee-cis-induction-2025-26-03.jpeg"
+                data-lightbox-caption="IEEE Induction Program 2025-26">
+            </figure>
+            <figure class="aiml-gallery-card">
+              <img src="assets/images/ieee-cs/ieee-cis-induction-2025-26-04.jpeg" alt="IEEE Induction Program Photo 4"
+                data-lightbox-src="assets/images/ieee-cs/ieee-cis-induction-2025-26-04.jpeg"
+                data-lightbox-caption="IEEE Induction Program 2025-26">
+            </figure>
+          </div>
+          <p class="mb-0" style="text-align: justify;">
+            <b>IEEE Computational Intelligence (CIS) &amp; IEEE Computer Society (CS) Chapter Induction for year 2025-26.</b>
+          </p>
+        </section>
+
+      </article>
+    </div>
+  </main>
+
+<?php include __DIR__ . '/partials/footer.php'; ?>
+</body>
+
+</html>
