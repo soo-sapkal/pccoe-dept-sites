@@ -1,7 +1,7 @@
 <?php
 $pageTitle = 'Alumni | Department of MCA | PCCOE Pune';
-$pageDescription = 'PCCOE MCA Department Alumni Meets (2024 & 2023) photo galleries, PCET AlmaConnect portal link, and Alumni/T&P Coordinator Rajkamal Sangole contact details.';
-$pageKeywords = 'PCCOE MCA Alumni, Alumni Meet 2024, Alumni Meet 2023, AlmaConnect PCCOE';
+$pageDescription = 'PCCOE MCA Department Alumni Meets (2024 & 2023) photo galleries, and Alumni/T&P Coordinator Rajkamal Sangole contact details.';
+$pageKeywords = 'PCCOE MCA Alumni, Alumni Meet 2024, Alumni Meet 2023';
 $ogUrl = 'https://mca.pccoepune.com/alumni.php';
 ?>
 <!DOCTYPE html>
@@ -24,35 +24,23 @@ $ogUrl = 'https://mca.pccoepune.com/alumni.php';
         <span class="breadcrumb-sep">/</span>
         <span class="breadcrumb-current">Alumni</span>
       </nav>
-      <h1 class="page-title">MCA Alumni Network</h1>
-      <p class="page-subtitle">Alumni Meets (2024 & 2023) & Departmental Industry Connects</p>
+      <h1 class="page-title">Alumni Meet</h1>
     </div>
   </section>
 
   <main class="container py-4" id="main-content">
     <div class="row g-4">
-<?php include __DIR__ . '/partials/sidebar.php'; ?>
-      <article class="col-lg-9 col-md-8 page-article">
+      <article id="article-start" tabindex="-1" class="col-12 page-article">
 
-          <!-- Alumni Cell Coordinator & Portal Info -->
+          <!-- Alumni Meet Coordinator -->
           <section class="content-card" id="alumni-relations">
             <div class="content-card-header">
-              <h2 class="content-card-title"><i class="fa-solid fa-user-graduate"></i> Department Alumni Relations</h2>
-              <span class="content-card-badge">MCA Alumni Network</span>
+              <h2 class="content-card-title"><i class="fa-solid fa-user-graduate"></i> Alumni Meet</h2>
             </div>
-            <p class="lead-paragraph">The PCCOE MCA Alumni network connects our proud graduates working across leading global IT enterprises with current postgraduate students through annual Alumni Meets, technical mentorship sessions, and mock interviews.</p>
             <div class="alert alert-primary d-flex flex-wrap justify-content-between align-items-center gap-3 mb-0 border-0 shadow-sm">
               <div>
                 <h6 class="fw-bold mb-1"><i class="fa-solid fa-id-badge me-2"></i>Rajkamal Sangole (T&amp;P Coordinator)</h6>
                 <p class="mb-0 small"><i class="fa-solid fa-phone me-1"></i> Contact No: <strong>8087445312</strong></p>
-              </div>
-              <div class="d-flex flex-wrap gap-2">
-                <a href="http://www.pccoepune.com/AlmaConnect.php" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm rounded-pill">
-                  <i class="fa-solid fa-arrow-up-right-from-square me-1"></i> PCET AlmaConnect
-                </a>
-                <a href="pccoe-mca-training-and-placement.php" class="btn btn-outline-primary btn-sm rounded-pill">
-                  Training &amp; Placement <i class="fa-solid fa-arrow-right ms-1"></i>
-                </a>
               </div>
             </div>
           </section>
@@ -61,10 +49,9 @@ $ogUrl = 'https://mca.pccoepune.com/alumni.php';
           <section class="content-card" id="alumni-meet-2024">
             <div class="content-card-header">
               <h2 class="content-card-title"><i class="fa-solid fa-images"></i> Alumni Meet 2024 Glimpses</h2>
-              <span class="content-card-badge">11 Photos</span>
+              <span class="content-card-badge">12 Photos</span>
             </div>
             <div class="mca-gallery-grid">
-              
               <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2024-01.jpg" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 1">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/alumni-meet-2024-01.jpg" alt="MCA Alumni Meet 2024 — Photo 1" loading="lazy">
@@ -142,6 +129,13 @@ $ogUrl = 'https://mca.pccoepune.com/alumni.php';
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2024 — Photo 11</figcaption>
               </figure>
+              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2024-03.jpg" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 12">
+                <div class="mca-gallery-thumb">
+                  <img src="assets/images/alumni-meet-2024-03.jpg" alt="MCA Alumni Meet 2024 — Photo 12" loading="lazy">
+                  <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
+                </div>
+                <figcaption class="mca-gallery-caption">MCA Alumni Meet 2024 — Photo 12</figcaption>
+              </figure>
             </div>
           </section>
 
@@ -149,10 +143,9 @@ $ogUrl = 'https://mca.pccoepune.com/alumni.php';
           <section class="content-card" id="alumni-meet-2023">
             <div class="content-card-header">
               <h2 class="content-card-title"><i class="fa-solid fa-images"></i> Alumni Meet 2023 Glimpses</h2>
-              <span class="content-card-badge">8 Photos</span>
+              <span class="content-card-badge">16 Photos</span>
             </div>
             <div class="mca-gallery-grid">
-              
               <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2023-01.png" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 1">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/alumni-meet-2023-01.png" alt="MCA Alumni Meet 2023 — Photo 1" loading="lazy">
@@ -208,6 +201,62 @@ $ogUrl = 'https://mca.pccoepune.com/alumni.php';
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2023 — Photo 8</figcaption>
+              </figure>
+              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2023-01.png" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 9">
+                <div class="mca-gallery-thumb">
+                  <img src="assets/images/alumni-meet-2023-01.png" alt="MCA Alumni Meet 2023 — Photo 9" loading="lazy">
+                  <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
+                </div>
+                <figcaption class="mca-gallery-caption">MCA Alumni Meet 2023 — Photo 9</figcaption>
+              </figure>
+              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2023-02.png" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 10">
+                <div class="mca-gallery-thumb">
+                  <img src="assets/images/alumni-meet-2023-02.png" alt="MCA Alumni Meet 2023 — Photo 10" loading="lazy">
+                  <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
+                </div>
+                <figcaption class="mca-gallery-caption">MCA Alumni Meet 2023 — Photo 10</figcaption>
+              </figure>
+              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2023-03.png" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 11">
+                <div class="mca-gallery-thumb">
+                  <img src="assets/images/alumni-meet-2023-03.png" alt="MCA Alumni Meet 2023 — Photo 11" loading="lazy">
+                  <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
+                </div>
+                <figcaption class="mca-gallery-caption">MCA Alumni Meet 2023 — Photo 11</figcaption>
+              </figure>
+              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2023-04.png" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 12">
+                <div class="mca-gallery-thumb">
+                  <img src="assets/images/alumni-meet-2023-04.png" alt="MCA Alumni Meet 2023 — Photo 12" loading="lazy">
+                  <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
+                </div>
+                <figcaption class="mca-gallery-caption">MCA Alumni Meet 2023 — Photo 12</figcaption>
+              </figure>
+              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2023-05.png" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 13">
+                <div class="mca-gallery-thumb">
+                  <img src="assets/images/alumni-meet-2023-05.png" alt="MCA Alumni Meet 2023 — Photo 13" loading="lazy">
+                  <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
+                </div>
+                <figcaption class="mca-gallery-caption">MCA Alumni Meet 2023 — Photo 13</figcaption>
+              </figure>
+              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2023-06.png" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 14">
+                <div class="mca-gallery-thumb">
+                  <img src="assets/images/alumni-meet-2023-06.png" alt="MCA Alumni Meet 2023 — Photo 14" loading="lazy">
+                  <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
+                </div>
+                <figcaption class="mca-gallery-caption">MCA Alumni Meet 2023 — Photo 14</figcaption>
+              </figure>
+              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2023-07.png" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 15">
+                <div class="mca-gallery-thumb">
+                  <img src="assets/images/alumni-meet-2023-07.png" alt="MCA Alumni Meet 2023 — Photo 15" loading="lazy">
+                  <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
+                </div>
+                <figcaption class="mca-gallery-caption">MCA Alumni Meet 2023 — Photo 15</figcaption>
+              </figure>
+              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2023-08.png" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 16">
+                <div class="mca-gallery-thumb">
+                  <img src="assets/images/alumni-meet-2023-08.png" alt="MCA Alumni Meet 2023 — Photo 16" loading="lazy">
+                  <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
+                </div>
+                <figcaption class="mca-gallery-caption">MCA Alumni Meet 2023 — Photo 16</figcaption>
               </figure>
             </div>
           </section>

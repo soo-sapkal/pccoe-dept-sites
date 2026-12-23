@@ -34,7 +34,7 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
 <?php include __DIR__ . '/partials/sidebar.php'; ?>
       </aside>
 
-      <article class="col-lg-9 col-md-8 page-article">
+      <article id="article-start" tabindex="-1" class="col-lg-9 col-md-8 page-article">
 
         <!-- Preserved commented Highlighted Achievements marquee from source stud-achievements:
         <h5><u>Highlighted Achievements</u></h5>

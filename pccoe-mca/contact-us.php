@@ -33,7 +33,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   } elseif (strlen($contactSubject) < 4) {
     $contactStatusHtml = '<div class="alert alert-danger py-2 px-3 mb-0 small">Subject must be at least 4 characters long.</div>';
   } else {
-    $to = 'mcadept@pccoepune.org';
+    // Temporary test routing. Restore mcadept@pccoepune.org after testing.
+    $formRecipient = 'soham.sapkal24@pccoepune.org';
     $mailSubject = '[PCCOE MCA Website] ' . $contactSubject;
     $mailBody = "Name: {$contactName}\nEmail: {$contactEmail}\nSubject: {$contactSubject}\n\nMessage:\n{$contactMessage}\n";
     $headers = [
@@ -53,7 +54,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $canDispatch = false;
       }
     }
-    $sent = $canDispatch ? @mail($to, $mailSubject, $mailBody, implode("\r\n", $headers)) : false;
+    $sent = $canDispatch ? @mail($formRecipient, $mailSubject, $mailBody, implode("\r\n", $headers)) : false;
     $_SESSION['mca_contact_csrf'] = bin2hex(random_bytes(32));
     $safeSender = htmlspecialchars($contactName, ENT_QUOTES, 'UTF-8');
     if ($sent) {
@@ -85,15 +86,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <span class="breadcrumb-current">Contact Us</span>
       </nav>
       <h1 class="page-title">Contact Us</h1>
-      <p class="page-subtitle">Department of MCA, Pimpri Chinchwad College of Engineering, Pune</p>
+      <p class="page-subtitle">NAAC Accredited. Autonomous. DTE Code - 6175</p>
     </div>
   </section>
 
   <!-- PRESERVED COMMENT FROM CONTACT SOURCE: <a href="#about" class="btn-get-started scrollto">Campus Tour</a> -->
   <main class="container py-4" id="contact-us">
     <div class="row g-4">
-<?php include __DIR__ . '/partials/sidebar.php'; ?>
-      <article class="col-lg-9 col-md-8 page-article">
+      <article id="article-start" tabindex="-1" class="col-12 page-article">
 
           <!-- Campus Map Card -->
           <section class="content-card p-2 overflow-hidden" id="campus-map">
@@ -142,11 +142,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                       <p class="small text-muted mb-0"><a href="tel:02027653168">020-27653168</a></p>
                     </div>
                   </div>
-                  <hr class="my-1">
-                  <div class="small text-muted">
-                    <strong>Admission Enquiry:</strong> <a href="tel:02027600042">020-27600042</a><br>
-                    <strong>T&amp;P Cell:</strong> Prof. Rajkamal Sangole (<a href="tel:8087445312">8087445312</a>)
-                  </div>
                   <a href="https://www.youtube.com/watch?v=MI1fzta6abA" target="_blank" rel="noopener" class="btn btn-outline-danger btn-sm rounded-pill mt-1">
                     <i class="fa-brands fa-youtube me-1"></i> Watch PCCOE Campus Tour
                   </a>
@@ -159,7 +154,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 <div class="content-card-header">
                   <h2 class="content-card-title"><i class="fa-solid fa-paper-plane"></i> Send Us a Message</h2>
                 </div>
-                <p class="small text-muted">Have a query regarding MCA admissions, academics, placements, or departmental events? Write to us below.</p>
                 <form id="contact-form" action="contact-us.php" method="post" data-php-submit="true" role="form" class="mt-3">
                   <input type="hidden" name="csrf_token" value="<?php echo htmlspecialchars($_SESSION['mca_contact_csrf'], ENT_QUOTES, 'UTF-8'); ?>">
                   <div class="row g-3">

@@ -230,7 +230,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="senior associate">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Dr. D. S. Khurge" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/d-s-khurge.webp"/>
+<img alt="Dr. D. S. Khurge" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/drkhurge.webp"/>
 </div>
 <h3 class="faculty-name">Dr. D. S. Khurge</h3>
 <div class="faculty-designation">Associate Dean R &amp; D - I &amp; Associate Professor</div>
@@ -362,7 +362,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="assistant">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Dr. P. R. Sonawane" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/p-r-sonawane.webp"/>
+<img alt="Dr. P. R. Sonawane" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/faculty-profile/pramodsir2023.webp"/>
 </div>
 <h3 class="faculty-name">Dr. P. R. Sonawane</h3>
 <div class="faculty-designation">Assistant Professor</div>
@@ -780,7 +780,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="assistant">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Mr. S. S. Ayane" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/s-s-ayane.webp"/>
+<img alt="Mr. S. S. Ayane" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/faculty-profile/swapnil-ayane.png"/>
 </div>
 <h3 class="faculty-name">Mr. S. S. Ayane</h3>
 <div class="faculty-designation">Assistant Professor</div>

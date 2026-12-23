@@ -32,7 +32,8 @@ $ogUrl = 'https://mca.pccoepune.com/academics-nep.php';
   <main class="container py-4" id="main-content">
     <div class="row g-4">
 <?php include __DIR__ . '/partials/sidebar.php'; ?>
-      <article class="col-lg-9 col-md-8 page-article">
+      <article id="article-start" tabindex="-1" class="col-lg-9 col-md-8 page-article">
+        <?php $showAcademicCalendar = true; include __DIR__ . '/partials/academic-photos.php'; ?>
 
         <section class="content-card">
           <div class="content-card-header">
@@ -64,7 +65,8 @@ $ogUrl = 'https://mca.pccoepune.com/academics-nep.php';
           <div class="bos-table-wrap">
             <table class="bos-table" aria-label="Course-wise Credit Distribution">
               <thead>
-                <tr><th scope="col">Sr. No.</th><th scope="col">Type of Course</th><th scope="col">No. of Courses</th><th scope="col">Credits</th><th scope="col">Share (%)</th></tr>
+                <tr><th scope="col">Sr. No.</th><th scope="col">Type of Course</th><th scope="col">No. of Courses</th><th colspan="2" scope="colgroup">Credits</th></tr>
+                <tr><th></th><th></th><th></th><th scope="col">No.</th><th scope="col">%</th></tr>
               </thead>
               <tbody>
                 <tr><td>1</td><td>Basic Science Course</td><td>2</td><td>8</td><td>10</td></tr>

@@ -34,7 +34,7 @@ $pageKeywords = 'student activities, ARTIMAS, AiMSA, GeeksforGeeks chapter, tech
 <?php include __DIR__ . '/partials/sidebar.php'; ?>
       </aside>
 
-      <article class="col-lg-9 col-md-8 page-article">
+      <article id="article-start" tabindex="-1" class="col-lg-9 col-md-8 page-article">
 
         <!-- EVENTS GALLERY Carousel -->
         <section class="content-card">

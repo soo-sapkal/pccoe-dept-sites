@@ -32,7 +32,7 @@ $ogUrl = 'https://mca.pccoepune.com/academics.php';
   <main class="container py-4" id="main-content">
     <div class="row g-4">
 <?php include __DIR__ . '/partials/sidebar.php'; ?>
-      <article class="col-lg-9 col-md-8 page-article">
+      <article id="article-start" tabindex="-1" class="col-lg-9 col-md-8 page-article">
 
         <!-- Academic Coordinator & Philosophy -->
         <section class="content-card" id="philosophy">

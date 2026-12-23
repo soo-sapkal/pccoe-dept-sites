@@ -1,6 +1,7 @@
 <!-- ==========================================================================
      1. TOP UTILITY STRIP (Direct Contact, Admissions & Accessibility)
      ========================================================================== -->
+<a class="visually-hidden-focusable skip-to-content" href="#<?= $canonicalPage === 'index.php' ? 'main-content' : 'article-start' ?>">Skip to main content</a>
 <header class="top-strip" role="region" aria-label="Top Contact and Admission Strip">
   <div class="container">
     <div class="top-strip-inner">
@@ -82,8 +83,7 @@
       <div class="brand-logo-left">
         <a href="http://www.pccoepune.com/" target="_blank" rel="noopener noreferrer" class="logo-link"
           title="PCCOE Pune">
-          <img src="assets/banner_img/pccoe-logo.webp" alt="PCCOE Logo"
-            class="main-logo-img">
+          <img src="assets/banner_img/pccoe-logo.webp" alt="PCCOE Logo" class="main-logo-img" width="300" height="300">
         </a>
       </div>
 
@@ -92,8 +92,8 @@
         <div class="trust-title">PIMPRI CHINCHWAD EDUCATION TRUST'S (PCET)</div>
         <h1 class="college-name">PIMPRI CHINCHWAD COLLEGE OF ENGINEERING</h1>
         <h2 class="dept-title-text">
-          <i class="fa-solid fa-brain" aria-hidden="true"></i>
-          <span>DEPARTMENT OF <span class="dept-highlight-name">COMPUTER SCIENCE &amp; ENGINEERING (AI &amp; ML)</span></span>
+          <span>DEPARTMENT OF <span class="dept-highlight-name">COMPUTER SCIENCE &amp; ENGINEERING (AI &amp;
+              ML)</span></span>
         </h2>
 
         <!-- Accreditation Ribbon -->
@@ -129,8 +129,7 @@
       <div class="brand-logo-right">
         <a href="http://pcet.org.in/" class="logo-link" title="PCET Trust Portal" target="_blank"
           rel="noopener noreferrer">
-          <img src="assets/banner_img/pcet-trust-logo.webp" alt="PCET Trust Logo"
-            class="trust-logo-img">
+          <img src="assets/banner_img/pcet-trust-logo.webp" alt="PCET Trust Logo" class="trust-logo-img" width="300" height="300">
         </a>
       </div>
 
@@ -146,7 +145,6 @@
 
     <!-- Mobile Brand Label (visible <= 992px) -->
     <a href="index.php" class="mobile-nav-brand">
-      <i class="fa-solid fa-brain" aria-hidden="true"></i>
       <span>PCCOE CSE (AI &amp; ML)</span>
     </a>
 
@@ -154,7 +152,6 @@
     <div class="nav-links-wrapper" id="mobileNavDrawer">
       <div class="mobile-drawer-header">
         <span class="mobile-drawer-title">
-          <i class="fa-solid fa-brain" aria-hidden="true"></i>
           CSE (AI &amp; ML)
         </span>
         <button type="button" class="mobile-drawer-close" aria-label="Close Navigation Menu">
@@ -172,7 +169,7 @@
 
         <!-- 2. ABOUT US -->
         <li class="nav-item">
-          <a href="about-department.php" class="nav-link-btn" role="button" aria-haspopup="true" aria-expanded="false">
+          <a href="about-department.php" class="nav-link-btn">
             About us <i class="fa-solid fa-chevron-down dropdown-chevron" aria-hidden="true"></i>
           </a>
           <ul class="nav-dropdown">
@@ -187,7 +184,7 @@
 
         <!-- 3. PEOPLE -->
         <li class="nav-item">
-          <a href="faculty-profile.php" class="nav-link-btn" role="button" aria-haspopup="true" aria-expanded="false">
+          <a href="faculty-profile.php" class="nav-link-btn">
             People <i class="fa-solid fa-chevron-down dropdown-chevron" aria-hidden="true"></i>
           </a>
           <ul class="nav-dropdown">
@@ -195,18 +192,25 @@
                 Faculty Profile</a></li>
             <li><a class="dropdown-item-link" href="admin-staff-profile.php"><i class="fa-solid fa-angle-right"></i>
                 Admin Staff Profile</a></li>
+            <li><a class="dropdown-item-link" href="staff-satisfaction.php"><i class="fa-solid fa-angle-right"></i>
+                Staff Satisfaction Survey</a></li>
           </ul>
         </li>
 
         <!-- 4. ACADEMICS -->
         <li class="nav-item">
-          <a href="academic-coordinator.php" class="nav-link-btn" role="button" aria-haspopup="true"
-            aria-expanded="false">
+          <a href="academic-coordinator.php" class="nav-link-btn">
             Academics <i class="fa-solid fa-chevron-down dropdown-chevron" aria-hidden="true"></i>
           </a>
           <ul class="nav-dropdown">
             <li><a class="dropdown-item-link" href="academic-coordinator.php"><i class="fa-solid fa-angle-right"></i>
                 Academic Coordinator</a></li>
+            <li><a class="dropdown-item-link" href="B-tech-aiml.php"><i class="fa-solid fa-angle-right"></i> B.Tech AI
+                &amp; ML</a></li>
+            <li><a class="dropdown-item-link" href="academic-outcomes.php"><i class="fa-solid fa-angle-right"></i>
+                Academic Outcomes</a></li>
+            <li><a class="dropdown-item-link" href="circular.php"><i class="fa-solid fa-angle-right"></i> Circular</a>
+            </li>
             <li><a class="dropdown-item-link" href="teaching-learning.php"><i class="fa-solid fa-angle-right"></i>
                 Teaching Learning</a></li>
             <li><a class="dropdown-item-link" href="academic-calendar.php"><i class="fa-solid fa-angle-right"></i>
@@ -217,15 +221,14 @@
                 Academic Results</a></li>
             <li><a class="dropdown-item-link" href="co-teaching-programs-with-industry.php"><i
                   class="fa-solid fa-angle-right"></i> Co-Teaching Programs with Industry</a></li>
-            <!-- <li><a class="dropdown-item-link" href="circular">Circular</a></li> -->
-            <!-- <li><a class="dropdown-item-link" href="academic-outcomes">Academic Outcomes</a></li> -->
+
+
           </ul>
         </li>
 
         <!-- 5. RESEARCH -->
         <li class="nav-item">
-          <a href="research-and-innovation-coordinator.php" class="nav-link-btn" role="button" aria-haspopup="true"
-            aria-expanded="false">
+          <a href="research-and-innovation-coordinator.php" class="nav-link-btn">
             Research <i class="fa-solid fa-chevron-down dropdown-chevron" aria-hidden="true"></i>
           </a>
           <ul class="nav-dropdown">
@@ -233,6 +236,8 @@
                   class="fa-solid fa-angle-right"></i> Research and innovation Coordinator</a></li>
             <li><a class="dropdown-item-link" href="research-paper-publication.php"><i
                   class="fa-solid fa-angle-right"></i> Research Paper Publication</a></li>
+            <li><a class="dropdown-item-link" href="publication.php"><i class="fa-solid fa-angle-right"></i>
+                Publication</a></li>
             <li><a class="dropdown-item-link" href="book-publication.php"><i class="fa-solid fa-angle-right"></i> Book
                 Publication</a></li>
             <li><a class="dropdown-item-link" href="intellectual-property-rights.php"><i
@@ -249,8 +254,7 @@
 
         <!-- 6. STUDENT CORNER -->
         <li class="nav-item">
-          <a href="student-development-and-welfare.php" class="nav-link-btn" role="button" aria-haspopup="true"
-            aria-expanded="false">
+          <a href="student-development-and-welfare.php" class="nav-link-btn">
             Student Corner <i class="fa-solid fa-chevron-down dropdown-chevron" aria-hidden="true"></i>
           </a>
           <ul class="nav-dropdown">
@@ -259,7 +263,9 @@
             <li><a class="dropdown-item-link" href="aimsa.php"><i class="fa-solid fa-angle-right"></i> AiMSA(Student
                 Association)</a></li>
             <li><a class="dropdown-item-link" href="geeksforgeeks-campus-body.php"><i
-                  class="fa-solid fa-angle-right"></i> GeeksForGeeks Campus Body</a></li>
+                  class="fa-solid fa-angle-right"></i> GfG Campus Body</a></li>
+            <li><a class="dropdown-item-link" href="greeks-for-greeks.php"><i class="fa-solid fa-angle-right"></i>
+                GeeksforGeeks Student Chapter</a></li>
             <li><a class="dropdown-item-link" href="abhyudaya-e-cell.php"><i class="fa-solid fa-angle-right"></i>
                 Abhyudaya E-Cell</a></li>
             <li><a class="dropdown-item-link" href="student-activities.php"><i class="fa-solid fa-angle-right"></i>
@@ -281,7 +287,7 @@
 
         <!-- 7. INDUSTRY INTERACTION -->
         <li class="nav-item">
-          <a href="iii-coordinator.php" class="nav-link-btn" role="button" aria-haspopup="true" aria-expanded="false">
+          <a href="iii-coordinator.php" class="nav-link-btn">
             Industry Interaction <i class="fa-solid fa-chevron-down dropdown-chevron" aria-hidden="true"></i>
           </a>
           <ul class="nav-dropdown">
@@ -289,6 +295,8 @@
                 Coordinator</a></li>
             <li><a class="dropdown-item-link" href="industry-associations.php"><i class="fa-solid fa-angle-right"></i>
                 Industry Associations</a></li>
+            <li><a class="dropdown-item-link" href="industry-interaction.php"><i class="fa-solid fa-angle-right"></i>
+                Industry Institute Interaction</a></li>
             <li><a class="dropdown-item-link" href="industrial-visits.php"><i class="fa-solid fa-angle-right"></i>
                 Industrial Visits</a></li>
             <li><a class="dropdown-item-link" href="industry-training.php"><i class="fa-solid fa-angle-right"></i>

@@ -34,7 +34,7 @@ $pageKeywords = 'student development welfare, PCCOE AI ML, career guidance, GATE
 <?php include __DIR__ . '/partials/sidebar.php'; ?>
       </aside>
 
-      <article class="col-lg-9 col-md-8 page-article">
+      <article id="article-start" tabindex="-1" class="col-lg-9 col-md-8 page-article">
 
         <!-- SDW Coordinator -->
         <section class="content-card">

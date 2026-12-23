@@ -34,7 +34,7 @@ $pageKeywords = 'Academic Calendar PCCOE, CSE AI ML academic calendar, 2025-26 c
 <?php include __DIR__ . '/partials/sidebar.php'; ?>
       </aside>
 
-      <article class="col-lg-9 col-md-8 page-article">
+      <article id="article-start" tabindex="-1" class="col-lg-9 col-md-8 page-article">
         <section class="content-card">
           <div class="content-card-header">
             <h2 class="content-card-title">

@@ -31,8 +31,8 @@ $ogUrl = 'https://mca.pccoepune.com/academics-results.php';
 
   <main class="container py-4" id="main-content">
     <div class="row g-4">
-<?php include __DIR__ . '/partials/sidebar.php'; ?>
-      <article class="col-lg-9 col-md-8 page-article">
+      <article id="article-start" tabindex="-1" class="col-12 page-article">
+        <?php include __DIR__ . '/partials/academic-photos.php'; ?>
 
         <!-- Academic Results Quick Links -->
         <section class="content-card" id="academic-subnav">
@@ -48,20 +48,20 @@ $ogUrl = 'https://mca.pccoepune.com/academics-results.php';
               </a>
             </div>
             <div class="col-sm-6 col-lg-4">
-              <a href="academics-res1.php" class="important-link-item h-100">
-                <span><i class="fa-solid fa-chart-column me-2"></i>Results (2024–26 &amp; 2023–25)</span>
+              <a href="academics-administration.php" class="important-link-item h-100">
+                <span><i class="fa-solid fa-chart-column me-2"></i>Academics Administration</span>
                 <i class="fa-solid fa-arrow-right"></i>
               </a>
             </div>
             <div class="col-sm-6 col-lg-4">
-              <a href="academics-res2.php" class="important-link-item h-100">
-                <span><i class="fa-solid fa-chart-column me-2"></i>Results (2022–24)</span>
+              <a href="academics-activities.php" class="important-link-item h-100">
+                <span><i class="fa-solid fa-chart-column me-2"></i>Activities</span>
                 <i class="fa-solid fa-arrow-right"></i>
               </a>
             </div>
             <div class="col-sm-6 col-lg-4">
-              <a href="academics-res3.php" class="important-link-item h-100">
-                <span><i class="fa-solid fa-chart-column me-2"></i>Results (2021–23)</span>
+              <a href="academics-results.php" class="important-link-item h-100">
+                <span><i class="fa-solid fa-chart-column me-2"></i>Results</span>
                 <i class="fa-solid fa-arrow-right"></i>
               </a>
             </div>

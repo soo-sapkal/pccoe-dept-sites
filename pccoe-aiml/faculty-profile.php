@@ -34,7 +34,7 @@ $pageKeywords = 'PCCOE faculty, AI & ML faculty, machine learning researchers, d
 <?php include __DIR__ . '/partials/sidebar.php'; ?>
       </aside>
 
-      <article class="col-lg-9 col-md-8 page-article">
+      <article id="article-start" tabindex="-1" class="col-lg-9 col-md-8 page-article">
 
         <!-- Impact Metrics Row -->
         <div class="row row-cols-2 row-cols-md-4 g-3 mb-4">
@@ -111,23 +111,6 @@ $pageKeywords = 'PCCOE faculty, AI & ML faculty, machine learning researchers, d
               </div>
 
               <div class="d-flex align-items-center gap-2">
-                <div aria-label="View Switcher" class="btn-group btn-group-sm" role="group">
-                  <button class="btn btn-outline-primary active" id="btnGridView" title="Grid View" type="button">
-                    <i class="fa-solid fa-grip"></i> Grid
-                  </button>
-                  <button class="btn btn-outline-primary" id="btnAccordionView" title="Accordion View" type="button">
-                    <i class="fa-solid fa-bars-staggered"></i> Accordion
-                  </button>
-                  <button class="btn btn-outline-primary" id="btnTableView" title="Table View" type="button">
-                    <i class="fa-solid fa-table-list"></i> Table
-                  </button>
-                </div>
-                <button type="button" class="btn btn-link btn-sm text-decoration-none p-0 ms-2 text-primary fw-semibold" id="expandAllBtn" style="display: none;">
-                  <i class="fa-solid fa-angles-down"></i> Expand
-                </button>
-                <button type="button" class="btn btn-link btn-sm text-decoration-none p-0 text-primary fw-semibold" id="collapseAllBtn" style="display: none;">
-                  <i class="fa-solid fa-angles-up"></i> Collapse
-                </button>
                 <button type="button" class="btn btn-link btn-sm text-decoration-none p-0 text-danger fw-semibold" id="resetFiltersBtn" style="display: none;">
                   <i class="fa-solid fa-rotate-left"></i> Reset
                 </button>
@@ -140,29 +123,8 @@ $pageKeywords = 'PCCOE faculty, AI & ML faculty, machine learning researchers, d
               <button type="button" class="btn btn-outline-primary btn-sm mt-2" id="emptyStateResetBtn">Reset Filters</button>
             </div>
 
-            <!-- 1. GRID VIEW -->
+            <!-- GRID VIEW -->
             <div class="faculty-cards-grid" id="facultyCardsGrid"></div>
-
-            <!-- 2. ACCORDION VIEW -->
-            <div class="faculty-accordion-container" id="accordionExample" style="display: none;"></div>
-
-            <!-- 3. TABLE VIEW -->
-            <div class="table-responsive faculty-table-wrap" id="facultyTableWrap" style="display: none;">
-              <table class="table table-hover align-middle mb-0" id="facultyDataTable">
-                <thead class="table-light">
-                  <tr>
-                    <th class="text-center" style="width: 50px;">#</th>
-                    <th>Faculty Member</th>
-                    <th>Designation</th>
-                    <th>Qualification</th>
-                    <th>Experience</th>
-                    <th>Area of Interest</th>
-                    <th class="text-center">Profiles</th>
-                  </tr>
-                </thead>
-                <tbody id="facultyTableBody"></tbody>
-              </table>
-            </div>
           </div>
         </div>
 
@@ -182,82 +144,16 @@ $pageKeywords = 'PCCOE faculty, AI & ML faculty, machine learning researchers, d
   <script>
     document.addEventListener('DOMContentLoaded', () => {
       const data = typeof pccoeAimlFacultyData !== 'undefined' ? pccoeAimlFacultyData : [];
-      const accordionContainer = document.getElementById('accordionExample');
       const gridContainer = document.getElementById('facultyCardsGrid');
-      const tableBody = document.getElementById('facultyTableBody');
-      const tableWrap = document.getElementById('facultyTableWrap');
       const notFoundAlert = document.getElementById('para');
       const searchInput = document.getElementById('myinput');
       const clearSearchBtn = document.getElementById('clearFacultySearch');
       const categoryPills = document.querySelectorAll('#categoryFilterWrap .filter-pill');
       const resetFiltersBtn = document.getElementById('resetFiltersBtn');
       const emptyStateResetBtn = document.getElementById('emptyStateResetBtn');
-      const expandAllBtn = document.getElementById('expandAllBtn');
-      const collapseAllBtn = document.getElementById('collapseAllBtn');
 
-      let currentView = 'grid';
       let activeCategory = 'all';
       let searchText = '';
-
-      function renderAccordion(list) {
-        if (!accordionContainer) return;
-        accordionContainer.innerHTML = '';
-
-        list.forEach((f) => {
-          const item = document.createElement('div');
-          item.className = 'faculty-accordion-item';
-          const badgeClass = f.category === 'leadership' ? 'leadership' : '';
-
-          const personalWebBtn = f.p_web ? `<p class="mt-2 mb-0"><a href="${f.p_web}" class="btn-personal-web" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe"></i> Personal Website</a></p>` : '';
-          const scopusBtn = f.scopus ? `<a href="${f.scopus}" target="_blank" rel="noopener noreferrer" class="badge-scopus"><i class="fa-solid fa-graduation-cap"></i> Scopus Profile</a>` : '';
-          const scholarBtn = f.googlescholar ? `<a href="${f.googlescholar}" target="_blank" rel="noopener noreferrer" class="badge-scholar"><i class="fa-brands fa-google-scholar"></i> Google Scholar</a>` : '';
-          const wosBtn = f.wos ? `<a href="${f.wos}" target="_blank" rel="noopener noreferrer" class="badge-wos"><i class="fa-solid fa-book-journal-whills"></i> WOS Profile</a>` : '';
-          const emailLink = f.email ? `<a href="mailto:${f.email}" style="color: var(--pccoe-navy); font-weight: 600;">${f.email}</a>` : 'N/A';
-
-          item.innerHTML = `
-            <button class="faculty-accordion-header" type="button" aria-expanded="false">
-              <div class="faculty-header-left">
-                <img src="${f.image}" alt="${f.name}" class="faculty-thumb-img" loading="lazy">
-                <div class="faculty-header-title">
-                  <span>${f.title}</span>
-                  <span class="faculty-header-badge ${badgeClass}">${f.designation}</span>
-                </div>
-              </div>
-              <i class="fa-solid fa-chevron-down faculty-header-chevron"></i>
-            </button>
-            <div class="faculty-accordion-body">
-              <div class="faculty-profile-split">
-                <div class="faculty-profile-left">
-                  <img src="${f.image}" alt="${f.name}" class="faculty-full-photo" loading="lazy">
-                  <div class="faculty-left-name">${f.name}</div>
-                  <div class="faculty-left-desig">${f.designation}</div>
-                  ${personalWebBtn}
-                </div>
-                <div class="faculty-profile-right table-responsive">
-                  <table class="faculty-detail-table">
-                    <tbody>
-                      <tr><th scope="row">Designation</th><td><strong>${f.designation}</strong></td></tr>
-                      <tr><th scope="row">Qualification</th><td>${f.qualification || 'N/A'}</td></tr>
-                      <tr><th scope="row">Area of Interest</th><td>${f.aoi || 'N/A'}</td></tr>
-                      <tr><th scope="row">Experience</th><td><strong>${f.experience || 'N/A'}</strong></td></tr>
-                      <tr><th scope="row">Email</th><td>${emailLink}</td></tr>
-                      ${(scopusBtn || scholarBtn || wosBtn) ? `<tr><th scope="row">Research Profiles</th><td><div class="faculty-scholar-badges">${scopusBtn}${scholarBtn}${wosBtn}</div></td></tr>` : ''}
-                    </tbody>
-                  </table>
-                </div>
-              </div>
-            </div>`;
-          accordionContainer.appendChild(item);
-        });
-
-        accordionContainer.querySelectorAll('.faculty-accordion-header').forEach(btn => {
-          btn.addEventListener('click', () => {
-            const parent = btn.parentElement;
-            const isOpen = parent.classList.toggle('open');
-            btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-          });
-        });
-      }
 
       function renderGrid(list) {
         if (!gridContainer) return;
@@ -268,7 +164,6 @@ $pageKeywords = 'PCCOE faculty, AI & ML faculty, machine learning researchers, d
           col.className = 'col';
           const card = document.createElement('article');
           card.className = 'faculty-card h-100 shadow-sm';
-          const badgeClass = f.category === 'leadership' ? 'leadership' : '';
 
           const emailAction = f.email ? `<a href="mailto:${f.email}" class="faculty-btn-bio" style="text-decoration:none;"><i class="fa-solid fa-envelope"></i> Email</a>` : '';
           const personalWebBtn = f.p_web ? `<a href="${f.p_web}" class="faculty-btn-icon" target="_blank" rel="noopener noreferrer" title="Personal Website"><i class="fa-solid fa-globe"></i></a>` : '';
@@ -299,58 +194,6 @@ $pageKeywords = 'PCCOE faculty, AI & ML faculty, machine learning researchers, d
         });
       }
 
-      function renderTable(list) {
-        if (!tableBody) return;
-        tableBody.innerHTML = '';
-
-        list.forEach((f, idx) => {
-          const tr = document.createElement('tr');
-          const links = [
-            f.email ? `<a href="mailto:${f.email}" class="faculty-btn-icon" style="width:26px;height:26px;font-size:0.75rem;" title="Email"><i class="fa-solid fa-envelope"></i></a>` : '',
-            f.p_web ? `<a href="${f.p_web}" target="_blank" rel="noopener noreferrer" class="faculty-btn-icon" style="width:26px;height:26px;font-size:0.75rem;" title="Personal Website"><i class="fa-solid fa-globe"></i></a>` : '',
-            f.googlescholar ? `<a href="${f.googlescholar}" target="_blank" rel="noopener noreferrer" class="faculty-btn-icon" style="width:26px;height:26px;font-size:0.75rem;" title="Google Scholar"><i class="fa-brands fa-google-scholar"></i></a>` : '',
-            f.scopus ? `<a href="${f.scopus}" target="_blank" rel="noopener noreferrer" class="faculty-btn-icon" style="width:26px;height:26px;font-size:0.75rem;" title="Scopus"><i class="fa-solid fa-graduation-cap"></i></a>` : '',
-            f.wos ? `<a href="${f.wos}" target="_blank" rel="noopener noreferrer" class="faculty-btn-icon" style="width:26px;height:26px;font-size:0.75rem;" title="Web of Science"><i class="fa-solid fa-book-journal-whills"></i></a>` : ''
-          ].join(' ');
-
-          tr.innerHTML = `
-            <td class="text-center fw-bold" style="color: var(--pccoe-navy);">${idx + 1}</td>
-            <td>
-              <div class="table-faculty-cell">
-                <img src="${f.image}" alt="${f.name}" class="table-faculty-avatar" loading="lazy">
-                <div>
-                  <div class="table-faculty-name">${f.name}</div>
-                  ${f.email ? `<div class="table-faculty-role"><a href="mailto:${f.email}" style="color:inherit;">${f.email}</a></div>` : ''}
-                </div>
-              </div>
-            </td>
-            <td><strong>${f.designation}</strong></td>
-            <td style="font-size:0.8rem;">${f.qualification}</td>
-            <td style="font-weight:600; color: var(--pccoe-gold-dark);">${f.experience}</td>
-            <td style="font-size:0.8rem; max-width:240px;">${f.aoi}</td>
-            <td class="text-center"><div class="d-flex gap-1 justify-content-center">${links}</div></td>`;
-          tableBody.appendChild(tr);
-        });
-      }
-
-      function syncViewDisplay(hasItems) {
-        if (!hasItems) {
-          notFoundAlert.style.display = 'block';
-          accordionContainer.style.display = 'none';
-          gridContainer.style.display = 'none';
-          tableWrap.style.display = 'none';
-          expandAllBtn.style.display = 'none';
-          collapseAllBtn.style.display = 'none';
-          return;
-        }
-        notFoundAlert.style.display = 'none';
-        accordionContainer.style.display = currentView === 'accordion' ? 'flex' : 'none';
-        gridContainer.style.display = currentView === 'grid' ? 'grid' : 'none';
-        tableWrap.style.display = currentView === 'table' ? 'block' : 'none';
-        expandAllBtn.style.display = currentView === 'accordion' ? 'inline-block' : 'none';
-        collapseAllBtn.style.display = currentView === 'accordion' ? 'inline-block' : 'none';
-      }
-
       function applyFilter() {
         const filtered = data.filter(item => {
           const matchesCat = activeCategory === 'all' || item.category === activeCategory;
@@ -361,9 +204,9 @@ $pageKeywords = 'PCCOE faculty, AI & ML faculty, machine learning researchers, d
         resetFiltersBtn.style.display = (activeCategory !== 'all' || searchText !== '') ? 'inline-flex' : 'none';
 
         renderGrid(filtered);
-        renderAccordion(filtered);
-        renderTable(filtered);
-        syncViewDisplay(filtered.length > 0);
+        const hasItems = filtered.length > 0;
+        notFoundAlert.style.display = hasItems ? 'none' : 'block';
+        gridContainer.style.display = hasItems ? 'grid' : 'none';
       }
 
       applyFilter();
@@ -401,36 +244,6 @@ $pageKeywords = 'PCCOE faculty, AI & ML faculty, machine learning researchers, d
 
       resetFiltersBtn.addEventListener('click', resetAll);
       emptyStateResetBtn.addEventListener('click', resetAll);
-
-      expandAllBtn.addEventListener('click', () => {
-        accordionContainer.querySelectorAll('.faculty-accordion-item').forEach(item => {
-          item.classList.add('open');
-          item.querySelector('.faculty-accordion-header')?.setAttribute('aria-expanded', 'true');
-        });
-      });
-
-      collapseAllBtn.addEventListener('click', () => {
-        accordionContainer.querySelectorAll('.faculty-accordion-item').forEach(item => {
-          item.classList.remove('open');
-          item.querySelector('.faculty-accordion-header')?.setAttribute('aria-expanded', 'false');
-        });
-      });
-
-      const btnAccordion = document.getElementById('btnAccordionView');
-      const btnGrid = document.getElementById('btnGridView');
-      const btnTable = document.getElementById('btnTableView');
-
-      function setView(view) {
-        currentView = view;
-        btnGrid.classList.toggle('active', view === 'grid');
-        btnAccordion.classList.toggle('active', view === 'accordion');
-        btnTable.classList.toggle('active', view === 'table');
-        applyFilter();
-      }
-
-      btnGrid.addEventListener('click', () => setView('grid'));
-      btnAccordion.addEventListener('click', () => setView('accordion'));
-      btnTable.addEventListener('click', () => setView('table'));
     });
   </script>
 </body>

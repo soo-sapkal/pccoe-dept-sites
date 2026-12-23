@@ -123,33 +123,120 @@ $sidebarSection  = 'academics';
 <div class="row g-4 mb-4">
 <div class="col-12 col-md-6 col-xl-4">
 <h3 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy);">Second Year</h3>
-<div class="bos-table-wrap table-responsive"><table class="bos-table"><caption class="visually-hidden">Second Year (Academic Year, % All Clear, % Quality)</caption><thead><tr><th>Academic Year</th><th>% All Clear</th><th>% Quality</th></tr></thead><tbody>
-<tr><td>2020-2021</td><td>98.72</td><td>98.72</td></tr>
-<tr><td>2021-2022</td><td>72.48</td><td>65.5</td></tr>
-<tr><td>2022-2023</td><td>94.1</td><td>74.11</td></tr>
-<tr><td>2023-2024</td><td>70.48</td><td>54.62</td></tr>
-<tr><td>2024-2025</td><td>92.95</td><td>74.44</td></tr>
-</tbody></table></div>
+<div class="bos-table-wrap table-responsive"><table class="bos-table">
+<thead>
+<tr>
+<th>Academic Year</th>
+<th>% All clear Result</th>
+<th>% Quality Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2020-2021</td>
+<td>98.72</td>
+<td>98.72</td>
+</tr>
+<tr>
+<td>2021-2022</td>
+<td>72.48</td>
+<td>65.5</td>
+</tr>
+<tr>
+<td>2022-2023</td>
+<td>94.1</td>
+<td>74.11</td>
+</tr>
+<tr>
+<td>2023-2024</td>
+<td>70.48</td>
+<td>54.62</td>
+</tr>
+<tr>
+<td>2024-2025</td>
+<td>92.95</td>
+<td>74.44</td>
+</tr>
+</tbody>
+</table></div>
 </div>
 <div class="col-12 col-md-6 col-xl-4">
 <h3 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy);">Third Year</h3>
-<div class="bos-table-wrap table-responsive"><table class="bos-table"><caption class="visually-hidden">Third Year (Academic Year, % All Clear, % Quality)</caption><thead><tr><th>Academic Year</th><th>% All Clear</th><th>% Quality</th></tr></thead><tbody>
-<tr><td>2020-2021</td><td>99.09</td><td>99.09</td></tr>
-<tr><td>2021-2022</td><td>89.32</td><td>89.32</td></tr>
-<tr><td>2022-2023</td><td>98.68</td><td>90.79</td></tr>
-<tr><td>2023-2024</td><td>90.64</td><td>83.75</td></tr>
-<tr><td>2024-2025</td><td>85.59</td><td>56.33</td></tr>
-</tbody></table></div>
+<div class="bos-table-wrap table-responsive"><table class="bos-table">
+<thead>
+<tr>
+<th>Academic Year</th>
+<th>% All clear Result</th>
+<th>% Quality Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2020-2021</td>
+<td>99.09</td>
+<td>99.09</td>
+</tr>
+<tr>
+<td>2021-2022</td>
+<td>89.32</td>
+<td>89.32</td>
+</tr>
+<tr>
+<td>2022-2023</td>
+<td>98.68</td>
+<td>90.79</td>
+</tr>
+<tr>
+<td>2023-2024</td>
+<td>90.64</td>
+<td>83.75</td>
+</tr>
+<tr>
+<td>2024-2025</td>
+<td>85.59</td>
+<td>56.33</td>
+</tr>
+</tbody>
+</table></div>
 </div>
 <div class="col-12 col-md-6 col-xl-4">
 <h3 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy);">Final Year</h3>
-<div class="bos-table-wrap table-responsive"><table class="bos-table"><caption class="visually-hidden">Final Year (Academic Year, % All Clear, % Quality)</caption><thead><tr><th>Academic Year</th><th>% All Clear</th><th>% Quality</th></tr></thead><tbody>
-<tr><td>2020-2021</td><td>100</td><td>100</td></tr>
-<tr><td>2021-2022</td><td>95.89</td><td>95.89</td></tr>
-<tr><td>2022-2023</td><td>93.58</td><td>93.58</td></tr>
-<tr><td>2023-2024</td><td>98.64</td><td>97.29</td></tr>
-<tr><td>2024-2025</td><td>96.55</td><td>95.57</td></tr>
-</tbody></table></div>
+<div class="bos-table-wrap table-responsive"><table class="bos-table">
+<thead>
+<tr>
+<th>Academic Year</th>
+<th>% All clear Result</th>
+<th>% Quality Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2020-2021</td>
+<td>100</td>
+<td>100</td>
+</tr>
+<tr>
+<td>2021-2022</td>
+<td>95.89</td>
+<td>95.89</td>
+</tr>
+<tr>
+<td>2022-2023</td>
+<td>93.58</td>
+<td>93.58</td>
+</tr>
+<tr>
+<td>2023-2024</td>
+<td>98.64</td>
+<td>97.29</td>
+</tr>
+<tr>
+<td>2024-2025</td>
+<td>96.55</td>
+<td>95.57</td>
+</tr>
+</tbody>
+</table></div>
 </div>
 </div>
 <div class="text-center">
@@ -162,16 +249,83 @@ $sidebarSection  = 'academics';
 </div>
 <p class="text-secondary small mb-3">To strengthen practical exposure, PCCOE adopts a Co-Teaching approach, where industry experts jointly deliver courses along with faculty members, providing students with practical insights enabling students to connect classroom concepts with contemporary industry practices.</p>
 <div class="bos-table-wrap table-responsive">
-<table class="bos-table"><caption class="visually-hidden">Industry Co-Teaching (Sr. No., Name of the Course, Academic Year, Resource Persons from Industry)</caption>
-<thead><tr><th>Sr. No.</th><th>Name of the Course</th><th>Academic Year</th><th>Resource Persons from Industry</th><th class="text-center">Profile</th></tr></thead>
+<table class="bos-table">
+<thead>
+<tr>
+<th>Sr. No.</th>
+<th>Name of the Course</th>
+<th>Academic Year</th>
+<th>Name of the Resource Persons from Industry</th>
+</tr>
+</thead>
 <tbody>
-<tr><td>1</td><td>Energy Storage System for Electric Vehicles</td><td class="text-nowrap">2025-26</td><td>Mr. Kunal Khandelwal, Application Engineer, Design Tech Systems</td><td class="text-center"><a class="linkedin-btn" href="https://www.linkedin.com/in/kunal-subhas-khandelwal-56579034/" rel="noopener" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a></td></tr>
-<tr><td>2</td><td>System Verilog for Verification</td><td class="text-nowrap">2025-26</td><td>Mr. Sandip Sharma, Mixed Signal Verification Engineer, Meta platforms</td><td class="text-center text-muted">—</td></tr>
-<tr><td>3</td><td>MDM (Sem III- Principles of IoT, Sem V- IoT System Design)</td><td class="text-nowrap">2025-26</td><td>Mr. Vaibhav Patrikar, Velous Solution Enterprises, Pune</td><td class="text-center text-muted">—</td></tr>
-<tr><td>4</td><td>Energy Storage System for Electric Vehicles</td><td class="text-nowrap">2024-25</td><td>Mr. Kunal Khandelwal, Application Engineer, Design Tech Systems</td><td class="text-center"><a class="linkedin-btn" href="https://www.linkedin.com/in/kunal-subhas-khandelwal-56579034/" rel="noopener" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a></td></tr>
-<tr><td>5</td><td>Digital Design with Verilog HDL</td><td class="text-nowrap">2024-25</td><td>Prasanna Shah, Director – Engineering ASIC – eInfochips (An Arrow Company)</td><td class="text-center"><a class="linkedin-btn" href="https://www.linkedin.com/in/prasanna-shah-3p1415" rel="noopener" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a></td></tr>
-<tr><td>6</td><td>EV Motor Drives and Controllers for Electrical Vehicles</td><td class="text-nowrap">2024-25</td><td>Mr. Kunal Khandelwal, Application Engineer, Design Tech Systems</td><td class="text-center"><a class="linkedin-btn" href="https://www.linkedin.com/in/kunal-subhas-khandelwal-56579034/" rel="noopener" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a></td></tr>
-<tr><td>7</td><td>Energy Storage System for Electric Vehicles</td><td class="text-nowrap">2023-24</td><td>Mr. Rajendra Suryawanshi, Director Single Source Electronics Pune</td><td class="text-center text-muted">—</td></tr>
+<tr>
+<td>1</td>
+<td>Energy Storage System for Electric Vehicles</td>
+<td>2025-26</td>
+<td>
+Mr. Kunal Khandelwal<br/>
+Application Engineer, Design Tech Systems<br/>
+<a class="btn btn-sm btn-outline-primary mb-1" href="https://www.linkedin.com/in/kunal-subhas-khandelwal-56579034/">LinkedIn Profile</a>
+</td>
+</tr>
+<tr>
+<td>2</td>
+<td>System Verilog for Verification</td>
+<td>2025-26</td>
+<td>
+Mr. Sandip Sharma<br/>
+Mixed Signal Verification Engineer, Meta platforms
+</td>
+</tr>
+<tr>
+<td>3</td>
+<td>MDM (Sem III- Principles of IoT, Sem V- IoT System Design)</td>
+<td>2025-26</td>
+<td>
+Mr. Vaibhav Patrikar<br/>
+Velous Solution Enterprises, Pune
+</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Energy Storage System for Electric Vehicles</td>
+<td>2024-25</td>
+<td>
+Mr. Kunal Khandelwal<br/>
+Application Engineer, Design Tech Systems<br/>
+<a class="btn btn-sm btn-outline-primary mb-1" href="https://www.linkedin.com/in/kunal-subhas-khandelwal-56579034/">LinkedIn Profile</a>
+</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Digital Design with Verilog HDL</td>
+<td>2024-25</td>
+<td>
+Prasanna Shah<br/>
+Director – Engineering ASIC – eInfochips (An Arrow Company)<br/>
+<a class="btn btn-sm btn-outline-primary mb-1" href="https://www.linkedin.com/in/prasanna-shah-3p1415">LinkedIn Profile</a>
+</td>
+</tr>
+<tr>
+<td>6</td>
+<td>EV Motor Drives and Controllers for Electrical Vehicles</td>
+<td>2024-25</td>
+<td>
+Mr. Kunal Khandelwal<br/>
+Application Engineer, Design Tech Systems<br/>
+<a class="btn btn-sm btn-outline-primary mb-1" href="https://www.linkedin.com/in/kunal-subhas-khandelwal-56579034/">LinkedIn Profile</a>
+</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Energy Storage System for Electric Vehicles</td>
+<td>2023-24</td>
+<td>
+Mr. Rajendra Suryawanshi<br/>
+Director Single Source Electronics Pune
+</td>
+</tr>
 </tbody>
 </table>
 </div>

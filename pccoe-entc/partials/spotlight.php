@@ -49,27 +49,27 @@
           </a>
         </div>
         <!-- Duplicate set for continuous marquee -->
-        <div class="ticker-item">
+        <div class="ticker-item" aria-hidden="true">
           <span class="ticker-tag urgent">CONFERENCE</span>
-          <a href="assets/images/abhiyantrix-2026.webp" target="_blank" rel="noopener noreferrer">
+          <a tabindex="-1" href="assets/images/abhiyantrix-2026.webp" target="_blank" rel="noopener noreferrer">
             <strong>Fourth Student-Led Conference - Abhiyantrix 2026 - For the students, by the students</strong> &rarr;
           </a>
         </div>
-        <div class="ticker-item">
+        <div class="ticker-item" aria-hidden="true">
           <span class="ticker-tag">IEEE YP GRANT</span>
-          <a href="assets/images/ieee-young-professionals-tinyml-funding-2026.webp" target="_blank" rel="noopener noreferrer">
+          <a tabindex="-1" href="assets/images/ieee-young-professionals-tinyml-funding-2026.webp" target="_blank" rel="noopener noreferrer">
             <strong>PCCOE IEEE SPS Student Branch Chapter received 250$ funding from IEEE YP for Young Professionals in the Making</strong> &rarr;
           </a>
         </div>
-        <div class="ticker-item">
+        <div class="ticker-item" aria-hidden="true">
           <span class="ticker-tag">STTP</span>
-          <a href="assets/images/adas-sttp-announcement-2025.jpg" target="_blank" rel="noopener noreferrer">
+          <a tabindex="-1" href="assets/images/adas-sttp-announcement-2025.jpg" target="_blank" rel="noopener noreferrer">
             <strong>Online STTP on Advancing Autonomous Mobility through ADAS (June 30 - July 04, 2025)</strong> &rarr;
           </a>
         </div>
-        <div class="ticker-item">
+        <div class="ticker-item" aria-hidden="true">
           <span class="ticker-tag urgent">TECHFEST</span>
-          <a href="assets/pdf/Abhiyantrix25%20Invitation.pdf" target="_blank" rel="noopener noreferrer">
+          <a tabindex="-1" href="assets/pdf/Abhiyantrix25%20Invitation.pdf" target="_blank" rel="noopener noreferrer">
             <strong>E&amp;TC Department TechFest - Nexus 2025</strong> &rarr;
           </a>
         </div>

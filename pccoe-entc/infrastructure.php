@@ -33,7 +33,7 @@ $sidebarSection  = 'about';
             </p>
 </div>
 <div class="col-lg-5">
-<img alt="Infrastructure" class="img-fluid rounded-3 shadow-sm border" decoding="async" loading="lazy" src="assets/images/department-infrastructure.webp"/>
+<img alt="Infrastructure" class="img-fluid rounded-3 shadow-sm border" decoding="async" loading="lazy" src="assets/images/infrastructure/new4.webp"/>
 </div>
 </div>
 </section>
@@ -243,9 +243,101 @@ $sidebarSection  = 'about';
 <div class="faculty-search-box"><i aria-hidden="true" class="fa-solid fa-magnifying-glass"></i><input class="faculty-search-input" data-filter-input="#journalsTable tbody tr" placeholder="Filter journals..." type="text"/><button aria-label="Clear search" class="faculty-search-clear" type="button"><i class="fa-solid fa-xmark"></i></button></div>
 </div>
 <div aria-label="Subscribed Print Journals" class="bos-table-wrap journals-scroll-wrap table-responsive" data-expanded="false" id="journalsScrollWrap" role="region" tabindex="0">
-<table class="infra-table" id="journalsTable"><caption class="visually-hidden">List of Journals (Indian &amp; International) (Sr. No., Journal Title)</caption>
-<thead><tr><th style="width: 80px;">Sr. No.</th><th>Journal Title</th></tr></thead>
-<tbody><tr><td>1</td><td>Journal of Electrical and Electronic Engineering</td></tr><tr><td>2</td><td>Indian Journal of Electronics, Circuits and Systems</td></tr><tr><td>3</td><td>Indian Journal of Semiconductors and Science Technology</td></tr><tr><td>4</td><td>Indian Journal of Nanotechnology</td></tr><tr><td>5</td><td>International Journal of Power Electronics &amp; Technology</td></tr><tr><td>6</td><td>International Journal of Aerospace &amp; Electronics Systems</td></tr><tr><td>7</td><td>International Journal of Microcircuits &amp; Electronics</td></tr><tr><td>8</td><td>International Journal of Electronic Networks Devices &amp; Fields</td></tr><tr><td>9</td><td>International Journal of Electronic &amp; Communication Research</td></tr><tr><td>10</td><td>Indian Journal of VLSI Design</td></tr><tr><td>11</td><td>International Journal of VLSI Design &amp; Communication Technology</td></tr><tr><td>12</td><td>International Journal of Advances in Power Electronics</td></tr><tr><td>13</td><td>Indian Journal of Electronics Systems &amp; Control</td></tr><tr><td>14</td><td>Indian Journal of Mechatronics and Applications</td></tr><tr><td>15</td><td>Indian Journal of Sensors</td></tr><tr><td>16</td><td>International Journal of Electronics &amp; Communication Engineering</td></tr><tr><td>17</td><td>International Journal of Communication Engineering &amp; Technology</td></tr><tr><td>18</td><td>International Journal of Electronics Electrical &amp; Communication Engineering</td></tr><tr><td>19</td><td>International Journal of Industrial Electronics &amp; Control</td></tr><tr><td>20</td><td>International Journal of Real Time Systems</td></tr><tr><td>21</td><td>International Journal of Embedded Systems &amp; Computer Engineering</td></tr><tr><td>22</td><td>International Journal of VLSI Design</td></tr><tr><td>23</td><td>International Journal of VLSI and Signal Processing Application</td></tr><tr><td>24</td><td>International Journal of Microelectronics &amp; Information Technology</td></tr><tr><td>25</td><td>International Journal of Multimedia Technology &amp; Application</td></tr><tr><td>26</td><td>Global Journal of Embedded System in Engineering Research</td></tr><tr><td>27</td><td>International Journal of Analogue Circuits, VLSI and Bioelectronics</td></tr></tbody>
+<table class="infra-table" id="journalsTable">
+<thead>
+<tr>
+<th>Sr. No.</th>
+<th>Journal Title</th>
+<th>Sr. No.</th>
+<th>Journal Title</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Journal of Electrical and Electronic Engineering</td>
+<td>15</td>
+<td>Indian Journal of Sensors</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Indian Journal of Electronics, Circuits and Systems</td>
+<td>16</td>
+<td>International Journal of Electronics &amp; Communication Engineering</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Indian Journal of Semiconductors and Science Technology</td>
+<td>17</td>
+<td>International Journal of Communication Engineering &amp; Technology</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Indian Journal of Nanotechnology</td>
+<td>18</td>
+<td>International Journal of Electronics Electrical &amp; Communication Engineering</td>
+</tr>
+<tr>
+<td>5</td>
+<td>International Journal of Power Electronics &amp; Technology</td>
+<td>19</td>
+<td>International Journal of Industrial Electronics &amp; Control</td>
+</tr>
+<tr>
+<td>6</td>
+<td>International Journal of Aerospace &amp; Electronics Systems</td>
+<td>20</td>
+<td>International Journal of Real Time Systems</td>
+</tr>
+<tr>
+<td>7</td>
+<td>International Journal of Microcircuits &amp; Electronics</td>
+<td>21</td>
+<td>International Journal of Embedded Systems &amp; Computer Engineering</td>
+</tr>
+<tr>
+<td>8</td>
+<td>International Journal of Electronic Networks Devices &amp; Fields</td>
+<td>22</td>
+<td>International Journal of VLSI Design</td>
+</tr>
+<tr>
+<td>9</td>
+<td>International Journal of Electronic &amp; Communication Research</td>
+<td>23</td>
+<td>International Journal of VLSI and Signal Processing Application</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Indian Journal of VLSI Design</td>
+<td>24</td>
+<td>International Journal of Microelectronics &amp; Information Technology</td>
+</tr>
+<tr>
+<td>11</td>
+<td>International Journal of VLSI Design &amp; Communication Technology</td>
+<td>25</td>
+<td>International Journal of Multimedia Technology &amp; Application</td>
+</tr>
+<tr>
+<td>12</td>
+<td>International Journal of Advances in Power Electronics</td>
+<td>26</td>
+<td>Global Journal of Embedded System in Engineering Research</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Indian Journal of Electronics Systems &amp; Control</td>
+<td>27</td>
+<td>International Journal of Analogue Circuits, VLSI and Bioelectronics</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Indian Journal of Mechatronics and Applications</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
 </table>
 </div>
 </section>

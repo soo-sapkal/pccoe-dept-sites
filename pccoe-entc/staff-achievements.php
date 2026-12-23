@@ -27,12 +27,35 @@ $sidebarSection  = 'people';
 <h2 class="content-card-title"><i class="fa-solid fa-lightbulb"></i> Research: Product Development / Start-up Registered</h2>
 </div>
 <div class="bos-table-wrap table-responsive">
-<table class="bos-table"><caption class="visually-hidden">Research: Product Development / Start-up Registered (Sr. No, Name of Faculty, Details)</caption>
-<thead><tr><th>Sr. No</th><th>Name of Faculty</th><th>Details</th></tr></thead>
+<table class="bos-table">
+<thead><tr>
+<th><strong>Sr. No</strong></th>
+<th><strong>Name of Faculty</strong></th>
+<th><strong>Details</strong></th>
+</tr></thead>
 <tbody>
-<tr><td>1</td><td>Dr. N. B. Chopade, Mr. Ujwal Shirode and Mr. Ajay Gadhe</td><td>Developed the product named “Contactless Hand Sanitizer Dispenser” designed &amp; developed at Mechatronics and Embedded Lab in E&amp;TC Dept, PCCOE.</td></tr>
-<tr><td>2</td><td>Mrs. M. S. Bhandarkar, Mrs. S. I. Shirke, Mrs. I. B. Vyas</td><td>Product Development Under PCCoE CIIL (Registered Partnership firm) “SIM ElectroConnect” with a product of “Deep prabha LED lighting Series”.</td></tr>
-<tr><td>3</td><td>Dr. Rajani P. K. along with TE E&amp;TC students Mr. Jayesh Kolhe, Guruprasad Deshpande &amp; Vishal Khandagle</td><td>Registered a start-up "ElectroLaxme Technology LLP" with a product of "Automatic Sanitary Napkin Vending Machine”.</td></tr>
+<tr>
+<td>1</td>
+<td>Dr. N. B. Chopade, Mr. Ujwal Shirode and Mr Ajay Gadhe </td>
+<td>Developed the product named “<strong>Contactless Hand Sanitizer
+Dispenser”</strong> is designed &amp; Developed at Mechatronics and
+Embedded Lab in E&amp; TC Dept, PCCOE.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Mrs M.S Bhandarkar,Mrs. S. I Shirke, Mrs. I.B Vyas</td>
+<td>Product Development Under PCCoE CIIL (Registered Partnership firm)
+“<strong>SIM ElectroConnect” </strong>with a product of<strong>
+“</strong>Deep prabha LED lighting Series”</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Dr. Rajani. P. K along with TE E&amp;TC students Mr. Jayesh Kolhe, Guruprasad
+Deshpande &amp; Vishal Khandagle</td>
+<td>Registered a start-up "<strong>ElectroLaxme Technology LLP</strong>". with a
+product of "<strong>Automatic Sanitary Napkin Vending Machine</strong>”
+</td>
+</tr>
 </tbody>
 </table>
 </div>
@@ -73,15 +96,118 @@ $sidebarSection  = 'people';
 <h2 class="content-card-title"><i class="fa-solid fa-book-open"></i> Academics: Books Published</h2>
 </div>
 <div class="bos-table-wrap table-responsive">
-<table class="bos-table"><caption class="visually-hidden">Academics: Books Published (Sr. No., Name of the Faculty, Title, Publication)</caption>
-<thead><tr><th>Sr. No.</th><th>Name of the Faculty</th><th>Title</th><th>Publication</th><th>Year</th></tr></thead>
+<table class="bos-table">
+<thead><tr>
+<th>
+<p><strong>Sr. No.</strong></p>
+</th>
+<th>
+<p><strong>Name of the Faculty</strong></p>
+</th>
+<th>
+<p><strong>Title</strong></p>
+</th>
+<th>
+<p><strong>Publication</strong></p>
+</th>
+<th>
+<p><strong>Year</strong></p>
+</th>
+</tr></thead>
 <tbody>
-<tr><td>1</td><td>Dr. K. S. Kinage, Prof. M. M. Narkhede</td><td>Microcontroller Architecture and Programming</td><td>Success Publications</td><td>2020-21</td></tr>
-<tr><td>2</td><td>Dr. K. S. Kinage</td><td>Semiconductor Devices and Basic Electronic Systems</td><td>Success Publications</td><td>2020-21</td></tr>
-<tr><td>3</td><td>Dr. Varsha K. Harpale</td><td>Research Methodology</td><td>CRC Press</td><td>2020-21</td></tr>
-<tr><td>4</td><td>Dr. Varsha K. Harpale</td><td>Brain Seizure Detection and Classification using Electroencephalographic (EEG) Signals</td><td>Elsevier</td><td>2021-22</td></tr>
-<tr><td>5</td><td>Dr. D. S. Khurge</td><td>Quaternary Lookup Table Memory Structures for High Speed Low Power Applications</td><td>Kindle Edition, Sold by: Amazon.com Services LLC</td><td>2021-22</td></tr>
-<tr><td>6</td><td>Dr. M. T. Kolte</td><td>Experimental Evaluation Using Signal Processing Techniques for Aids Used by Hearing Impaired</td><td>Kindle Edition, Sold by: Amazon.com Services LLC</td><td>2021-22</td></tr>
+<tr>
+<td rowspan="2">
+<p>1</p>
+</td>
+<td>
+<p>Dr. K. S. Kinage</p>
+</td>
+<td rowspan="2">
+<p>Microcontroller Architecture and Programming</p>
+</td>
+<td rowspan="2">
+<p>Success Publications</p>
+</td>
+<td rowspan="2">
+<p>2020-21</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>Prof. M. M. Narkhede</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>2</p>
+</td>
+<td>
+<p>Dr. K. S. Kinage</p>
+</td>
+<td>Semiconductor Devices and Basic Electronic Systems</td>
+<td>Success Publications</td>
+<td>
+<p>2020-21</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>3</p>
+</td>
+<td>
+<p>Dr. Varsha K. Harpale</p>
+</td>
+<td>Research Methodology</td>
+<td>CRC Press</td>
+<td>
+<p>2020-21</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>4</p>
+</td>
+<td>
+<p>Dr. Varsha K. Harpale</p>
+</td>
+<td>
+<p>Brain Seizure Detection and Classification using Electroencephalographic (EEG)
+Signals</p>
+</td>
+<td>
+<p>Elsevier</p>
+</td>
+<td>
+<p>2021-22</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>5</p>
+</td>
+<td>
+<p>Dr. D. S. Khurge</p>
+</td>
+<td>Quaternary Lookup Table Memory Structures for High Speed Low Power Applications</td>
+<td>Kindle Edition, Sold by:Amazon.com Services LLC</td>
+<td>
+<p>2021-22</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>6</p>
+</td>
+<td>
+<p>Dr. M. T. Kolte</p>
+</td>
+<td>Experimental Evaluation Using Signal Processing Techniques for Aids Used by Hearing
+Impaired</td>
+<td>Kindle Edition, Sold by:Â Amazon.com Services LLC</td>
+<td>
+<p>2021-22</p>
+</td>
+</tr>
 </tbody>
 </table>
 </div>

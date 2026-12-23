@@ -259,7 +259,7 @@ $sidebarSection  = 'home';
 </div>
 <div class="glance-showcase">
 <div aria-label="Department Highlights Selector" class="glance-nav-list" role="tablist">
-<button aria-controls="glanceStagePanel" aria-selected="true" class="glance-nav-item active" data-glance-desc="The influence of good Teacher can never be Erased. Connect with 41 experienced professors, deans, and domain researchers." data-glance-href="faculty-profile.php" data-glance-img="assets/images/department-faculty-team.webp" data-glance-title="Meet Our Team" role="tab" type="button">
+<button aria-controls="glanceStagePanel" aria-selected="true" class="glance-nav-item active" data-glance-desc="The influence of good Teacher can never be Erased. Connect with 41 experienced professors, deans, and domain researchers." data-glance-href="faculty-profile.php" data-glance-img="assets/images/index/faculty.webp" data-glance-title="Meet Our Team" role="tab" type="button">
 <span class="glance-nav-icon"><i class="fa-solid fa-chalkboard-user"></i></span>
 <div><div class="fw-bold small" style="color: var(--pccoe-navy);">Meet Our Team</div><small class="text-muted">41 Qualified Faculty</small></div>
 </button>
@@ -282,7 +282,7 @@ $sidebarSection  = 'home';
 </div>
 <div class="glance-stage" id="glanceStagePanel" role="tabpanel">
 <div class="glance-stage-media">
-<img alt="Meet Our Team" decoding="async" id="glanceStageImg" loading="lazy" src="assets/images/department-faculty-team.webp"/>
+<img alt="Meet Our Team" decoding="async" id="glanceStageImg" loading="lazy" src="assets/images/index/faculty.webp"/>
 </div>
 <div class="glance-stage-body">
 <h3 class="glance-title glance-title-lg" id="glanceStageTitle">Meet Our Team</h3>
@@ -372,7 +372,7 @@ $sidebarSection  = 'home';
 <div class="testi-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
 </article>
 <article class="testimonial-modern-card">
-<div class="testi-avatar-frame"><img alt="Madhav Pujari" class="testi-avatar-img" decoding="async" loading="lazy" src="assets/images/testimonial/madhav-pujari.webp"/></div>
+<div class="testi-avatar-frame"><img alt="Madhav Pujari" class="testi-avatar-img" decoding="async" loading="lazy" src="assets/images/index/3.webp"/></div>
 <h3 class="testi-name">Madhav Pujari</h3>
 <div class="testi-role">ENTC Engineering</div>
 <p class="testi-quote">"I am very grateful to study at PCCOE, one of the esteemed colleges of Maharashtra. I gained great opportunities to build both academic and co-curricular skills. It has been an amazing learning experience."</p>

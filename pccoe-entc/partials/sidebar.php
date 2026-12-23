@@ -1,94 +1,66 @@
 <?php
-if (!function_exists('e')) {
-    require_once __DIR__ . '/../includes/bootstrap.php';
-}
-$activePage = $currentPage ?? current_page();
-$sectionKey = $sidebarSection ?? 'about';
+$sidePage = current_page();
+$sideVariant = $ENTC_SIDEBAR_PAGES[$sidePage] ?? 'general';
+$sideItems = $ENTC_SIDEBAR_SECTIONS[$sideVariant];
+$sideTitle = match ($sideVariant) {
+    'mtech' => 'M.Tech E&TC Department',
+    'phd' => 'Ph.D. E&TC Department',
+    default => 'E&TC Department',
+};
 ?>
-<?php if ($sectionKey === 'home'): ?>
-<aside aria-label="Department Quick Navigation" class="sidebar-wrapper">
-  <div class="sidebar-card">
-    <div class="sidebar-header">
-      <i class="fa-solid fa-compass"></i> E&amp;TC Department Portal
-    </div>
-    <div class="sidebar-accordion" id="sidebarAccordion">
-      <a class="sidebar-top-link<?= $activePage === 'index.php' ? ' active' : '' ?>" href="index.php"<?= $activePage === 'index.php' ? ' aria-current="page"' : '' ?>>
-        <span><i class="fa-solid fa-house-chimney me-2 text-warning"></i>Home</span>
-        <i class="fa-solid fa-chevron-right fa-xs"></i>
-      </a>
-
-      <?php
-      $homeGroups = [
-          'about'     => ['icon' => 'fa-solid fa-building-columns', 'label' => 'About Us'],
-          'people'    => ['icon' => 'fa-solid fa-users',            'label' => 'People'],
-          'academics' => ['icon' => 'fa-solid fa-graduation-cap',   'label' => 'Academics'],
-          'research'  => ['icon' => 'fa-solid fa-microscope',       'label' => 'Research'],
-      ];
-      foreach ($homeGroups as $key => $meta):
-          $items = $ENTC_SIDEBAR_SECTIONS[$key]['items'] ?? [];
-      ?>
-        <div class="sidebar-acc-group">
-          <button aria-expanded="false" class="sidebar-acc-trigger" type="button">
-            <span><i class="<?= e($meta['icon']) ?> me-2 text-warning"></i><?= e($meta['label']) ?></span>
-            <i class="fa-solid fa-chevron-down acc-arrow fa-xs"></i>
+<aside class="sidebar-wrapper" aria-label="Department navigation">
+<?php
+$sideIcons = [
+    'Home' => 'fa-house',
+    'About us' => 'fa-building-columns',
+    'People' => 'fa-users',
+    'Academics' => 'fa-graduation-cap',
+    'Research' => 'fa-microscope',
+    'Student Corner' => 'fa-user-graduate',
+    'Industry Interaction' => 'fa-industry',
+    'Student Satisfaction' => 'fa-star',
+    'Staff Satisfaction' => 'fa-users',
+    'Contact' => 'fa-envelope',
+    'Downloads' => 'fa-download',
+];
+$sideEscape = static fn($value) => htmlspecialchars($value, ENT_QUOTES, 'UTF-8'); ?>
+<div class="sidebar-card" id="department-links">
+  <div class="sidebar-header"><i class="fa-solid fa-compass" aria-hidden="true"></i> <?= $sideEscape($sideTitle) ?></div>
+  <nav class="sidebar-accordion" aria-label="<?= $sideEscape($sideTitle) ?>">
+    <?php foreach ($sideItems as $sideIndex => $sideItem):
+        [$sideLabel, $sideTarget] = $sideItem;
+        $sideGroup = is_array($sideTarget);
+        $sideActive = !$sideGroup && $sidePage === $sideTarget;
+    ?>
+      <div class="sidebar-acc-group">
+        <?php if ($sideGroup): ?>
+          <button type="button" class="sidebar-acc-trigger" aria-expanded="false" aria-controls="side-group-<?= $sideIndex ?>">
+            <span class="side-label">
+              <i class="fa-solid <?= $sideIcons[$sideLabel] ?? 'fa-file-lines' ?> text-warning me-1" aria-hidden="true"></i>
+              <?= $sideEscape($sideLabel) ?>
+            </span>
+            <i class="fa-solid fa-chevron-down acc-arrow" aria-hidden="true"></i>
           </button>
-          <ul class="sidebar-acc-menu">
-            <?php foreach ($items as $item): ?>
-              <li class="sidebar-nav-item"><a href="<?= e($item['href']) ?>"><?= e($item['label']) ?></a></li>
+          <ul class="sidebar-acc-menu" id="side-group-<?= $sideIndex ?>">
+            <?php foreach ($sideTarget as $child): ?>
+              <li class="sidebar-nav-item">
+                <a class="sitemap-sublink" href="<?= $sideEscape($child[1]) ?>"<?= $sidePage === $child[1] ? ' aria-current="page"' : '' ?><?= !empty($child[2]) ? ' target="_blank" rel="noopener noreferrer"' : '' ?>>
+                  <i class="fa-solid fa-angle-right" aria-hidden="true"></i> <?= $sideEscape($child[0]) ?>
+                </a>
+              </li>
             <?php endforeach; ?>
           </ul>
-        </div>
-      <?php endforeach; ?>
-
-      <a class="sidebar-top-link" href="ipr.php">
-        <span><i class="fa-solid fa-shield-halved me-2 text-warning"></i>IPR Cell</span>
-        <i class="fa-solid fa-chevron-right fa-xs"></i>
-      </a>
-      <a class="sidebar-top-link" href="industry-interaction.php">
-        <span><i class="fa-solid fa-industry me-2 text-warning"></i>Industry Interaction</span>
-        <i class="fa-solid fa-chevron-right fa-xs"></i>
-      </a>
-
-      <div class="sidebar-acc-group">
-        <button aria-expanded="false" class="sidebar-acc-trigger" type="button">
-          <span><i class="fa-solid fa-user-graduate me-2 text-warning"></i>Student Corner</span>
-          <i class="fa-solid fa-chevron-down acc-arrow fa-xs"></i>
-        </button>
-        <ul class="sidebar-acc-menu">
-          <?php foreach ($ENTC_SIDEBAR_SECTIONS['student']['items'] as $item): ?>
-            <li class="sidebar-nav-item"><a href="<?= e($item['href']) ?>"><?= e($item['label']) ?></a></li>
-          <?php endforeach; ?>
-        </ul>
-      </div>
-
-      <a class="sidebar-top-link" href="downloads.php">
-        <span><i class="fa-solid fa-download me-2 text-warning"></i>Downloads</span>
-        <i class="fa-solid fa-chevron-right fa-xs"></i>
-      </a>
-      <a class="sidebar-top-link" href="contact.php">
-        <span><i class="fa-solid fa-envelope me-2 text-warning"></i>Contact Us</span>
-        <i class="fa-solid fa-chevron-right fa-xs"></i>
-      </a>
-    </div>
-  </div>
-</aside>
-<?php else:
-  $section = $ENTC_SIDEBAR_SECTIONS[$sectionKey] ?? $ENTC_SIDEBAR_SECTIONS['about'];
-?>
-<aside aria-label="Section Quick Navigation" class="internal-sidebar">
-  <div class="sidebar-box">
-    <div class="sidebar-heading"><i class="<?= e($section['icon']) ?>"></i> <?= e($section['title']) ?></div>
-    <ul class="sidebar-menu">
-      <?php foreach ($section['items'] as $item):
-        $isActive = ($activePage === strtolower($item['href']));
-      ?>
-        <li<?= $isActive ? ' class="active"' : '' ?>>
-          <a href="<?= e($item['href']) ?>"<?= $isActive ? ' aria-current="page"' : '' ?>>
-            <i class="fa-solid fa-chevron-right"></i> <?= e($item['label']) ?>
+        <?php else: ?>
+          <a class="sidebar-top-link" href="<?= $sideEscape($sideTarget) ?>"<?= $sideActive ? ' aria-current="page"' : '' ?><?= !empty($sideItem[2]) ? ' target="_blank" rel="noopener noreferrer"' : '' ?>>
+            <span class="side-label">
+              <i class="fa-solid <?= $sideIcons[$sideLabel] ?? 'fa-file-lines' ?> text-warning me-1" aria-hidden="true"></i>
+              <?= $sideEscape($sideLabel) ?>
+            </span>
+            <i class="fa-solid fa-chevron-right fa-xs" aria-hidden="true"></i>
           </a>
-        </li>
-      <?php endforeach; ?>
-    </ul>
-  </div>
+        <?php endif; ?>
+      </div>
+    <?php endforeach; ?>
+  </nav>
+</div>
 </aside>
-<?php endif; ?>

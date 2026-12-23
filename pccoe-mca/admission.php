@@ -29,8 +29,7 @@ $ogUrl = 'https://mca.pccoepune.com/admission.php';
 
   <main class="container py-4" id="main-content">
     <div class="row g-4">
-<?php include __DIR__ . '/partials/sidebar.php'; ?>
-      <article class="col-lg-9 col-md-8 page-article">
+      <article id="article-start" tabindex="-1" class="col-12 page-article">
 
           <!-- PRESERVED SOURCE COMMENT:
 <a href="#about" class="btn-get-started scrollto">Campus Tour</a>
@@ -176,22 +175,189 @@ Many graduates begin their career at a junior level but are not in a position to
             </div>
             <div class="table-responsive mt-3">
               <table class="table table-bordered table-striped align-middle small mb-3">
-                <thead class="table-primary text-center">
-                  <tr>
-                    <th class="text-start">Category / Fee Head</th>
-                    <th>OPEN / Institute Level Seat</th>
-                    <th>OBC / EBC / SEBC / EWS</th>
-                    <th>OBC / EBC / SEBC / EWS (Girls)</th>
-                    <th>SC / ST</th>
-                    <th>VJNT / SBC / TFWS Category</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr><td class="text-start fw-semibold">Tution Fees</td><td class="text-end">108261</td><td class="text-end">54131</td><td class="text-end">0</td><td class="text-end">0</td><td class="text-end">0</td></tr><tr><td class="text-start fw-semibold">Development Fees</td><td class="text-end">16239</td><td class="text-end">16239</td><td class="text-end">16239</td><td class="text-end">0</td><td class="text-end">16239</td></tr><tr><td class="text-start fw-semibold">University Fees</td><td class="text-end">395</td><td class="text-end">395</td><td class="text-end">395</td><td class="text-end">395</td><td class="text-end">395</td></tr><tr><td class="text-start fw-semibold">Eligibility fee Maha. State</td><td class="text-end">650</td><td class="text-end">650</td><td class="text-end">650</td><td class="text-end">650</td><td class="text-end">650</td></tr><tr><td class="text-start fw-semibold">Eligibility Fee for Other State</td><td class="text-end">1150</td><td class="text-end">0</td><td class="text-end">0</td><td class="text-end">0</td><td class="text-end">0</td></tr><tr><td class="text-start fw-semibold">National Insurance Fee (
-                            Amartya Shiksha Yojana Policy & Student Accident Insurance
-                            Policy )</td><td class="text-end">234</td><td class="text-end">234</td><td class="text-end">234</td><td class="text-end">234</td><td class="text-end">234</td></tr><tr class="table-primary fw-bold"><td class="text-start fw-semibold">Maharashtra State Students Total Fees</td><td class="text-end">125779</td><td class="text-end">71649</td><td class="text-end">17518</td><td class="text-end">1279</td><td class="text-end">17518</td></tr><tr class="table-primary fw-bold"><td class="text-start fw-semibold">Other Maharashtra State Students Total Fees</td><td class="text-end">126279</td><td class="text-end">—</td><td class="text-end">—</td><td class="text-end">—</td><td class="text-end">—</td></tr>
-                </tbody>
-              </table>
+<thead class="table-primary"><tr>
+<th rowspan="2">
+CATEGORY
+</th>
+<th rowspan="2">
+OPEN / Institute Level    Seat
+</th>
+<th rowspan="2">
+OBC / EBC/ SEBC/ EWS
+</th>
+<th rowspan="2">
+OBC / EBC/ SEBC/ EWS (Girls)
+</th>
+<th rowspan="2">
+SC/ST
+</th>
+<th rowspan="2">
+VJNT / SBC /  TFWS CATEGORY
+</th>
+</tr></thead>
+<tbody>
+<tr>
+</tr>
+<tr>
+<td>
+Tution Fees
+</td>
+<td>
+108261
+</td>
+<td>
+54131
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+Development Fees
+</td>
+<td>
+16239
+</td>
+<td>
+16239
+</td>
+<td>
+16239
+</td>
+<td>
+0
+</td>
+<td>
+16239
+</td>
+</tr>
+<tr>
+<td>
+University Fees
+</td>
+<td>
+395
+</td>
+<td>
+395
+</td>
+<td>
+395
+</td>
+<td>
+395
+</td>
+<td>
+395
+</td>
+</tr>
+<tr>
+<td>
+Eligibility fee Maha. State
+</td>
+<td>
+650
+</td>
+<td>
+650
+</td>
+<td>
+650
+</td>
+<td>
+650
+</td>
+<td>
+650
+</td>
+</tr>
+<tr>
+<td>
+Eligibility Fee for Other     State
+</td>
+<td>
+1150
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+National Insurance Fee                                      (
+Amartya Shiksha Yojana Policy &amp; Student Accident Insurance
+Policy )
+</td>
+<td>
+234
+</td>
+<td>
+234
+</td>
+<td>
+234
+</td>
+<td>
+234
+</td>
+<td>
+234
+</td>
+</tr>
+<tr>
+<td>
+Maharashtra State Students Total Fees
+</td>
+<td>
+125779
+</td>
+<td>
+71649
+</td>
+<td>
+17518
+</td>
+<td>
+1279
+</td>
+<td>
+17518
+</td>
+</tr>
+<tr>
+<td>
+Other Maharashtra State Students Total Fees
+</td>
+<td>
+126279
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+</tbody>
+</table>
             </div>
             <div class="alert alert-warning small mb-0">
               <ul class="mb-0 ps-3">

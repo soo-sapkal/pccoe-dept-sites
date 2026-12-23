@@ -31,8 +31,7 @@ $ogUrl = 'https://mca.pccoepune.com/student-development.php';
 
   <main class="container py-4" id="main-content">
     <div class="row g-4">
-<?php include __DIR__ . '/partials/sidebar.php'; ?>
-      <article class="col-lg-9 col-md-8 page-article">
+      <article id="article-start" tabindex="-1" class="col-12 page-article">
 
         <!-- Hero Student Activities Carousel -->
         <section class="content-card mb-4">
@@ -177,6 +176,14 @@ $ogUrl = 'https://mca.pccoepune.com/student-development.php';
                             requirements, and identifying problems and solutions. Mr. Somwanshi also shared his past
                             experiences of working in the IT field to help students understand the competitions and
                             challenges they would face in their future careers.</p>
+                <?php /* Original MCASA lecture photos unavailable. Keep the lecture text visible.
+                <div class="row g-3">
+                  <img class="col-md-6" src="assets/img/mcasa/Emerging-IT-1.jpeg" alt="Emerging Trends in IT lecture, photo 1">
+                  <img class="col-md-6" src="assets/img/mcasa/Emerging-IT-2.jpeg" alt="Emerging Trends in IT lecture, photo 2">
+                  <img class="col-md-6" src="assets/img/mcasa/Emerging-IT-3.jpeg" alt="Emerging Trends in IT lecture, photo 3">
+                  <img class="col-md-6" src="assets/img/mcasa/Emerging-IT-4.jpeg" alt="Emerging Trends in IT lecture, photo 4">
+                </div>
+                */ ?>
               </div>
               <div class="p-3 border rounded-3 bg-light mb-3">
                 <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);">Be Aware... Connect With Care...</h4>

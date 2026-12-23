@@ -1,109 +1,9 @@
 <?php
-$mcaCurrentPage = $mcaCurrentPage ?? basename(parse_url($_SERVER['REQUEST_URI'] ?? $_SERVER['PHP_SELF'] ?? 'index.php', PHP_URL_PATH) ?: 'index.php');
-if ($mcaCurrentPage === '' || $mcaCurrentPage === '/') {
-  $mcaCurrentPage = 'index.php';
-}
-$mcaSideActive = static function (array $pages) use ($mcaCurrentPage): bool {
-  return in_array($mcaCurrentPage, $pages, true);
-};
+$sidePage = basename($_SERVER['SCRIPT_NAME']);
 ?>
-<aside class="col-lg-3 col-md-4 sidebar-wrapper" role="complementary" aria-label="MCA Department Navigation &amp; Quick Links">
-
-  <!-- 1. Full Sitemap Accordion Card -->
-  <div class="sitemap-sidebar-card">
-    <div class="sidebar-header">
-      <i class="fa-solid fa-compass" aria-hidden="true"></i> MCA Department Portal
-    </div>
-    <div class="sitemap-accordion" id="mcaSitemapSidebar">
-
-      <div class="sitemap-group">
-        <a href="index.php" class="sitemap-direct-link<?php echo $mcaSideActive(['index.php']) ? ' active' : ''; ?>">
-          <span class="sitemap-group-label"><i class="fa-solid fa-house-chimney"></i> Home</span>
-        </a>
-      </div>
-
-      <?php $sAbout = $mcaSideActive(['about-mca.php', 'vision-mission-peo.php', 'governance.php', 'newsandmedia.php', 'infrastructure.php', 'faculty.php']); ?>
-      <div class="sitemap-group<?php echo $sAbout ? ' open active' : ''; ?>">
-        <button type="button" class="sitemap-group-btn" aria-expanded="<?php echo $sAbout ? 'true' : 'false'; ?>">
-          <span class="sitemap-group-label"><i class="fa-solid fa-building-columns"></i> About Us</span>
-          <i class="fa-solid fa-chevron-down sitemap-chevron" aria-hidden="true"></i>
-        </button>
-        <ul class="sitemap-sublist">
-          <li><a href="about-mca.php" class="sitemap-sublink<?php echo $mcaSideActive(['about-mca.php']) ? ' active' : ''; ?>"><i class="fa-solid fa-angle-right"></i> About MCA</a></li>
-          <li><a href="vision-mission-peo.php" class="sitemap-sublink<?php echo $mcaSideActive(['vision-mission-peo.php']) ? ' active' : ''; ?>"><i class="fa-solid fa-angle-right"></i> Vision Mission PEO</a></li>
-          <li><a href="governance.php" class="sitemap-sublink<?php echo $mcaSideActive(['governance.php']) ? ' active' : ''; ?>"><i class="fa-solid fa-angle-right"></i> Governance</a></li>
-          <li><a href="faculty.php" class="sitemap-sublink<?php echo $mcaSideActive(['faculty.php']) ? ' active' : ''; ?>"><i class="fa-solid fa-angle-right"></i> Faculty</a></li>
-          <li><a href="newsandmedia.php" class="sitemap-sublink<?php echo $mcaSideActive(['newsandmedia.php']) ? ' active' : ''; ?>"><i class="fa-solid fa-angle-right"></i> News &amp; Media</a></li>
-          <li><a href="infrastructure.php" class="sitemap-sublink<?php echo $mcaSideActive(['infrastructure.php']) ? ' active' : ''; ?>"><i class="fa-solid fa-angle-right"></i> Infrastructure</a></li>
-        </ul>
-      </div>
-
-      <?php $sAcad = $mcaSideActive(['academics.php', 'learning-resources.php', 'academics-administration.php', 'academics-activities.php', 'academics-calendar.php', 'academics-nep.php', 'academics-results.php', 'academics-res1.php', 'academics-res2.php', 'academics-res3.php', 'fymca-calendar.php', 'symca-calendar.php', 'gynotsav-2025.php']); ?>
-      <div class="sitemap-group<?php echo $sAcad ? ' open active' : ''; ?>">
-        <button type="button" class="sitemap-group-btn" aria-expanded="<?php echo $sAcad ? 'true' : 'false'; ?>">
-          <span class="sitemap-group-label"><i class="fa-solid fa-book-open"></i> Academics</span>
-          <i class="fa-solid fa-chevron-down sitemap-chevron" aria-hidden="true"></i>
-        </button>
-        <ul class="sitemap-sublist">
-          <li><a href="academics.php" class="sitemap-sublink<?php echo $mcaSideActive(['academics.php']) ? ' active' : ''; ?>"><i class="fa-solid fa-angle-right"></i> Academics at MCA</a></li>
-          <li><a href="learning-resources.php" class="sitemap-sublink<?php echo $mcaSideActive(['learning-resources.php']) ? ' active' : ''; ?>"><i class="fa-solid fa-angle-right"></i> Learning Resources</a></li>
-          <li><a href="academics-calendar.php" class="sitemap-sublink<?php echo $mcaSideActive(['academics-calendar.php']) ? ' active' : ''; ?>"><i class="fa-solid fa-angle-right"></i> Academic Calendar</a></li>
-          <li><a href="academics-results.php" class="sitemap-sublink<?php echo $mcaSideActive(['academics-results.php']) ? ' active' : ''; ?>"><i class="fa-solid fa-angle-right"></i> Academic Results</a></li>
-        </ul>
-      </div>
-
-      <div class="sitemap-group">
-        <a href="research.php" class="sitemap-direct-link<?php echo $mcaSideActive(['research.php']) ? ' active' : ''; ?>">
-          <span class="sitemap-group-label"><i class="fa-solid fa-flask"></i> Research</span>
-        </a>
-      </div>
-
-      <?php $sStud = $mcaSideActive(['student-development.php', 'student-corner.php', 'insperia.php', 'insperia_registration.php', 'downloads.php', 'notices.php', 'pma-student-chapter.php', 'syllabus.php', 'event-calendar.php']); ?>
-      <div class="sitemap-group<?php echo $sStud ? ' open active' : ''; ?>">
-        <button type="button" class="sitemap-group-btn" aria-expanded="<?php echo $sStud ? 'true' : 'false'; ?>">
-          <span class="sitemap-group-label"><i class="fa-solid fa-user-graduate"></i> Student Corner</span>
-          <i class="fa-solid fa-chevron-down sitemap-chevron" aria-hidden="true"></i>
-        </button>
-        <ul class="sitemap-sublist">
-          <li><a href="student-development.php" class="sitemap-sublink<?php echo $mcaSideActive(['student-development.php']) ? ' active' : ''; ?>"><i class="fa-solid fa-angle-right"></i> Student Development</a></li>
-          <li><a href="student-corner.php" class="sitemap-sublink<?php echo $mcaSideActive(['student-corner.php']) ? ' active' : ''; ?>"><i class="fa-solid fa-angle-right"></i> Time Tables &amp; Guides</a></li>
-          <li><a href="insperia.php" class="sitemap-sublink<?php echo $mcaSideActive(['insperia.php']) ? ' active' : ''; ?>"><i class="fa-solid fa-angle-right"></i> Insperia 2017</a></li>
-          <li><a href="insperia_registration.php" class="sitemap-sublink<?php echo $mcaSideActive(['insperia_registration.php']) ? ' active' : ''; ?>"><i class="fa-solid fa-angle-right"></i> Insperia 2023</a></li>
-          <li><a href="notices.php" class="sitemap-sublink<?php echo $mcaSideActive(['notices.php']) ? ' active' : ''; ?>"><i class="fa-solid fa-angle-right"></i> Notices</a></li>
-          <li><a href="pma-student-chapter.php" class="sitemap-sublink<?php echo $mcaSideActive(['pma-student-chapter.php']) ? ' active' : ''; ?>"><i class="fa-solid fa-angle-right"></i> PMA Student Chapter</a></li>
-          <li><a href="syllabus.php" class="sitemap-sublink<?php echo $mcaSideActive(['syllabus.php']) ? ' active' : ''; ?>"><i class="fa-solid fa-angle-right"></i> Syllabus</a></li>
-          <li><a href="event-calendar.php" class="sitemap-sublink<?php echo $mcaSideActive(['event-calendar.php']) ? ' active' : ''; ?>"><i class="fa-solid fa-angle-right"></i> Event Calendar</a></li>
-          <li><a href="downloads.php" class="sitemap-sublink<?php echo $mcaSideActive(['downloads.php']) ? ' active' : ''; ?>"><i class="fa-solid fa-angle-right"></i> Downloads</a></li>
-        </ul>
-      </div>
-
-      <?php $sPlace = $mcaSideActive(['pccoe-mca-training-and-placement.php', 'alumni.php']); ?>
-      <div class="sitemap-group<?php echo $sPlace ? ' open active' : ''; ?>">
-        <button type="button" class="sitemap-group-btn" aria-expanded="<?php echo $sPlace ? 'true' : 'false'; ?>">
-          <span class="sitemap-group-label"><i class="fa-solid fa-briefcase"></i> Placements</span>
-          <i class="fa-solid fa-chevron-down sitemap-chevron" aria-hidden="true"></i>
-        </button>
-        <ul class="sitemap-sublist">
-          <li><a href="pccoe-mca-training-and-placement.php" class="sitemap-sublink<?php echo $mcaSideActive(['pccoe-mca-training-and-placement.php']) ? ' active' : ''; ?>"><i class="fa-solid fa-angle-right"></i> Training &amp; Placement</a></li>
-          <li><a href="alumni.php" class="sitemap-sublink<?php echo $mcaSideActive(['alumni.php']) ? ' active' : ''; ?>"><i class="fa-solid fa-angle-right"></i> Alumni</a></li>
-        </ul>
-      </div>
-
-      <div class="sitemap-group">
-        <a href="admission.php" class="sitemap-direct-link<?php echo $mcaSideActive(['admission.php']) ? ' active' : ''; ?>">
-          <span class="sitemap-group-label"><i class="fa-solid fa-file-signature"></i> Admission</span>
-        </a>
-      </div>
-
-      <div class="sitemap-group">
-        <a href="contact-us.php" class="sitemap-direct-link<?php echo $mcaSideActive(['contact-us.php']) ? ' active' : ''; ?>">
-          <span class="sitemap-group-label"><i class="fa-solid fa-envelope"></i> Contact Us</span>
-        </a>
-      </div>
-
-    </div>
-  </div>
-
+<aside class="col-lg-3 sidebar-wrapper" aria-label="MCA navigation">
+<?php if ($sidePage === 'index.php'): ?>
+  <div id="department-links">
   <!-- 2. Quick Links & Department Documents -->
   <div class="sidebar-card">
     <div class="sidebar-header accent">
@@ -134,7 +34,7 @@ $mcaSideActive = static function (array $pages) use ($mcaCurrentPage): bool {
         <span>Time Table for 2025-2026</span>
         <i class="fa-solid fa-calendar-days" aria-hidden="true"></i>
       </a>
-      <a href="downloads.php"
+      <a href="http://www.pccoepune.com/direct-downloads.php"
         class="important-link-item">
         <span>Downloads</span>
         <i class="fa-solid fa-download" aria-hidden="true"></i>
@@ -156,6 +56,8 @@ $mcaSideActive = static function (array $pages) use ($mcaCurrentPage): bool {
     </div>
   </div>
 
+  </div>
+  <div class="department-resources">
   <!-- 3. Announcements & Notices Feed -->
   <div class="sidebar-card">
     <div class="sidebar-header">
@@ -186,21 +88,78 @@ $mcaSideActive = static function (array $pages) use ($mcaCurrentPage): bool {
     </div>
   </div>
 
-  <!-- 4. Department Helpdesk -->
-  <div class="sidebar-card" style="background: linear-gradient(135deg, var(--pccoe-navy-wash) 0%, #ffffff 100%);">
-    <div class="sidebar-header" style="background: var(--pccoe-navy); border-bottom: 2px solid var(--pccoe-gold-primary);">
-      <i class="fa-solid fa-headset" aria-hidden="true"></i> MCA Helpdesk
-    </div>
-    <div style="padding: 16px; font-size: 0.825rem;">
-      <p class="mb-2"><strong>Department Inquiries:</strong></p>
-      <p style="color: var(--pccoe-navy); font-weight: 700;" class="mb-1">
-        <i class="fa-solid fa-phone" style="color: var(--pccoe-gold-dark);"></i> 020-27653168
-      </p>
-      <p style="color: var(--text-secondary);" class="mb-3">
-        <i class="fa-solid fa-envelope" style="color: var(--pccoe-gold-dark);"></i> mcadept@pccoepune.org
-      </p>
-      <a href="contact-us.php" class="glance-btn w-100">Contact Us &rarr;</a>
-    </div>
   </div>
-
+<?php else:
+$sideTitle = 'Academics';
+$sideItems = [
+    ['Academics Home', 'academics.php'],
+    ['Gynotsav - 2025', 'gynotsav-2025.php'],
+    ['Academics Administration', 'academics-administration.php'],
+    ['Project/MOOC/Seminar Calendar', 'assets/pdf/mooc-seminar-project-calender.pdf', true],
+    ['Activities', 'academics-activities.php'],
+    ['Results', [
+        ['2023-25', 'academics-res1.php'],
+        ['2022-24', 'academics-res2.php'],
+        ['2021-23', 'academics-res3.php'],
+    ]],
+    ['Event', [
+        ['FYMCA Calendar', 'fymca-calendar.php'],
+        ['SYMCA Calendar', 'symca-calendar.php'],
+    ]],
+    ['NEP Projection', 'academics-nep.php'],
+    ['Time Table', 'assets/images/fymca-timetable-2025-26.jpeg', true],
+];
+?>
+<?php
+$sideIcons = [
+    'Academics Home' => 'fa-house',
+    'Results' => 'fa-chart-column',
+    'Event' => 'fa-calendar',
+    'Activities' => 'fa-users',
+    'Time Table' => 'fa-clock',
+    'Academics Administration' => 'fa-building-columns',
+    'Gynotsav - 2025' => 'fa-award',
+    'NEP Projection' => 'fa-book',
+];
+$sideEscape = static fn($value) => htmlspecialchars($value, ENT_QUOTES, 'UTF-8'); ?>
+<div class="sitemap-sidebar-card" id="department-links">
+  <div class="sidebar-header"><i class="fa-solid fa-compass" aria-hidden="true"></i> <?= $sideEscape($sideTitle) ?></div>
+  <nav class="sitemap-accordion" aria-label="<?= $sideEscape($sideTitle) ?>">
+    <?php foreach ($sideItems as $sideIndex => $sideItem):
+        [$sideLabel, $sideTarget] = $sideItem;
+        $sideGroup = is_array($sideTarget);
+        $sideActive = !$sideGroup && $sidePage === $sideTarget;
+    ?>
+      <div class="sitemap-group">
+        <?php if ($sideGroup): ?>
+          <button type="button" class="sitemap-group-btn" aria-expanded="false" aria-controls="side-group-<?= $sideIndex ?>">
+            <span class="sitemap-group-label">
+              <i class="fa-solid <?= $sideIcons[$sideLabel] ?? 'fa-file-lines' ?> me-1" aria-hidden="true"></i>
+              <?= $sideEscape($sideLabel) ?>
+            </span>
+            <i class="fa-solid fa-chevron-down sitemap-chevron" aria-hidden="true"></i>
+          </button>
+          <ul class="sitemap-sublist" id="side-group-<?= $sideIndex ?>">
+            <?php foreach ($sideTarget as $child): ?>
+              <li class="sidebar-nav-item">
+                <a class="sitemap-sublink" href="<?= $sideEscape($child[1]) ?>"<?= $sidePage === $child[1] ? ' aria-current="page"' : '' ?><?= !empty($child[2]) ? ' target="_blank" rel="noopener noreferrer"' : '' ?>>
+                  <i class="fa-solid fa-angle-right" aria-hidden="true"></i> <?= $sideEscape($child[0]) ?>
+                </a>
+              </li>
+            <?php endforeach; ?>
+          </ul>
+        <?php else: ?>
+          <a class="sitemap-direct-link" href="<?= $sideEscape($sideTarget) ?>"<?= $sideActive ? ' aria-current="page"' : '' ?><?= !empty($sideItem[2]) ? ' target="_blank" rel="noopener noreferrer"' : '' ?>>
+            <span class="sitemap-group-label">
+              <i class="fa-solid <?= $sideIcons[$sideLabel] ?? 'fa-file-lines' ?> me-1" aria-hidden="true"></i>
+              <?= $sideEscape($sideLabel) ?>
+            </span>
+            <i class="fa-solid fa-chevron-right fa-xs" aria-hidden="true"></i>
+          </a>
+        <?php endif; ?>
+      </div>
+    <?php endforeach; ?>
+  </nav>
+</div>
+<?php endif; ?>
 </aside>

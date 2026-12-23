@@ -35,7 +35,7 @@ $extraHead = '<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/d
 <?php include __DIR__ . '/partials/sidebar.php'; ?>
       </aside>
 
-      <article class="col-lg-9 col-md-8 page-article">
+      <article id="article-start" tabindex="-1" class="col-lg-9 col-md-8 page-article">
 
         <!-- 1. ABOUT DEPARTMENT -->
         <section class="content-card" id="about-dept">

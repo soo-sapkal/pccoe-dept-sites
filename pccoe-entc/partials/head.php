@@ -53,4 +53,19 @@ $faviconType = $pageFaviconType ?? 'image/png';
 <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" rel="stylesheet"/>
 <!-- E&TC Master Design System -->
 <link href="assets/css/style.css?v=<?= e(ASSET_VERSION) ?>" rel="stylesheet"/>
+  <noscript>
+    <style>
+      .top-strip { display: block; }
+      .sidebar-wrapper :is(.sitemap-sublist,.sidebar-acc-menu) { display: block; }
+      .site-navigation .nav-links-wrapper { position: static; visibility: visible; height: auto; width: 100%; }
+      .site-navigation .nav-container { display: block; height: auto; }
+      .site-navigation .nav-list { flex-direction: column; align-items: stretch; height: auto; }
+      .site-navigation .nav-item { display: block; height: auto; }
+      .site-navigation .nav-item .nav-dropdown { display: block; position: static; visibility: visible; opacity: 1; pointer-events: auto; transform: none; }
+      .site-navigation { position: static; height: auto; }
+      .mobile-menu-toggle, .mobile-drawer-header { display: none !important; }
+      .spotlight-marquee { animation: none; }
+      .spotlight-ticker-viewport { overflow-x: auto; }
+    </style>
+  </noscript>
 </head>

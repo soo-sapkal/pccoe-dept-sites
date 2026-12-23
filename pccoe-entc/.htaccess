@@ -10,6 +10,8 @@ AcceptPathInfo Off
 
 <IfModule mod_rewrite.c>
     RewriteEngine On
+    # The legacy welfare directory identifies Professional Chapter as IEEE SPS.
+    RewriteRule ^etsa-prof\.php$ ieee-sps-chapter.php [R=302,L,NC]
 
     # Prefer the PHP page even if an old HTML copy remains on the host.
     RewriteCond %{DOCUMENT_ROOT}/$1.php -f

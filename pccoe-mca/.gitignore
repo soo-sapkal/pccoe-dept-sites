@@ -6,3 +6,17 @@ qa-evidence/
 /assets/*
 !/assets/css/
 !/assets/js/
+
+# Original media restored with legacy pages
+!/assets/images/
+/assets/images/*
+!/assets/images/achievements/
+!/assets/images/activities/
+!/assets/images/hod-desk/
+!/assets/images/infrastructure/
+!/assets/images/tandp/
+!/assets/pdf/
+/assets/pdf/*
+!/assets/pdf/activities/
+!/assets/images/pccoe-logo.webp
+!/assets/images/pcet-trust-logo.webp

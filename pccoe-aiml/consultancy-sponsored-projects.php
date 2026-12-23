@@ -34,7 +34,7 @@ $pageKeywords = 'consultancy projects, sponsored research, AI ML research, indus
 <?php include __DIR__ . '/partials/sidebar.php'; ?>
       </aside>
 
-      <article class="col-lg-9 col-md-8 page-article">
+      <article id="article-start" tabindex="-1" class="col-lg-9 col-md-8 page-article">
         <section class="content-card">
           <div class="content-card-header">
             <h2 class="content-card-title">
@@ -54,74 +54,50 @@ $pageKeywords = 'consultancy projects, sponsored research, AI ML research, indus
 
           <div class="table-responsive syllabus-batch-table-wrap">
             <table class="table table-hover align-middle syllabus-batch-table" id="consultancyTable">
-              <thead>
-                <tr>
-                  <th>Academic Year</th>
-                  <th>Faculty Name</th>
-                  <th>Project Title</th>
-                  <th>Duration</th>
-                  <th>Funding Agency</th>
-                  <th class="text-end">Amount (Rs.)</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td class="fw-bold text-nowrap">2021-22</td>
-                  <td>Dr. Anuradha Thakare Dr. Sonal Gore</td>
-                  <td>Prototype design for Parental Control App</td>
-                  <td class="text-nowrap">3 Months</td>
-                  <td>Awec Foundation, Kothrud, Pune</td>
-                  <td class="text-end fw-semibold">20000</td>
-                </tr>
-                <tr>
-                  <td class="fw-bold text-nowrap">2023-24</td>
-                  <td>Prof. Santwana Gudadhe</td>
-                  <td>Website Development for Shree Siddhivinayak Mandir</td>
-                  <td class="text-nowrap">1 year</td>
-                  <td>Shree Siddhivinayak Temple , Waigaon</td>
-                  <td class="text-end fw-semibold">15000</td>
-                </tr>
-                <tr>
-                  <td class="fw-bold text-nowrap">2024-25</td>
-                  <td>Dr. Sonal A. Gore, Dr.Anuradha Thakare</td>
-                  <td>Development of a web based interactive application for AI Training Module and its delivery to school stduents from std V to X.</td>
-                  <td class="text-nowrap">1 year</td>
-                  <td>Pimpri chinchwad Science Park,Pune</td>
-                  <td class="text-end fw-semibold">50455</td>
-                </tr>
-                <tr>
-                  <td class="fw-bold text-nowrap">2024-25</td>
-                  <td>Mrs. Pradnya Narkhede</td>
-                  <td>Web Development for Yourspragati</td>
-                  <td class="text-nowrap">4 Months</td>
-                  <td>YoursPragati</td>
-                  <td class="text-end fw-semibold">5000</td>
-                </tr>
-                <tr>
-                  <td class="fw-bold text-nowrap">2024-25</td>
-                  <td>Dr.Puja Pohakar &amp; Dr.Ashwini Deshpande</td>
-                  <td>Website development for F.D.Hospital</td>
-                  <td class="text-nowrap">3 Months</td>
-                  <td>F.D.Hospital ,Pune</td>
-                  <td class="text-end fw-semibold">30000</td>
-                </tr>
-                <tr>
-                  <td class="fw-bold text-nowrap">2024-25</td>
-                  <td>Mrs. Sarika Bartakke</td>
-                  <td>Website development for M.B.Associates Buiders &amp; Developers</td>
-                  <td class="text-nowrap">4 Months</td>
-                  <td>M.B.Associates Builders &amp; Developers , Satara</td>
-                  <td class="text-end fw-semibold">25000</td>
-                </tr>
-              </tbody>
-              <tfoot>
-                <tr style="background: var(--pccoe-navy-wash); border-top: 2px solid var(--pccoe-navy-mid);">
-                  <th colspan="4"></th>
-                  <th class="fw-bold text-uppercase" style="color: var(--pccoe-navy-darkest);">Total</th>
-                  <th class="text-end fw-bold" style="color: var(--pccoe-navy-darkest);">145455</th>
-                </tr>
-              </tfoot>
-            </table>
+<thead>
+<tr>
+<th scope="col">
+Academic Year
+</th>
+<th scope="col">
+Faculty Name
+</th>
+<th scope="col">
+Project Title
+</th>
+<th scope="col">
+Duration
+</th>
+<th scope="col">
+Funding Agency
+</th>
+<th scope="col">
+Amount
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">
+2021-22
+</th>
+<td>
+Dr. Anuradha Thakare Dr. Sonal Gore
+</td>
+<td>Prototype design for Parental Control App
+</td>
+<td>
+3 Months
+</td>
+<td>
+Awec Foundation, Kothrud, Pune
+</td>
+<td>
+20000
+</td>
+</tr> <tr> <th scope="row">                                                2023-24                                            </th> <td>                                                Prof. Santwana Gudadhe                                            </td> <td>Website Development for Shree Siddhivinayak Mandir                                            </td> <td>                                                1 year                                            </td> <td>                                                Shree Siddhivinayak Temple , Waigaon                                            </td> <td>                                                15000                                            </td> </tr> <tr> <th rowspan="4" scope="row">                                                2024-25                                            </th> <td>                                                Dr. Sonal A. Gore, Dr.Anuradha Thakare                                            </td> <td>Development of a web based interactive application for AI Training Module and its delivery to school stduents from std V to X.                                            </td> <td>                                                1 year                                            </td> <td>												Pimpri chinchwad Science Park,Pune                                            </td> <td>                                                50455                                            </td> </tr> <tr> <td>                                                Mrs. Pradnya Narkhede                                            </td> <td>Web Development for Yourspragati                                            </td> <td>                                                4 Months                                            </td> <td>												YoursPragati                                            </td> <td>                                                5000                                            </td> </tr> <tr> <td>                                                Dr.Puja Pohakar &amp; Dr.Ashwini Deshpande                                            </td> <td>Website development for F.D.Hospital                                            </td> <td>                                                3 Months                                            </td> <td>												F.D.Hospital ,Pune                                            </td> <td>                                                30000                                            </td> </tr> <tr> <td>                                                Mrs. Sarika Bartakke                                            </td> <td>Website development for M.B.Associates Buiders &amp; Developers                                            </td> <td>                                                4 Months                                            </td> <td>												M.B.Associates Builders &amp; Developers , Satara                                            </td> <td>                                               25000                                            </td> </tr> <tr> <th scope="row"> </th> <td> </td> <td> </td> <td> </td> <td>												 Total                                            </td> <td>                                                145455                                            </td> </tr>
+</tbody>
+</table>
           </div>
           <p class="text-center text-muted py-3 mb-0" data-table-empty="#consultancyTable" style="display: none;">No matching consultancy projects found.</p>
 

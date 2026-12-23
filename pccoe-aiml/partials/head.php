@@ -17,6 +17,8 @@ $pageTitle = $pageTitle ?? 'Department of CSE (AI & ML) | PCCOE Pune';
 $pageDescription = $pageDescription ?? '';
 $pageKeywords = $pageKeywords ?? '';
 $pageAuthor = $pageAuthor ?? 'PCCOE Department of CSE (AI & ML)';
+$assetVersion = '20261223a';
+$canonicalPage = basename($_SERVER['SCRIPT_NAME']);
 ?>
 <head>
   <meta charset="UTF-8">
@@ -70,7 +72,7 @@ $pageAuthor = $pageAuthor ?? 'PCCOE Department of CSE (AI & ML)';
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
   <!-- Shared Design System & Component Styles -->
-  <link rel="stylesheet" href="assets/css/style.css?v=20261218-rwd">
+  <link rel="stylesheet" href="assets/css/style.css?v=<?= $assetVersion ?>">
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-BSWGP8K1VK"></script>
@@ -83,4 +85,27 @@ $pageAuthor = $pageAuthor ?? 'PCCOE Department of CSE (AI & ML)';
 <?php if (!empty($extraHead)): ?>
   <?php echo $extraHead . "\n"; ?>
 <?php endif; ?>
+  <link rel="canonical" href="https://aiml.pccoepune.com/<?= $canonicalPage === 'index.php' ? '' : rawurlencode($canonicalPage) ?>">
+  <noscript>
+    <style>
+      .top-strip { display: block; }
+      @media (max-width: 768px) {
+        .top-strip :is(.top-strip-inner, .top-contact-info, .top-links) {
+          flex-direction: column; align-items: flex-start; max-width: 100%;
+        }
+        .top-strip a { white-space: normal; overflow-wrap: anywhere; }
+        .strip-divider { display: none; }
+      }
+      .sidebar-wrapper :is(.sitemap-sublist,.sidebar-acc-menu) { display: block; }
+      .site-navigation .nav-links-wrapper { position: static; visibility: visible; height: auto; width: 100%; }
+      .site-navigation .nav-container { display: block; height: auto; }
+      .site-navigation .nav-list { flex-direction: column; align-items: stretch; height: auto; }
+      .site-navigation .nav-item { display: block; height: auto; }
+      .site-navigation .nav-item .nav-dropdown { display: block; position: static; visibility: visible; opacity: 1; pointer-events: auto; transform: none; }
+      .site-navigation { position: static; height: auto; }
+      .mobile-menu-toggle, .mobile-drawer-header { display: none !important; }
+      .spotlight-marquee { animation: none; }
+      .spotlight-ticker-viewport { overflow-x: auto; }
+    </style>
+  </noscript>
 </head>

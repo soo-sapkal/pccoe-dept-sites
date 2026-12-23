@@ -28,7 +28,7 @@
           <div class="footer-counter-wrap mt-3">
             <img
               src="https://hitwebcounter.com/counter/counter.php?page=7913467&style=0025&nbdigits=6&type=ip&initCount=0"
-              alt="Visitors Counter" title="Free Counter" class="footer-counter-img">
+              alt="Visitors Counter" title="Free Counter" class="footer-counter-img" loading="lazy">
           </div>
         </div>
 
@@ -149,4 +149,4 @@
     crossorigin="anonymous"></script>
 
   <!-- Portal Logic -->
-  <script src="assets/js/main.js?v=20261218-mayur"></script>
+  <script src="assets/js/main.js?v=<?= $assetVersion ?>"></script>

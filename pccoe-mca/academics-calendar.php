@@ -31,34 +31,16 @@ $ogUrl = 'https://mca.pccoepune.com/academics-calendar.php';
 
   <main class="container py-4" id="main-content">
     <div class="row g-4">
-<?php include __DIR__ . '/partials/sidebar.php'; ?>
-      <article class="col-lg-9 col-md-8 page-article">
+      <article id="article-start" tabindex="-1" class="col-12 page-article">
+        <?php include __DIR__ . '/partials/academic-photos.php'; ?>
 
         <!-- Current & Archive Calendar Navigation -->
         <section class="content-card">
           <div class="content-card-header">
-            <h2 class="content-card-title"><i class="fa-solid fa-calendar-days"></i> Academic Calendars &amp; Related Portals</h2>
+            <h2 class="content-card-title"><i class="fa-solid fa-calendar-days"></i> Academics at PCCOE MCA - Calendar</h2>
             <span class="content-card-badge">Schedules</span>
           </div>
           <div class="row g-2">
-            <div class="col-sm-6 col-lg-4">
-              <a href="fymca-calendar.php" class="important-link-item h-100">
-                <span><i class="fa-solid fa-calendar me-2"></i>FYMCA Calendar (2025–26)</span>
-                <i class="fa-solid fa-arrow-right"></i>
-              </a>
-            </div>
-            <div class="col-sm-6 col-lg-4">
-              <a href="symca-calendar.php" class="important-link-item h-100">
-                <span><i class="fa-solid fa-calendar me-2"></i>SYMCA Calendar (2025–26)</span>
-                <i class="fa-solid fa-arrow-right"></i>
-              </a>
-            </div>
-            <div class="col-sm-6 col-lg-4">
-              <a href="event-calendar.php" class="important-link-item h-100">
-                <span><i class="fa-solid fa-calendar-check me-2"></i>Event Calendar</span>
-                <i class="fa-solid fa-arrow-right"></i>
-              </a>
-            </div>
             <div class="col-sm-6 col-lg-4">
               <a href="academics.php" class="important-link-item h-100">
                 <span><i class="fa-solid fa-house me-2"></i>Academics Home</span>
@@ -69,6 +51,11 @@ $ogUrl = 'https://mca.pccoepune.com/academics-calendar.php';
               <a href="academics-administration.php" class="important-link-item h-100">
                 <span><i class="fa-solid fa-user-gear me-2"></i>Academics Administration</span>
                 <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+            <div class="col-sm-6 col-lg-4">
+              <a href="academics-calendar.php" class="important-link-item h-100" aria-current="page">
+                <span>Academics Calendar</span>
               </a>
             </div>
             <div class="col-sm-6 col-lg-4">
@@ -102,62 +89,6 @@ $ogUrl = 'https://mca.pccoepune.com/academics-calendar.php';
               </div>
               <figcaption>Academic Calendar — Page 2</figcaption>
             </figure>
-          </div>
-        </section>
-
-        <!-- Archive Reference Documents (Preserved from legacy academics-calendar.php) -->
-        <section class="content-card">
-          <div class="content-card-header">
-            <h2 class="content-card-title"><i class="fa-solid fa-folder-open"></i> Historical Regulations, Syllabi &amp; Time Table Archive</h2>
-            <span class="content-card-badge">2020–2022</span>
-          </div>
-          <!-- Preserved Legacy Commented Block in #download-links:
-          MCA Rules and Regulations (2020-2021) | MCA Syllabus 2020-2021 | MCA Syllabus 2021-2022 | Time Table 2021-2022 Sem-I
-          -->
-          <div class="pdf-grid">
-            <a class="pdf-card" href="assets/pdf/academics-download/MCA%20Rules%20and%20Regulations%202020-2021.pdf" target="_blank" rel="noopener noreferrer">
-              <div class="pdf-card-left">
-                <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
-                <div class="pdf-info">
-                  <span class="pdf-title">MCA Rules and Regulations (2020–2021)</span>
-                  <span class="pdf-meta"><i class="fa-regular fa-folder-open"></i> Autonomous R&amp;R</span>
-                </div>
-              </div>
-              <div class="pdf-download-btn" title="Download PDF"><i class="fa-solid fa-arrow-down"></i></div>
-            </a>
-
-            <a class="pdf-card" href="assets/pdf/academics-download/MCA%20Syllabus%202020-2021.pdf" target="_blank" rel="noopener noreferrer">
-              <div class="pdf-card-left">
-                <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
-                <div class="pdf-info">
-                  <span class="pdf-title">MCA Syllabus for 2020–2021</span>
-                  <span class="pdf-meta"><i class="fa-regular fa-folder-open"></i> Curriculum PDF</span>
-                </div>
-              </div>
-              <div class="pdf-download-btn" title="Download PDF"><i class="fa-solid fa-arrow-down"></i></div>
-            </a>
-
-            <a class="pdf-card" href="assets/pdf/academics-download/MCA%20Syllabus%202021-2022.pdf" target="_blank" rel="noopener noreferrer">
-              <div class="pdf-card-left">
-                <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
-                <div class="pdf-info">
-                  <span class="pdf-title">MCA Syllabus for 2021–2022</span>
-                  <span class="pdf-meta"><i class="fa-regular fa-folder-open"></i> Curriculum PDF</span>
-                </div>
-              </div>
-              <div class="pdf-download-btn" title="Download PDF"><i class="fa-solid fa-arrow-down"></i></div>
-            </a>
-
-            <a class="pdf-card" href="assets/pdf/academics-download/Time%20Table%202021-2022%20Sem-I.pdf" target="_blank" rel="noopener noreferrer">
-              <div class="pdf-card-left">
-                <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
-                <div class="pdf-info">
-                  <span class="pdf-title">Time Table for 2021–2022 (Sem I)</span>
-                  <span class="pdf-meta"><i class="fa-regular fa-folder-open"></i> Semester Schedule</span>
-                </div>
-              </div>
-              <div class="pdf-download-btn" title="Download PDF"><i class="fa-solid fa-arrow-down"></i></div>
-            </a>
           </div>
         </section>
 

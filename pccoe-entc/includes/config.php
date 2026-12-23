@@ -5,7 +5,7 @@
  */
 
 define('SITE_BASE_URL', 'https://entc.pccoepune.com');
-define('ASSET_VERSION', '20261218c');
+define('ASSET_VERSION', '20261223a');
 define('DEPT_EMAIL', 'hod.entc@pccoepune.org');
 define('ADMIN_EMAIL', 'pccoeadmin@gmail.com');
 define('DEFAULT_OG_IMAGE', SITE_BASE_URL . '/assets/images/pccoe-campus-social-preview.png');
@@ -32,6 +32,7 @@ $ENTC_NAV_ITEMS = [
             ['href' => 'hod-desk.php',         'label' => 'HOD Desk'],
             ['href' => 'infrastructure.php',   'label' => 'Infrastructure'],
             ['href' => 'board-of-studies.php', 'label' => 'Board of Studies'],
+            ['href' => 'team.php', 'label' => 'Our Team'],
         ],
     ],
     [
@@ -55,6 +56,7 @@ $ENTC_NAV_ITEMS = [
             ['href' => 'btech-entc.php', 'label' => 'B. Tech E&TC Engineering'],
             ['href' => 'mtech-entc.php', 'label' => 'M. Tech E&TC Engineering'],
             ['href' => 'phd-entc.php',   'label' => 'Ph.D E&TC Engineering'],
+            ['href' => 'phdacademics.php', 'label' => 'PhD Academics'],
             ['href' => 'syllabi.php',    'label' => 'Syllabi'],
         ],
     ],
@@ -68,6 +70,7 @@ $ENTC_NAV_ITEMS = [
             ['href' => 'publications-patents.php', 'label' => 'Publications and Patents'],
             ['href' => 'workshops.php',            'label' => 'Workshops'],
             ['href' => 'proposals-funding.php',    'label' => 'Proposals and Funding'],
+            ['href' => 'sig.php', 'label' => 'Special Interest Groups'],
         ],
     ],
     [
@@ -91,6 +94,9 @@ $ENTC_NAV_ITEMS = [
             ['href' => 'student-development-welfare.php', 'label' => 'Student Development and Welfare'],
             ['href' => 'student-achievements.php',        'label' => 'Student Achievements'],
             ['href' => 'etsa.php',                        'label' => 'ETSA'],
+            ['href' => 'entc-etsa.php', 'label' => 'Electronics & Telecommunication Students Association'],
+            ['href' => 'ieee-stc.php', 'label' => 'E & TC - IEEE Student Chapter'],
+            ['href' => 'stactivities.php', 'label' => 'Student Activities'],
             ['href' => 'art-circle.php',                  'label' => 'Art Circle'],
             ['href' => 'student-satisfaction-index.php',  'label' => 'Student Satisfaction Index'],
             ['href' => 'ieee-sps-chapter.php',            'label' => 'IEEE SPS Student Branch Chapter'],
@@ -112,106 +118,126 @@ $ENTC_NAV_ITEMS = [
 ];
 
 /**
- * Internal page sidebar configurations keyed by section slug.
+ * Legacy sidebar variants. Unlisted pages use the department menu.
  */
-$ENTC_SIDEBAR_SECTIONS = [
-    'about' => [
-        'title' => 'About Us',
-        'icon'  => 'fa-solid fa-building-columns',
-        'items' => [
-            ['href' => 'about.php',            'label' => 'About Department'],
-            ['href' => 'hod-desk.php',         'label' => 'HOD Desk'],
-            ['href' => 'infrastructure.php',   'label' => 'Infrastructure'],
-            ['href' => 'board-of-studies.php', 'label' => 'Board of Studies'],
-        ],
-        'show_quick_links' => true,
-    ],
-    'people' => [
-        'title' => 'People',
-        'icon'  => 'fa-solid fa-users',
-        'items' => [
-            ['href' => 'faculty-profile.php',    'label' => 'Faculty Profile'],
-            ['href' => 'admin-staff.php',        'label' => 'Admin Staff Profile'],
-            ['href' => 'staff-achievements.php', 'label' => 'Faculty & Staff Achievements'],
-            ['href' => 'staff-satisfaction.php', 'label' => 'Staff Satisfaction'],
-        ],
-        'show_quick_links' => true,
-    ],
-    'academics' => [
-        'title' => 'Academics',
-        'icon'  => 'fa-solid fa-graduation-cap',
-        'items' => [
-            ['href' => 'btech-entc.php', 'label' => 'B. Tech E&TC Engineering'],
-            ['href' => 'mtech-entc.php', 'label' => 'M. Tech E&TC Engineering'],
-            ['href' => 'phd-entc.php',   'label' => 'Ph.D E&TC Engineering'],
-            ['href' => 'syllabi.php',    'label' => 'Syllabi'],
-        ],
-    ],
-    'mtech' => [
-        'title' => 'M.Tech E&TC',
-        'icon'  => 'fa-solid fa-graduation-cap',
-        'items' => [
-            ['href' => 'mtech-entc.php',                 'label' => 'About M.Tech'],
-            ['href' => 'mtech-coordinator-desk.php',     'label' => "Coordinator's Desk"],
-            ['href' => 'mtech-staff.php',                'label' => 'M.Tech Faculty & Staff'],
-            ['href' => 'mtech-academics.php',            'label' => 'Academics & Toppers'],
-            ['href' => 'mtech-research.php',             'label' => 'Research & Development'],
-            ['href' => 'mtech-industry-interaction.php', 'label' => 'Industry Interaction'],
-            ['href' => 'mtech-activities.php',           'label' => 'M.Tech Activities'],
-            ['href' => 'mtech-infrastructure.php',       'label' => 'Infrastructure & Facilities'],
-            ['href' => 'mtech-achievements.php',         'label' => 'Achievements'],
-            ['href' => 'mtech-student-satisfaction.php', 'label' => 'Student Satisfaction Index'],
-            ['href' => 'mtech-testimonials.php',         'label' => 'Feedback & Testimonials'],
-        ],
-    ],
-    'phd' => [
-        'title' => 'Ph.D. Research Centre',
-        'icon'  => 'fa-solid fa-atom',
-        'items' => [
-            ['href' => 'phd-entc.php',             'label' => 'Ph.D. Home'],
-            ['href' => 'phd-center.php',           'label' => 'E&TC Engineering Ph.D.'],
-            ['href' => 'phd-coordinator-desk.php', 'label' => 'Coordinator Desk'],
-            ['href' => 'phd-guides.php',           'label' => 'Ph.D. Guides & Vacancy'],
-            ['href' => 'phd-coursework.php',       'label' => 'Coursework Details'],
-            ['href' => 'phd-infrastructure.php',   'label' => 'Infrastructure & Facilities'],
-            ['href' => 'downloads.php',            'label' => 'Downloads & Notices'],
-        ],
-    ],
-    'research' => [
-        'title' => 'Research',
-        'icon'  => 'fa-solid fa-microscope',
-        'items' => [
-            ['href' => 'research-innovation.php',  'label' => 'Research and Innovation'],
-            ['href' => 'publications-patents.php', 'label' => 'Publications and Patents'],
-            ['href' => 'workshops.php',            'label' => 'Workshops'],
-            ['href' => 'proposals-funding.php',    'label' => 'Proposals and Funding'],
-        ],
-        'show_quick_links' => true,
-    ],
-    'student' => [
-        'title' => 'Student Corner',
-        'icon'  => 'fa-solid fa-user-graduate',
-        'items' => [
-            ['href' => 'student-development-welfare.php', 'label' => 'Student Development & Welfare'],
-            ['href' => 'student-achievements.php',        'label' => 'Student Achievements'],
-            ['href' => 'etsa.php',                        'label' => 'ETSA'],
-            ['href' => 'art-circle.php',                  'label' => 'Art Circle'],
-            ['href' => 'student-satisfaction-index.php',  'label' => 'Student Satisfaction Index'],
-            ['href' => 'ieee-sps-chapter.php',            'label' => 'IEEE SPS Student Branch'],
-            ['href' => 'etsa-isf-activities.php',         'label' => 'ETSA ISF Activities'],
-        ],
-        'show_quick_links' => true,
-    ],
-    'portal' => [
-        'title' => 'Department Portal',
-        'icon'  => 'fa-solid fa-compass',
-        'items' => [
-            ['href' => 'index.php',                'label' => 'Department Home'],
-            ['href' => 'ipr.php',                  'label' => 'IPR Cell'],
-            ['href' => 'industry-interaction.php', 'label' => 'Industry Interaction'],
-            ['href' => 'downloads.php',            'label' => 'Downloads & Reports'],
-            ['href' => 'contact.php',              'label' => 'Contact Us'],
-        ],
-        'show_quick_links' => false,
-    ],
+$ENTC_SIDEBAR_PAGES = [
+    'phdacademics.php' => 'alternate',
+    'syllabi.php' => 'alternate',
+    'mtech-entc.php' => 'mtech',
+    'mtech-coordinator-desk.php' => 'mtech',
+    'mtech-academics.php' => 'mtech',
+    'mtech-achievements.php' => 'mtech',
+    'mtech-activities.php' => 'mtech',
+    'mtech-industry-interaction.php' => 'mtech',
+    'mtech-infrastructure.php' => 'mtech',
+    'mtech-research.php' => 'mtech',
+    'mtech-staff.php' => 'mtech',
+    'mtech-testimonials.php' => 'mtech',
+    'mtech-student-satisfaction.php' => 'mtech',
+    'phd-coordinator-desk.php' => 'phd',
+    'phd-coursework.php' => 'phd',
+    'phd-infrastructure.php' => 'phd',
+    'phd-entc.php' => 'phd',
+    'phd-center.php' => 'phd',
+    'phd-guides.php' => 'phd',
+];
+
+$ENTC_SIDEBAR_SECTIONS['general'] = [
+    ['Home', 'index.php', true],
+    ['About us', [
+        ['About Department', 'about.php'],
+        ['HOD Desk', 'hod-desk.php'],
+        ['Infrastructure', 'infrastructure.php'],
+        ['Board of Studies', 'board-of-studies.php'],
+    ]],
+    ['People', [
+        ['Faculty Profile', 'faculty-profile.php'],
+        ['Admin Staff Profile', 'admin-staff.php'],
+        ['Faculty & Staff Achievements', 'staff-achievements.php'],
+        ['Staff Satisfaction Index', 'staff-satisfaction.php'],
+    ]],
+    ['Academics', [
+        ['B. Tech E&TC Engineering', 'btech-entc.php'],
+        ['M. Tech E&TC Engineering', 'mtech-coordinator-desk.php'],
+        ['Ph. D E&TC Engineering', 'phd-entc.php'],
+        ['Syllabi', 'syllabi.php'],
+    ]],
+    ['Research', [
+        ['Research and Innovation', 'research-innovation.php'],
+        ['Publications and Patents', 'publications-patents.php'],
+        ['Workshops', 'workshops.php'],
+        ['Proposals and Funding', 'proposals-funding.php'],
+    ]],
+    ['Industry Interaction', 'industry-interaction.php', true],
+    ['Student Corner', [
+        ['Student Development and Welfare', 'student-development-welfare.php'],
+        ['Student Achievements', 'student-achievements.php'],
+        ['Art Circle', 'art-circle.php'],
+        ['Student Satisfaction Index', 'student-satisfaction-index.php'],
+        ['IEEE SPS Student Branch Chapter', 'ieee-sps-chapter.php'],
+    ]],
+    ['Downloads', 'downloads.php', true],
+    ['Contact', 'contact.php', true],
+];
+
+$ENTC_SIDEBAR_SECTIONS['alternate'] = [
+    ['Home', 'index.php'],
+    ['About us', [
+        ['About Department', 'about.php'],
+        ['HOD Desk', 'hod-desk.php'],
+        ['Infrastucture', 'infrastructure.php'],
+        ['Board Of Studies', 'board-of-studies.php'],
+    ]],
+    ['People', [
+        ['Faculty Profile', 'faculty-profile.php'],
+        ['Admin Profile', 'admin-staff.php'],
+        ['Faculty & Admin Achievements', 'staff-achievements.php'],
+        ['Staff Satisfaction Index', 'staff-satisfaction.php'],
+    ]],
+    ['Academics', [
+        ['B. Tech E&TC', 'btech-entc.php'],
+        ['M. Tech E&TC', 'mtech-coordinator-desk.php'],
+        ['Ph. D E&TC', 'phd-entc.php'],
+        ['Syllabi', 'syllabi.php'],
+    ]],
+    ['Research', [
+        ['Research & Innovation', 'research-innovation.php'],
+        ['Publication & Patents', 'publications-patents.php'],
+        ['Workshops', 'workshops.php'],
+    ]],
+    ['Industry Interaction', 'industry-interaction.php', true],
+    ['Student Corner', [
+        ['Professional Chapter', 'ieee-sps-chapter.php'],
+        ['ENTC Student Association', 'entc-etsa.php'],
+        ['SDW', 'student-development-welfare.php'],
+        ['Student Achievements', 'student-achievements.php'],
+        ['Art Circle', 'art-circle.php'],
+        ['Student Satisfaction Index', 'student-satisfaction-index.php'],
+    ]],
+    ['Downloads', 'downloads.php', true],
+    ['Contact', 'contact.php', true],
+];
+
+$ENTC_SIDEBAR_SECTIONS['mtech'] = [
+    ['About M.Tech VLSI and Embedded System', 'mtech-entc.php'],
+    ['Coordinator\'s Desk', 'mtech-coordinator-desk.php'],
+    ['M.Tech Faculty', 'mtech-staff.php'],
+    ['Academics', 'mtech-academics.php'],
+    ['Research and Development', 'mtech-research.php'],
+    ['Industry Institute Interaction', 'mtech-industry-interaction.php'],
+    ['Activities', 'mtech-activities.php'],
+    ['Infrastructure and Facilities', 'mtech-infrastructure.php'],
+    ['Achievements', 'mtech-achievements.php'],
+    ['Student Satisfaction Index', 'mtech-student-satisfaction.php'],
+    ['Feedback and Testimonials', 'mtech-testimonials.php'],
+];
+
+$ENTC_SIDEBAR_SECTIONS['phd'] = [
+    ['Ph.D. Home', 'phd-entc.php'],
+    ['E&TC Engineering Ph.D.', 'phd-center.php'],
+    ['Coordinator Desk', 'phd-coordinator-desk.php'],
+    ['Ph.D. Guides & Vacancy', 'phd-guides.php'],
+    ['Coursework Details', 'phd-coursework.php'],
+    ['Infrastructure & Facilities', 'phd-infrastructure.php'],
+    ['Downloads & Notices', 'downloads.php'],
 ];

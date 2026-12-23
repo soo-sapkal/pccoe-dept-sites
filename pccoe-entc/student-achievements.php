@@ -39,120 +39,339 @@ $sidebarSection = 'student';
           </div>
           <div class="bos-table-wrap table-responsive mb-4">
             <table class="bos-table" id="achTable">
-              <caption class="visually-hidden">E&amp;TC - Student Achievements (Category / Team / Initiative,
-                Achievement / Recognition)</caption>
-              <thead>
-                <tr>
-                  <th style="width: 34%;">Category / Team / Initiative</th>
-                  <th>Achievement / Recognition</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td class="fw-bold">IEEE Young Professionals Funding – TinyML Workshop (2026)</td>
-                  <td>Received $250 funding for conducting “Young Professionals in the Making: A Hands-On TinyML
-                    Workshop.”</td>
-                </tr>
-                <tr>
-                  <td class="fw-bold">State Level Avishkar Competition – SPPU (2026)</td>
-                  <td>First Prize – State Level for the project “Wireless Landmine Friend or Foe Authentication System.”
-                    The project progressed through multiple competitive rounds among nearly 7000 projects.</td>
-                </tr>
-                <tr>
-                  <td class="fw-bold">IEEE SPS PCCOE Student Chapter (2026)</td>
-                  <td>Received Best Chapter Award (2025) for membership growth and impactful technical events.</td>
-                </tr>
-                <tr>
-                  <td class="fw-bold">International Rover Challenge (IRC) 2026 – Kartikeya 2.0</td>
-                  <td>World Rank 12 at the International Rover Challenge and awarded “Best Emerging Team of the Year.”
-                  </td>
-                </tr>
-                <tr>
-                  <td class="fw-bold">Formula Bharat 2025 – Team Kratos Racing</td>
-                  <td>Overall Winner – First Prize, including wins in Dynamics, Endurance, Efficiency, Skidpad,
-                    Acceleration, Autocross, and Cost &amp; Manufacturing, with Business Plan (3rd Prize) and special
-                    awards such as Best Driver and Cleanest Pit.</td>
-                </tr>
-                <tr>
-                  <td class="fw-bold">La Trobe University – TIGC Grant (2025)</td>
-                  <td>International participation with AUD $200 funding (~₹11,487) under the Technology Infusion Grand
-                    Innovation Challenge.</td>
-                </tr>
-                <tr>
-                  <td class="fw-bold">SIH 2025</td>
-                  <td>E&amp;TC students’ team was Finalist in Smart India Hackathon 2025.</td>
-                </tr>
-                <tr>
-                  <td class="fw-bold">Team Maverick – SAE ADC WEST 2025</td>
-                  <td>World Ranking 10, Mission Requirement Rank 4, Design Report Rank 16 at the international
-                    competition.</td>
-                </tr>
-                <tr>
-                  <td class="fw-bold">IEEE SPS Membership Growth Reward (2024)</td>
-                  <td>Received $250 reward from IEEE for significant membership growth and student chapter activities.
-                  </td>
-                </tr>
-                <tr>
-                  <td class="fw-bold">Team Maverick – SAE Aero Design Challenge 2024 (USA)</td>
-                  <td>4th Place in Mission Requirements at international aero design competition in California.</td>
-                </tr>
-                <tr>
-                  <td class="fw-bold">Team Maverick (2023)</td>
-                  <td>AIR 1 Rank in the national drone development competition SAE Drone Development Challenge 2023.
-                  </td>
-                </tr>
-                <tr>
-                  <td class="fw-bold">Team Solarium (2023)</td>
-                  <td>AIR 3 – Electric Solar Vehicle Championship (ESVC) and AIR 1 – National Solar Vehicle Challenge
-                    (NSVC).</td>
-                </tr>
-                <tr>
-                  <td class="fw-bold">Team Kratos</td>
-                  <td>International participation at Hockenheim ring, Germany - Formula Student Electric – Germany 2023.
-                  </td>
-                </tr>
-                <tr>
-                  <td class="fw-bold">SIH 2023</td>
-                  <td>Winner – AIR 1 with ₹1,00,000 prize in Smart India Hackathon 2023 – Hardware Edition.</td>
-                </tr>
-                <tr>
-                  <td class="fw-bold">COEP MindSpark 2024 – MicroApps</td>
-                  <td>Winner at state-level technical competition.</td>
-                </tr>
-                <tr>
-                  <td class="fw-bold">COEP MindSpark 2024 – Electrade</td>
-                  <td>Runner-Up at state-level technical competition.</td>
-                </tr>
-                <tr>
-                  <td class="fw-bold">Team Automatons</td>
-                  <td>Runner-Up in the national robotics competition DD Robocon India 2024.</td>
-                </tr>
-                <tr>
-                  <td class="fw-bold">EdgeAI Innovation Challenge 2024</td>
-                  <td>Prototype presented in Stage II and shortlisted for advanced evaluation rounds at national level
-                    competition.</td>
-                </tr>
-                <tr>
-                  <td class="fw-bold">E-BAJA SAEINDIA 2023</td>
-                  <td>All India Rank 2 (AIR-2) in the national motorsport competition.</td>
-                </tr>
-                <tr>
-                  <td class="fw-bold">La Trobe University - Team Saviours – TIGC Grant (2022)</td>
-                  <td>Received AUD $200 grant for the project “Accident Impact Reducing Road Dividers.”</td>
-                </tr>
-                <tr>
-                  <td class="fw-bold">La Trobe University - Team Titans – TIGC Grant (2022)</td>
-                  <td>Received AUD $1000 grant for the project “Smart Solar Street Lamp.”</td>
-                </tr>
-              </tbody>
-            </table>
+<thead>
+<tr>
+<td>
+<p>
+<strong>Category / Team / Initiative</strong>
+</p>
+</td>
+<td>
+<p>
+<strong>Achievement   / Recognition</strong>
+</p>
+</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>
+<strong>
+IEEE Young   Professionals Funding – TinyML Workshop
+(2026)
+</strong>
+</p>
+</td>
+<td>
+<p>
+Received $250   funding for conducting “Young Professionals
+in the Making: A Hands-On TinyML   Workshop.”
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>
+State Level   Avishkar Competition – SPPU (2026)
+</strong>
+</p>
+</td>
+<td>
+<p>
+First Prize – State   Level for the project “Wireless
+Landmine Friend or Foe Authentication   System.” The project
+progressed through multiple competitive rounds among
+nearly 7000 projects.
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>IEEE SPS PCCOE Student Chapter (2026)</strong>
+<strong></strong>
+</p>
+</td>
+<td>
+<p>
+Received Best Chapter Award (2025) for membership growth and
+impactful technical   events.
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>
+International Rover Challenge (IRC)   2026 – Kartikeya
+2.0
+</strong>
+</p>
+</td>
+<td>
+<p>
+World Rank 12 at the   International Rover Challenge and
+awarded “Best Emerging Team of the Year.”
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>Formula Bharat 2025 – Team Kratos   Racing</strong>
+</p>
+</td>
+<td>
+<p>
+Overall Winner –   First Prize, including wins in Dynamics,
+Endurance, Efficiency, Skidpad,   Acceleration, Autocross,
+and Cost &amp; Manufacturing, with Business Plan   (3rd
+Prize) and special awards such as Best Driver and Cleanest
+Pit.
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>La Trobe University – TIGC Grant   (2025)</strong>
+</p>
+</td>
+<td>
+<p>
+International   participation with AUD $200 funding
+(~₹11,487) under the Technology Infusion   Grand Innovation
+Challenge.
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>SIH 2025</strong>
+</p>
+</td>
+<td>
+<p>
+E&amp;TC students’   team was Finalist in Smart India
+Hackathon 2025
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>Team Maverick –   SAE ADC WEST 2025</strong>
+</p>
+</td>
+<td>
+<p>
+World Ranking 10,   Mission Requirement Rank 4, Design
+Report Rank 16 at the international   competition.
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>IEEE SPS   Membership Growth Reward (2024)</strong>
+</p>
+</td>
+<td>
+<p>
+Received $250 reward   from IEEE for significant membership
+growth and student chapter activities.
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>
+Team Maverick – SAE Aero Design   Challenge 2024 (USA)
+</strong>
+</p>
+</td>
+<td>
+<p>
+4th Place in Mission   Requirements at international aero
+design competition in California.
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>Team Maverick (2023)</strong>
+</p>
+</td>
+<td>
+<p>
+AIR 1 Rank in the   national drone development competition
+SAE Drone Development Challenge 2023
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>Team Solarium (2023)</strong>
+</p>
+</td>
+<td>
+<p>
+AIR 3 – Electric   Solar Vehicle Championship (ESVC) and AIR
+1 – National Solar Vehicle   Challenge (NSVC).( ESVC / NSVC
+Solar Vehicle   Championship 2023)
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>Team Kratos</strong>
+</p>
+</td>
+<td>
+<p>
+International participation   at Hockenheim ring, Germany
+-Formula Student Electric – Germany 2023
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>SIH 2023</strong>
+</p>
+</td>
+<td>
+<p>
+Winner – AIR 1 with   ₹1,00,000 prize in Smart   India
+Hackathon 2023 – Hardware Edition
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>COEP MindSpark 2024 – MicroApps</strong>
+</p>
+</td>
+<td>
+<p>
+Winner at   state-level technical competition.
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>COEP MindSpark 2024 – Electrade</strong>
+</p>
+</td>
+<td>
+<p>
+Runner-Up at   state-level technical competition.
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>Team Automatons</strong>
+</p>
+</td>
+<td>
+<p>
+Runner-Up in the   national robotics competition DD Robocon
+India 2024
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>EdgeAI Innovation Challenge 2024</strong>
+</p>
+</td>
+<td>
+<p>
+Prototype presented   in Stage II and shortlisted for
+advanced evaluation rounds at national level   competition
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>E-BAJA SAEINDIA 2023</strong>
+</p>
+</td>
+<td>
+<p>
+All India Rank 2   (AIR-2) in the national motorsport
+competition.
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>
+Team Maverick –   SAE Drone Development Challenge 2023
+</strong>
+</p>
+</td>
+<td>
+<p>
+AIR 1 Rank   representing PCCOE in the national drone
+development competition.
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>La Trobe University -</strong>
+<strong>
+Team Saviours – TIGC Grant (2022)
+</strong>
+</p>
+</td>
+<td>
+<p>
+Received AUD $200   grant for the project “Accident Impact
+Reducing Road Dividers.”
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>
+La Trobe University -Team Titans –   TIGC Grant (2022)
+</strong>
+</p>
+</td>
+<td>
+<p>
+Received AUD $1000   grant for the project “Smart Solar
+Street Lamp.”
+</p>
+</td>
+</tr>
+</tbody>
+</table>
           </div>
           <div class="text-center">
             <div class="gallery-card d-inline-block mb-3" style="max-width: 720px;"
               data-lightbox-caption="Avishkar 2025-26 State Level First Prize"
-              data-lightbox-src="assets/images/avishkar-first-prize-2025-26.webp">
+              data-lightbox-src="assets/images/student-achievements/avishkar25-26.jpeg">
               <img alt="Avishkar 2025-26 State Level First Prize" class="img-fluid rounded border shadow-sm"
-                decoding="async" loading="lazy" src="assets/images/avishkar-first-prize-2025-26.webp"
+                decoding="async" loading="lazy" src="assets/images/student-achievements/avishkar25-26.jpeg"
                 style="cursor: zoom-in;" />
             </div>
             <p class="text-secondary mb-0"><strong>Avishkar 2025–26 Success:</strong> E&amp;TC department of Pimpri
@@ -173,17 +392,17 @@ $sidebarSection = 'student';
             <div class="row row-cols-1 row-cols-md-2 g-3">
               <div class="col">
                 <div class="gallery-card" data-lightbox-caption="Team Automatons - DD Robocon India 2024 Runner-Up"
-                  data-lightbox-src="assets/images/achievements/team-automatons-robocon-2024.webp">
+                  data-lightbox-src="assets/images/student-achievements/team-automatons-1.png">
                   <img alt="Team Automatons - DD Robocon India 2024 Runner-Up" class="gallery-thumb" decoding="async"
-                    loading="lazy" src="assets/images/achievements/team-automatons-robocon-2024.webp" />
+                    loading="lazy" src="assets/images/student-achievements/team-automatons-1.png" />
                   <div class="gallery-caption">Team Automatons — DD Robocon India 2024 Runner-Up</div>
                 </div>
               </div>
               <div class="col">
                 <div class="gallery-card" data-lightbox-caption="Team Automatons Robotics Showcase"
-                  data-lightbox-src="assets/images/achievements/team-automatons-robotics-showcase.webp">
+                  data-lightbox-src="assets/images/student-achievements/team-automatons-2.png">
                   <img alt="Team Automatons Robotics Showcase" class="gallery-thumb" decoding="async" loading="lazy"
-                    src="assets/images/achievements/team-automatons-robotics-showcase.webp" />
+                    src="assets/images/student-achievements/team-automatons-2.png" />
                   <div class="gallery-caption">Team Automatons Robotics Showcase</div>
                 </div>
               </div>
@@ -197,10 +416,10 @@ $sidebarSection = 'student';
               <div class="col-md-6">
                 <div class="gallery-card"
                   data-lightbox-caption="NIDAR 2026: Silver Winner in Disaster Management (Team Maverick)"
-                  data-lightbox-src="assets/images/achievements/team-maverick-nidar-2026.webp">
+                  data-lightbox-src="assets/images/student-achievements/nidar-2026.jpeg">
                   <img alt="NIDAR 2026: Silver Winner in Disaster Management (Team Maverick)"
                     class="img-fluid rounded border shadow-sm w-100" decoding="async" loading="lazy"
-                    src="assets/images/achievements/team-maverick-nidar-2026.webp" style="cursor: zoom-in;" />
+                    src="assets/images/student-achievements/nidar-2026.jpeg" style="cursor: zoom-in;" />
                 </div>
               </div>
               <div class="col-md-6">
@@ -217,9 +436,9 @@ $sidebarSection = 'student';
             <div class="row g-3 align-items-center">
               <div class="col-md-6">
                 <div class="gallery-card" data-lightbox-caption="Team Solarium - ISIE ESVC 3000+"
-                  data-lightbox-src="assets/images/achievements/team-solarium-esvc-2023.webp">
+                  data-lightbox-src="assets/images/student-achievements/team-solarium-01.jpeg">
                   <img alt="Team Solarium - ISIE ESVC 3000+" class="img-fluid rounded border shadow-sm w-100"
-                    decoding="async" loading="lazy" src="assets/images/achievements/team-solarium-esvc-2023.webp"
+                    decoding="async" loading="lazy" src="assets/images/student-achievements/team-solarium-01.jpeg"
                     style="cursor: zoom-in;" />
                 </div>
               </div>
@@ -247,9 +466,9 @@ $sidebarSection = 'student';
           <div class="text-center">
             <div class="gallery-card d-inline-block" style="max-width: 720px;"
               data-lightbox-caption="Higher Study Cell: GATE Qualified Students 2024"
-              data-lightbox-src="assets/images/achievements/gate-qualified-students-2024.webp">
+              data-lightbox-src="assets/images/student-achievements/gate-qualified-students-2024.png">
               <img alt="Higher Study Cell: GATE Qualified Students 2024" class="img-fluid rounded border shadow-sm"
-                decoding="async" loading="lazy" src="assets/images/achievements/gate-qualified-students-2024.webp"
+                decoding="async" loading="lazy" src="assets/images/student-achievements/gate-qualified-students-2024.png"
                 style="cursor: zoom-in;" />
               <div class="gallery-caption">Higher Study Cell — GATE Qualified Students (2024)</div>
             </div>

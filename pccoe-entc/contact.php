@@ -6,11 +6,9 @@ $pageTitle = 'Contact E&TC Department - PCET | PCCOE Pune';
 $pageDescription = 'Reach PCCOE\'s E&TC department for admissions, research & industry collaboration.';
 $sidebarSection = 'portal';
 
-// Single point of configuration for contact form recipient & mailto links.
-// Original production emails commented out for testing:
-// $contactEmail = DEPT_EMAIL; // 'hod.entc@pccoepune.org'
-// $hodPersonalEmail = 'ajit.patil@pccoepune.org';
-$contactEmail = 'soham.sapkal24@pccoepune.org';
+$contactEmail = DEPT_EMAIL;
+// Temporary test routing. Set to $contactEmail after testing.
+$formRecipient = 'soham.sapkal24@pccoepune.org';
 $pageKeywords = 'Contact PCCOE E&TC, Akurdi Pune, ' . $contactEmail;
 
 $formData = [
@@ -83,11 +81,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['send'])) {
                 . "Message:\n{$formData['message']}\n";
 
             $sent = function_exists('mail')
-                && mail($contactEmail, '[PCCOE E&TC Contact] ' . $cleanSubject, $body, $headers);
+                && mail($formRecipient, '[PCCOE E&TC Contact] ' . $cleanSubject, $body, $headers);
             if ($sent) {
                 $_SESSION['contact_flash'] = [
                     'type' => 'success',
-                    'message' => 'Thank you! Your message has been sent to ' . $contactEmail . '. We will respond shortly.',
+                    'message' => 'Thank you! Your message has been sent. We will respond shortly.',
                 ];
             } else {
                 $_SESSION['contact_flash'] = [
@@ -115,8 +113,7 @@ $csrfToken = csrf_token();
                     Home</a> <span class="breadcrumb-sep">/</span> <span
                     class="breadcrumb-current">Contact</span></nav>
             <h1 class="page-title">Contact Us</h1>
-            <p class="page-subtitle">Get in touch with the Department of Electronics &amp; Telecommunication
-                Engineering, PCCOE Pune</p>
+
         </div>
     </section>
     <div class="elem-container">
@@ -194,16 +191,6 @@ $csrfToken = csrf_token();
                                     </div>
                                 </div>
                             </form>
-                            <div class="mt-4 pt-3 border-top">
-                                <div class="row g-2 small text-secondary">
-                                    <div class="col-sm-6"><i
-                                            class="fa-solid fa-clock text-warning me-2"></i><strong>Office
-                                            Hours:</strong> Mon – Fri, 9:00 AM – 5:00 PM</div>
-                                    <div class="col-sm-6"><i
-                                            class="fa-solid fa-building text-warning me-2"></i><strong>DTE
-                                            Code:</strong> 6175 • SPPU Affiliated</div>
-                                </div>
-                            </div>
                         </section>
                     </div>
                     <div class="col-xl-5">
@@ -222,13 +209,14 @@ $csrfToken = csrf_token();
                                 <div class="outcome-row">
                                     <span class="outcome-code-tag"><i class="fa-solid fa-phone"></i></span>
                                     <div class="outcome-desc-text"><strong>HoD Office:</strong>
-                                        020-27600000-2101<br /><strong>Mobile:</strong> +91 9960984347</div>
+                                        020-27600000-2101</div>
                                 </div>
                                 <div class="outcome-row">
                                     <span class="outcome-code-tag"><i class="fa-solid fa-envelope"></i></span>
                                     <div class="outcome-desc-text">
-                                        <strong>Email:</strong><br /><?php /* Original emails commented out for testing: <a href="mailto:hod.entc@pccoepune.org">hod.entc@pccoepune.org</a><br/><a href="mailto:ajit.patil@pccoepune.org">ajit.patil@pccoepune.org</a> */ ?><a
-                                            href="mailto:<?= e($contactEmail) ?>"><?= e($contactEmail) ?></a></div>
+                                        <strong>Email:</strong><br /><a
+                                            href="mailto:<?= e($contactEmail) ?>"><?= e($contactEmail) ?></a><br />
+                                        <a href="mailto:ajit.patil@pccoepune.org">ajit.patil@pccoepune.org</a></div>
                                 </div>
                             </div>
                         </section>

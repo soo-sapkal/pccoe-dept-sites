@@ -52,30 +52,211 @@ $sidebarSection  = 'portal';
 <div class="row g-4">
 <div class="col-12 col-xl-6">
 <h3 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy);">E&amp;TC Department-wise PCCOE Patent</h3>
-<div class="bos-table-wrap table-responsive"><table class="bos-table"><caption class="visually-hidden">E&amp;TC Department-wise PCCOE Patent (Academic Year, Patents Filed &amp; Published, Patents Granted)</caption>
-<thead><tr><th>Academic Year</th><th>Patents Filed &amp; Published</th><th>Patents Granted</th></tr></thead>
+<div class="bos-table-wrap table-responsive"><table class="bos-table">
+<thead class="table-primary"><tr>
+<th colspan="3">
+<span><strong>E&amp;TC Department-wise PCCOE Patent</strong></span>
+</th>
+</tr></thead>
 <tbody>
-<tr><td>2020-21</td><td>4</td><td>1</td></tr>
-<tr><td>2021-22</td><td>12</td><td>11</td></tr>
-<tr><td>2022-23</td><td>7</td><td>05</td></tr>
-<tr><td>2023-24</td><td>02</td><td>0</td></tr>
-<tr><td>2024-25</td><td>14</td><td>0</td></tr>
-<tr><td>2025-26</td><td>1</td><td>1</td></tr>
-<tr class="fw-bold table-primary"><td>Total</td><td>40</td><td>17</td></tr>
+<tr>
+<td>
+<span><strong>Academic Year</strong></span>
+</td>
+<td>
+<span><strong>Patents Filed and Published</strong></span>
+</td>
+<td>
+<span><strong>Patents Granted</strong></span>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>2020-21</strong></p>
+</td>
+<td>
+<p><strong>4</strong></p>
+</td>
+<td>
+<p><strong>1</strong></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>2021-22</strong></p>
+</td>
+<td>
+<p><strong>12</strong></p>
+</td>
+<td>
+<p><strong>11</strong></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>2022-23</strong></p>
+</td>
+<td>
+<p><strong>7</strong></p>
+</td>
+<td>
+<p><strong>05</strong></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>2023-24</strong></p>
+</td>
+<td>
+<p><strong>02</strong></p>
+</td>
+<td>
+<p><strong>0</strong></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>2024-25</strong></p>
+</td>
+<td>
+<p><strong>14</strong></p>
+</td>
+<td>
+<p><strong>0</strong></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>2025-26</strong></p>
+</td>
+<td>
+<p><strong>1</strong></p>
+</td>
+<td>
+<p><strong>1</strong></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Total</strong></p>
+</td>
+<td>
+<p><strong>40</strong></p>
+</td>
+<td>
+<p><strong>17</strong></p>
+</td>
+</tr>
 </tbody>
 </table></div>
 </div>
 <div class="col-12 col-xl-6">
 <h3 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy);">PCCOE: Patent Statistics</h3>
-<div class="bos-table-wrap table-responsive"><table class="bos-table"><caption class="visually-hidden">PCCOE: Patent Statistics (Academic Year, Filed, Published, Granted)</caption>
-<thead><tr><th>Academic Year</th><th>Filed</th><th>Published</th><th>Granted</th></tr></thead>
+<div class="bos-table-wrap table-responsive"><table class="bos-table">
+<thead class="table-primary"><tr>
+<th colspan="4">
+<span><strong>PCCOE: Patent Statistics</strong></span>
+</th>
+</tr></thead>
 <tbody>
-<tr><td>2021-22</td><td>15</td><td>15</td><td>12</td></tr>
-<tr><td>2022-23</td><td>28</td><td>28</td><td>18</td></tr>
-<tr><td>2023-24</td><td>22</td><td>22</td><td>06</td></tr>
-<tr><td>2024-25</td><td>28</td><td>28</td><td>01</td></tr>
-<tr><td>2025-26</td><td>08</td><td>08</td><td>00</td></tr>
-<tr class="fw-bold table-primary"><td>Total</td><td>101</td><td>101</td><td>37</td></tr>
+<tr>
+<td>
+<span><strong>Academic Year</strong></span>
+</td>
+<td>
+<span><strong>Patents Filed</strong></span>
+</td>
+<td>
+<span><strong>Patents Published</strong></span>
+</td>
+<td>
+<span><strong>Patents Granted</strong></span>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>2021-22</strong></p>
+</td>
+<td>
+<p><strong>15</strong></p>
+</td>
+<td>
+<p><strong>15</strong></p>
+</td>
+<td>
+<p><strong>12</strong></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>2022-23</strong></p>
+</td>
+<td>
+<p><strong>28</strong></p>
+</td>
+<td>
+<p><strong>28</strong></p>
+</td>
+<td>
+<p><strong>18</strong></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>2023-24</strong></p>
+</td>
+<td>
+<p><strong>22</strong></p>
+</td>
+<td>
+<p><strong>22</strong></p>
+</td>
+<td>
+<p><strong>06</strong></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>2024-25</strong></p>
+</td>
+<td>
+<p><strong>28</strong></p>
+</td>
+<td>
+<p><strong>28</strong></p>
+</td>
+<td>
+<p><strong>01</strong></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>2025-26</strong></p>
+</td>
+<td>
+<p><strong>08</strong></p>
+</td>
+<td>
+<p><strong>08</strong></p>
+</td>
+<td>
+<p><strong>00</strong></p>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Total</strong></p>
+</td>
+<td>
+<p><strong>101</strong></p>
+</td>
+<td>
+<p><strong>101</strong></p>
+</td>
+<td>
+<p><strong>37</strong></p>
+</td>
+</tr>
 </tbody>
 </table></div>
 </div>
@@ -85,8 +266,8 @@ $sidebarSection  = 'portal';
 <div class="content-card-header"><h2 class="content-card-title"><i class="fa-solid fa-trophy"></i> National Intellectual Property Award</h2></div>
 <p class="text-secondary">PCCOE was honoured with the National Intellectual Property Award by Union Minister for Commerce &amp; Industry, Shri Piyush Goyal, at Bharat Mandapam, New Delhi. The award, organized by the Office of the Controller General of Patents, Designs &amp; Trademarks, recognizes PCCOE’s excellence in IP development and commercialization. <strong>PCCOE is Maharashtra’s only private institution to receive this honour in 2024.</strong> The award was received by Dr. Ujwal R. Shirode and Mr. Ajjay Gaadhe, Intellectual Property Rights Cell In-Charge, PCCOE, Pune.</p>
 <div class="row g-3 mt-2">
-<div class="col-md-6"><div class="gallery-card" data-lightbox-caption="National Intellectual Property Award 2024" data-lightbox-src="assets/images/ipr/national-ip-award-2024.webp"><img alt="IPR Award 1" class="gallery-thumb ipr-award-thumb img-fluid" decoding="async" loading="lazy" src="assets/images/ipr/national-ip-award-2024.webp"/></div></div>
-<div class="col-md-6"><div class="gallery-card" data-lightbox-caption="National Intellectual Property Award Ceremony" data-lightbox-src="assets/images/ipr/national-ip-award-ceremony-2024.webp"><img alt="IPR Award 2" class="gallery-thumb ipr-award-thumb img-fluid" decoding="async" loading="lazy" src="assets/images/ipr/national-ip-award-ceremony-2024.webp"/></div></div>
+<div class="col-md-6"><div class="gallery-card" data-lightbox-caption="National Intellectual Property Award 2024" data-lightbox-src="assets/images/ipr/ipr-awards-1.jpg"><img alt="IPR Award 1" class="gallery-thumb ipr-award-thumb img-fluid" decoding="async" loading="lazy" src="assets/images/ipr/ipr-awards-1.jpg"/></div></div>
+<div class="col-md-6"><div class="gallery-card" data-lightbox-caption="National Intellectual Property Award Ceremony" data-lightbox-src="assets/images/ipr/ipr-awards-2.jpg"><img alt="IPR Award 2" class="gallery-thumb ipr-award-thumb img-fluid" decoding="async" loading="lazy" src="assets/images/ipr/ipr-awards-2.jpg"/></div></div>
 </div>
 </section>
 </main>

@@ -1,5 +1,24 @@
-
 qa-evidence/
 /dist/
-/assets/
+/assets/*
 /debug.log
+
+# Original media restored with legacy pages
+!/assets/images/
+/assets/images/*
+!/assets/images/about/
+!/assets/images/art-circle/
+!/assets/images/etsa-isf-activities/
+!/assets/images/faculty-profile/
+!/assets/images/ieee-sps-chapter/
+!/assets/images/index/
+!/assets/images/infrastructure/
+!/assets/images/ipr/
+/assets/images/ipr/*
+!/assets/images/ipr/ipr-awards-1.jpg
+!/assets/images/ipr/ipr-awards-2.jpg
+!/assets/images/research-innovation/
+!/assets/images/stactivities/
+!/assets/images/student-achievements/
+!/assets/images/team/
+!/assets/images/workshops/

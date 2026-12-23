@@ -34,7 +34,7 @@ $pageKeywords = 'AiMSA, artificial intelligence students association, machine le
 <?php include __DIR__ . '/partials/sidebar.php'; ?>
       </aside>
 
-      <article class="col-lg-9 col-md-8 page-article">
+      <article id="article-start" tabindex="-1" class="col-lg-9 col-md-8 page-article">
 
         <!-- About AiMSA -->
         <section class="content-card">
@@ -42,7 +42,6 @@ $pageKeywords = 'AiMSA, artificial intelligence students association, machine le
             <h2 class="content-card-title">
               <i class="fa-solid fa-robot" aria-hidden="true"></i> AiMSA (Artificial Intelligence and Machine learning Students Association)
             </h2>
-            <span class="content-card-badge">Since Dec 2022</span>
           </div>
 
           <div class="row g-4 align-items-center mb-4">

@@ -89,12 +89,21 @@ $signalImageProc = [
 
 <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">Signal and Image Processing</h3>
 <div class="bos-table-wrap table-responsive">
-<table class="bos-table"><caption class="visually-hidden">Signal and Image Processing Software Suites (Sr. No., Name of Instrument / Software)</caption>
-<thead><tr><th style="width: 85px;">Sr. No.</th><th>Name of Instrument / Software</th></tr></thead>
+<table class="bos-table">
+<thead>
+<tr>
+<th><div class="text-center">Sr. No.</div></th>
+<th>Name of Instrument / Software</th>
+</tr>
+</thead>
 <tbody>
-<?php foreach ($signalImageProc as [$sr, $name]): ?>
-  <tr><td class="fw-bold"><?= e($sr) ?></td><td><?= e($name) ?></td></tr>
-<?php endforeach; ?>
+<tr><td><div class="text-center">1</div></td><td>MATLAB 2019b</td></tr>
+<tr><td><div class="text-center">2</div></td><td>Microwind 3.5</td></tr>
+<tr><td><div class="text-center">3</div></td><td>Xilinx 5.2i, Xilinx ISE 13.1</td></tr>
+<tr><td><div class="text-center">4</div></td><td>Code Composer Studio (Platinum Edition)</td></tr>
+<tr><td><div class="text-center">5</div></td><td>Higher Education Program for VLSI front End design</td></tr>
+<tr><td><div class="text-center">6</div></td><td>Mentor Graphics HEP-1 back end IC nanometer design ADITtm Eldo Quest tm ADMS Pyxis callbare IE3D 3years back end tool.</td></tr>
+<tr><td><div class="text-center">7</div></td><td>Mentor Graphics HEP-2 front design verification &amp; test vista req. tracer questa (including modelsim) precision synthesis leonardo spectrum ASIC tessent silicon test questa code link system vision Brigepoint</td></tr>
 </tbody>
 </table>
 </div>

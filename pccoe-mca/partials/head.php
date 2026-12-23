@@ -19,6 +19,8 @@ $pageKeywords = $pageKeywords ?? '';
 $pageAuthor = $pageAuthor ?? 'Pimpri Chinchwad College of Engineering - Department of MCA';
 $ogUrl = $ogUrl ?? '';
 $ogImage = $ogImage ?? 'https://mca.pccoepune.com/assets/images/pccoe-logo.png';
+$assetVersion = '20261223a';
+$canonicalPage = basename($_SERVER['SCRIPT_NAME']);
 ?>
 <head>
   <meta charset="UTF-8">
@@ -66,7 +68,7 @@ $ogImage = $ogImage ?? 'https://mca.pccoepune.com/assets/images/pccoe-logo.png';
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
   <!-- Core Design System Stylesheet -->
-  <link rel="stylesheet" href="assets/css/style.css?v=20261218-mayur">
+  <link rel="stylesheet" href="assets/css/style.css?v=<?= $assetVersion ?>">
 <?php if (!empty($extraHead)): ?>
   <?php echo $extraHead . "\n"; ?>
 <?php endif; ?>
@@ -79,4 +81,27 @@ $ogImage = $ogImage ?? 'https://mca.pccoepune.com/assets/images/pccoe-logo.png';
     gtag('js', new Date());
     gtag('config', 'G-NCCK4V72EF');
   </script>
+  <link rel="canonical" href="https://mca.pccoepune.com/<?= $canonicalPage === 'index.php' ? '' : rawurlencode($canonicalPage) ?>">
+  <noscript>
+    <style>
+      .top-strip { display: block; }
+      @media (max-width: 768px) {
+        .top-strip :is(.top-strip-inner, .top-contact-info, .top-links) {
+          flex-direction: column; align-items: flex-start; max-width: 100%;
+        }
+        .top-strip a { white-space: normal; overflow-wrap: anywhere; }
+        .strip-divider { display: none; }
+      }
+      .sidebar-wrapper :is(.sitemap-sublist,.sidebar-acc-menu) { display: block; }
+      .site-navigation .nav-links-wrapper { position: static; visibility: visible; height: auto; width: 100%; }
+      .site-navigation .nav-container { display: block; height: auto; }
+      .site-navigation .nav-list { flex-direction: column; align-items: stretch; height: auto; }
+      .site-navigation .nav-item { display: block; height: auto; }
+      .site-navigation .nav-item .nav-dropdown { display: block; position: static; visibility: visible; opacity: 1; pointer-events: auto; transform: none; }
+      .site-navigation { position: static; height: auto; }
+      .mobile-menu-toggle, .mobile-drawer-header { display: none !important; }
+      .spotlight-marquee { animation: none; }
+      .spotlight-ticker-viewport { overflow-x: auto; }
+    </style>
+  </noscript>
 </head>

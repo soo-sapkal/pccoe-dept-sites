@@ -31,8 +31,7 @@ $ogUrl = 'https://mca.pccoepune.com/notices.php';
 
   <main class="container py-4" id="main-content">
     <div class="row g-4">
-<?php include __DIR__ . '/partials/sidebar.php'; ?>
-      <article class="col-lg-9 col-md-8 page-article">
+      <article id="article-start" tabindex="-1" class="col-12 page-article">
         <section class="content-card" id="notices">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-bell"></i> Department Notices &amp; Circulars</h2>

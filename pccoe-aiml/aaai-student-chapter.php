@@ -34,7 +34,7 @@ $pageKeywords = 'AAAI student chapter, AI ML PCCOE Pune, artificial intelligence
 <?php include __DIR__ . '/partials/sidebar.php'; ?>
       </aside>
 
-      <article class="col-lg-9 col-md-8 page-article">
+      <article id="article-start" tabindex="-1" class="col-lg-9 col-md-8 page-article">
 
         <!-- About AAAI Chapter & Leadership -->
         <section class="content-card">
@@ -154,7 +154,7 @@ $pageKeywords = 'AAAI student chapter, AI ML PCCOE Pune, artificial intelligence
         <section class="content-card">
           <div class="content-card-header">
             <h2 class="content-card-title">
-              <i class="fa-solid fa-calendar-check" aria-hidden="true"></i> 1)AAAI Artimas Prompt Relay
+              <i class="fa-solid fa-calendar-check" aria-hidden="true"></i> 1. AAAI Artimas Prompt Relay
             </h2>
             <span class="content-card-badge">23-24 Jan 2026</span>
           </div>
@@ -204,7 +204,7 @@ $pageKeywords = 'AAAI student chapter, AI ML PCCOE Pune, artificial intelligence
         <section class="content-card">
           <div class="content-card-header">
             <h2 class="content-card-title">
-              <i class="fa-solid fa-microphone-lines" aria-hidden="true"></i> 2)AAAI Student Chapter Young Researchers’ Conference
+              <i class="fa-solid fa-microphone-lines" aria-hidden="true"></i> 2. AAAI Student Chapter Young Researchers&rsquo; Conference
             </h2>
             <span class="content-card-badge">29-30 Sep 2025</span>
           </div>
@@ -249,7 +249,7 @@ $pageKeywords = 'AAAI student chapter, AI ML PCCOE Pune, artificial intelligence
         <section class="content-card">
           <div class="content-card-header">
             <h2 class="content-card-title">
-              <i class="fa-solid fa-handshake" aria-hidden="true"></i> 3)AAAI Student Chapter Induction:
+              <i class="fa-solid fa-handshake" aria-hidden="true"></i> 3. AAAI Student Chapter Induction
             </h2>
             <span class="content-card-badge">29 Jul 2025</span>
           </div>
@@ -284,7 +284,7 @@ $pageKeywords = 'AAAI student chapter, AI ML PCCOE Pune, artificial intelligence
         <section class="content-card">
           <div class="content-card-header">
             <h2 class="content-card-title">
-              <i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i> 4)AAAI Tech Talk Series 1
+              <i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i> 4. AAAI Tech Talk Series 1
             </h2>
             <span class="content-card-badge">28 Feb 2025</span>
           </div>

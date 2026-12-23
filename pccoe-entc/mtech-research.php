@@ -6,35 +6,6 @@ $pageDescription = 'PG Research vision, focus areas, student research projects, 
 $pageKeywords    = 'M.Tech Research, VLSI Dissertation, Embedded Projects, PCCOE Publications';
 $sidebarSection  = 'mtech';
 
-$studentProjectsCombined = [
-    ['1', 'Kunal A. Sonar', 'Cloud Integrated Banking ECU', 'Knorr Bremse', 'Automotive Embedded Systems'],
-    ['2', 'Bhagyashri Mahajan', 'Smart Keyfob System', 'Minda Technologies', 'Automotive Electronics, IoT'],
-    ['3', 'Preeti Ahire', 'Central Intelligence Device in Railway', 'Knorr Bremse', 'Embedded Systems, Railway Automation'],
-    ['4', 'Mayuri Talekar', 'Design an Automated CI-CD Environment for Embedded Systems', 'KPIT Technologies', 'Embedded DevOps Systems'],
-    ['5', 'Meghana Supe', 'Cardiac Arrhythmia Detection using CNN', 'In-house', 'AI in Healthcare, Deep Learning'],
-    ['6', 'Santosh Aiwale', 'Anemia Detection using Machine Learning', 'In-house', 'Healthcare AI'],
-    ['7', 'Anudita Baghel', 'FPGA Customized Instruction ANN Architecture for Signal Processing', 'In-house', 'FPGA & AI Hardware'],
-    ['8', 'Mansi Surve', 'Speech Emotion Recognition using Python', 'In-house', 'Speech Processing, AI'],
-    ['9', 'Akash Date', 'Accelerator on FPGA', 'In-house', 'Hardware Acceleration'],
-    ['10', 'Sayali Nimande', 'Stock Price Sentiment Analysis Prediction', 'In-house', 'Financial Data Analytics'],
-    ['11', 'Nilesh Patil', 'GPU Based Real-time Latency Reduction System', 'In-house', 'High Performance Computing'],
-    ['12', 'Seema Sidheshwar', 'Covid-19 Future Forecasting using Machine Learning', 'In-house', 'Predictive Analytics'],
-    ['13', 'Swapna Kshatre', 'Battery Management System for Electric Vehicles', 'In-house', 'Electric Vehicle Systems'],
-];
-
-$mtechPublications = [
-    ['2024', 'Rutuja Shinde, Varsha Harpale, N.B. Chopade', 'Vehicle-to-Vehicle Communication using DSRC Protocol', 'International Journal of Advanced Research in Science and Engineering'],
-    ['2023', 'Akash Kate, Deepti Khurge', 'FPGA Based Hardware Accelerator for Bio-informatics Applications', 'Asian Conference on Innovation in Technology'],
-    ['2023', 'Anudita Bagal, Varsha Harpale', 'FPGA Implementation of ANN using Customized Instruction Set for Signal Processing', 'ICCUBEA Conference'],
-    ['2023', 'Rane Munali, Bendre Varsha', 'Ordered Statistical Methods for Target Detection in RADAR', 'ICCUBEA Conference'],
-    ['2023', 'Talekar Mayuri, Varsha Harpale', 'CI-CD Workflow for Embedded System Design', 'ICCUBEA Conference'],
-    ['2023', 'Meghana Supe, Varsha Bendre', 'Automated Skin Disease Detection using CNN', 'ICCUBEA Conference'],
-    ['2023', 'Suratawala D.P., Harpale V.', 'Pollutant Reduction Techniques for Non-road Combustion Ignition Engines', 'DJ Journal of Engineering Science'],
-    ['2021', 'Mrunal Patil, V.K. Harpale', 'Chest X-Ray Diagnosis using Deep Learning', 'ICETEMS International Conference'],
-    ['2021', 'Ankita Yadav, Varsha Bendre', 'Verification of 16-bit RISC Processor using Vedic Mathematics', 'ESCI Conference'],
-    ['2020', 'Bhosale Ganesh, Rathale D., Chopade N.B.', 'PHY Layer Design for HIM in GNU Radio', 'ICMETE Conference'],
-    ['2020', 'Darshit Suratawala, Ganesh Rathale', 'VHDL Implementation of Encryption Algorithm on FPGA', 'ICTIS Conference'],
-];
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -56,32 +27,25 @@ $mtechPublications = [
 <div class="content-card-header">
 <h2 class="content-card-title"><i class="fa-solid fa-microscope"></i> Research &amp; Development</h2>
 </div>
-<div class="d-flex flex-column gap-3 text-secondary" style="text-align: justify;">
-  <p class="mb-0">The Postgraduate program is expected to nurture research attitude and aptitude within students. Students have access to state-of-the-art laboratories that provide hands-on experience with industry-standard tools and platforms such as Xilinx, Microwind, Synopsis, Mentor Graphics, ARM processors, and FPGA kits. Students are encouraged to engage in research-driven projects in cutting-edge areas like low-power design, hardware-software co-design, and high-performance embedded systems.</p>
-  <p class="mb-0">In the second year, students work on a significant research project or industry-based problem culminating in a dissertation, often leading to industry collaborations or publication in leading journals and conferences.</p>
-</div>
-
-<div class="row g-4 mt-2">
-  <div class="col-md-6">
-    <div class="p-3 rounded-3 border bg-light h-100">
-      <h3 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy);">Learning Methodology</h3>
-      <ul class="small text-secondary mb-0 ps-3">
-        <li class="mb-1"><strong>Lectures and Tutorials:</strong> Delivered by experienced faculty with extensive academic and industry backgrounds.</li>
-        <li class="mb-1"><strong>Workshops and Seminars:</strong> Regular guest lectures, workshops, and seminars keep students updated on the latest VLSI and embedded trends.</li>
-        <li><strong>Industry Interaction:</strong> Close ties with leading companies expose students to real-world tools and practices.</li>
-      </ul>
-    </div>
-  </div>
-  <div class="col-md-6">
-    <div class="p-3 rounded-3 border bg-light h-100">
-      <h3 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy);">Research Focus Domains</h3>
-      <ul class="small text-secondary mb-0 ps-3">
-        <li>Digital and Analog VLSI Design, ASIC &amp; FPGA Design, Low Power Architecture &amp; Hardware Acceleration</li>
-        <li>Embedded Processor Architecture, Real-Time Embedded Systems, IoT Systems &amp; Edge Computing Platforms</li>
-        <li>Machine Learning Hardware Accelerators, FPGA-based AI Implementations &amp; Deep Learning Applications</li>
-      </ul>
-    </div>
-  </div>
+<div class="d-flex flex-column gap-3 text-secondary">
+<p class="mb-0">The Postgraduate program is expected to nurture research attitude and aptitude within students. Students have access to state-of-the-art laboratories that provide hands-on experience with industry-standard tools and platforms such as Xilinx, Microwind, Synopsis, Mentor Graphics, ARM processors, and FPGA kits. The curriculum places a strong emphasis on lab work, where students apply their learning to real-world problems and design projects. Students are encouraged to engage in research-driven projects, and the program supports research in cutting-edge areas like low-power design, hardware-software co-design, and high-performance embedded systems.</p>
+<h3 class="h6 fw-bold mt-3 text-primary-emphasis">Project Work and Dissertation</h3>
+<p class="mb-0">In the second year, students work on a significant research project or industry-based problem, culminating in a dissertation. This project enables them to apply their academic knowledge to solve practical challenges in VLSI and embedded systems, often leading to industry collaborations or publication in leading journals and conferences.</p>
+<h3 class="h6 fw-bold mt-3 text-primary-emphasis">Learning Methodology</h3>
+<ul class="mb-0"><li>Lectures and Tutorials: Delivered by experienced faculty with extensive academic and industry backgrounds.</li><li>Workshops and Seminars: Regular guest lectures, workshops, and seminars are organized to keep students updated on the latest developments in VLSI and embedded systems technology.</li><li>Industry Interaction: Close ties with leading companies and industry professionals ensure that students are exposed to real-world trends, tools, and practices.</li></ul>
+<h3 class="h6 fw-bold mt-3 text-primary-emphasis">Research Vision</h3>
+<p class="mb-0">The M. Tech program in VLSI and Embedded Systems at PCCoE focuses on developing advanced research capabilities in semiconductor design, embedded computing, and intelligent hardware systems. The program emphasizes innovation, industry relevance, and research publication, encouraging students to work on real-world problems using modern design tools and methodologies.</p>
+<p class="mb-0">Through strong mentorship and research-oriented coursework, students actively contribute to scholarly publications, conference presentations, and prototype development in emerging technology domains.</p>
+<h3 class="h6 fw-bold mt-3 text-primary-emphasis">Research Focus Areas</h3>
+<p class="mb-0">The program promotes research across interdisciplinary domains including:</p>
+<h3 class="h6 fw-bold mt-3 text-primary-emphasis">VLSI Design and Semiconductor Systems</h3>
+<ul class="mb-0"><li>Digital and Analog VLSI Design</li><li>ASIC and FPGA Design</li><li>Low Power VLSI Architecture</li><li>Hardware Acceleration Techniques</li></ul>
+<h3 class="h6 fw-bold mt-3 text-primary-emphasis">Embedded Systems and IoT Embedded Processor Architecture</h3>
+<ul class="mb-0"><li>Embedded Processor Architecture</li><li>Real-Time Embedded Systems</li><li>Internet of Things (IoT) Systems</li><li>Edge Computing Platforms</li></ul>
+<h3 class="h6 fw-bold mt-3 text-primary-emphasis">Artificial Intelligence in Hardware</h3>
+<ul class="mb-0"><li>Machine Learning Hardware Accelerators</li><li>FPGA-based AI Implementations</li><li>Deep Learning Applications</li></ul>
+<h3 class="h6 fw-bold mt-3 text-primary-emphasis">Student Projects</h3>
+<p class="mb-0">The M. Tech program encourages students to undertake innovative research projects addressing real-world challenges in VLSI design, embedded systems, machine learning, automotive electronics, and intelligent hardware systems. Students work on industry-sponsored and in-house research projects, many of which involve FPGA platforms, AI algorithms, embedded processors, and IoT systems.</p>
 </div>
 </section>
 
@@ -89,30 +53,752 @@ $mtechPublications = [
 <div class="content-card-header">
 <h2 class="content-card-title"><i class="fa-solid fa-diagram-project"></i> Postgraduate Research Projects</h2>
 </div>
-<div class="bos-table-wrap table-responsive">
-<table class="bos-table"><caption class="visually-hidden">M.Tech Research Projects (Sr. No., Student Name, Project Title, Industry / In-house, Research Domain)</caption>
-<thead><tr><th>Sr. No.</th><th>Student Name</th><th>Project Title</th><th>Industry / In-house</th><th>Research Domain</th></tr></thead>
-<tbody>
-<?php foreach ($studentProjectsCombined as [$sr, $name, $title, $org, $domain]): ?>
-  <tr><td><?= e($sr) ?></td><td class="fw-semibold"><?= e($name) ?></td><td><?= e($title) ?></td><td><?= e($org) ?></td><td><?= e($domain) ?></td></tr>
-<?php endforeach; ?>
-</tbody>
+<h3 class="h5 fw-bold mt-4">Batch 2023–2025</h3>
+<div class="bos-table-wrap table-responsive mb-4">
+<table class="bos-table"><thead><tr>
+<th>
+<strong>Sr. No.</strong> <strong></strong>
+</th>
+<th>
+<strong>Student Name</strong> <strong></strong>
+</th>
+<th>
+<strong>Project Title</strong> <strong></strong>
+</th>
+<th>
+<strong>Research Domain</strong> <strong></strong>
+</th>
+</tr></thead>
+<tr>
+<td>
+<p>
+<strong>1</strong>
+</p>
+</td>
+<td>
+<p>
+Kunal A. Sonar
+</p>
+</td>
+<td>
+<p>
+Cloud Integrated Banking ECU
+</p>
+</td>
+<td>
+<p>
+Automotive Embedded Systems
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>2</strong>
+</p>
+</td>
+<td>
+<p>
+Bhagyashri Mahajan
+</p>
+</td>
+<td>
+<p>
+Smart Keyfob System
+</p>
+</td>
+<td>
+<p>
+Automotive Electronics, IoT
+</p>
+</td>
+</tr>
+</table>
+</div>
+<h3 class="h5 fw-bold mt-4">Batch 2022–2024</h3>
+<div class="bos-table-wrap table-responsive mb-4">
+<table class="bos-table"><thead><tr>
+<th>
+<strong>Sr. No.</strong> <strong></strong>
+</th>
+<th>
+<strong>Student Name</strong> <strong></strong>
+</th>
+<th>
+<strong>Project Title</strong> <strong></strong>
+</th>
+<th>
+<strong>Industry / Organization</strong> <strong></strong>
+</th>
+<th>
+<strong>Research Domain</strong> <strong></strong>
+</th>
+</tr></thead>
+<tr>
+<td>
+<p>
+<strong>1</strong> <strong></strong>
+</p>
+</td>
+<td>
+<p>
+Preeti Ahire
+</p>
+</td>
+<td>
+<p>
+Central Intelligence Device in Railway
+</p>
+</td>
+<td>
+<p>
+Knorr Bremse
+</p>
+</td>
+<td>
+<p>
+Embedded Systems, Railway Automation
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>2</strong> <strong></strong>
+</p>
+</td>
+<td>
+<p>
+Kunal A. Sonar
+</p>
+</td>
+<td>
+<p>
+Cloud Integrated Banking ECU
+</p>
+</td>
+<td>
+<p>
+Knorr Bremse
+</p>
+</td>
+<td>
+<p>
+Automotive Embedded Systems
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>3</strong> <strong></strong>
+</p>
+</td>
+<td>
+<p>
+Bhagyashri Mahajan
+</p>
+</td>
+<td>
+<p>
+Smart Keyfob System
+</p>
+</td>
+<td>
+<p>
+Minda Technologies
+</p>
+</td>
+<td>
+<p>
+Automotive Electronics, IoT
+</p>
+</td>
+</tr>
+</table>
+</div>
+<h3 class="h5 fw-bold mt-4">Batch 2021–2023</h3>
+<div class="bos-table-wrap table-responsive mb-4">
+<table class="bos-table"><thead><tr>
+<th>
+<strong>Sr. No.</strong> <strong></strong>
+</th>
+<th>
+<strong>Student Name</strong> <strong></strong>
+</th>
+<th>
+<strong>Project Title</strong> <strong></strong>
+</th>
+<th>
+<strong>Industry / In-house</strong> <strong></strong>
+</th>
+<th>
+<strong>Research Domain</strong> <strong></strong>
+</th>
+</tr></thead>
+<tr>
+<td>
+<p>
+<strong>1</strong> <strong></strong>
+</p>
+</td>
+<td>
+<p>
+Mayuri Talekar
+</p>
+</td>
+<td>
+<p>
+Design an Automated CI-CD Environment for   Embedded Systems
+</p>
+</td>
+<td>
+<p>
+KPIT Technologies
+</p>
+</td>
+<td>
+<p>
+Embedded DevOps Systems
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>2</strong> <strong></strong>
+</p>
+</td>
+<td>
+<p>
+Meghana Supe
+</p>
+</td>
+<td>
+<p>
+Cardiac Arrhythmia Detection using CNN
+</p>
+</td>
+<td>
+<p>
+In-house
+</p>
+</td>
+<td>
+<p>
+AI in Healthcare, Deep Learning
+</p>
+</td>
+</tr>
+</table>
+</div>
+<h3 class="h5 fw-bold mt-4">Batch 2020–2022</h3>
+<div class="bos-table-wrap table-responsive mb-4">
+<table class="bos-table"><thead><tr>
+<th>
+<strong>Sr. No.</strong> <strong></strong>
+</th>
+<th>
+<strong>Student Name</strong> <strong></strong>
+</th>
+<th>
+<strong>Project Title</strong> <strong></strong>
+</th>
+<th>
+<strong>Industry / In-house</strong> <strong></strong>
+</th>
+<th>
+<strong>Research Domain</strong> <strong></strong>
+</th>
+</tr></thead>
+<tr>
+<td>
+<p>
+<strong>1</strong> <strong></strong>
+</p>
+</td>
+<td>
+<p>
+Santosh Aiwale
+</p>
+</td>
+<td>
+<p>
+Anemia Detection using Machine Learning
+</p>
+</td>
+<td>
+<p>
+In-house
+</p>
+</td>
+<td>
+<p>
+Healthcare AI
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>2</strong> <strong></strong>
+</p>
+</td>
+<td>
+<p>
+Anudita Baghel
+</p>
+</td>
+<td>
+<p>
+FPGA Customized Instruction ANN Architecture for Signal
+Processing
+</p>
+</td>
+<td>
+<p>
+In-house
+</p>
+</td>
+<td>
+<p>
+FPGA &amp; AI Hardware
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>3</strong> <strong></strong>
+</p>
+</td>
+<td>
+<p>
+Mansi Surve
+</p>
+</td>
+<td>
+<p>
+Speech Emotion Recognition using Python
+</p>
+</td>
+<td>
+<p>
+In-house
+</p>
+</td>
+<td>
+<p>
+Speech Processing, AI
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>4</strong> <strong></strong>
+</p>
+</td>
+<td>
+<p>
+Akash Date
+</p>
+</td>
+<td>
+<p>
+Accelerator on FPGA
+</p>
+</td>
+<td>
+<p>
+In-house
+</p>
+</td>
+<td>
+<p>
+Hardware Acceleration
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>5</strong> <strong></strong>
+</p>
+</td>
+<td>
+<p>
+Sayali Nimande
+</p>
+</td>
+<td>
+<p>
+Stock Price Sentiment Analysis Prediction
+</p>
+</td>
+<td>
+<p>
+In-house
+</p>
+</td>
+<td>
+<p>
+Financial Data Analytics
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>6</strong> <strong></strong>
+</p>
+</td>
+<td>
+<p>
+Nilesh Patil
+</p>
+</td>
+<td>
+<p>
+GPU Based Real-time Latency Reduction System
+</p>
+</td>
+<td>
+<p>
+In-house
+</p>
+</td>
+<td>
+<p>
+High Performance Computing
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>7</strong> <strong></strong>
+</p>
+</td>
+<td>
+<p>
+Seema Sidheshwar
+</p>
+</td>
+<td>
+<p>
+Covid-19 Future Forecasting using Machine   Learning
+</p>
+</td>
+<td>
+<p>
+In-house
+</p>
+</td>
+<td>
+<p>
+Predictive Analytics
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>8</strong> <strong></strong>
+</p>
+</td>
+<td>
+<p>
+Swapna Kshatre
+</p>
+</td>
+<td>
+<p>
+Battery Management System for Electric Vehicles
+</p>
+</td>
+<td>
+<p>
+In-house
+</p>
+</td>
+<td>
+<p>
+Electric Vehicle Systems
+</p>
+</td>
+</tr>
 </table>
 </div>
 </section>
 
 <section class="content-card">
 <div class="content-card-header">
-<h2 class="content-card-title"><i class="fa-solid fa-book-open"></i> M.Tech Research Publications</h2>
+<h2 class="content-card-title"><i class="fa-solid fa-book-open"></i> Student Research Publications</h2>
 </div>
-<div class="bos-table-wrap table-responsive">
-<table class="bos-table"><caption class="visually-hidden">M.Tech Research Publications (Year, Students, Research Area, Journal/Conference)</caption>
-<thead><tr><th>Year</th><th>Student(s) &amp; Guides</th><th>Research Area</th><th>Journal / Conference</th></tr></thead>
-<tbody>
-<?php foreach ($mtechPublications as [$yr, $authors, $area, $venue]): ?>
-  <tr><td class="text-nowrap fw-semibold"><?= e($yr) ?></td><td><?= e($authors) ?></td><td><?= e($area) ?></td><td><?= e($venue) ?></td></tr>
-<?php endforeach; ?>
-</tbody>
+<p class="text-secondary">Students of the M. Tech program actively publish their work in reputed international journals and conferences.</p>
+<div class="bos-table-wrap table-responsive mb-4">
+<table class="bos-table"><thead><tr>
+<th>
+<strong>Year</strong> <strong></strong>
+</th>
+<th>
+<strong>Student(s)</strong> <strong></strong>
+</th>
+<th>
+<strong>Research Area</strong> <strong></strong>
+</th>
+<th>
+<strong>Journal/ Conference</strong> <strong></strong>
+</th>
+</tr></thead>
+<tr>
+<td>
+<p>
+<strong>2024</strong>
+</p>
+</td>
+<td>
+<p>
+Rutuja Shinde, Varsha Harpale, N.B. Chopade
+</p>
+</td>
+<td>
+<p>
+Vehicle-to-Vehicle Communication using DSRC   Protocol
+</p>
+</td>
+<td>
+<p>
+International Journal of Advanced Research   in Science and
+Engineering
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>2023</strong>
+</p>
+</td>
+<td>
+<p>
+Akash Kate, Deepti Khurge
+</p>
+</td>
+<td>
+<p>
+FPGA Based Hardware Accelerator for Bio-informatics
+Applications
+</p>
+</td>
+<td>
+<p>
+Asian Conference on Innovation in Technology
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>2023</strong>
+</p>
+</td>
+<td>
+<p>
+Anudita Bagal, Varsha Harpale
+</p>
+</td>
+<td>
+<p>
+FPGA Implementation of ANN using Customized   Instruction
+Set for Signal Processing
+</p>
+</td>
+<td>
+<p>
+ICCUBEA Conference
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>2023</strong>
+</p>
+</td>
+<td>
+<p>
+Rane Munali, Bendre Varsha
+</p>
+</td>
+<td>
+<p>
+Ordered Statistical Methods for Target Detection in   RADAR
+</p>
+</td>
+<td>
+<p>
+ICCUBEA Conference
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>2023</strong>
+</p>
+</td>
+<td>
+<p>
+Talekar Mayuri, Varsha Harpale
+</p>
+</td>
+<td>
+<p>
+CI-CD Workflow for Embedded System Design
+</p>
+</td>
+<td>
+<p>
+ICCUBEA Conference
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>2023</strong>
+</p>
+</td>
+<td>
+<p>
+Meghana Supe, Varsha Bendre
+</p>
+</td>
+<td>
+<p>
+Automated Skin Disease Detection using CNN
+</p>
+</td>
+<td>
+<p>
+ICCUBEA Conference
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>2023</strong>
+</p>
+</td>
+<td>
+<p>
+Suratawala D.P., Harpale V.
+</p>
+</td>
+<td>
+<p>
+Pollutant Reduction Techniques for Non-road   Combustion
+Ignition Engines
+</p>
+</td>
+<td>
+<p>
+DJ Journal of Engineering Science
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>2021</strong>
+</p>
+</td>
+<td>
+<p>
+Mrunal Patil, V.K. Harpale
+</p>
+</td>
+<td>
+<p>
+Chest X-Ray Diagnosis using Deep Learning
+</p>
+</td>
+<td>
+<p>
+ICETEMS International Conference
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>2021</strong>
+</p>
+</td>
+<td>
+<p>
+Ankita Yadav, Varsha Bendre
+</p>
+</td>
+<td>
+<p>
+Verification of 16-bit RISC Processor using   Vedic
+Mathematics
+</p>
+</td>
+<td>
+<p>
+ESCI Conference
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>2020</strong>
+</p>
+</td>
+<td>
+<p>
+Bhosale Ganesh, Rathale D., Chopade N.B.
+</p>
+</td>
+<td>
+<p>
+PHY Layer Design for HIM in GNU Radio
+</p>
+</td>
+<td>
+<p>
+ICMETE Conference
+</p>
+</td>
+</tr>
+<tr>
+<td>
+<p>
+<strong>2020</strong>
+</p>
+</td>
+<td>
+<p>
+Darshit Suratawala, Ganesh Rathale
+</p>
+</td>
+<td>
+<p>
+VHDL Implementation of Encryption Algorithm   on FPGA
+</p>
+</td>
+<td>
+<p>
+ICTIS Conference
+</p>
+</td>
+</tr>
 </table>
 </div>
 </section>

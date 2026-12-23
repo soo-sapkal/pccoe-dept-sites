@@ -11,6 +11,11 @@
           <div class="footer-location-title">
             <i class="fa-solid fa-address-book" aria-hidden="true"></i> GET IN TOUCH
           </div>
+          <div class="footer-counter-wrap mb-2">
+            <img
+              src="https://hitwebcounter.com/counter/counter.php?page=7871008&style=0025&nbdigits=4&type=ip&initCount=400"
+              alt="Visitor Counter" class="footer-counter-img" loading="lazy">
+          </div>
           <ul class="footer-contact-list">
             <li class="footer-contact-item">
               <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
@@ -136,4 +141,4 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
     crossorigin="anonymous"></script>
-  <script src="assets/js/main.js?v=20261218-rwd"></script>
+  <script src="assets/js/main.js?v=<?= $assetVersion ?>"></script>

@@ -74,180 +74,201 @@ function initSidebarAccordion() {
    -------------------------------------------------------------------------- */
 function initStickyNav() {
   const nav = document.querySelector('.site-navigation');
-  const navContainer = nav ? nav.querySelector('.nav-container') : null;
-  const navActions = navContainer ? navContainer.querySelector('.nav-actions') : null;
-  const toggleBtn = document.getElementById('mobileMenuToggle') || document.querySelector('.mobile-menu-toggle');
-  const navLinks = document.getElementById('mobileNavDrawer') || document.getElementById('navLinksWrapper');
-  const isMobileViewport = () => window.innerWidth <= 991.98;
+  if (!nav) return;
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 40);
+  }, { passive: true });
+  initMobileNav();
+}
 
-  if (navContainer && !navContainer.querySelector('.mobile-nav-brand')) {
-    const mobileBrand = document.createElement('a');
-    mobileBrand.href = 'index.php';
-    mobileBrand.className = 'mobile-nav-brand';
-    mobileBrand.innerHTML = '<span>PCCOE E&amp;TC</span>';
-    navContainer.prepend(mobileBrand);
-  }
+function initMobileNav() {
+  const nav = document.querySelector('.site-navigation');
+  const drawer = document.getElementById('mobileNavDrawer');
+  const toggle = nav?.querySelector('.mobile-menu-toggle');
+  if (!drawer || !toggle) return;
 
-  if (navActions && toggleBtn && !navActions.contains(toggleBtn)) {
-    navActions.appendChild(toggleBtn);
-  }
+  const compact = matchMedia('(max-width: 1199.98px)');
+  const close = drawer.querySelector('.mobile-drawer-close');
+  const backdrop = document.createElement('div');
+  backdrop.className = 'mobile-backdrop';
+  backdrop.hidden = true;
+  document.body.append(backdrop);
+  toggle.setAttribute('aria-controls', drawer.id);
 
-  if (nav) {
-    window.addEventListener('scroll', () => {
-      nav.classList.toggle('scrolled', window.scrollY > 40);
-    }, { passive: true });
-  }
-
-  let backdrop = document.querySelector('.mobile-backdrop');
-  if (toggleBtn && navLinks && !backdrop) {
-    backdrop = document.createElement('div');
-    backdrop.className = 'mobile-backdrop';
-    backdrop.style.cssText = 'position:fixed;inset:0;background:rgba(4,24,44,0.55);z-index:1051;display:none;';
-    document.body.appendChild(backdrop);
-  }
-
-  let drawerCloseBtn = navLinks ? navLinks.querySelector('.mobile-drawer-close') : null;
-  if (navLinks && !navLinks.querySelector('.mobile-drawer-header')) {
-    const drawerHeader = document.createElement('div');
-    drawerHeader.className = 'mobile-drawer-header';
-    drawerHeader.innerHTML =
-      '<span class="mobile-drawer-title">E&amp;TC Engg.</span>' +
-      '<button type="button" class="mobile-drawer-close" aria-label="Close Navigation Menu">' +
-      '<i class="fa-solid fa-xmark" aria-hidden="true"></i></button>';
-    navLinks.prepend(drawerHeader);
-    drawerCloseBtn = drawerHeader.querySelector('.mobile-drawer-close');
-  }
-
-  const syncDrawerAccessibility = (isOpen) => {
-    if (!navLinks) return;
-    if (isMobileViewport()) {
-      navLinks.setAttribute('aria-hidden', String(!isOpen));
-    } else {
-      navLinks.removeAttribute('aria-hidden');
+  // Keep landing links navigable independently of their submenu buttons.
+  const groups = [...drawer.querySelectorAll('.nav-dropdown')];
+  function expand(menu, open) {
+    const item = menu.parentElement;
+    item.classList.toggle('open', open);
+    item.querySelector('.submenu-button').setAttribute('aria-expanded', String(open));
+    menu.hidden = !open;
+    if (open && !compact.matches) {
+      menu.style.translate = '';
+      const bounds = menu.getBoundingClientRect();
+      const shift = Math.max(8 - bounds.left, Math.min(0, innerWidth - 8 - bounds.right));
+      menu.style.translate = shift + 'px 0';
     }
-  };
-
-  const setDrawerState = (open, restoreFocus = false) => {
-    if (!navLinks || !toggleBtn) return;
-    navLinks.classList.toggle('open', open);
-    if (nav) nav.classList.toggle('drawer-open', open);
-    if (backdrop) backdrop.style.display = open ? 'block' : 'none';
-    // Keep the sticky navigation attached to the viewport while the drawer is open.
-    document.documentElement.classList.toggle('nav-drawer-open', open);
-    toggleBtn.setAttribute('aria-expanded', String(open));
-    const icon = toggleBtn.querySelector('i');
-    if (icon) {
-      icon.classList.toggle('fa-bars', !open);
-      icon.classList.toggle('fa-xmark', open);
-    }
-    syncDrawerAccessibility(open);
-    if (open && drawerCloseBtn) {
-      drawerCloseBtn.focus();
-    } else if (!open && restoreFocus) {
-      toggleBtn.focus();
-    }
-  };
-
-  const closeMobileMenu = (restoreFocus = false) => setDrawerState(false, restoreFocus);
-
-  syncDrawerAccessibility(false);
-
-  if (toggleBtn && navLinks) {
-    toggleBtn.addEventListener('click', (e) => {
-      e.stopPropagation();
-      const willOpen = !navLinks.classList.contains('open');
-      setDrawerState(willOpen);
+  }
+  function collapseOthers(except) {
+    groups.forEach(menu => { if (menu !== except) expand(menu, false); });
+  }
+  groups.forEach((menu, index) => {
+    const item = menu.parentElement;
+    const link = item.querySelector('.nav-link-btn');
+    const button = document.createElement('button');
+    button.className = 'submenu-button';
+    button.type = 'button';
+    menu.id = 'nav-group-' + index;
+    button.setAttribute('aria-controls', menu.id);
+    button.setAttribute('aria-label', link.textContent.trim() + ' submenu');
+    button.append(link.querySelector('.dropdown-chevron'));
+    link.after(button);
+    expand(menu, false);
+    button.addEventListener('click', () => {
+      collapseOthers(menu);
+      expand(menu, menu.hidden);
     });
-
-    if (drawerCloseBtn) {
-      drawerCloseBtn.addEventListener('click', () => closeMobileMenu(true));
-    }
-
-    if (backdrop) {
-      backdrop.addEventListener('click', () => closeMobileMenu());
-    }
-
-    window.addEventListener('resize', () => {
-      if (!isMobileViewport() && navLinks.classList.contains('open')) {
-        closeMobileMenu();
-      } else {
-        syncDrawerAccessibility(navLinks.classList.contains('open'));
+    item.addEventListener('pointerenter', event => {
+      if (!compact.matches && event.pointerType === 'mouse') {
+        collapseOthers(menu);
+        expand(menu, true);
       }
     });
-
-    document.addEventListener('click', (e) => {
-      if (navLinks.classList.contains('open') && !navLinks.contains(e.target) && !toggleBtn.contains(e.target)) {
-        closeMobileMenu();
-      }
+    item.addEventListener('pointerleave', () => {
+      if (!compact.matches && !item.contains(document.activeElement)) expand(menu, false);
     });
-
-    document.addEventListener('show.bs.modal', () => {
-      if (navLinks.classList.contains('open')) closeMobileMenu();
+    item.addEventListener('focusout', event => {
+      if (!compact.matches && !item.contains(event.relatedTarget)) expand(menu, false);
     });
-
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') {
-        if (navLinks.classList.contains('open')) closeMobileMenu(true);
-        document.querySelectorAll('.nav-item[data-nav-group] > .nav-link-btn').forEach(b => b.setAttribute('aria-expanded', 'false'));
-        if (document.activeElement && document.activeElement.closest('.site-navigation')) {
-          document.activeElement.blur();
-        }
-      }
-    });
-  }
-
-  // Mobile submenu toggles & desktop aria-expanded sync
-  document.querySelectorAll('.nav-item > .nav-link-btn').forEach(link => {
-    const dropdown = link.nextElementSibling;
-    const item = link.closest('.nav-item');
-    if (dropdown && dropdown.classList.contains('nav-dropdown')) {
-      link.addEventListener('click', (e) => {
-        if (isMobileViewport()) {
-          e.preventDefault();
-          const shown = dropdown.classList.toggle('show');
-          if (item) item.classList.toggle('open', shown);
-          link.setAttribute('aria-expanded', String(shown));
-        }
-      });
-      if (item) {
-        item.addEventListener('mouseenter', () => {
-          if (window.innerWidth > 991.98) link.setAttribute('aria-expanded', 'true');
-        });
-        item.addEventListener('mouseleave', () => {
-          if (window.innerWidth > 991.98) link.setAttribute('aria-expanded', 'false');
-        });
-        item.addEventListener('focusin', () => {
-          if (window.innerWidth > 991.98) link.setAttribute('aria-expanded', 'true');
-        });
-        item.addEventListener('focusout', (e) => {
-          if (window.innerWidth > 991.98 && !item.contains(e.relatedTarget)) {
-            link.setAttribute('aria-expanded', 'false');
-          }
-        });
-      }
-    } else {
-      link.addEventListener('click', () => {
-        if (isMobileViewport() && navLinks && navLinks.classList.contains('open')) {
-          closeMobileMenu();
-        }
-      });
-    }
   });
 
-  if (navLinks) {
-    navLinks.querySelectorAll('.dropdown-item-link').forEach(subLink => {
-      subLink.addEventListener('click', () => {
-        if (isMobileViewport() && navLinks.classList.contains('open')) {
-          closeMobileMenu();
+  const background = [];
+  function setDrawer(open, restore = false) {
+    collapseOthers();
+    drawer.classList.toggle('open', open);
+    nav.classList.toggle('drawer-open', open);
+    document.documentElement.classList.toggle('nav-drawer-open', open);
+    backdrop.hidden = !open;
+    toggle.setAttribute('aria-expanded', String(open));
+    drawer.inert = compact.matches && !open;
+    if (open) {
+      drawer.setAttribute('role', 'dialog');
+      drawer.setAttribute('aria-modal', 'true');
+      drawer.setAttribute('aria-label', 'Main navigation');
+      close.focus({preventScroll: true});
+      // Inert only siblings along the drawer's ancestor chain.
+      for (let node = drawer; node !== document.body; node = node.parentElement) {
+        for (const sibling of node.parentElement.children) {
+          if (sibling !== node && sibling !== backdrop && !sibling.inert) {
+            sibling.inert = true;
+            background.push(sibling);
+          }
         }
-      });
+      }
+    } else {
+      background.splice(0).forEach(node => { node.inert = false; });
+      ['role', 'aria-modal', 'aria-label'].forEach(name => drawer.removeAttribute(name));
+      if (restore) toggle.focus({preventScroll: true});
+    }
+  }
+  toggle.addEventListener('click', () => setDrawer(true));
+  close.addEventListener('click', () => setDrawer(false, true));
+  backdrop.addEventListener('click', () => setDrawer(false, true));
+  drawer.addEventListener('click', event => {
+    if (event.target.closest('a') && compact.matches) setDrawer(false, true);
+  });
+  document.addEventListener('click', event => {
+    if (!drawer.contains(event.target)) collapseOthers();
+  });
+  document.addEventListener('keydown', event => {
+    const modal = drawer.classList.contains('open');
+    if (event.key === 'Escape') {
+      if (modal) setDrawer(false, true);
+      else {
+        const menu = groups.find(group => !group.hidden);
+        if (menu) {
+          menu.previousElementSibling.focus();
+          expand(menu, false);
+        }
+      }
+    }
+    if (modal && event.key === 'Tab') {
+      const stops = [...drawer.querySelectorAll('a[href],button')].filter(el => el.getClientRects().length);
+      const first = stops[0], last = stops.at(-1);
+      if (document.activeElement === (event.shiftKey ? first : last)) {
+        event.preventDefault();
+        (event.shiftKey ? last : first).focus();
+      }
+    }
+  });
+  compact.addEventListener('change', () => setDrawer(false));
+  setDrawer(false);
+
+  // Retain contact and accessibility tools on narrow screens without duplicating IDs.
+  const strip = document.querySelector('.top-strip');
+  if (strip) {
+    const marker = document.createComment('Utility strip');
+    strip.before(marker);
+    const small = matchMedia('(max-width: 768px)');
+    function placeStrip() {
+      if (small.matches) drawer.append(strip);
+      else marker.after(strip);
+    }
+    placeStrip();
+    small.addEventListener('change', placeStrip);
+  }
+
+  const article = document.querySelector('.page-article, .main-content-stream');
+  const panel = document.getElementById('department-links');
+  if (panel && article) {
+    const narrow = matchMedia('(max-width: 991.98px)');
+    const resources = document.querySelector('.department-resources');
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'department-toggle';
+    button.textContent = panel.querySelector('.sidebar-header, .card-header')?.textContent.trim() || 'Department links';
+    button.setAttribute('aria-controls', panel.id);
+    panel.before(button);
+    function showPanel(show) {
+      panel.hidden = !show;
+      button.setAttribute('aria-expanded', String(show));
+    }
+    function layout() {
+      button.hidden = !narrow.matches;
+      showPanel(!narrow.matches);
+      if (resources) {
+        if (narrow.matches) article.after(resources);
+        else panel.after(resources);
+      }
+    }
+    button.addEventListener('click', () => showPanel(panel.hidden));
+    narrow.addEventListener('change', layout);
+    layout();
+  }
+
+  const ticker = document.querySelector('.spotlight-ticker-viewport');
+  if (ticker) {
+    const pause = document.createElement('button');
+    pause.className = 'ticker-control';
+    pause.type = 'button';
+    const motion = matchMedia('(prefers-reduced-motion: reduce)');
+    function setPaused(paused) {
+      ticker.classList.toggle('manual', paused);
+      ticker.scrollLeft = 0;
+      pause.textContent = paused ? '▶' : 'Ⅱ';
+      pause.setAttribute('aria-label', (paused ? 'Resume' : 'Pause') + ' Spotlight');
+    }
+    pause.addEventListener('click', () => setPaused(!ticker.classList.contains('manual')));
+    ticker.addEventListener('focusin', event => {
+      setPaused(true);
+      event.target.scrollIntoView({block: 'nearest', inline: 'nearest'});
     });
+    ticker.before(pause);
+    motion.addEventListener('change', () => setPaused(motion.matches));
+    setPaused(motion.matches);
   }
 }
 
-/* --------------------------------------------------------------------------
-   2. ACCESSIBILITY CONTROLS (A-, A, A+, High Contrast)
-   -------------------------------------------------------------------------- */
 function initAccessibility() {
   const htmlEl = document.documentElement;
   const decreaseBtn = document.getElementById('fontDecrease');

@@ -34,7 +34,7 @@ $pageKeywords = 'IEEE CIS PCCOE, computational intelligence Pune, AI research so
 <?php include __DIR__ . '/partials/sidebar.php'; ?>
       </aside>
 
-      <article class="col-lg-9 col-md-8 page-article">
+      <article id="article-start" tabindex="-1" class="col-lg-9 col-md-8 page-article">
 
         <!-- Overview & Leadership -->
         <section class="content-card">

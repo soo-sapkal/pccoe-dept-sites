@@ -1,6 +1,6 @@
 <?php
 if (!function_exists('e')) {
-    require_once __DIR__ . '/../includes/bootstrap.php';
+  require_once __DIR__ . '/../includes/bootstrap.php';
 }
 $activePage = $currentPage ?? current_page();
 ?>
@@ -26,13 +26,16 @@ $activePage = $currentPage ?? current_page();
         </div>
         <div class="top-social-group">
           <a href="https://www.facebook.com/pages/PCCOE/725095680876531" target="_blank" rel="noopener noreferrer"
-            class="top-social-link" title="Facebook" aria-label="PCCOE Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-          <a href="https://www.linkedin.com/school/pimpri-chinchwad-college-of-engineering" target="_blank" rel="noopener noreferrer"
-            class="top-social-link" title="LinkedIn" aria-label="PCCOE LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            class="top-social-link" title="Facebook" aria-label="PCCOE Facebook"><i
+              class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.linkedin.com/school/pimpri-chinchwad-college-of-engineering" target="_blank"
+            rel="noopener noreferrer" class="top-social-link" title="LinkedIn" aria-label="PCCOE LinkedIn"><i
+              class="fa-brands fa-linkedin-in"></i></a>
           <a href="https://twitter.com/pccoe_pune" target="_blank" rel="noopener noreferrer" class="top-social-link"
             title="X (Twitter)" aria-label="PCCOE Twitter"><i class="fa-brands fa-x-twitter"></i></a>
           <a href="https://www.instagram.com/pccoepune/" target="_blank" rel="noopener noreferrer"
-            class="top-social-link" title="Instagram" aria-label="PCCOE Instagram"><i class="fa-brands fa-instagram"></i></a>
+            class="top-social-link" title="Instagram" aria-label="PCCOE Instagram"><i
+              class="fa-brands fa-instagram"></i></a>
           <a href="https://www.youtube.com/channel/UCQiPDETOiteTLmAvvPk1WjA" target="_blank" rel="noopener noreferrer"
             class="top-social-link" title="YouTube" aria-label="PCCOE YouTube"><i class="fa-brands fa-youtube"></i></a>
         </div>
@@ -83,7 +86,7 @@ $activePage = $currentPage ?? current_page();
       <!-- PCCOE Main Emblem -->
       <div class="brand-logo-left">
         <a href="index.php" class="logo-link" title="PCCOE Pune E&amp;TC Department">
-          <img src="assets/images/pccoe-logo/pccoe-logo.webp" alt="PCCoE Logo" class="main-logo-img">
+          <img src="assets/images/pccoe-logo/pccoe-logo.webp" alt="PCCoE Logo" class="main-logo-img" width="300" height="300">
         </a>
       </div>
 
@@ -92,7 +95,8 @@ $activePage = $currentPage ?? current_page();
         <div class="trust-title">PIMPRI CHINCHWAD EDUCATION TRUST'S</div>
         <h1 class="college-name">PIMPRI CHINCHWAD COLLEGE OF ENGINEERING</h1>
         <h2 class="dept-title-text">
-          <span>DEPARTMENT OF <span class="dept-highlight-name">ELECTRONICS AND TELECOMMUNICATION ENGINEERING</span></span>
+          <span>DEPARTMENT OF <span class="dept-highlight-name">ELECTRONICS AND TELECOMMUNICATION
+              ENGINEERING</span></span>
         </h2>
 
         <!-- Accreditation Ribbon -->
@@ -128,7 +132,7 @@ $activePage = $currentPage ?? current_page();
       <div class="brand-logo-right">
         <a href="https://pcet.org.in/" class="logo-link" title="PCET Trust Portal" target="_blank"
           rel="noopener noreferrer">
-          <img src="assets/images/pccoe-logo/pcet-trust-logo.webp" alt="PCET Trust Logo" class="trust-logo-img">
+          <img src="assets/images/pccoe-logo/pcet-trust-logo.webp" alt="PCET Trust Logo" class="trust-logo-img" width="300" height="300">
         </a>
       </div>
 
@@ -161,8 +165,9 @@ $activePage = $currentPage ?? current_page();
             $isActive = ($activePage === strtolower($item['href']));
             ?>
             <li class="nav-item<?= $isActive ? ' active' : '' ?>" data-nav="<?= e($item['nav']) ?>">
-              <a href="<?= e($item['href']) ?>" class="nav-link-btn<?= $isActive ? ' active' : '' ?>"<?= $isActive ? ' aria-current="page"' : '' ?>>
-                <?php if (!empty($item['icon'])): ?><i class="<?= e($item['icon']) ?>"></i> <?php endif; ?><?= e($item['label']) ?>
+              <a href="<?= e($item['href']) ?>" class="nav-link-btn<?= $isActive ? ' active' : '' ?>" <?= $isActive ? ' aria-current="page"' : '' ?>>
+                <?php if (!empty($item['icon'])): ?><i class="<?= e($item['icon']) ?>"></i>
+                <?php endif; ?>        <?= e($item['label']) ?>
               </a>
             </li>
           <?php else:
@@ -170,8 +175,7 @@ $activePage = $currentPage ?? current_page();
             $groupActive = in_array($activePage, $childHrefs, true);
             ?>
             <li class="nav-item<?= $groupActive ? ' active' : '' ?>" data-nav-group="<?= e($item['group']) ?>">
-              <a href="<?= e($item['href']) ?>" class="nav-link-btn<?= $groupActive ? ' active' : '' ?>"
-                aria-haspopup="true" aria-expanded="false">
+              <a href="<?= e($item['href']) ?>" class="nav-link-btn<?= $groupActive ? ' active' : '' ?>">
                 <?= e($item['label']) ?> <i class="fa-solid fa-chevron-down dropdown-chevron"></i>
               </a>
               <ul class="nav-dropdown">
@@ -179,7 +183,8 @@ $activePage = $currentPage ?? current_page();
                   $childActive = ($activePage === strtolower($child['href']));
                   ?>
                   <li>
-                    <a class="dropdown-item-link<?= $childActive ? ' active' : '' ?>" href="<?= e($child['href']) ?>"<?= $childActive ? ' aria-current="page"' : '' ?>>
+                    <a class="dropdown-item-link<?= $childActive ? ' active' : '' ?>" href="<?= e($child['href']) ?>"
+                      <?= $childActive ? ' aria-current="page"' : '' ?>>
                       <i class="fa-solid fa-angle-right"></i> <?= e($child['label']) ?>
                     </a>
                   </li>

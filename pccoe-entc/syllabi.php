@@ -27,10 +27,50 @@ $sidebarSection  = 'academics';
 <h2 class="content-card-title"><i class="fa-solid fa-file-lines"></i> B.Tech E&amp;TC Engineering Syllabi</h2>
 </div>
 <div class="syllabus-batch-table-wrap table-responsive">
-<table class="syllabus-batch-table"><caption class="visually-hidden">B.Tech E&amp;TC Engineering Syllabi (Batch / Pattern, SY B.Tech, TY B.Tech, Final Year B.Tech)</caption>
-<thead><tr><th>Batch / Pattern</th><th>SY B.Tech</th><th>TY B.Tech</th><th>Final Year B.Tech</th></tr></thead>
-<tbody><tr><th class="" scope="row">2020-24</th><td><a aria-label="Open PDF: Syllabus 2021-22" class="syllabus-table-link" href="assets/pdf/SY%20B.Tech%202021-22.pdf" rel="noopener" target="_blank"><span aria-hidden="true" class="syllabus-table-actions"><span class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></span><span class="syllabus-link-title">Syllabus 2021-22</span></a></td><td><a aria-label="Open PDF: Syllabus 2022-23" class="syllabus-table-link" href="assets/pdf/TY%20B.Tech%202022-23.pdf" rel="noopener" target="_blank"><span aria-hidden="true" class="syllabus-table-actions"><span class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></span><span class="syllabus-link-title">Syllabus 2022-23</span></a></td><td><a aria-label="Open PDF: Syllabus 2023-24" class="syllabus-table-link" href="assets/pdf/BTech-ETC-23-24.pdf" rel="noopener" target="_blank"><span aria-hidden="true" class="syllabus-table-actions"><span class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></span><span class="syllabus-link-title">Syllabus 2023-24</span></a></td></tr><tr><th class="" scope="row">2021-25</th><td><a aria-label="Open PDF: Syllabus 2022-23" class="syllabus-table-link" href="assets/pdf/SY%20B.Tech%202022-23.pdf" rel="noopener" target="_blank"><span aria-hidden="true" class="syllabus-table-actions"><span class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></span><span class="syllabus-link-title">Syllabus 2022-23</span></a></td><td><a aria-label="Open PDF: Syllabus 2023-24" class="syllabus-table-link" href="assets/pdf/TY-ETC-23-24.pdf" rel="noopener" target="_blank"><span aria-hidden="true" class="syllabus-table-actions"><span class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></span><span class="syllabus-link-title">Syllabus 2023-24</span></a></td><td><a aria-label="Open PDF: Syllabus 2024-25 (Reg. 2020)" class="syllabus-table-link" href="assets/pdf/UG-ETC-B.Tech.-2024-25.pdf" rel="noopener" target="_blank"><span aria-hidden="true" class="syllabus-table-actions"><span class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></span><span class="syllabus-link-title">Syllabus 2024-25 (Reg. 2020)</span></a></td></tr><tr><th class="" scope="row">2022-26</th><td><a aria-label="Open PDF: Syllabus 2023-24" class="syllabus-table-link" href="assets/pdf/SY-ETC-23-24.pdf" rel="noopener" target="_blank"><span aria-hidden="true" class="syllabus-table-actions"><span class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></span><span class="syllabus-link-title">Syllabus 2023-24</span></a></td><td><a aria-label="Open PDF: Syllabus 2024-25" class="syllabus-table-link" href="assets/pdf/UG-ETC-TY-2024-25.pdf" rel="noopener" target="_blank"><span aria-hidden="true" class="syllabus-table-actions"><span class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></span><span class="syllabus-link-title">Syllabus 2024-25</span></a></td><td class="syllabus-empty-cell"><span class="text-muted">—</span></td></tr><tr><th class="" scope="row">2023-27</th><td><a aria-label="Open PDF: Syllabus 2024-25 (Reg. 2023)" class="syllabus-table-link" href="assets/pdf/UG-ETC-SY-2024-25.pdf" rel="noopener" target="_blank"><span aria-hidden="true" class="syllabus-table-actions"><span class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></span><span class="syllabus-link-title">Syllabus 2024-25 (Reg. 2023)</span></a></td><td class="syllabus-empty-cell"><span class="text-muted">—</span></td><td class="syllabus-empty-cell"><span class="text-muted">—</span></td></tr><tr><th class="" scope="row">Effective AY 2025-26</th><td><a aria-label="Open PDF: SY B.Tech 2025-26" class="syllabus-table-link" href="assets/pdf/SY2526.pdf" rel="noopener" target="_blank"><span aria-hidden="true" class="syllabus-table-actions"><span class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></span><span class="syllabus-link-title">SY B.Tech 2025-26</span></a></td><td><a aria-label="Open PDF: TY B.Tech 2025-26" class="syllabus-table-link" href="assets/pdf/TY2526.pdf" rel="noopener" target="_blank"><span aria-hidden="true" class="syllabus-table-actions"><span class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></span><span class="syllabus-link-title">TY B.Tech 2025-26</span></a></td><td><a aria-label="Open PDF: Final Year B.Tech 2025-26" class="syllabus-table-link" href="assets/pdf/BTECH2526.pdf" rel="noopener" target="_blank"><span aria-hidden="true" class="syllabus-table-actions"><span class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></span><span class="syllabus-link-title">Final Year B.Tech 2025-26</span></a></td></tr><tr><th class="" scope="row">Effective AY 2026-27</th><td><a aria-label="Open PDF: SY B.Tech 2026-27" class="syllabus-table-link" href="assets/pdf/UG-E%26TC-SY-2026-27.pdf" rel="noopener" target="_blank"><span aria-hidden="true" class="syllabus-table-actions"><span class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></span><span class="syllabus-link-title">SY B.Tech 2026-27</span></a></td><td><a aria-label="Open PDF: TY B.Tech 2026-27" class="syllabus-table-link" href="assets/pdf/UG-E%26TC-TY-2026-27.pdf" rel="noopener" target="_blank"><span aria-hidden="true" class="syllabus-table-actions"><span class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></span><span class="syllabus-link-title">TY B.Tech 2026-27</span></a></td><td><a aria-label="Open PDF: Final Year B.Tech 2026-27" class="syllabus-table-link" href="assets/pdf/UG-E%26TC-Final-Year-2026-27.pdf" rel="noopener" target="_blank"><span aria-hidden="true" class="syllabus-table-actions"><span class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></span><span class="syllabus-link-title">Final Year B.Tech 2026-27</span></a></td></tr></tbody>
+<table class="syllabus-batch-table">
+<thead>
+<tr>
+<th>Batch</th>
+<th>SY B. Tech</th>
+<th>TY B. Tech</th>
+<th>Final Year B. Tech</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2020-24</td>
+<td><a href="assets/pdf/SY%20B.Tech%202021-22.pdf" rel="noopener" target="_blank">Syllabus 2021-22</a></td>
+<td><a href="assets/pdf/TY%20B.Tech%202022-23.pdf" rel="noopener" target="_blank">Syllabus 2022-23</a></td>
+<td><a href="assets/pdf/BTech-ETC-23-24.pdf" rel="noopener" target="_blank">Syllabus 2023-24</a></td>
+</tr>
+<tr>
+<td>2021-25</td>
+<td><a href="assets/pdf/SY%20B.Tech%202022-23.pdf" rel="noopener" target="_blank">Syllabus 2022-23</a></td>
+<td><a href="assets/pdf/TY-ETC-23-24.pdf" rel="noopener" target="_blank">Syllabus 2023-24</a></td>
+<td><a href="assets/pdf/UG-ETC-B.Tech.-2024-25.pdf" rel="noopener" target="_blank">Syllabus 2024-25 (Regulations 2020)</a></td>
+</tr>
+<tr>
+<td>2022-26</td>
+<td><a href="assets/pdf/SY-ETC-23-24.pdf" rel="noopener" target="_blank">Syllabus 2023-24</a></td>
+<td><a href="assets/pdf/UG-ETC-TY-2024-25.pdf" rel="noopener" target="_blank">Syllabus 2024-25</a></td>
+<td>—</td>
+</tr>
+<tr>
+<td>2023-27</td>
+<td><a href="assets/pdf/UG-ETC-SY-2024-25.pdf" rel="noopener" target="_blank">Syllabus 2024-25 (Regulations 2023)</a></td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody>
 </table>
+</div>
+<div class="pdf-download-grid mt-3">
+<a href="assets/pdf/SY2526.pdf" class="pdf-card pdf-download-card pdf-compact-card" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Syllabus SY B. Tech 2025-26</a>
+<a href="assets/pdf/TY2526.pdf" class="pdf-card pdf-download-card pdf-compact-card" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Syllabus TY B. Tech 2025-26</a>
+<a href="assets/pdf/BTECH2526.pdf" class="pdf-card pdf-download-card pdf-compact-card" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Syllabus Final Year B. Tech 2025-26</a>
+<a href="assets/pdf/UG-E%26TC-SY-2026-27.pdf" class="pdf-card pdf-download-card pdf-compact-card" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Syllabus SY B. Tech 2026-27</a>
+<a href="assets/pdf/UG-E%26TC-TY-2026-27.pdf" class="pdf-card pdf-download-card pdf-compact-card" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Syllabus TY B. Tech 2026-27</a>
+<a href="assets/pdf/UG-E%26TC-Final-Year-2026-27.pdf" class="pdf-card pdf-download-card pdf-compact-card" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Syllabus Final Year B. Tech 2026-27</a>
 </div>
 </section>
 <div class="row g-4">

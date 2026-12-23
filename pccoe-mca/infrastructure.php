@@ -31,8 +31,7 @@ $ogUrl = 'https://mca.pccoepune.com/infrastructure.php';
 
   <main class="container py-4" id="main-content">
     <div class="row g-4">
-<?php include __DIR__ . '/partials/sidebar.php'; ?>
-      <article class="col-lg-9 col-md-8 page-article">
+      <article id="article-start" tabindex="-1" class="col-12 page-article">
 
         <section class="content-card">
           <div class="content-card-header">
@@ -177,7 +176,7 @@ $ogUrl = 'https://mca.pccoepune.com/infrastructure.php';
             <li class="mb-2">Water Cooler on every floor</li>
             <li class="mb-2">P. A. System and Woofers</li>
             <li class="mb-2">High Speed Internet</li>
-            <li class="mb-2">ERP System for Students and Staff</li>
+            <li class="mb-2">ERP System for Students and Staff <img class="img-fluid ms-2" width="140" src="assets/images/infrastructure/educamp.png" alt=""/></li>
             <li class="mb-2">CCTV Camera in class rooms, labs and passages</li>
           </ul>
         </section>

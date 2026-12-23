@@ -1,129 +1,113 @@
-<div class="sitemap-sidebar-card">
-  <h6 class="card-header bg-info text-white text-uppercase py-3 px-3 m-0 d-flex align-items-center gap-2">
-    <i class="fa-solid fa-compass" aria-hidden="true"></i> <b>CSE (AI &amp; ML) Portal</b>
-  </h6>
-  <nav class="sitemap-accordion" aria-label="Department Sitemap Navigation">
-
-    <!-- Home -->
-    <div class="sitemap-group">
-      <a href="index.php" class="sitemap-direct-link">
-        <span class="sitemap-group-label"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</span>
-      </a>
-    </div>
-
-    <!-- About us -->
-    <div class="sitemap-group">
-      <button type="button" class="sitemap-group-btn" aria-expanded="false">
-        <span class="sitemap-group-label"><i class="fa-solid fa-building-columns" aria-hidden="true"></i> About us</span>
-        <i class="fa-solid fa-chevron-down sitemap-chevron" aria-hidden="true"></i>
-      </button>
-      <ul class="sitemap-sublist">
-        <li><a href="about-department.php" class="sitemap-sublink"><i class="fa-solid fa-angle-right"></i> About Department</a></li>
-        <li><a href="hod-desk.php" class="sitemap-sublink"><i class="fa-solid fa-angle-right"></i> HOD Desk</a></li>
-        <li><a href="board-of-studies.php" class="sitemap-sublink"><i class="fa-solid fa-angle-right"></i> Board of Studies</a></li>
-      </ul>
-    </div>
-
-    <!-- People -->
-    <div class="sitemap-group">
-      <button type="button" class="sitemap-group-btn" aria-expanded="false">
-        <span class="sitemap-group-label"><i class="fa-solid fa-users" aria-hidden="true"></i> People</span>
-        <i class="fa-solid fa-chevron-down sitemap-chevron" aria-hidden="true"></i>
-      </button>
-      <ul class="sitemap-sublist">
-        <li><a href="faculty-profile.php" class="sitemap-sublink"><i class="fa-solid fa-angle-right"></i> Faculty Profile</a></li>
-        <li><a href="admin-staff-profile.php" class="sitemap-sublink"><i class="fa-solid fa-angle-right"></i> Admin Staff Profile</a></li>
-      </ul>
-    </div>
-
-    <!-- Academics -->
-    <div class="sitemap-group">
-      <button type="button" class="sitemap-group-btn" aria-expanded="false">
-        <span class="sitemap-group-label"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Academics</span>
-        <i class="fa-solid fa-chevron-down sitemap-chevron" aria-hidden="true"></i>
-      </button>
-      <ul class="sitemap-sublist">
-        <li><a href="academic-coordinator.php" class="sitemap-sublink"><i class="fa-solid fa-angle-right"></i> Academic Coordinator</a></li>
-        <li><a href="teaching-learning.php" class="sitemap-sublink"><i class="fa-solid fa-angle-right"></i> Teaching Learning</a></li>
-        <li><a href="academic-calendar.php" class="sitemap-sublink"><i class="fa-solid fa-angle-right"></i> Academic Calendar</a></li>
-        <li><a href="syllabus.php" class="sitemap-sublink"><i class="fa-solid fa-angle-right"></i> Syllabus</a></li>
-        <li><a href="academic-results.php" class="sitemap-sublink"><i class="fa-solid fa-angle-right"></i> Academic Results</a></li>
-        <li><a href="co-teaching-programs-with-industry.php" class="sitemap-sublink"><i class="fa-solid fa-angle-right"></i> Co-Teaching Programs with Industry</a></li>
-        <!-- <li><a href="circular" class="sitemap-sublink">Circular</a></li> -->
-      </ul>
-    </div>
-
-    <!-- Research -->
-    <div class="sitemap-group">
-      <button type="button" class="sitemap-group-btn" aria-expanded="false">
-        <span class="sitemap-group-label"><i class="fa-solid fa-flask" aria-hidden="true"></i> Research</span>
-        <i class="fa-solid fa-chevron-down sitemap-chevron" aria-hidden="true"></i>
-      </button>
-      <ul class="sitemap-sublist">
-        <li><a href="research-and-innovation-coordinator.php" class="sitemap-sublink"><i class="fa-solid fa-angle-right"></i> Research and innovation Coordinator</a></li>
-        <li><a href="research-paper-publication.php" class="sitemap-sublink"><i class="fa-solid fa-angle-right"></i> Research Paper Publication</a></li>
-        <li><a href="book-publication.php" class="sitemap-sublink"><i class="fa-solid fa-angle-right"></i> Book Publication</a></li>
-        <li><a href="intellectual-property-rights.php" class="sitemap-sublink"><i class="fa-solid fa-angle-right"></i> Intellectual property rights</a></li>
-        <li><a href="research-funding.php" class="sitemap-sublink"><i class="fa-solid fa-angle-right"></i> Research Funding</a></li>
-        <li><a href="consultancy-sponsored-projects.php" class="sitemap-sublink"><i class="fa-solid fa-angle-right"></i> Consultancy/Sponsored Projects</a></li>
-        <li><a href="specialized-labs.php" class="sitemap-sublink"><i class="fa-solid fa-angle-right"></i> Specialized Labs</a></li>
-      </ul>
-    </div>
-
-    <!-- Student Corner -->
-    <div class="sitemap-group">
-      <button type="button" class="sitemap-group-btn" aria-expanded="false">
-        <span class="sitemap-group-label"><i class="fa-solid fa-user-graduate" aria-hidden="true"></i> Student Corner</span>
-        <i class="fa-solid fa-chevron-down sitemap-chevron" aria-hidden="true"></i>
-      </button>
-      <ul class="sitemap-sublist">
-        <li><a href="student-development-and-welfare.php" class="sitemap-sublink"><i class="fa-solid fa-angle-right"></i> Student Development and Welfare</a></li>
-        <li><a href="aimsa.php" class="sitemap-sublink"><i class="fa-solid fa-angle-right"></i> AiMSA(Student Association)</a></li>
-        <li><a href="geeksforgeeks-campus-body.php" class="sitemap-sublink"><i class="fa-solid fa-angle-right"></i> GeeksForGeeks Campus Body</a></li>
-        <li><a href="abhyudaya-e-cell.php" class="sitemap-sublink"><i class="fa-solid fa-angle-right"></i> Abhyudaya E-Cell</a></li>
-        <li><a href="student-activities.php" class="sitemap-sublink"><i class="fa-solid fa-angle-right"></i> Student Activities</a></li>
-        <li><a href="student-achievement.php" class="sitemap-sublink"><i class="fa-solid fa-angle-right"></i> Student Achievement</a></li>
-        <li><a href="ai-ml-pioneer-summit/index.php" class="sitemap-sublink"><i class="fa-solid fa-angle-right"></i> AI/ML Pioneer Summit</a></li>
-        <li><a href="international-neural-network-society.php" class="sitemap-sublink"><i class="fa-solid fa-angle-right"></i> Internation Neural Network Society (INNS)</a></li>
-        <li><a href="aaai-student-chapter.php" class="sitemap-sublink"><i class="fa-solid fa-angle-right"></i> AAAI Student Chapter</a></li>
-        <li><a href="ieee-cs-chapter.php" class="sitemap-sublink"><i class="fa-solid fa-angle-right"></i> IEEE CS Chapter</a></li>
-        <li><a href="ieee-cis-chapter.php" class="sitemap-sublink"><i class="fa-solid fa-angle-right"></i> IEEE CIS Chapter</a></li>
-      </ul>
-    </div>
-
-    <!-- Industry Interaction -->
-    <div class="sitemap-group">
-      <button type="button" class="sitemap-group-btn" aria-expanded="false">
-        <span class="sitemap-group-label"><i class="fa-solid fa-handshake" aria-hidden="true"></i> Industry Interaction</span>
-        <i class="fa-solid fa-chevron-down sitemap-chevron" aria-hidden="true"></i>
-      </button>
-      <ul class="sitemap-sublist">
-        <li><a href="iii-coordinator.php" class="sitemap-sublink"><i class="fa-solid fa-angle-right"></i> III Coordinator</a></li>
-        <li><a href="industry-associations.php" class="sitemap-sublink"><i class="fa-solid fa-angle-right"></i> Industry Associations</a></li>
-        <li><a href="industrial-visits.php" class="sitemap-sublink"><i class="fa-solid fa-angle-right"></i> Industrial Visits</a></li>
-        <li><a href="industry-training.php" class="sitemap-sublink"><i class="fa-solid fa-angle-right"></i> Industry Training</a></li>
-        <li><a href="internships.php" class="sitemap-sublink"><i class="fa-solid fa-angle-right"></i> Internships</a></li>
-        <li><a href="placement.php" class="sitemap-sublink"><i class="fa-solid fa-angle-right"></i> Placement</a></li>
-      </ul>
-    </div>
-
-    <!-- Student Satisfaction Index -->
-    <div class="sitemap-group">
-      <a href="student-satisfaction-index.php" class="sitemap-direct-link">
-        <span class="sitemap-group-label"><i class="fa-solid fa-chart-line" aria-hidden="true"></i> Student Satisfaction Index</span>
-      </a>
-    </div>
-
-    <!-- Contact -->
-    <div class="sitemap-group">
-      <a href="contact.php" class="sitemap-direct-link">
-        <span class="sitemap-group-label"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Contact</span>
-      </a>
-    </div>
-
+<?php
+$sidePage = basename($_SERVER['SCRIPT_NAME']);
+$sideTitle = 'CSE (AI & ML) Portal';
+$sideItems = [
+    ['Home', 'index.php'],
+    ['About us', [
+        ['About Department', 'about-department.php'],
+        ['HOD Desk', 'hod-desk.php'],
+        ['Board Of Studies', 'board-of-studies.php'],
+    ]],
+    ['People', [
+        ['Faculty Profile', 'faculty-profile.php'],
+        ['Admin Staff Profile', 'admin-staff-profile.php'],
+    ]],
+    ['Academics', [
+        ['Academic Coordinator', 'academic-coordinator.php'],
+        ['Teaching Learning', 'teaching-learning.php'],
+        ['Academic calendar', 'academic-calendar.php'],
+        ['Syllabus', 'syllabus.php'],
+        ['Academic Results', 'academic-results.php'],
+        ['Co-Teaching Programs with Industry', 'co-teaching-programs-with-industry.php'],
+    ]],
+    ['Research', [
+        ['Research and Innovation Coordinator', 'research-and-innovation-coordinator.php'],
+        ['Research Publication', 'research-paper-publication.php'],
+        ['Book Publication', 'book-publication.php'],
+        ['Intellectual Property Rights', 'intellectual-property-rights.php'],
+        ['Research Funding', 'research-funding.php'],
+        ['Consultancy/Sponsored Projects', 'consultancy-sponsored-projects.php'],
+        ['Specialized Labs', 'specialized-labs.php'],
+    ]],
+    ['Student Corner', [
+        ['Student Development and Welfare', 'student-development-and-welfare.php'],
+        ['AiMSA', 'aimsa.php'],
+        ['GFG Student Chapter', 'geeksforgeeks-campus-body.php'],
+        ['Abhyudaya E-Cell', 'abhyudaya-e-cell.php'],
+        ['Student Activities', 'student-activities.php'],
+        ['Student Achievements', 'student-achievement.php'],
+        ['AI/ML Pioneer Summit', 'ai-ml-pioneer-summit/index.php'],
+        ['INNS', 'international-neural-network-society.php'],
+        ['AAAI Student Chapter', 'aaai-student-chapter.php'],
+        ['IEEE CS Chapter', 'ieee-cs-chapter.php'],
+        ['IEEE CIS Chapter', 'ieee-cis-chapter.php'],
+    ]],
+    ['Industry Interaction', [
+        ['III Coordinator', 'iii-coordinator.php'],
+        ['Industry Associations', 'industry-associations.php'],
+        ['Industrial Visits', 'industrial-visits.php'],
+        ['Industry Training', 'industry-training.php'],
+        ['Internships', 'internships.php'],
+    ]],
+    ['Student Satisfaction', 'student-satisfaction-index.php'],
+    ['Staff Satisfaction', 'staff-satisfaction.php'],
+];
+?>
+<?php
+$sideIcons = [
+    'Home' => 'fa-house',
+    'About us' => 'fa-building-columns',
+    'People' => 'fa-users',
+    'Academics' => 'fa-graduation-cap',
+    'Research' => 'fa-microscope',
+    'Student Corner' => 'fa-user-graduate',
+    'Industry Interaction' => 'fa-industry',
+    'Student Satisfaction' => 'fa-star',
+    'Staff Satisfaction' => 'fa-users',
+    'Contact' => 'fa-envelope',
+    'Downloads' => 'fa-download',
+];
+$sideEscape = static fn($value) => htmlspecialchars($value, ENT_QUOTES, 'UTF-8'); ?>
+<div class="sitemap-sidebar-card" id="department-links">
+  <div class="card-header bg-info text-white text-uppercase py-3 px-3 fw-bold"><i class="fa-solid fa-compass" aria-hidden="true"></i> <?= $sideEscape($sideTitle) ?></div>
+  <nav class="sitemap-accordion" aria-label="<?= $sideEscape($sideTitle) ?>">
+    <?php foreach ($sideItems as $sideIndex => $sideItem):
+        [$sideLabel, $sideTarget] = $sideItem;
+        $sideGroup = is_array($sideTarget);
+        $sideActive = !$sideGroup && $sidePage === $sideTarget;
+    ?>
+      <div class="sitemap-group">
+        <?php if ($sideGroup): ?>
+          <button type="button" class="sitemap-group-btn" aria-expanded="false" aria-controls="side-group-<?= $sideIndex ?>">
+            <span class="sitemap-group-label">
+              <i class="fa-solid <?= $sideIcons[$sideLabel] ?? 'fa-file-lines' ?> me-1" aria-hidden="true"></i>
+              <?= $sideEscape($sideLabel) ?>
+            </span>
+            <i class="fa-solid fa-chevron-down sitemap-chevron" aria-hidden="true"></i>
+          </button>
+          <ul class="sitemap-sublist" id="side-group-<?= $sideIndex ?>">
+            <?php foreach ($sideTarget as $child): ?>
+              <li class="sidebar-nav-item">
+                <a class="sitemap-sublink" href="<?= $sideEscape($child[1]) ?>"<?= $sidePage === $child[1] ? ' aria-current="page"' : '' ?><?= !empty($child[2]) ? ' target="_blank" rel="noopener noreferrer"' : '' ?>>
+                  <i class="fa-solid fa-angle-right" aria-hidden="true"></i> <?= $sideEscape($child[0]) ?>
+                </a>
+              </li>
+            <?php endforeach; ?>
+          </ul>
+        <?php else: ?>
+          <a class="sitemap-direct-link" href="<?= $sideEscape($sideTarget) ?>"<?= $sideActive ? ' aria-current="page"' : '' ?><?= !empty($sideItem[2]) ? ' target="_blank" rel="noopener noreferrer"' : '' ?>>
+            <span class="sitemap-group-label">
+              <i class="fa-solid <?= $sideIcons[$sideLabel] ?? 'fa-file-lines' ?> me-1" aria-hidden="true"></i>
+              <?= $sideEscape($sideLabel) ?>
+            </span>
+            <i class="fa-solid fa-chevron-right fa-xs" aria-hidden="true"></i>
+          </a>
+        <?php endif; ?>
+      </div>
+    <?php endforeach; ?>
   </nav>
 </div>
-
+<div class="department-resources">
 <!-- Important Links & Video Section -->
 <div class="card shadow-sm border-0 mb-4 overflow-hidden">
   <h6 class="card-header bg-info text-white text-uppercase py-3 px-3 m-0 d-flex align-items-center gap-2">
@@ -209,3 +193,4 @@
   </div>
 </div>
 -->
+</div>

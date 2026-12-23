@@ -27,11 +27,28 @@ $sidebarSection  = 'research';
 <h2 class="content-card-title"><i class="fa-solid fa-sack-dollar"></i> E&amp;TC Department: Proposals and Funding</h2>
 </div>
 <div class="bos-table-wrap mb-4 table-responsive">
-<table class="bos-table"><caption class="visually-hidden">E&amp;TC Department: Proposals and Funding (Sr. No., Title of Project, Name of Faculty, Sponsoring Agency)</caption>
-<thead><tr><th>Sr. No.</th><th>Title of Project</th><th>Name of Faculty</th><th>Sponsoring Agency</th><th>Revenue Generated (₹)</th></tr></thead>
+<table class="bos-table">
+<thead class="table-primary">
+<tr>
+<th>Sr. No.</th>
+<th>Title of Project</th>
+<th>Name of Faculty</th>
+<th>Name of Sponsoring Agency</th>
+<th>Revenue Generated (₹)</th>
+</tr>
+</thead>
 <tbody>
-<tr><td>1</td><td>Vocal Eyes: A Portable Device for Real-Time Text to Speech Conversion</td><td>Mr. S. S. Ayane</td><td>Drushtihin Kalyan Samiti, Pune</td><td>1,72,300/-</td></tr>
-<tr class="fw-bold table-primary"><td colspan="4">Total Amount</td><td>1,72,300/-</td></tr>
+<tr>
+<td>1</td>
+<td>Vocal Eyes: A Portable Device for Real-Time Text to Speech Conversion</td>
+<td>Mr. S. S. Ayane</td>
+<td>Drushtihin Kalyan Samiti, Pune</td>
+<td>1,72,300/-</td>
+</tr>
+<tr>
+<td colspan="4"><strong>Total Amount</strong></td>
+<td><strong>1,72,300/-</strong></td>
+</tr>
 </tbody>
 </table>
 </div>
@@ -54,14 +71,34 @@ $sidebarSection  = 'research';
   <li><strong>Revenue generated through consultancy = Rs. 1,27,680/-</strong></li>
 </ul>
 <div class="bos-table-wrap table-responsive">
-<table class="bos-table"><caption class="visually-hidden">Research and Consultancy (Sr. No., Title of Project, Name of Faculty, Sponsoring Agency)</caption>
-<thead><tr><th>Sr. No.</th><th>Title of Project</th><th>Name of Faculty</th><th>Sponsoring Agency</th><th>Revenue Generated in Rs.</th></tr></thead>
-<tbody>
-<tr><td>1</td><td>Driver Drowsiness Detection</td><td>Dr. V. N. Patil</td><td>Mahindra &amp; Mahindra Truck division</td><td>Rs. 75,794/-</td></tr>
-<tr><td>2</td><td>Mosquito repellent for Truck Driver cabins</td><td>Mrs. S. P. Jagtap, Mrs. M. S. Bhandarkar</td><td>—</td><td>Rs. 20,000/-</td></tr>
-<tr><td>3</td><td>Surround Vision System</td><td>Mrs. S. P. Jagtap, Mrs. M. S. Bhandarkar</td><td>—</td><td>Rs. 20,000/-</td></tr>
-<tr class="fw-bold table-primary"><td colspan="4">Total Amount</td><td>Rs. 1,15,794/-</td></tr>
-</tbody>
+<table class="bos-table">
+<thead class="table-primary"><tr>
+<th>Sr. No.</th>
+<th>Title of Project</th>
+<th>Name of Faculty</th>
+<th>Name of Sponsoring Agency</th>
+<th>Revenue Generated in Rs.</th>
+</tr></thead>
+<tbody><tr>
+<td>1</td>
+<td>Driver Drowsiness Detection</td>
+<td>Dr. V. N. Patil</td>
+<td rowspan="3">Mahindra &amp; Mahindra Truck division</td>
+<td>Rs. 75,794/-</td>
+</tr><tr>
+<td>2</td>
+<td>Mosquito repellent for Truck Driver cabins</td>
+<td>Mrs. S. P. Jagtap<br/>Mrs. M. S. Bhandarkar</td>
+<td>Rs.20,000/-</td>
+</tr><tr>
+<td>3</td>
+<td>Surround Vision System</td>
+<td>Mrs. S. P. Jagtap<br/>Mrs. M. S. Bhandarkar</td>
+<td>Rs.20,000/-</td>
+</tr><tr>
+<td colspan="4"><strong>Total Amount</strong></td>
+<td><strong>Rs. 1,15,794/-</strong></td>
+</tr></tbody>
 </table>
 </div>
 </section>

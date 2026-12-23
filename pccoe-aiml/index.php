@@ -176,7 +176,7 @@ $ogImage = 'assets/images/Student%20Achievements/team-matru-seva-koita-health-a-
       </aside>
 
       <!-- RIGHT MAIN CONTENT STREAM -->
-      <main class="col-lg-9 col-md-8 main-content-stream" id="main-content" role="main">
+      <main id="main-content" tabindex="-1" class="col-lg-9 col-md-8 main-content-stream" role="main">
 
         <!-- 1. ABOUT US -->
         <section class="content-block-card" id="about">
@@ -203,24 +203,6 @@ $ogImage = 'assets/images/Student%20Achievements/team-matru-seva-koita-health-a-
               development. Involvement of various stakeholders from Education, Industry, other sectors help us to
               build skilled and ethically responsible engineers in order to serve the society at large.
             </p>
-
-            <div class="about-pillars-row">
-              <div class="pillar-mini-card">
-                <i class="fa-solid fa-robot" aria-hidden="true"></i>
-                <h5>Specialized AI &amp; ML Labs</h5>
-                <p>NVIDIA AI/DL Embedded Lab and modern computing infrastructure for applied research.</p>
-              </div>
-              <div class="pillar-mini-card">
-                <i class="fa-solid fa-handshake" aria-hidden="true"></i>
-                <h5>Industry Co-Teaching</h5>
-                <p>Active collaborations with NVIDIA, Quantiphi, Muks Robotics, and industry experts.</p>
-              </div>
-              <div class="pillar-mini-card">
-                <i class="fa-solid fa-trophy" aria-hidden="true"></i>
-                <h5>Student Chapters &amp; Cells</h5>
-                <p>AiMSA, GFG Campus Body, Abhyudaya E-Cell, INNS, AAAI, IEEE CS &amp; IEEE CIS.</p>
-              </div>
-            </div>
           </div>
         </section>
 

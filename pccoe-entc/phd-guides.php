@@ -6,104 +6,6 @@ $pageDescription = 'Approved Ph.D. research guides, specializations, scholars re
 $pageKeywords    = 'Ph.D. Guides, Research Supervisors, Vacancy Position, PCCOE E&TC';
 $sidebarSection  = 'phd';
 
-$guides = [
-    [
-        'sr' => '01',
-        'img' => 'assets/images/teachers/chopade.webp',
-        'name' => 'Dr. N. B. Chopade',
-        'role' => 'Professor, Dean Academics | Ph.D. (Electronics Engg.) | Exp. 27+ Yrs.',
-        'email' => 'nilkanth.chopade@pccoepune.org',
-        'spec' => 'Signal Processing & Communication',
-        'reg' => '10',
-        'comp' => '07',
-        'scholar' => 'https://scholar.google.co.in/citations?user=E-bWVrUAAAAJ&hl=en',
-        'scopus' => 'https://www.scopus.com/authid/detail.uri?authorId=25957914200',
-    ],
-    [
-        'sr' => '02',
-        'img' => 'assets/images/teachers/subhandari.webp',
-        'name' => 'Dr. S. U. Bhandari',
-        'role' => 'Dean FDW & Professor | Ph.D (Electronics Engg) | Exp. 22+ Years',
-        'email' => 'sheetal.bhandari@pccoepune.org',
-        'spec' => 'VLSI & Reconfigure Computing',
-        'reg' => '06',
-        'comp' => '04',
-        'scholar' => 'https://scholar.google.co.in/citations?user=vLU9b80AAAAJ&hl=en',
-        'scopus' => 'https://www.scopus.com/authid/detail.uri?authorId=24829474600',
-    ],
-    [
-        'sr' => '03',
-        'img' => 'assets/images/teachers/harpale.webp',
-        'name' => 'Dr. V. K. Harpale',
-        'role' => 'Dean QA & Associate Professor | Ph.D (E&TC) | Exp. 21+ Years',
-        'email' => 'varsha.harpale@pccoepune.org',
-        'spec' => 'VLSI & Embedded Systems, Biomedical Engg',
-        'reg' => '03',
-        'comp' => '00',
-        'scholar' => '',
-        'scopus' => 'https://www.scopus.com/authid/detail.uri?authorId=55508826725',
-    ],
-    [
-        'sr' => '04',
-        'img' => 'assets/images/teachers/rajani.webp',
-        'name' => 'Dr. P. K. Rajani',
-        'role' => 'Dean IEN & Associate Professor | Ph.D (E&TC) | Exp. 21+ Years',
-        'email' => 'rajani.pk@pccoepune.org',
-        'spec' => 'Signal Processing, AI/ML, Bioinspired Algorithms',
-        'reg' => '03',
-        'comp' => '00',
-        'scholar' => 'https://scholar.google.com/citations?user=u8P09CMAAAAJ&hl=en',
-        'scopus' => 'https://www.scopus.com/authid/detail.uri?authorId=57121666600',
-    ],
-    [
-        'sr' => '05',
-        'img' => 'assets/images/teachers/bendre.webp',
-        'name' => 'Dr. Varsha S Bendre',
-        'role' => 'Associate Dean Academics & Associate Professor | Ph.D (Electronics) | Exp. 20+ Years',
-        'email' => 'varsha.bendre@pccoepune.org',
-        'spec' => 'Signal processing, Microelectronics, Low Power VLSI Design',
-        'reg' => '03',
-        'comp' => '00',
-        'scholar' => 'https://scholar.google.com/citations?user=BiaEaHMAAAAJ&hl=en',
-        'scopus' => 'https://www.scopus.com/authid/detail.uri?authorId=57190013897',
-    ],
-    [
-        'sr' => '06',
-        'img' => 'assets/images/teachers/dysakhare.webp',
-        'name' => 'Dr. Dipti Y. Sakhare',
-        'role' => 'Professor and HOD (E&TC) | Ph.D (Electronics Engineering) | Exp. 21+ Years',
-        'email' => 'dysakhare@mitaoe.ac.in',
-        'spec' => 'Digital Systems, Signal Processing, NLP',
-        'reg' => '01',
-        'comp' => '00',
-        'scholar' => '',
-        'scopus' => '',
-    ],
-    [
-        'sr' => '07',
-        'img' => 'assets/images/teachers/jskulkarni.webp',
-        'name' => 'Dr. Jyoti Kulkarni',
-        'role' => 'Associate Dean SDW & Associate Professor | Ph.D (E&TC) | Exp. 21+ Years',
-        'email' => 'jyoti.kulkarni@pccoepune.org',
-        'spec' => 'Microprocessors, Image Processing, Image Fusion',
-        'reg' => '00',
-        'comp' => '00',
-        'scholar' => 'https://scholar.google.com/citations?user=BwXW0lYAAAAJ&hl=en',
-        'scopus' => 'https://www.scopus.com/authid/detail.uri?authorId=57201639352',
-    ],
-    [
-        'sr' => '08',
-        'img' => 'assets/images/teachers/shirode.webp',
-        'name' => 'Dr. U. R. Shirode',
-        'role' => 'Associate Dean R & D & Assistant Professor | Ph.D | Exp. 9+ Years',
-        'email' => 'ujjwal.shirode@pccoepune.org',
-        'spec' => 'VLSI Design',
-        'reg' => '01',
-        'comp' => '00',
-        'scholar' => '',
-        'scopus' => 'https://www.scopus.com/authid/detail.uri?authorId=57410006200',
-    ],
-];
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -127,48 +29,163 @@ $guides = [
 <span class="content-card-badge">8 Approved Guides</span>
 </div>
 <div class="bos-table-wrap table-responsive">
-<table class="bos-table"><caption class="visually-hidden">Approved Ph.D. Research Guides (Sr. No., Photo, Approved Research Guides, Specialization, Scholars Registered, Scholars Completed, Profile)</caption>
+<table class="bos-table">
 <thead>
-  <tr>
-    <th>Sr. No.</th>
-    <th>Photo</th>
-    <th>Approved Research Guides</th>
-    <th>Specialization</th>
-    <th>Scholars Registered</th>
-    <th>Scholars Completed</th>
-    <th>Profile of Guides</th>
-  </tr>
+<tr>
+<th><div class="text-center">Sr. No.</div></th>
+<th><div class="text-center">Photo</div></th>
+<th><div class="text-center">Approved Research Guides</div></th>
+<th><div class="text-center">Specialization</div></th>
+<th><div class="text-center">Scholars Registered</div></th>
+<th><div class="text-center">Scholars Completed</div></th>
+<th><div class="text-center">Profile of Guides</div></th>
+</tr>
 </thead>
 <tbody>
-<?php foreach ($guides as $g): ?>
-  <tr>
-    <td class="fw-bold"><?= e($g['sr']) ?></td>
-    <td>
-      <img alt="<?= e($g['name']) ?>" class="rounded border shadow-sm" decoding="async" loading="lazy" src="<?= e($g['img']) ?>" style="width: 64px; height: 74px; object-fit: cover;"/>
-    </td>
-    <td>
-      <div class="fw-bold" style="color: var(--pccoe-navy);"><?= e($g['name']) ?></div>
-      <div class="small text-secondary"><?= e($g['role']) ?></div>
-      <div class="small text-muted text-break">Email: <a href="mailto:<?= e($g['email']) ?>"><?= e($g['email']) ?></a></div>
-    </td>
-    <td><?= e($g['spec']) ?></td>
-    <td class="fw-semibold text-center"><?= e($g['reg']) ?></td>
-    <td class="fw-semibold text-center"><?= e($g['comp']) ?></td>
-    <td>
-      <div class="d-flex flex-column gap-1">
-        <?php if ($g['scholar'] !== ''): ?>
-          <a class="badge bg-light text-primary border text-decoration-none py-1 px-2" href="<?= e($g['scholar']) ?>" rel="noopener noreferrer" target="_blank">Google Scholar</a>
-        <?php endif; ?>
-        <?php if ($g['scopus'] !== ''): ?>
-          <a class="badge bg-light text-primary border text-decoration-none py-1 px-2" href="<?= e($g['scopus']) ?>" rel="noopener noreferrer" target="_blank">Scopus Profile</a>
-        <?php endif; ?>
-        <?php if ($g['scholar'] === '' && $g['scopus'] === ''): ?>
-          <span class="small text-muted">—</span>
-        <?php endif; ?>
-      </div>
-    </td>
-  </tr>
-<?php endforeach; ?>
+<tr>
+<td><div class="text-center">01</div></td>
+<td><img class="rounded border" src="assets/images/teachers/chopade.webp" width="64"/></td>
+<td>
+<strong>Dr. N. B. Chopade</strong><br/>
+Professor, Dean Academics<br/>
+Ph.D. (Electronics Engg.)<br/>
+Exp. 27+ Yrs.<br/>
+<small>Email: nilkanth.chopade@pccoepune.org</small>
+</td>
+<td>Signal Processing &amp; Communication.</td>
+<td><div class="text-center">10</div></td>
+<td><div class="text-center">07</div></td>
+<td>
+<a class="btn btn-sm btn-outline-primary mb-1" href="https://scholar.google.co.in/citations?user=E-bWVrUAAAAJ&amp;hl=en">Google Scholar</a><br/>
+<a class="btn btn-sm btn-outline-primary mb-1" href="https://www.scopus.com/authid/detail.uri?authorId=25957914200">Scopus Profile</a>
+</td>
+</tr>
+<tr>
+<td><div class="text-center">02</div></td>
+<td><img class="rounded border" src="assets/images/teachers/s-u-bhandari.webp" width="64"/></td>
+<td>
+<strong>Dr. S. U. Bhandari</strong><br/>
+Dean FDW &amp; Professor<br/>
+Ph.D (Electronics Engg)<br/>
+Exp. 22+ Years<br/>
+<small>Email: sheetal.bhandari@pccoepune.org</small>
+</td>
+<td>VLSI &amp; Reconfigure Computing</td>
+<td><div class="text-center">06</div></td>
+<td><div class="text-center">04</div></td>
+<td>
+<a class="btn btn-sm btn-outline-primary mb-1" href="https://scholar.google.co.in/citations?user=vLU9b80AAAAJ&amp;hl=en">Google Scholar</a><br/>
+<a class="btn btn-sm btn-outline-primary mb-1" href="https://www.scopus.com/authid/detail.uri?authorId=24829474600">Scopus Profile</a>
+</td>
+</tr>
+<tr>
+<td><div class="text-center">03</div></td>
+<td><img class="rounded border" src="assets/images/teachers/harpale.webp" width="64"/></td>
+<td>
+<strong>Dr. V. K. Harpale</strong><br/>
+Dean QA &amp; Associate Professor<br/>
+Ph.D (E&amp;TC)<br/>
+Exp. 21+ Years<br/>
+<small>Email: varsha.harpale@pccoepune.org</small>
+</td>
+<td>VLSI &amp; Embedded Systems, Biomedical Engg</td>
+<td><div class="text-center">03</div></td>
+<td><div class="text-center">00</div></td>
+<td>
+<span>Google Scholar</span><br/>
+<a class="btn btn-sm btn-outline-primary mb-1" href="https://www.scopus.com/authid/detail.uri?authorId=55508826725">Scopus Profile</a>
+</td>
+</tr>
+<tr>
+<td><div class="text-center">04</div></td>
+<td><img class="rounded border" src="assets/images/teachers/p-k-rajani.webp" width="64"/></td>
+<td>
+<strong>Dr. P. K. Rajani</strong><br/>
+Dean IEN &amp; Associate Professor<br/>
+Ph.D (E&amp;TC)<br/>
+Exp. 21+ Years<br/>
+<small>Email: rajani.pk@pccoepune.org</small>
+</td>
+<td>Signal Processing, AI/ML, Bioinspired Algorithms</td>
+<td><div class="text-center">03</div></td>
+<td><div class="text-center">00</div></td>
+<td>
+<a class="btn btn-sm btn-outline-primary mb-1" href="https://scholar.google.com/citations?user=u8P09CMAAAAJ&amp;hl=en">Google Scholar</a><br/>
+<a class="btn btn-sm btn-outline-primary mb-1" href="https://www.scopus.com/authid/detail.uri?authorId=57121666600">Scopus Profile</a>
+</td>
+</tr>
+<tr>
+<td><div class="text-center">05</div></td>
+<td><img class="rounded border" src="assets/images/teachers/bendre.webp" width="64"/></td>
+<td>
+<strong>Dr. Varsha S Bendre</strong><br/>
+Associate Dean Academics &amp; Associate Professor<br/>
+Ph.D (Electronics)<br/>
+Exp. 20+ Years<br/>
+<small>Email: varsha.bendre@pccoepune.org</small>
+</td>
+<td>Signal processing, Microelectronics, Low Power VLSI Design</td>
+<td><div class="text-center">03</div></td>
+<td><div class="text-center">00</div></td>
+<td>
+<a class="btn btn-sm btn-outline-primary mb-1" href="https://scholar.google.com/citations?user=BiaEaHMAAAAJ&amp;hl=en">Google Scholar</a><br/>
+<a class="btn btn-sm btn-outline-primary mb-1" href="https://www.scopus.com/authid/detail.uri?authorId=57190013897">Scopus Profile</a>
+</td>
+</tr>
+<tr>
+<td><div class="text-center">06</div></td>
+<td><img class="rounded border" src="assets/images/teachers/dysakhare.webp" width="64"/></td>
+<td>
+<strong>Dr. Dipti Y. Sakhare</strong><br/>
+Professor and HOD (E&amp;TC)<br/>
+Ph.D (Electronics Engineering)<br/>
+Exp. 21+ Years<br/>
+<small>Email: dysakhare@mitaoe.ac.in</small>
+</td>
+<td>Digital Systems, Signal Processing, NLP</td>
+<td><div class="text-center">01</div></td>
+<td><div class="text-center">00</div></td>
+<td>
+<span>Google Scholar</span><br/>
+<span>Scopus Profile</span>
+</td>
+</tr>
+<tr>
+<td><div class="text-center">07</div></td>
+<td><img class="rounded border" src="assets/images/teachers/jskulkarni.webp" width="64"/></td>
+<td>
+<strong>Dr. Jyoti Kulkarni</strong><br/>
+Associate Dean SDW &amp; Associate Professor<br/>
+Ph.D (E&amp;TC)<br/>
+Exp. 21+ Years<br/>
+<small>Email: jyoti.kulkarni@pccoepune.org</small>
+</td>
+<td>Microprocessors, Image Processing, Image Fusion</td>
+<td><div class="text-center">00</div></td>
+<td><div class="text-center">00</div></td>
+<td>
+<a class="btn btn-sm btn-outline-primary mb-1" href="https://scholar.google.com/citations?user=BwXW0lYAAAAJ&amp;hl=en">Google Scholar</a><br/>
+<a class="btn btn-sm btn-outline-primary mb-1" href="https://www.scopus.com/authid/detail.uri?authorId=57201639352">Scopus Profile</a>
+</td>
+</tr>
+<tr>
+<td><div class="text-center">08</div></td>
+<td><img class="rounded border" src="assets/images/teachers/shirode.webp" width="64"/></td>
+<td>
+<strong>Dr. U. R. Shirode</strong><br/>
+Associate Dean R &amp; D &amp; Assistant Professor<br/>
+Ph.D<br/>
+Exp. 9+ Years<br/>
+<small>Email: ujjwal.shirode@pccoepune.org</small>
+</td>
+<td>VLSI Design</td>
+<td><div class="text-center">01</div></td>
+<td><div class="text-center">00</div></td>
+<td>
+<span>Google Scholar</span><br/>
+<a class="btn btn-sm btn-outline-primary mb-1" href="https://www.scopus.com/authid/detail.uri?authorId=57410006200">Scopus Profile</a>
+</td>
+</tr>
 </tbody>
 </table>
 </div>

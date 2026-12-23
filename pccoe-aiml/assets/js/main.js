@@ -206,83 +206,191 @@ function initCounters() {
    5. MOBILE NAVIGATION & SUBMENUS
    ========================================================================== */
 function initMobileNav() {
-  const siteNav = document.querySelector('.site-navigation');
-  const toggleBtn = document.querySelector('.mobile-menu-toggle');
-  const closeBtn = document.querySelector('.mobile-drawer-close');
-  const navDrawer = document.getElementById('mobileNavDrawer') || document.getElementById('navLinksWrapper') || document.querySelector('.nav-links-wrapper');
-  const navItems = document.querySelectorAll('.nav-item');
+  const nav = document.querySelector('.site-navigation');
+  const drawer = document.getElementById('mobileNavDrawer');
+  const toggle = nav?.querySelector('.mobile-menu-toggle');
+  if (!drawer || !toggle) return;
 
-  if (!toggleBtn || !navDrawer) return;
+  const compact = matchMedia('(max-width: 1199.98px)');
+  const close = drawer.querySelector('.mobile-drawer-close');
+  const backdrop = document.createElement('div');
+  backdrop.className = 'mobile-backdrop';
+  backdrop.hidden = true;
+  document.body.append(backdrop);
+  toggle.setAttribute('aria-controls', drawer.id);
 
-  let backdrop = document.querySelector('.mobile-backdrop');
-  if (!backdrop) {
-    backdrop = document.createElement('div');
-    backdrop.className = 'mobile-backdrop';
-    backdrop.style.cssText = 'position:fixed;inset:0;background:rgba(4,24,44,0.55);z-index:1040;display:none;';
-    document.body.appendChild(backdrop);
+  // Keep landing links navigable independently of their submenu buttons.
+  const groups = [...drawer.querySelectorAll('.nav-dropdown')];
+  function expand(menu, open) {
+    const item = menu.parentElement;
+    item.classList.toggle('open', open);
+    item.querySelector('.submenu-button').setAttribute('aria-expanded', String(open));
+    menu.hidden = !open;
+    if (open && !compact.matches) {
+      menu.style.translate = '';
+      const bounds = menu.getBoundingClientRect();
+      const shift = Math.max(8 - bounds.left, Math.min(0, innerWidth - 8 - bounds.right));
+      menu.style.translate = shift + 'px 0';
+    }
   }
-
-  function openDrawer() {
-    navDrawer.classList.add('open');
-    if (siteNav) siteNav.classList.add('drawer-open');
-    backdrop.style.display = 'block';
-    document.body.style.overflow = 'hidden';
-    toggleBtn.setAttribute('aria-expanded', 'true');
+  function collapseOthers(except) {
+    groups.forEach(menu => { if (menu !== except) expand(menu, false); });
   }
-
-  function closeDrawer() {
-    navDrawer.classList.remove('open');
-    if (siteNav) siteNav.classList.remove('drawer-open');
-    backdrop.style.display = 'none';
-    document.body.style.overflow = '';
-    toggleBtn.setAttribute('aria-expanded', 'false');
-  }
-
-  toggleBtn.addEventListener('click', (e) => {
-    e.stopPropagation();
-    navDrawer.classList.contains('open') ? closeDrawer() : openDrawer();
-  });
-
-  if (closeBtn) {
-    closeBtn.addEventListener('click', (e) => {
-      e.stopPropagation();
-      closeDrawer();
+  groups.forEach((menu, index) => {
+    const item = menu.parentElement;
+    const link = item.querySelector('.nav-link-btn');
+    const button = document.createElement('button');
+    button.className = 'submenu-button';
+    button.type = 'button';
+    menu.id = 'nav-group-' + index;
+    button.setAttribute('aria-controls', menu.id);
+    button.setAttribute('aria-label', link.textContent.trim() + ' submenu');
+    button.append(link.querySelector('.dropdown-chevron'));
+    link.after(button);
+    expand(menu, false);
+    button.addEventListener('click', () => {
+      collapseOthers(menu);
+      expand(menu, menu.hidden);
     });
-  }
-
-  backdrop.addEventListener('click', closeDrawer);
-
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && navDrawer.classList.contains('open')) closeDrawer();
+    item.addEventListener('pointerenter', event => {
+      if (!compact.matches && event.pointerType === 'mouse') {
+        collapseOthers(menu);
+        expand(menu, true);
+      }
+    });
+    item.addEventListener('pointerleave', () => {
+      if (!compact.matches && !item.contains(document.activeElement)) expand(menu, false);
+    });
+    item.addEventListener('focusout', event => {
+      if (!compact.matches && !item.contains(event.relatedTarget)) expand(menu, false);
+    });
   });
 
-  window.addEventListener('resize', () => {
-    if (window.innerWidth > 992 && navDrawer.classList.contains('open')) closeDrawer();
-  });
-
-  navItems.forEach(item => {
-    const dropdown = item.querySelector('.nav-dropdown');
-    const trigger = item.querySelector('.nav-link-btn');
-    if (dropdown && trigger) {
-      trigger.addEventListener('click', (e) => {
-        if (window.innerWidth <= 992) {
-          e.preventDefault();
-          const isOpen = item.classList.toggle('open');
-          trigger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  const background = [];
+  function setDrawer(open, restore = false) {
+    collapseOthers();
+    drawer.classList.toggle('open', open);
+    nav.classList.toggle('drawer-open', open);
+    document.documentElement.classList.toggle('nav-drawer-open', open);
+    backdrop.hidden = !open;
+    toggle.setAttribute('aria-expanded', String(open));
+    drawer.inert = compact.matches && !open;
+    if (open) {
+      drawer.setAttribute('role', 'dialog');
+      drawer.setAttribute('aria-modal', 'true');
+      drawer.setAttribute('aria-label', 'Main navigation');
+      close.focus({preventScroll: true});
+      // Inert only siblings along the drawer's ancestor chain.
+      for (let node = drawer; node !== document.body; node = node.parentElement) {
+        for (const sibling of node.parentElement.children) {
+          if (sibling !== node && sibling !== backdrop && !sibling.inert) {
+            sibling.inert = true;
+            background.push(sibling);
+          }
         }
-      });
-    } else if (trigger) {
-      trigger.addEventListener('click', () => {
-        if (window.innerWidth <= 992) closeDrawer();
-      });
+      }
+    } else {
+      background.splice(0).forEach(node => { node.inert = false; });
+      ['role', 'aria-modal', 'aria-label'].forEach(name => drawer.removeAttribute(name));
+      if (restore) toggle.focus({preventScroll: true});
+    }
+  }
+  toggle.addEventListener('click', () => setDrawer(true));
+  close.addEventListener('click', () => setDrawer(false, true));
+  backdrop.addEventListener('click', () => setDrawer(false, true));
+  drawer.addEventListener('click', event => {
+    if (event.target.closest('a') && compact.matches) setDrawer(false, true);
+  });
+  document.addEventListener('click', event => {
+    if (!drawer.contains(event.target)) collapseOthers();
+  });
+  document.addEventListener('keydown', event => {
+    const modal = drawer.classList.contains('open');
+    if (event.key === 'Escape') {
+      if (modal) setDrawer(false, true);
+      else {
+        const menu = groups.find(group => !group.hidden);
+        if (menu) {
+          menu.previousElementSibling.focus();
+          expand(menu, false);
+        }
+      }
+    }
+    if (modal && event.key === 'Tab') {
+      const stops = [...drawer.querySelectorAll('a[href],button')].filter(el => el.getClientRects().length);
+      const first = stops[0], last = stops.at(-1);
+      if (document.activeElement === (event.shiftKey ? first : last)) {
+        event.preventDefault();
+        (event.shiftKey ? last : first).focus();
+      }
     }
   });
+  compact.addEventListener('change', () => setDrawer(false));
+  setDrawer(false);
 
-  navDrawer.querySelectorAll('.dropdown-item-link').forEach(link => {
-    link.addEventListener('click', () => {
-      if (window.innerWidth <= 992) closeDrawer();
+  // Retain contact and accessibility tools on narrow screens without duplicating IDs.
+  const strip = document.querySelector('.top-strip');
+  if (strip) {
+    const marker = document.createComment('Utility strip');
+    strip.before(marker);
+    const small = matchMedia('(max-width: 768px)');
+    function placeStrip() {
+      if (small.matches) drawer.append(strip);
+      else marker.after(strip);
+    }
+    placeStrip();
+    small.addEventListener('change', placeStrip);
+  }
+
+  const article = document.querySelector('.page-article, .main-content-stream');
+  const panel = document.getElementById('department-links');
+  if (panel && article) {
+    const narrow = matchMedia('(max-width: 991.98px)');
+    const resources = document.querySelector('.department-resources');
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'department-toggle';
+    button.textContent = panel.querySelector('.sidebar-header, .card-header')?.textContent.trim() || 'Department links';
+    button.setAttribute('aria-controls', panel.id);
+    panel.before(button);
+    function showPanel(show) {
+      panel.hidden = !show;
+      button.setAttribute('aria-expanded', String(show));
+    }
+    function layout() {
+      button.hidden = !narrow.matches;
+      showPanel(!narrow.matches);
+      if (resources) {
+        if (narrow.matches) article.after(resources);
+        else panel.after(resources);
+      }
+    }
+    button.addEventListener('click', () => showPanel(panel.hidden));
+    narrow.addEventListener('change', layout);
+    layout();
+  }
+
+  const ticker = document.querySelector('.spotlight-ticker-viewport');
+  if (ticker) {
+    const pause = document.createElement('button');
+    pause.className = 'ticker-control';
+    pause.type = 'button';
+    const motion = matchMedia('(prefers-reduced-motion: reduce)');
+    function setPaused(paused) {
+      ticker.classList.toggle('manual', paused);
+      ticker.scrollLeft = 0;
+      pause.textContent = paused ? '▶' : 'Ⅱ';
+      pause.setAttribute('aria-label', (paused ? 'Resume' : 'Pause') + ' Spotlight');
+    }
+    pause.addEventListener('click', () => setPaused(!ticker.classList.contains('manual')));
+    ticker.addEventListener('focusin', event => {
+      setPaused(true);
+      event.target.scrollIntoView({block: 'nearest', inline: 'nearest'});
     });
-  });
+    ticker.before(pause);
+    motion.addEventListener('change', () => setPaused(motion.matches));
+    setPaused(motion.matches);
+  }
 }
 
 /* ==========================================================================
@@ -332,47 +440,16 @@ function initActiveNavAndSidebar() {
     }
   });
 
-  // Highlight & expand sitemap sidebar accordion
-  const sidebar = document.querySelector('.sitemap-accordion');
-  if (sidebar) {
-    let anyMatched = false;
-    sidebar.querySelectorAll('.sitemap-direct-link, .sitemap-sublink').forEach(link => {
-      if (linkMatches(link.getAttribute('href'))) {
-        link.classList.add('active');
-        link.setAttribute('aria-current', 'page');
-        anyMatched = true;
-        const group = link.closest('.sitemap-group');
-        if (group) {
-          group.classList.add('open', 'active');
-          const btn = group.querySelector('.sitemap-group-btn');
-          if (btn) btn.setAttribute('aria-expanded', 'true');
-        }
-      }
+  // Legacy groups start collapsed even when the current link is inside one.
+  const buttons = document.querySelectorAll('.sitemap-group-btn');
+  buttons.forEach(button => button.addEventListener('click', () => {
+    const open = button.getAttribute('aria-expanded') !== 'true';
+    buttons.forEach(other => {
+      const show = other === button && open;
+      other.closest('.sitemap-group').classList.toggle('open', show);
+      other.setAttribute('aria-expanded', String(show));
     });
-
-    // If on home page and no group opened, keep everything tidy; bind accordion clicks
-    sidebar.querySelectorAll('.sitemap-group-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const group = btn.closest('.sitemap-group');
-        if (!group) return;
-        const willOpen = !group.classList.contains('open');
-        sidebar.querySelectorAll('.sitemap-group.open').forEach(other => {
-          if (other !== group) {
-            other.classList.remove('open');
-            const otherBtn = other.querySelector('.sitemap-group-btn');
-            if (otherBtn) otherBtn.setAttribute('aria-expanded', 'false');
-          }
-        });
-        group.classList.toggle('open', willOpen);
-        btn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
-      });
-    });
-
-    if (!anyMatched && currentLastBase === 'index' && currentParent !== 'ai-ml-pioneer-summit') {
-      const homeLink = sidebar.querySelector('.sitemap-direct-link[href*="index"]');
-      if (homeLink) homeLink.classList.add('active');
-    }
-  }
+  }));
 }
 
 /* ==========================================================================

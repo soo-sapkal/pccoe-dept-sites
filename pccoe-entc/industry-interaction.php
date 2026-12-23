@@ -177,15 +177,66 @@ $sidebarSection  = 'portal';
 <div class="col-md-4"><div class="metric-card accent-sky h-100"><div class="metric-icon-box"><i class="fa-solid fa-user-check"></i></div><div><div class="metric-number">180+</div><div class="metric-label">Total Offers (2025 Batch)</div></div></div></div>
 </div>
 <div class="bos-table-wrap mb-4 table-responsive">
-<table class="bos-table"><caption class="visually-hidden">Placements &amp; 2025 Batch Highlights (Sr. No., Academic Year, Single Offer, Total Offer)</caption>
-<thead><tr><th>Sr. No.</th><th>Academic Year</th><th>Single Offer</th><th>Total Offer</th><th>Core Placements</th><th>Highest Package (Lakh - Rs)</th></tr></thead>
+<table class="bos-table">
+<thead>
+<tr>
+<th>Sr. No.</th>
+<th>Academic Year</th>
+<th>Single offer</th>
+<th>Total offer</th>
+<th>Core Placements</th>
+<th>Highest Packages (Lakh - Rs)</th>
+</tr>
+</thead>
 <tbody>
-<tr><td>1</td><td>2024-25</td><td>115*</td><td>186*</td><td>38*</td><td>12.5 (IBM)</td></tr>
-<tr><td>2</td><td>2023-24</td><td>124</td><td>156</td><td>15</td><td>11 (RENESAS)</td></tr>
-<tr><td>3</td><td>2022-23</td><td>165</td><td>314</td><td>22</td><td>18.64 (BNY Mellon)</td></tr>
-<tr><td>4</td><td>2021-22</td><td>170</td><td>385</td><td>17</td><td>9.07 (Sapiens)</td></tr>
-<tr><td>5</td><td>2020-21</td><td>153</td><td>254</td><td>14</td><td>8.25 (Sap Labs)</td></tr>
-<tr><td>6</td><td>2019-20</td><td>149</td><td>212</td><td>65</td><td>7.5 (Quantiphi)</td></tr>
+<tr>
+<td>1</td>
+<td>2024-25</td>
+<td>115*</td>
+<td>186*</td>
+<td>38*</td>
+<td>12.5 (IBM)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>2023-24</td>
+<td>124</td>
+<td>156</td>
+<td>15</td>
+<td>11 (RENESAS)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>2022-23</td>
+<td>165</td>
+<td>314</td>
+<td>22</td>
+<td>18.64 (BNY Mellon)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>2021-22</td>
+<td>170</td>
+<td>385</td>
+<td>17</td>
+<td>9.07 (Sapiens)</td>
+</tr>
+<tr>
+<td>5</td>
+<td>2020-21</td>
+<td>153</td>
+<td>254</td>
+<td>14</td>
+<td>8.25 (Sap Labs)</td>
+</tr>
+<tr>
+<td>6</td>
+<td>2019-20</td>
+<td>149</td>
+<td>212</td>
+<td>65</td>
+<td>7.5 (Quantiphi)</td>
+</tr>
 </tbody>
 </table>
 </div>

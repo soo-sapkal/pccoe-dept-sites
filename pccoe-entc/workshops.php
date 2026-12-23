@@ -27,26 +27,77 @@ $sidebarSection  = 'research';
 <h2 class="content-card-title"><i class="fa-solid fa-chalkboard-user"></i> STTP, Workshop, FDP &amp; Guest Lectures Organized</h2>
 </div>
 <div class="bos-table-wrap table-responsive">
-<table class="bos-table workshops-table"><caption class="visually-hidden">STTP, Workshop, FDP &amp; Guest Lectures Organized (Sr. No., Year, Guest Lecture / Webinar / Seminar, FDP Organized)</caption>
-<thead>
+<table class="bos-table workshops-table">
+<thead class="table-primary">
 <tr>
-<th style="width: 70px;">Sr. No.</th>
-<th class="col-year">Year</th>
-<th>Guest Lecture / Webinar / Seminar</th>
+<th>Sr. No.</th>
+<th>Year</th>
+<th>Guest Lecture / Training / Webinar / Seminar Activities / Other Organized</th>
 <th>FDP Organized</th>
 <th>Workshop Organized</th>
 <th>STTP Organized</th>
-<th>Total Organized</th>
+<th>Total Event Organized</th>
 </tr>
 </thead>
 <tbody>
-<tr><td>1</td><td class="col-year">2025-26</td><td>2</td><td>0</td><td>0</td><td>2</td><td class="fw-bold">4</td></tr>
-<tr><td>2</td><td class="col-year">2024-25</td><td>14</td><td>0</td><td>4</td><td>1</td><td class="fw-bold">19</td></tr>
-<tr><td>3</td><td class="col-year">2023-24</td><td>16</td><td>3</td><td>9</td><td>—</td><td class="fw-bold">28</td></tr>
-<tr><td>4</td><td class="col-year">2022-23</td><td>9</td><td>—</td><td>4</td><td>—</td><td class="fw-bold">13</td></tr>
-<tr><td>5</td><td class="col-year">2021-22</td><td>11</td><td>—</td><td>4</td><td>—</td><td class="fw-bold">15</td></tr>
-<tr><td>6</td><td class="col-year">2020-21</td><td>13</td><td>—</td><td>1</td><td>—</td><td class="fw-bold">14</td></tr>
-<tr class="fw-bold table-primary"><td class="text-center" colspan="6">Total Events Organized</td><td>89</td></tr>
+<tr>
+<td>1</td>
+<td>2025-26</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>2</td>
+<td>4</td>
+</tr>
+<tr>
+<td>2</td>
+<td>2024-25</td>
+<td>14</td>
+<td>0</td>
+<td>4</td>
+<td>1</td>
+<td>19</td>
+</tr>
+<tr>
+<td>3</td>
+<td>2023-24</td>
+<td>16</td>
+<td>3</td>
+<td>9</td>
+<td>-</td>
+<td>28</td>
+</tr>
+<tr>
+<td>4</td>
+<td>2022-23</td>
+<td>9</td>
+<td>-</td>
+<td>4</td>
+<td>-</td>
+<td>13</td>
+</tr>
+<tr>
+<td>5</td>
+<td>2021-22</td>
+<td>11</td>
+<td>-</td>
+<td>4</td>
+<td>-</td>
+<td>15</td>
+</tr>
+<tr>
+<td>6</td>
+<td>2020-21</td>
+<td>13</td>
+<td>-</td>
+<td>1</td>
+<td>-</td>
+<td>14</td>
+</tr>
+<tr>
+<td colspan="6"><strong>Total</strong></td>
+<td><strong>89</strong></td>
+</tr>
 </tbody>
 </table>
 </div>
@@ -72,7 +123,7 @@ $sidebarSection  = 'research';
 <article class="glance-card h-100">
 <div class="glance-media-box">
 <span class="glance-badge-tag">14–19 July 2025</span>
-<img alt="STTP: Edge AI Workflow Design" class="glance-img" data-lightbox-caption="STTP: Edge AI Workflow Design" data-lightbox-src="assets/images/edge-ai-workflow-sttp-2025.webp" decoding="async" loading="lazy" src="assets/images/edge-ai-workflow-sttp-2025.webp" style="cursor: zoom-in;"/>
+<img alt="STTP: Edge AI Workflow Design" class="glance-img" data-lightbox-caption="STTP: Edge AI Workflow Design" data-lightbox-src="assets/images/workshops/event-edgeai-2025.webp" decoding="async" loading="lazy" src="assets/images/workshops/event-edgeai-2025.webp" style="cursor: zoom-in;"/>
 </div>
 <div class="glance-content">
 <h3 class="glance-title">STTP: Edge AI Workflow Design</h3>
@@ -134,28 +185,91 @@ $sidebarSection  = 'research';
 <h2 class="content-card-title"><i class="fa-solid fa-user-check"></i> STTP, Workshop, FDP &amp; Training Programs Attended</h2>
 </div>
 <div class="bos-table-wrap table-responsive">
-<table class="bos-table workshops-table"><caption class="visually-hidden">STTP, Workshop, FDP &amp; Training Programs Attended (Sr. No., Year, STTP, FDP)</caption>
-<thead>
+<table class="bos-table workshops-table">
+<thead class="table-primary">
 <tr>
-<th style="width: 70px;">Sr. No.</th>
-<th class="col-year">Year</th>
-<th>STTP</th>
-<th>FDP</th>
-<th>Workshop</th>
-<th>Guest Lecture / Training</th>
-<th>Offline Subtotal</th>
-<th>Online Courses</th>
-<th>Total Participation</th>
+<th>Sr. No.</th>
+<th>Year</th>
+<th>STTP Attended</th>
+<th>FDP Attended</th>
+<th>Workshop Attended</th>
+<th>Guest Lecture / Training Activities Attended</th>
+<th>Other than Online Courses Total</th>
+<th>Online Courses Attended</th>
+<th>Total Faculty Participation</th>
 </tr>
 </thead>
 <tbody>
-<tr><td>1</td><td class="col-year">2025-26</td><td>31</td><td>31</td><td>4</td><td>6</td><td>72</td><td>5</td><td class="fw-bold">77</td></tr>
-<tr><td>2</td><td class="col-year">2024-25</td><td>5</td><td>69</td><td>6</td><td>12</td><td>92</td><td>9</td><td class="fw-bold">101</td></tr>
-<tr><td>3</td><td class="col-year">2023-24</td><td>8</td><td>97</td><td>25</td><td>31</td><td>161</td><td>28</td><td class="fw-bold">189</td></tr>
-<tr><td>4</td><td class="col-year">2022-23</td><td>2</td><td>52</td><td>30</td><td>21</td><td>105</td><td>10</td><td class="fw-bold">115</td></tr>
-<tr><td>5</td><td class="col-year">2021-22</td><td>14</td><td>38</td><td>29</td><td>19</td><td>100</td><td>12</td><td class="fw-bold">112</td></tr>
-<tr><td>6</td><td class="col-year">2020-21</td><td>14</td><td>72</td><td>16</td><td>46</td><td>148</td><td>47</td><td class="fw-bold">195</td></tr>
-<tr class="fw-bold table-primary"><td class="text-center" colspan="8">Total Faculty Participation</td><td>712</td></tr>
+<tr>
+<td>1</td>
+<td>2025-26</td>
+<td>31</td>
+<td>31</td>
+<td>4</td>
+<td>6</td>
+<td>72</td>
+<td>5</td>
+<td>77</td>
+</tr>
+<tr>
+<td>2</td>
+<td>2024-25</td>
+<td>5</td>
+<td>69</td>
+<td>6</td>
+<td>12</td>
+<td>92</td>
+<td>9</td>
+<td>101</td>
+</tr>
+<tr>
+<td>3</td>
+<td>2023-24</td>
+<td>8</td>
+<td>97</td>
+<td>25</td>
+<td>31</td>
+<td>161</td>
+<td>28</td>
+<td>189</td>
+</tr>
+<tr>
+<td>4</td>
+<td>2022-23</td>
+<td>2</td>
+<td>52</td>
+<td>30</td>
+<td>21</td>
+<td>105</td>
+<td>10</td>
+<td>115</td>
+</tr>
+<tr>
+<td>5</td>
+<td>2021-22</td>
+<td>14</td>
+<td>38</td>
+<td>29</td>
+<td>19</td>
+<td>100</td>
+<td>12</td>
+<td>112</td>
+</tr>
+<tr>
+<td>6</td>
+<td>2020-21</td>
+<td>14</td>
+<td>72</td>
+<td>16</td>
+<td>46</td>
+<td>148</td>
+<td>47</td>
+<td>195</td>
+</tr>
+<tr>
+<td colspan="8"><strong>Total</strong></td>
+<td><strong>712</strong></td>
+</tr>
 </tbody>
 </table>
 </div>

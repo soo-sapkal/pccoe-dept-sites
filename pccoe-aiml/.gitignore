@@ -1,1 +1,13 @@
-/assets/
+/assets/*
+
+# Original media restored with legacy pages
+!/assets/images/
+/assets/images/*
+!/assets/images/greeks-for-greeks/
+!/assets/images/industry-interaction/
+!/assets/images/publication/
+!/assets/images/staff-satisfaction/
+!/assets/pdf/
+/assets/pdf/*
+!/assets/pdf/b-tech-aiml/
+!/assets/pdf/circular/

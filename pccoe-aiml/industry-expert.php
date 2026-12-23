@@ -34,7 +34,7 @@ $pageKeywords = 'industry expert sessions, PCCOE AI ML, campus to corporate, ver
 <?php include __DIR__ . '/partials/sidebar.php'; ?>
       </aside>
 
-      <article class="col-lg-9 col-md-8 page-article">
+      <article id="article-start" tabindex="-1" class="col-lg-9 col-md-8 page-article">
 
         <section class="content-card">
           <div class="content-card-header">
@@ -47,6 +47,15 @@ $pageKeywords = 'industry expert sessions, PCCOE AI ML, campus to corporate, ver
             aria-label="Industry Expert Session Posters">
             <div class="carousel-inner">
               <div class="carousel-item active">
+                <img class="d-block w-100" alt="" src="assets/images/Industry%20Interaction/Version%20Control/apptitude-dev-placement.jpg" data-lightbox-src="assets/images/Industry%20Interaction/Version%20Control/apptitude-dev-placement.jpg" style="max-height: 360px; object-fit: contain; background: #0f172a;">
+              </div>
+              <div class="carousel-item">
+                <img class="d-block w-100" alt="" src="assets/images/Industry%20Interaction/Version%20Control/industry-expert-session.jpg" data-lightbox-src="assets/images/Industry%20Interaction/Version%20Control/industry-expert-session.jpg" style="max-height: 360px; object-fit: contain; background: #0f172a;">
+              </div>
+              <div class="carousel-item">
+                <img class="d-block w-100" alt="" src="assets/images/Industry%20Interaction/Version%20Control/Niraj_session_poster.jpg" data-lightbox-src="assets/images/Industry%20Interaction/Version%20Control/Niraj_session_poster.jpg" style="max-height: 360px; object-fit: contain; background: #0f172a;">
+              </div>
+              <div class="carousel-item">
                 <img src="assets/images/Industry%20Interaction/Practical%20Approach/Purba_session_poster.jpg"
                   class="d-block w-100" alt="Campus to Corporate Session Poster"
                   style="max-height: 360px; object-fit: contain; background: #0f172a;"
