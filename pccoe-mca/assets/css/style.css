@@ -8687,3 +8687,11 @@ html.nav-drawer-open, html.nav-drawer-open body { overflow: hidden; }
   .site-navigation .nav-list { flex-wrap: wrap; }
   .site-navigation .nav-item { height: 50px; }
 }
+
+/* Filter the final page composite, including imagery, gradients and embedded media. */
+html.monochrome {
+  filter: grayscale(100%) contrast(1.25);
+  background: #000;
+}
+html.monochrome :focus-visible { outline: 3px solid white; box-shadow: 0 0 0 5px black; }
+.access-tools .access-btn:disabled { opacity: .55; cursor: default; }

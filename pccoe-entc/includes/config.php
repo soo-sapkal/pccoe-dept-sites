@@ -5,7 +5,7 @@
  */
 
 define('SITE_BASE_URL', 'https://entc.pccoepune.com');
-define('ASSET_VERSION', '20261223a');
+define('ASSET_VERSION', '20261223b');
 define('DEPT_EMAIL', 'hod.entc@pccoepune.org');
 define('ADMIN_EMAIL', 'pccoeadmin@gmail.com');
 define('DEFAULT_OG_IMAGE', SITE_BASE_URL . '/assets/images/pccoe-campus-social-preview.png');
@@ -32,7 +32,6 @@ $ENTC_NAV_ITEMS = [
             ['href' => 'hod-desk.php',         'label' => 'HOD Desk'],
             ['href' => 'infrastructure.php',   'label' => 'Infrastructure'],
             ['href' => 'board-of-studies.php', 'label' => 'Board of Studies'],
-            ['href' => 'team.php', 'label' => 'Our Team'],
         ],
     ],
     [
@@ -56,7 +55,6 @@ $ENTC_NAV_ITEMS = [
             ['href' => 'btech-entc.php', 'label' => 'B. Tech E&TC Engineering'],
             ['href' => 'mtech-entc.php', 'label' => 'M. Tech E&TC Engineering'],
             ['href' => 'phd-entc.php',   'label' => 'Ph.D E&TC Engineering'],
-            ['href' => 'phdacademics.php', 'label' => 'PhD Academics'],
             ['href' => 'syllabi.php',    'label' => 'Syllabi'],
         ],
     ],
@@ -70,7 +68,6 @@ $ENTC_NAV_ITEMS = [
             ['href' => 'publications-patents.php', 'label' => 'Publications and Patents'],
             ['href' => 'workshops.php',            'label' => 'Workshops'],
             ['href' => 'proposals-funding.php',    'label' => 'Proposals and Funding'],
-            ['href' => 'sig.php', 'label' => 'Special Interest Groups'],
         ],
     ],
     [
@@ -94,8 +91,6 @@ $ENTC_NAV_ITEMS = [
             ['href' => 'student-development-welfare.php', 'label' => 'Student Development and Welfare'],
             ['href' => 'student-achievements.php',        'label' => 'Student Achievements'],
             ['href' => 'etsa.php',                        'label' => 'ETSA'],
-            ['href' => 'entc-etsa.php', 'label' => 'Electronics & Telecommunication Students Association'],
-            ['href' => 'ieee-stc.php', 'label' => 'E & TC - IEEE Student Chapter'],
             ['href' => 'stactivities.php', 'label' => 'Student Activities'],
             ['href' => 'art-circle.php',                  'label' => 'Art Circle'],
             ['href' => 'student-satisfaction-index.php',  'label' => 'Student Satisfaction Index'],
@@ -121,7 +116,6 @@ $ENTC_NAV_ITEMS = [
  * Legacy sidebar variants. Unlisted pages use the department menu.
  */
 $ENTC_SIDEBAR_PAGES = [
-    'phdacademics.php' => 'alternate',
     'syllabi.php' => 'alternate',
     'mtech-entc.php' => 'mtech',
     'mtech-coordinator-desk.php' => 'mtech',
@@ -208,7 +202,7 @@ $ENTC_SIDEBAR_SECTIONS['alternate'] = [
     ['Industry Interaction', 'industry-interaction.php', true],
     ['Student Corner', [
         ['Professional Chapter', 'ieee-sps-chapter.php'],
-        ['ENTC Student Association', 'entc-etsa.php'],
+        ['ENTC Student Association', 'etsa.php'],
         ['SDW', 'student-development-welfare.php'],
         ['Student Achievements', 'student-achievements.php'],
         ['Art Circle', 'art-circle.php'],

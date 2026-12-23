@@ -148,19 +148,7 @@ $ogUrl = 'https://mca.pccoepune.com/academics.php';
               </a>
             </div>
 
-            <div class="col-sm-6 col-lg-4">
-              <a href="academics-results.php" class="important-link-item h-100">
-                <span><i class="fa-solid fa-ranking-star me-2"></i>Results Summary (2021–23)</span>
-                <i class="fa-solid fa-arrow-right"></i>
-              </a>
-            </div>
 
-            <div class="col-sm-6 col-lg-4">
-              <a href="academics-calendar.php" class="important-link-item h-100">
-                <span><i class="fa-regular fa-calendar-check me-2"></i>Academics Calendar &amp; Archive</span>
-                <i class="fa-solid fa-arrow-right"></i>
-              </a>
-            </div>
 
             <div class="col-sm-6 col-lg-4">
               <a href="academics-nep.php" class="important-link-item h-100">

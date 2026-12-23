@@ -28,8 +28,6 @@
   <url><loc>https://entc.pccoepune.com/etsa-isf-activities.php</loc><priority>0.7</priority></url>
   <url><loc>https://entc.pccoepune.com/downloads.php</loc><priority>0.8</priority></url>
   <url><loc>https://entc.pccoepune.com/contact.php</loc><priority>0.8</priority></url>
-  <url><loc>https://entc.pccoepune.com/entc-etsa.php</loc><priority>0.7</priority></url>
-  <url><loc>https://entc.pccoepune.com/ieee-stc.php</loc><priority>0.7</priority></url>
   <url><loc>https://entc.pccoepune.com/mtech-academics.php</loc><priority>0.7</priority></url>
   <url><loc>https://entc.pccoepune.com/mtech-achievements.php</loc><priority>0.7</priority></url>
   <url><loc>https://entc.pccoepune.com/mtech-activities.php</loc><priority>0.7</priority></url>
@@ -45,8 +43,5 @@
   <url><loc>https://entc.pccoepune.com/phd-coursework.php</loc><priority>0.7</priority></url>
   <url><loc>https://entc.pccoepune.com/phd-guides.php</loc><priority>0.7</priority></url>
   <url><loc>https://entc.pccoepune.com/phd-infrastructure.php</loc><priority>0.7</priority></url>
-  <url><loc>https://entc.pccoepune.com/phdacademics.php</loc><priority>0.7</priority></url>
-  <url><loc>https://entc.pccoepune.com/sig.php</loc><priority>0.7</priority></url>
   <url><loc>https://entc.pccoepune.com/stactivities.php</loc><priority>0.7</priority></url>
-  <url><loc>https://entc.pccoepune.com/team.php</loc><priority>0.7</priority></url>
 </urlset>

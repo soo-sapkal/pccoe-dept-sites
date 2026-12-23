@@ -205,12 +205,6 @@
           <ul class="nav-dropdown">
             <li><a class="dropdown-item-link" href="academic-coordinator.php"><i class="fa-solid fa-angle-right"></i>
                 Academic Coordinator</a></li>
-            <li><a class="dropdown-item-link" href="B-tech-aiml.php"><i class="fa-solid fa-angle-right"></i> B.Tech AI
-                &amp; ML</a></li>
-            <li><a class="dropdown-item-link" href="academic-outcomes.php"><i class="fa-solid fa-angle-right"></i>
-                Academic Outcomes</a></li>
-            <li><a class="dropdown-item-link" href="circular.php"><i class="fa-solid fa-angle-right"></i> Circular</a>
-            </li>
             <li><a class="dropdown-item-link" href="teaching-learning.php"><i class="fa-solid fa-angle-right"></i>
                 Teaching Learning</a></li>
             <li><a class="dropdown-item-link" href="academic-calendar.php"><i class="fa-solid fa-angle-right"></i>
@@ -236,8 +230,6 @@
                   class="fa-solid fa-angle-right"></i> Research and innovation Coordinator</a></li>
             <li><a class="dropdown-item-link" href="research-paper-publication.php"><i
                   class="fa-solid fa-angle-right"></i> Research Paper Publication</a></li>
-            <li><a class="dropdown-item-link" href="publication.php"><i class="fa-solid fa-angle-right"></i>
-                Publication</a></li>
             <li><a class="dropdown-item-link" href="book-publication.php"><i class="fa-solid fa-angle-right"></i> Book
                 Publication</a></li>
             <li><a class="dropdown-item-link" href="intellectual-property-rights.php"><i
@@ -264,8 +256,6 @@
                 Association)</a></li>
             <li><a class="dropdown-item-link" href="geeksforgeeks-campus-body.php"><i
                   class="fa-solid fa-angle-right"></i> GfG Campus Body</a></li>
-            <li><a class="dropdown-item-link" href="greeks-for-greeks.php"><i class="fa-solid fa-angle-right"></i>
-                GeeksforGeeks Student Chapter</a></li>
             <li><a class="dropdown-item-link" href="abhyudaya-e-cell.php"><i class="fa-solid fa-angle-right"></i>
                 Abhyudaya E-Cell</a></li>
             <li><a class="dropdown-item-link" href="student-activities.php"><i class="fa-solid fa-angle-right"></i>
@@ -295,8 +285,6 @@
                 Coordinator</a></li>
             <li><a class="dropdown-item-link" href="industry-associations.php"><i class="fa-solid fa-angle-right"></i>
                 Industry Associations</a></li>
-            <li><a class="dropdown-item-link" href="industry-interaction.php"><i class="fa-solid fa-angle-right"></i>
-                Industry Institute Interaction</a></li>
             <li><a class="dropdown-item-link" href="industrial-visits.php"><i class="fa-solid fa-angle-right"></i>
                 Industrial Visits</a></li>
             <li><a class="dropdown-item-link" href="industry-training.php"><i class="fa-solid fa-angle-right"></i>

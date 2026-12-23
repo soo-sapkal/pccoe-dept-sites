@@ -2,11 +2,11 @@
 $sidePage = current_page();
 $sideVariant = $ENTC_SIDEBAR_PAGES[$sidePage] ?? 'general';
 $sideItems = $ENTC_SIDEBAR_SECTIONS[$sideVariant];
-$sideTitle = match ($sideVariant) {
+$sideTitles = [
     'mtech' => 'M.Tech E&TC Department',
     'phd' => 'Ph.D. E&TC Department',
-    default => 'E&TC Department',
-};
+];
+$sideTitle = $sideTitles[$sideVariant] ?? 'E&TC Department';
 ?>
 <aside class="sidebar-wrapper" aria-label="Department navigation">
 <?php
@@ -23,7 +23,10 @@ $sideIcons = [
     'Contact' => 'fa-envelope',
     'Downloads' => 'fa-download',
 ];
-$sideEscape = static fn($value) => htmlspecialchars($value, ENT_QUOTES, 'UTF-8'); ?>
+$sideEscape = static function ($value) {
+    return htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
+};
+?>
 <div class="sidebar-card" id="department-links">
   <div class="sidebar-header"><i class="fa-solid fa-compass" aria-hidden="true"></i> <?= $sideEscape($sideTitle) ?></div>
   <nav class="sidebar-accordion" aria-label="<?= $sideEscape($sideTitle) ?>">

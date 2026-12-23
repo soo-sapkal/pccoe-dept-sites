@@ -121,7 +121,10 @@ $sideIcons = [
     'Gynotsav - 2025' => 'fa-award',
     'NEP Projection' => 'fa-book',
 ];
-$sideEscape = static fn($value) => htmlspecialchars($value, ENT_QUOTES, 'UTF-8'); ?>
+$sideEscape = static function ($value) {
+    return htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
+};
+?>
 <div class="sitemap-sidebar-card" id="department-links">
   <div class="sidebar-header"><i class="fa-solid fa-compass" aria-hidden="true"></i> <?= $sideEscape($sideTitle) ?></div>
   <nav class="sitemap-accordion" aria-label="<?= $sideEscape($sideTitle) ?>">

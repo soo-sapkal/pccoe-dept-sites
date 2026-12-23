@@ -67,7 +67,10 @@ $sideIcons = [
     'Contact' => 'fa-envelope',
     'Downloads' => 'fa-download',
 ];
-$sideEscape = static fn($value) => htmlspecialchars($value, ENT_QUOTES, 'UTF-8'); ?>
+$sideEscape = static function ($value) {
+    return htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
+};
+?>
 <div class="sitemap-sidebar-card" id="department-links">
   <div class="card-header bg-info text-white text-uppercase py-3 px-3 fw-bold"><i class="fa-solid fa-compass" aria-hidden="true"></i> <?= $sideEscape($sideTitle) ?></div>
   <nav class="sitemap-accordion" aria-label="<?= $sideEscape($sideTitle) ?>">

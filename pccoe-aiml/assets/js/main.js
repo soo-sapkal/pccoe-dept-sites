@@ -6,6 +6,7 @@
 function initPortalInteractions() {
   if (window.__pccoePortalInteractionsReady) return;
   window.__pccoePortalInteractionsReady = true;
+  initAccessibility();
   initStickyNav();
   initHeroSlider();
   initTestimonialSlider();
@@ -13,7 +14,6 @@ function initPortalInteractions() {
   initMobileNav();
   initActiveNavAndSidebar();
   initBackToTop();
-  initAccessibility();
   initImageFallbacks();
   initPageTransitions();
   initLightbox();
@@ -472,51 +472,47 @@ function initBackToTop() {
    8. ACCESSIBILITY CONTROLS
    ========================================================================== */
 function initAccessibility() {
-  const fontInc = document.getElementById('fontIncrease');
-  const fontDec = document.getElementById('fontDecrease');
-  const fontReset = document.getElementById('fontReset');
-  const contrastToggle = document.getElementById('contrastToggle');
+  const root = document.documentElement;
+  const smaller = document.getElementById('fontDecrease');
+  const reset = document.getElementById('fontReset');
+  const larger = document.getElementById('fontIncrease');
+  const contrast = document.getElementById('contrastToggle');
+  const scaleKey = 'pccoeAimlFontScale';
+  const contrastKey = 'pccoeAimlContrastHigh';
 
-  const MIN_SCALE = 86;
-  const MAX_SCALE = 121;
-  const STEP = 7;
-
-  let currentScale = parseInt(localStorage.getItem('pccoeAimlFontScale') || '100', 10);
-  if (Number.isNaN(currentScale) || currentScale < MIN_SCALE || currentScale > MAX_SCALE) {
-    currentScale = 100;
+  // Blocked browser storage must not disable the controls.
+  function load(key) {
+    try { return localStorage.getItem(key); } catch { return null; }
+  }
+  function save(key, value) {
+    try { localStorage.setItem(key, value); } catch { /* Current page only. */ }
   }
 
-  function applyScale(scale) {
-    currentScale = Math.min(MAX_SCALE, Math.max(MIN_SCALE, scale));
-    document.documentElement.style.fontSize = currentScale === 100 ? '' : `${currentScale}%`;
-    localStorage.setItem('pccoeAimlFontScale', String(currentScale));
+  let scale = 100;
+  function setScale(value) {
+    scale = Math.min(120, Math.max(80, value));
+    root.style.fontSize = scale === 100 ? '' : scale + '%';
+    if (smaller) smaller.disabled = scale === 80;
+    if (larger) larger.disabled = scale === 120;
+    save(scaleKey, String(scale));
   }
 
-  function applyContrast(enabled) {
+  function setContrast(enabled) {
+    root.classList.toggle('monochrome', enabled);
     document.body.classList.toggle('contrast-high', enabled);
-    if (contrastToggle) {
-      contrastToggle.classList.toggle('active', enabled);
-      contrastToggle.setAttribute('aria-pressed', enabled ? 'true' : 'false');
+    if (contrast) {
+      contrast.classList.toggle('active', enabled);
+      contrast.setAttribute('aria-pressed', String(enabled));
     }
-    localStorage.setItem('pccoeAimlContrastHigh', enabled ? '1' : '0');
+    save(contrastKey, enabled ? '1' : '0');
   }
 
-  applyScale(currentScale);
-  applyContrast(localStorage.getItem('pccoeAimlContrastHigh') === '1');
-
-  if (fontInc) fontInc.addEventListener('click', () => applyScale(currentScale + STEP));
-  if (fontDec) fontDec.addEventListener('click', () => applyScale(currentScale - STEP));
-  if (fontReset) {
-    fontReset.addEventListener('click', () => {
-      applyScale(100);
-      applyContrast(false);
-    });
-  }
-  if (contrastToggle) {
-    contrastToggle.addEventListener('click', () => {
-      applyContrast(!document.body.classList.contains('contrast-high'));
-    });
-  }
+  setScale(Number(load(scaleKey)) || 100);
+  setContrast(load(contrastKey) === '1');
+  smaller?.addEventListener('click', () => setScale(scale - 10));
+  reset?.addEventListener('click', () => setScale(100));
+  larger?.addEventListener('click', () => setScale(scale + 10));
+  contrast?.addEventListener('click', () => setContrast(!root.classList.contains('monochrome')));
 }
 
 /* ==========================================================================

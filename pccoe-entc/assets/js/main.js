@@ -4,10 +4,10 @@
  */
 
 document.addEventListener('DOMContentLoaded', () => {
+  initAccessibility();
   initActiveNav();
   initSidebarAccordion();
   initStickyNav();
-  initAccessibility();
   initHeroSlider();
   initGlanceShowcase();
   initTestimonialsCarousel();
@@ -270,37 +270,47 @@ function initMobileNav() {
 }
 
 function initAccessibility() {
-  const htmlEl = document.documentElement;
-  const decreaseBtn = document.getElementById('fontDecrease');
-  const resetBtn = document.getElementById('fontReset');
-  const increaseBtn = document.getElementById('fontIncrease');
-  const contrastBtn = document.getElementById('contrastToggle');
+  const root = document.documentElement;
+  const smaller = document.getElementById('fontDecrease');
+  const reset = document.getElementById('fontReset');
+  const larger = document.getElementById('fontIncrease');
+  const contrast = document.getElementById('contrastToggle');
+  const scaleKey = 'pccoeEntcFontScale';
+  const contrastKey = 'pccoeEntcContrastHigh';
 
-  let currentScale = parseFloat(localStorage.getItem('entc_font_scale') || '1');
-  const applyScale = (scale) => {
-    currentScale = Math.min(1.2, Math.max(0.85, scale));
-    htmlEl.style.fontSize = `${16 * currentScale}px`;
-    localStorage.setItem('entc_font_scale', String(currentScale));
-  };
-
-  if (currentScale !== 1) applyScale(currentScale);
-
-  if (decreaseBtn) decreaseBtn.addEventListener('click', () => applyScale(currentScale - 0.05));
-  if (resetBtn) resetBtn.addEventListener('click', () => applyScale(1));
-  if (increaseBtn) increaseBtn.addEventListener('click', () => applyScale(currentScale + 0.05));
-
-  if (localStorage.getItem('entc_high_contrast') === 'true') {
-    document.body.classList.add('high-contrast');
-    if (contrastBtn) contrastBtn.classList.add('active');
+  // Blocked browser storage must not disable the controls.
+  function load(key) {
+    try { return localStorage.getItem(key); } catch { return null; }
+  }
+  function save(key, value) {
+    try { localStorage.setItem(key, value); } catch { /* Current page only. */ }
   }
 
-  if (contrastBtn) {
-    contrastBtn.addEventListener('click', () => {
-      const active = document.body.classList.toggle('high-contrast');
-      contrastBtn.classList.toggle('active', active);
-      localStorage.setItem('entc_high_contrast', String(active));
-    });
+  let scale = 100;
+  function setScale(value) {
+    scale = Math.min(120, Math.max(80, value));
+    root.style.fontSize = scale === 100 ? '' : scale + '%';
+    if (smaller) smaller.disabled = scale === 80;
+    if (larger) larger.disabled = scale === 120;
+    save(scaleKey, String(scale));
   }
+
+  function setContrast(enabled) {
+    root.classList.toggle('monochrome', enabled);
+    document.body.classList.toggle('high-contrast', enabled);
+    if (contrast) {
+      contrast.classList.toggle('active', enabled);
+      contrast.setAttribute('aria-pressed', String(enabled));
+    }
+    save(contrastKey, enabled ? '1' : '0');
+  }
+
+  setScale(Number(load(scaleKey)) || 100);
+  setContrast(load(contrastKey) === '1');
+  smaller?.addEventListener('click', () => setScale(scale - 10));
+  reset?.addEventListener('click', () => setScale(100));
+  larger?.addEventListener('click', () => setScale(scale + 10));
+  contrast?.addEventListener('click', () => setContrast(!root.classList.contains('monochrome')));
 }
 
 /* --------------------------------------------------------------------------

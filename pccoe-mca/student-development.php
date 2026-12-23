@@ -296,7 +296,6 @@ $ogUrl = 'https://mca.pccoepune.com/student-development.php';
               <div class="mb-4 pb-4 border-bottom">
                 <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">Insperia 2023</h3>
                 <p class="lead-paragraph">The department of MCA has organized an event “Insperia-2023” on 2nd June 2023 with the objective to provide a platform for students to showcase their technical and managerial skills. The event was conducted for the UG and PG students of institutes in Pune. Insperia-2023 received an overwhelming response by students across various colleges in Pune. Around 200 participants have enrolled for the different events such as C programming contest, project competition, PC game competition hosted under the banner of “Insperia-2023”. Prizes of Rs. 20000/- were awarded to winners and runners.</p>
-                <p class="mb-3"><a href="insperia_registration.php" class="btn btn-outline-primary btn-sm">Insperia 2023 Rulebooks &amp; Details <i class="fa-solid fa-arrow-right"></i></a></p>
                 <div class="mca-gallery-grid">
               <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2023-01.png" data-lightbox-caption="Insperia 2023">
                 <div class="mca-gallery-thumb">
