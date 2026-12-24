@@ -42,7 +42,6 @@ $pageKeywords = 'AI ML internships, industry training, placement statistics, PCC
             <h2 class="content-card-title">
               <i class="fa-solid fa-briefcase" aria-hidden="true"></i> INTERNSHIP
             </h2>
-            <span class="content-card-badge">Guidelines &amp; Forms</span>
           </div>
 
           <!-- Preserved commented-out Coordinator profile card from source internship:
@@ -131,7 +130,6 @@ $pageKeywords = 'AI ML internships, industry training, placement statistics, PCC
             <h2 class="content-card-title">
               <i class="fa-solid fa-building-user" aria-hidden="true"></i> Internship Offers
             </h2>
-            <span class="content-card-badge">Batches 2027, 2026 &amp; 2025</span>
           </div>
 
           <ul class="nav aiml-tabs" id="internshipOfferTabs" role="tablist">
@@ -258,7 +256,6 @@ $pageKeywords = 'AI ML internships, industry training, placement statistics, PCC
             <h2 class="content-card-title">
               <i class="fa-solid fa-award" aria-hidden="true"></i> Student Achievements
             </h2>
-            <span class="content-card-badge">Highlighted Interns</span>
           </div>
 
           <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
@@ -295,7 +292,6 @@ $pageKeywords = 'AI ML internships, industry training, placement statistics, PCC
             <h2 class="content-card-title">
               <i class="fa-solid fa-star" aria-hidden="true"></i> Student Achievements
             </h2>
-            <span class="content-card-badge">7 Achievers</span>
           </div>
 
           <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">

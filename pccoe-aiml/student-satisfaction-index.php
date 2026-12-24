@@ -39,7 +39,6 @@ $pageKeywords = 'Student Satisfaction Index, SSI PCCOE, AI & ML student feedback
             <h2 class="content-card-title">
               <i class="fa-solid fa-chart-bar" aria-hidden="true"></i> Student Satisfaction Index 2025-26
             </h2>
-            <span class="content-card-badge">Sem-I</span>
           </div>
           <div class="aiml-gallery-card" data-lightbox-src="assets/images/student%20satisfaction%20report/students-satisfaction-index-2025-26-sem-i.webp"
             data-lightbox-caption="Student Satisfaction Index 2025-26 (Sem-I)">
@@ -60,7 +59,6 @@ $pageKeywords = 'Student Satisfaction Index, SSI PCCOE, AI & ML student feedback
             <h2 class="content-card-title">
               <i class="fa-solid fa-chart-column" aria-hidden="true"></i> Student Satisfaction Index 2024-25
             </h2>
-            <span class="content-card-badge">Sem-I &amp; Sem-II</span>
           </div>
           <div class="row g-4">
             <div class="col-md-6">

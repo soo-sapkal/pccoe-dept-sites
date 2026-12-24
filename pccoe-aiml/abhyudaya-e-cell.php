@@ -42,7 +42,6 @@ $pageKeywords = 'Abhyudaya E-Cell, PCCOE entrepreneurship, startup incubator, st
             <h2 class="content-card-title">
               <i class="fa-solid fa-rocket" aria-hidden="true"></i> Begin Your Journey
             </h2>
-            <span class="content-card-badge">10 Highlights</span>
           </div>
 
           <div id="abhyudayaCarousel" class="carousel slide fdp-carousel" data-bs-ride="carousel"
@@ -138,7 +137,6 @@ $pageKeywords = 'Abhyudaya E-Cell, PCCOE entrepreneurship, startup incubator, st
             <h2 class="content-card-title">
               <i class="fa-solid fa-lightbulb" aria-hidden="true"></i> AiMSA's Abhyudaya E-Cell
             </h2>
-            <span class="content-card-badge">Startup Ecosystem</span>
           </div>
 
           <div class="row g-4 align-items-center">
@@ -172,7 +170,6 @@ $pageKeywords = 'Abhyudaya E-Cell, PCCOE entrepreneurship, startup incubator, st
             <h2 class="content-card-title">
               <i class="fa-solid fa-user-graduate" aria-hidden="true"></i> Student Mentor
             </h2>
-            <span class="content-card-badge">Mentorship</span>
           </div>
 
           <div class="row g-4 align-items-center">
@@ -212,7 +209,6 @@ $pageKeywords = 'Abhyudaya E-Cell, PCCOE entrepreneurship, startup incubator, st
             <h2 class="content-card-title">
               <i class="fa-solid fa-bullseye" aria-hidden="true"></i> Objectives
             </h2>
-            <span class="content-card-badge">3 Key Goals</span>
           </div>
 
           <ul class="program-features mb-0">

@@ -42,7 +42,6 @@ $pageKeywords = 'AI ML placements, PCCOE placement statistics, computer science 
             <h2 class="content-card-title">
               <i class="fa-solid fa-chart-pie" aria-hidden="true"></i> Placement Summary of Batch-2026
             </h2>
-            <span class="content-card-badge">Batch 2026</span>
           </div>
 
           <div class="table-responsive ssi-table-wrap mb-4">
@@ -119,7 +118,6 @@ $pageKeywords = 'AI ML placements, PCCOE placement statistics, computer science 
             <h2 class="content-card-title">
               <i class="fa-solid fa-award" aria-hidden="true"></i> Placement Summary of Batch-2025
             </h2>
-            <span class="content-card-badge">Batch 2025 &bull; 78.46% Placed</span>
           </div>
 
           <div class="table-responsive ssi-table-wrap mb-4">

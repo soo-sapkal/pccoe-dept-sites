@@ -42,7 +42,6 @@ $pageKeywords = 'student development welfare, PCCOE AI ML, career guidance, GATE
             <h2 class="content-card-title">
               <i class="fa-solid fa-user-tie" aria-hidden="true"></i> Student Development and Welfare(SDW) Co-ordinator
             </h2>
-            <span class="content-card-badge">SDW Cell</span>
           </div>
 
           <div class="row g-4 align-items-center">
@@ -81,7 +80,6 @@ $pageKeywords = 'student development welfare, PCCOE AI ML, career guidance, GATE
             <h2 class="content-card-title">
               <i class="fa-solid fa-bullseye" aria-hidden="true"></i> Objectives of SDW Cell
             </h2>
-            <span class="content-card-badge">7 Objectives</span>
           </div>
 
           <ul class="program-features mb-0">
@@ -101,7 +99,6 @@ $pageKeywords = 'student development welfare, PCCOE AI ML, career guidance, GATE
             <h2 class="content-card-title">
               <i class="fa-solid fa-sitemap" aria-hidden="true"></i> Cells under Student Development and Welfare(SDW)
             </h2>
-            <span class="content-card-badge">6 Cells</span>
           </div>
 
           <div class="accordion bos-accordion" id="sdwCellsAccordion">
@@ -480,7 +477,6 @@ $pageKeywords = 'student development welfare, PCCOE AI ML, career guidance, GATE
             <h2 class="content-card-title">
               <i class="fa-solid fa-users" aria-hidden="true"></i> Student Development and Welfare(SDW) Advisors
             </h2>
-            <span class="content-card-badge">Advisors</span>
           </div>
 
           <div class="row g-3 justify-content-center">

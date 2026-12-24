@@ -42,7 +42,6 @@ $pageKeywords = 'industry training, full stack development, salesforce cloud tra
             <h2 class="content-card-title">
               <i class="fa-solid fa-code" aria-hidden="true"></i> SY BTech Summer Term Training (Academic Year 2023-24)
             </h2>
-            <span class="content-card-badge">3 Weeks</span>
           </div>
 
           <div class="row g-4 align-items-center mb-4">
@@ -121,7 +120,6 @@ $pageKeywords = 'industry training, full stack development, salesforce cloud tra
             <h2 class="content-card-title">
               <i class="fa-solid fa-cloud" aria-hidden="true"></i> &quot;Salesforce Cloud Training&quot;
             </h2>
-            <span class="content-card-badge">24th June &ndash; 12th July 2024</span>
           </div>
 
           <!-- Preserved comment from source: Summer Term Training for Second Year B. Tech. -->

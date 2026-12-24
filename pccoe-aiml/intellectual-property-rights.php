@@ -42,7 +42,6 @@ $pageKeywords = 'intellectual property rights, AI ML patents, PCCOE research, fa
             <h2 class="content-card-title">
               <i class="fa-solid fa-lightbulb" aria-hidden="true"></i> IPR Overview
             </h2>
-            <span class="content-card-badge">10 Patents &bull; 11 Copyrights</span>
           </div>
 
           <div class="row g-3 mb-3">
@@ -99,7 +98,6 @@ $pageKeywords = 'intellectual property rights, AI ML patents, PCCOE research, fa
             <h2 class="content-card-title">
               <i class="fa-solid fa-certificate" aria-hidden="true"></i> PATENTS &amp; COPYRIGHTS FILED / GRANTED
             </h2>
-            <span class="content-card-badge">10 Records</span>
           </div>
 
           <div class="table-responsive syllabus-batch-table-wrap">
@@ -221,7 +219,6 @@ $pageKeywords = 'intellectual property rights, AI ML patents, PCCOE research, fa
             <h2 class="content-card-title">
               <i class="fa-solid fa-copyright" aria-hidden="true"></i> COPYRIGHT FILED AND GRANTED
             </h2>
-            <span class="content-card-badge">13 Entries</span>
           </div>
 
           <div class="table-responsive syllabus-batch-table-wrap">

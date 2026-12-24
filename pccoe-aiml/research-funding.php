@@ -40,7 +40,6 @@ $pageKeywords = 'research funding, AICTE grants, BCUD grants, research projects,
             <h2 class="content-card-title">
               <i class="fa-solid fa-hand-holding-dollar" aria-hidden="true"></i> GRANTS RECEIVED
             </h2>
-            <span class="content-card-badge">7 Grants &amp; Proposals</span>
           </div>
 
           <div class="d-flex flex-column gap-3">

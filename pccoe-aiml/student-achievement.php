@@ -55,7 +55,6 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
             <h2 class="content-card-title">
               <i class="fa-solid fa-trophy" aria-hidden="true"></i> Student Achievements
             </h2>
-            <span class="content-card-badge">19 Highlights</span>
           </div>
 
           <div class="accordion bos-accordion" id="achHighlightsAccordion"></div>
@@ -67,7 +66,6 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
             <h2 class="content-card-title">
               <i class="fa-solid fa-award" aria-hidden="true"></i> Student Achievement CSE (AI &amp; ML) Department 2025-26
             </h2>
-            <span class="content-card-badge">2025-26</span>
           </div>
 
           <div class="table-responsive syllabus-batch-table-wrap">
@@ -94,7 +92,6 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
             <h2 class="content-card-title">
               <i class="fa-solid fa-medal" aria-hidden="true"></i> Extraordinary achievements Department of CSE (AI &amp; ML) (2024-25)
             </h2>
-            <span class="content-card-badge">2024-25</span>
           </div>
 
           <div class="table-responsive syllabus-batch-table-wrap">
@@ -120,7 +117,6 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
             <h2 class="content-card-title">
               <i class="fa-solid fa-star" aria-hidden="true"></i> Third Year - Student Achievements
             </h2>
-            <span class="content-card-badge">TY B.Tech</span>
           </div>
 
           <div class="table-responsive syllabus-batch-table-wrap">
@@ -145,7 +141,6 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
             <h2 class="content-card-title">
               <i class="fa-solid fa-star-half-stroke" aria-hidden="true"></i> Second Year - Student Achievements
             </h2>
-            <span class="content-card-badge">SY B.Tech</span>
           </div>
 
           <div class="table-responsive syllabus-batch-table-wrap">
@@ -401,7 +396,6 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
         },
         {
           title: "Google Student Ambassador",
-          open: true,
           imgs: [
             "assets/images/Student%20Achievements/google-student-ambassador-01.webp",
             "assets/images/Student%20Achievements/google-student-ambassador-02.webp"
@@ -409,7 +403,6 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
         },
         {
           title: "IEEE SYP TECHX Ambassador.",
-          open: true,
           imgs: ["assets/images/Student%20Achievements/ieee-syp-techx-ambassador.webp"]
         },
         {
@@ -545,7 +538,7 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
         accEl.innerHTML = ACH_ITEMS.map((item, idx) => {
           const hId = `achH${idx}`;
           const bId = `achB${idx}`;
-          const isOpen = idx < 3;
+          const isOpen = idx === 0;
           const gallery = renderGallery(item.imgs, item.title);
           return `
             <div class="accordion-item">

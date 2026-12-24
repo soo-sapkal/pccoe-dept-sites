@@ -40,7 +40,6 @@ $pageKeywords = 'Academic Coordinator AI ML, Prof. Santwana Gudadhe, PCCOE CSE A
             <h2 class="content-card-title">
               <i class="fa-solid fa-user-tie" aria-hidden="true"></i> Academic coordinator
             </h2>
-            <span class="content-card-badge">Academics</span>
           </div>
 
           <div class="hod-profile-layout">

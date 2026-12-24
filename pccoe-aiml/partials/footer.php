@@ -155,25 +155,15 @@
 
 <!-- Photo Gallery / Results Viewer Lightbox Modal -->
 <div class="modal fade" id="lightboxModal" tabindex="-1" aria-labelledby="lightboxCaption" aria-hidden="true">
-  <div class="modal-dialog modal-dialog-centered modal-xl">
+  <div class="modal-dialog modal-dialog-centered lightbox-dialog">
     <div class="modal-content border-0 shadow-lg overflow-hidden">
-      <div class="modal-header d-flex align-items-center justify-content-between gap-2"
+      <div class="modal-header py-2 px-3 d-flex align-items-center justify-content-between gap-2"
         style="background: linear-gradient(90deg, var(--pccoe-navy-darkest) 0%, var(--pccoe-navy) 100%); border-bottom: 2px solid var(--pccoe-gold-primary);">
-        <h5 class="modal-title text-white fw-bold text-truncate mb-0" id="lightboxCaption">Photo Preview</h5>
-        <div class="d-flex align-items-center gap-2 flex-shrink-0">
-          <button type="button" class="btn btn-sm btn-outline-light" id="lightboxZoomBtn" title="Toggle Zoom">
-            <i class="fa-solid fa-magnifying-glass-plus me-1"></i> <span>Zoom</span>
-          </button>
-          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-warning text-dark fw-semibold" id="lightboxOpenOriginal" title="Open full image in new tab">
-            <i class="fa-solid fa-arrow-up-right-from-square me-1"></i> Full Size
-          </a>
-          <button type="button" class="btn-close btn-close-white ms-1" data-bs-dismiss="modal" aria-label="Close"></button>
-        </div>
+        <h5 class="modal-title text-white fw-bold text-truncate mb-0 fs-6" id="lightboxCaption">Photo Preview</h5>
+        <button type="button" class="btn-close btn-close-white flex-shrink-0" data-bs-dismiss="modal" aria-label="Close"></button>
       </div>
-      <div class="modal-body p-3 text-center" id="lightboxBody"
-        style="background: #0f172a; max-height: 82vh; overflow: auto;">
-        <img id="lightboxImage" src="" alt="Gallery Preview" class="img-fluid rounded mx-auto shadow"
-          style="max-height: 76vh; transition: transform 0.25s ease; cursor: zoom-in; transform-origin: center top;">
+      <div class="modal-body p-2 text-center" id="lightboxBody" style="background: #0f172a;">
+        <img id="lightboxImage" src="" alt="Gallery Preview" class="img-fluid rounded mx-auto">
       </div>
     </div>
   </div>

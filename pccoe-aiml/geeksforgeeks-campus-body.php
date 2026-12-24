@@ -42,7 +42,6 @@ $pageKeywords = 'GeeksforGeeks PCCOE, student chapter, coding culture, hackathon
             <h2 class="content-card-title">
               <i class="fa-solid fa-code" aria-hidden="true"></i> GeeksforGeeks Campus Body
             </h2>
-            <span class="content-card-badge">Student Chapter</span>
           </div>
 
           <!-- Preserved commented banner block from source gfg:
@@ -145,7 +144,6 @@ $pageKeywords = 'GeeksforGeeks PCCOE, student chapter, coding culture, hackathon
             <h2 class="content-card-title">
               <i class="fa-solid fa-users-gear" aria-hidden="true"></i> Student Coordinators (Batch-Wise)
             </h2>
-            <span class="content-card-badge">4 Batches</span>
           </div>
 
           <div class="accordion bos-accordion" id="gfgCoordAccordion">
@@ -228,7 +226,6 @@ $pageKeywords = 'GeeksforGeeks PCCOE, student chapter, coding culture, hackathon
             <h2 class="content-card-title">
               <i class="fa-solid fa-bullhorn" aria-hidden="true"></i> Marketing Campaign for GeeksforGeeks ConnectWise Platform
             </h2>
-            <span class="content-card-badge">120+ Participants</span>
           </div>
           <p class="mb-3" style="text-align: justify;">
             An interactive offline campaign was organized at PCCOE to introduce the GeeksforGeeks ConnectWise Platform to students through a fun three-round technical challenge. With 120+ participants, the event combined quizzes, debugging tasks, and logical puzzles to encourage learning, engagement, and problem-solving while rewarding winners with exciting coupons
@@ -253,7 +250,6 @@ $pageKeywords = 'GeeksforGeeks PCCOE, student chapter, coding culture, hackathon
             <h2 class="content-card-title">
               <i class="fa-solid fa-laptop-code" aria-hidden="true"></i> Web Development Bootcamp
             </h2>
-            <span class="content-card-badge">Bootcamp</span>
           </div>
           <p class="mb-3" style="text-align: justify;">
             The Department of CSE (AI &amp; ML) at PCCOE organized an intensive Web Development Bootcamp focused on building modern websites and full-stack applications through hands-on learning. Using a gamified approach with levels, coding challenges, and a team-based capstone project, the program helped students gain practical experience in HTML, CSS, JavaScript, backend technologies, Git, and deployment while preparing them for real-world web development.
@@ -283,7 +279,6 @@ $pageKeywords = 'GeeksforGeeks PCCOE, student chapter, coding culture, hackathon
             <h2 class="content-card-title">
               <i class="fa-solid fa-terminal" aria-hidden="true"></i> Hack Matrix 4.0 (24-hrs Hackathon) - ARTIMAS 2026
             </h2>
-            <span class="content-card-badge">105 Teams</span>
           </div>
           <p class="mb-3" style="text-align: justify;">
             Hack Matrix 4.0 was a 24-hour offline hackathon organized by the CSE (AI &amp; ML) Department and AiMSA at PCCOE in collaboration with the GeeksforGeeks Campus Body. With 105 team registrations and a two-round selection process, the event challenged participants to build innovative AI/ML solutions, culminating in an offline finale where 12 finalist teams developed and presented working prototypes before an expert judging panel
@@ -318,7 +313,6 @@ $pageKeywords = 'GeeksforGeeks PCCOE, student chapter, coding culture, hackathon
             <h2 class="content-card-title">
               <i class="fa-solid fa-microphone-lines" aria-hidden="true"></i> Session by Mr. Sandeep Jain - Founder &amp; CEO GFG
             </h2>
-            <span class="content-card-badge">24 Feb 2024</span>
           </div>
           <p class="mb-3" style="text-align: justify;">
             On <b>February 24th 2024 , Mr. Sandeep Jain, Founder and CEO of GeeksforGeeks</b>, shared his
@@ -345,7 +339,6 @@ $pageKeywords = 'GeeksforGeeks PCCOE, student chapter, coding culture, hackathon
             <h2 class="content-card-title">
               <i class="fa-solid fa-handshake" aria-hidden="true"></i> Induction
             </h2>
-            <span class="content-card-badge">5 Sep 2023</span>
           </div>
           <p class="mb-3" style="text-align: justify;">
             Department of CSE (AI &amp; ML) has has successfully conducted the

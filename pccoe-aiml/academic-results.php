@@ -41,33 +41,20 @@ $extraHead = '<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>';
             <h2 class="content-card-title">
               <i class="fa-solid fa-chart-line" aria-hidden="true"></i> Academic results
             </h2>
-            <span class="content-card-badge">Last 4 Years</span>
           </div>
 
           <div class="rounded-3 border overflow-hidden shadow-sm bg-white">
-            <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 px-3 py-2 border-bottom"
-              style="background: var(--pccoe-navy-wash);">
+            <div class="px-3 py-2 border-bottom" style="background: var(--pccoe-navy-wash);">
               <span class="fw-semibold small" style="color: var(--pccoe-navy-darkest);">
                 <i class="fa-solid fa-table-list text-primary me-1" aria-hidden="true"></i> Academic Results Summary (Last 4 Years)
               </span>
-              <div class="d-flex align-items-center gap-2">
-                <button type="button" class="btn btn-primary btn-sm"
-                  data-lightbox-src="assets/images/academic-results-last-4-years.webp"
-                  data-lightbox-caption="Academic Results - Last 4 Years">
-                  <i class="fa-solid fa-expand me-1"></i> Interactive Zoom View
-                </button>
-                <a href="assets/images/academic-results-last-4-years.webp"
-                  target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm">
-                  <i class="fa-solid fa-arrow-up-right-from-square me-1"></i> Open Full Image
-                </a>
-              </div>
             </div>
             <div class="position-relative p-3 bg-white text-center" role="button" tabindex="0"
               data-lightbox-src="assets/images/academic-results-last-4-years.webp"
               data-lightbox-caption="Academic Results - Last 4 Years"
-              aria-label="Open Academic Results Summary in interactive zoom modal">
+              aria-label="Open Academic Results Summary in image preview modal">
               <img src="assets/images/academic-results-last-4-years.webp"
-                alt="Academic Results - Last 4 Years" class="img-fluid rounded mx-auto" style="cursor: zoom-in;">
+                alt="Academic Results - Last 4 Years" class="img-fluid rounded mx-auto" style="cursor: pointer;">
             </div>
           </div>
 

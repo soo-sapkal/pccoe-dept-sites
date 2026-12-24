@@ -42,7 +42,6 @@ $pageKeywords = 'International Neural Network Society, INNS PCCOE, neural networ
             <h2 class="content-card-title">
               <i class="fa-solid fa-diagram-project" aria-hidden="true"></i> International Neural Network Society (INNS)
             </h2>
-            <span class="content-card-badge">Student Chapter</span>
           </div>
 
           <div class="fdp-meta-box mb-3">
@@ -70,7 +69,6 @@ $pageKeywords = 'International Neural Network Society, INNS PCCOE, neural networ
             <h2 class="content-card-title">
               <i class="fa-solid fa-user-tie" aria-hidden="true"></i> INNS Members :
             </h2>
-            <span class="content-card-badge">Faculty Committee</span>
           </div>
 
           <div class="row g-3 justify-content-center">
@@ -110,7 +108,6 @@ $pageKeywords = 'International Neural Network Society, INNS PCCOE, neural networ
             <h2 class="content-card-title">
               <i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Inauguration Event Details:
             </h2>
-            <span class="content-card-badge">24 Oct 2024</span>
           </div>
 
           <div class="fdp-meta-box mb-3">
@@ -159,7 +156,6 @@ $pageKeywords = 'International Neural Network Society, INNS PCCOE, neural networ
             <h2 class="content-card-title">
               <i class="fa-solid fa-users-gear" aria-hidden="true"></i> Student Coordinators 2026 - 2027
             </h2>
-            <span class="content-card-badge">2026 - 2027</span>
           </div>
 
           <div class="accordion bos-accordion" id="innsCoordAccordion">
@@ -252,7 +248,6 @@ $pageKeywords = 'International Neural Network Society, INNS PCCOE, neural networ
             <h2 class="content-card-title">
               <i class="fa-solid fa-star" aria-hidden="true"></i> Opportunities for Members:
             </h2>
-            <span class="content-card-badge">Member Benefits</span>
           </div>
 
           <ul class="program-features mb-0">

@@ -432,6 +432,7 @@ button {
 }
 
 .mobile-nav-brand,
+.mobile-quick-menu,
 .mobile-drawer-header {
   display: none;
 }
@@ -3103,6 +3104,40 @@ button {
   .faculty-btn-icon {
     min-width: 38px;
     min-height: 38px;
+  }
+
+  .mobile-quick-menu {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    flex: 1 1 auto;
+    min-width: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    padding-right: 6px;
+  }
+
+  .mobile-quick-menu::-webkit-scrollbar {
+    display: none;
+  }
+
+  .mobile-quick-link {
+    flex: 0 0 auto;
+    color: rgba(255, 255, 255, 0.94);
+    font-size: 0.74rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    padding: 6px 9px;
+    border-radius: var(--radius-sm);
+    white-space: nowrap;
+  }
+
+  .mobile-quick-link:hover,
+  .mobile-quick-link:focus-visible {
+    color: var(--pccoe-gold-bright);
+    background: rgba(212, 175, 55, 0.14);
   }
 
   .mobile-nav-brand {
@@ -8396,7 +8431,11 @@ body.contrast-high .sitemap-sublink.active {
 }
 .top-strip-inner { min-height: 40px; padding-block: .35rem; }
 .site-navigation [hidden], .sidebar-wrapper [hidden] { display: none !important; }
-.site-navigation .mobile-menu-toggle, .mobile-drawer-close { min-width: 44px; min-height: 44px; }
+  .site-navigation .nav-container {
+    gap: 8px;
+  }
+
+  .site-navigation .mobile-menu-toggle, .mobile-drawer-close { min-width: 44px; min-height: 44px; }
 .mobile-backdrop { position: fixed; inset: 0; background: rgba(4,24,44,.55); z-index: 1040; }
 html.nav-drawer-open, html.nav-drawer-open body { overflow: hidden; }
 .site-navigation .nav-item:has(.submenu-button) > .nav-link-btn { padding-right: 2px; }
@@ -8482,6 +8521,21 @@ html.nav-drawer-open, html.nav-drawer-open body { overflow: hidden; }
 }
 
 /* Filter the final page composite, including imagery, gradients and embedded media. */
+/* Compact Image Lightbox Modal */
+#lightboxModal .lightbox-dialog {
+  width: fit-content;
+  max-width: min(94vw, 960px);
+  margin: 0.75rem auto;
+}
+
+#lightboxModal #lightboxImage {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 78vh;
+}
+
 html.monochrome {
   filter: grayscale(100%) contrast(1.25);
   background: #000;

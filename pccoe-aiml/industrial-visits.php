@@ -42,7 +42,6 @@ $pageKeywords = 'industrial visits, AI applications, ML industry exposure, ISRO 
             <h2 class="content-card-title">
               <i class="fa-solid fa-bus" aria-hidden="true"></i> SEO Discovery &amp; Punjab Communications Ltd. (PunCom), Chandigarh
             </h2>
-            <span class="content-card-badge">6th January 2026</span>
           </div>
 
           <div class="aiml-gallery-grid mb-4">
@@ -120,7 +119,6 @@ $pageKeywords = 'industrial visits, AI applications, ML industry exposure, ISRO 
             <h2 class="content-card-title">
               <i class="fa-solid fa-industry" aria-hidden="true"></i> Johari Digital and Software Technology Parks of India (STPI), Jodhpur
             </h2>
-            <span class="content-card-badge">31st Dec 2024 &ndash; 7th Jan 2025</span>
           </div>
 
           <div class="aiml-gallery-grid mb-4">
@@ -198,7 +196,6 @@ $pageKeywords = 'industrial visits, AI applications, ML industry exposure, ISRO 
             <h2 class="content-card-title">
               <i class="fa-solid fa-satellite" aria-hidden="true"></i> ISRO Space Application Centre (ISRO - SH) &amp; GVK EMRI, Ahmedabad
             </h2>
-            <span class="content-card-badge">17th Jan &ndash; 25th Jan 2024</span>
           </div>
 
           <!-- Preserved commented Lottie player from source:
@@ -270,7 +267,6 @@ $pageKeywords = 'industrial visits, AI applications, ML industry exposure, ISRO 
             <h2 class="content-card-title">
               <i class="fa-solid fa-microchip" aria-hidden="true"></i> Minda CREAT, Technology Centre
             </h2>
-            <span class="content-card-badge">13th April 2023</span>
           </div>
 
           <!-- Preserved commented Lottie player from source:

@@ -40,7 +40,6 @@ $pageKeywords = 'admin staff, lab assistants, PCCOE CSE AI ML, technical support
             <h2 class="content-card-title">
               <i class="fa-solid fa-users-gear" aria-hidden="true"></i> Admin Staff
             </h2>
-            <span class="content-card-badge">9 Staff Members</span>
           </div>
 
           <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">

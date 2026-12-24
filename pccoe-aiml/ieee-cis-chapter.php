@@ -42,7 +42,6 @@ $pageKeywords = 'IEEE CIS PCCOE, computational intelligence Pune, AI research so
             <h2 class="content-card-title">
               <i class="fa-solid fa-microchip" aria-hidden="true"></i> IEEE Computational Intelligence Society Student Branch Chapter (IEEE CIS)
             </h2>
-            <span class="content-card-badge">IEEE CIS</span>
           </div>
 
           <p class="mb-4" style="text-align: justify;">
@@ -110,7 +109,6 @@ $pageKeywords = 'IEEE CIS PCCOE, computational intelligence Pune, AI research so
             <h2 class="content-card-title">
               <i class="fa-solid fa-users-gear" aria-hidden="true"></i> Student Coordinators 2026 - 2027
             </h2>
-            <span class="content-card-badge">2026 - 2027</span>
           </div>
 
           <div class="accordion bos-accordion" id="ieeeCisCoordAccordion">
@@ -183,7 +181,6 @@ $pageKeywords = 'IEEE CIS PCCOE, computational intelligence Pune, AI research so
             <h2 class="content-card-title">
               <i class="fa-solid fa-flag-checkered" aria-hidden="true"></i> 1.) IEEE CIS student chapter PCCOE conducted INSIGHTX – The Data Science Challenge Capture the flag &amp; Capture the Flag 2026 on 24th and 25th Feb 2026
             </h2>
-            <span class="content-card-badge">24-25 Feb 2026</span>
           </div>
 
           <!-- Preserved commented lottie block from source ieee-cis:
@@ -230,7 +227,6 @@ $pageKeywords = 'IEEE CIS PCCOE, computational intelligence Pune, AI research so
             <h2 class="content-card-title">
               <i class="fa-solid fa-diagram-project" aria-hidden="true"></i> 2.)IEEE Computer Society SYP TECHXPUNE’25:
             </h2>
-            <span class="content-card-badge">7 Oct 2025</span>
           </div>
 
           <!-- Preserved commented lottie block from source ieee-cis:
@@ -280,7 +276,6 @@ $pageKeywords = 'IEEE CIS PCCOE, computational intelligence Pune, AI research so
             <h2 class="content-card-title">
               <i class="fa-solid fa-handshake" aria-hidden="true"></i> 3. IEEE Induction Program:
             </h2>
-            <span class="content-card-badge">2025-26</span>
           </div>
 
           <!-- Preserved commented lottie block from source ieee-cis:

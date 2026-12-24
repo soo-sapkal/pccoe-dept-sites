@@ -40,7 +40,6 @@ $pageKeywords = 'industry institute interaction, AI ML internships, industry col
             <h2 class="content-card-title">
               <i class="fa-solid fa-handshake" aria-hidden="true"></i> INDUSTRY INSTITUTE INTERACTION COORDINATOR
             </h2>
-            <span class="content-card-badge">III Cell</span>
           </div>
 
           <div class="row g-4 align-items-start">

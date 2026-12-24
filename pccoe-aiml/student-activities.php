@@ -64,7 +64,6 @@ $pageKeywords = 'student activities, ARTIMAS, AiMSA, GeeksforGeeks chapter, tech
             <h2 class="content-card-title">
               <i class="fa-solid fa-star" aria-hidden="true"></i> Recent Event - ARTIMAS 2024
             </h2>
-            <span class="content-card-badge">1800+ Registrations</span>
           </div>
 
           <div class="row g-4 align-items-center">
@@ -104,7 +103,6 @@ $pageKeywords = 'student activities, ARTIMAS, AiMSA, GeeksforGeeks chapter, tech
             <h2 class="content-card-title">
               <i class="fa-solid fa-calendar-days" aria-hidden="true"></i> Student Activities
             </h2>
-            <span class="content-card-badge">AY 2022-26</span>
           </div>
 
           <!-- AY 2025-26 -->

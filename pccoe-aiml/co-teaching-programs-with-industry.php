@@ -42,7 +42,6 @@ $pageKeywords = 'Industry Co-Teaching, Quantiphi Analytics, Cognizant Credit Pro
             <h2 class="content-card-title">
               <i class="fa-solid fa-chalkboard" aria-hidden="true"></i> Co-Teaching Program by Quantiphi Analytics Pvt. Ltd.
             </h2>
-            <span class="content-card-badge">Industry SMEs</span>
           </div>
 
           <div class="d-flex flex-column gap-4">
@@ -158,7 +157,6 @@ $pageKeywords = 'Industry Co-Teaching, Quantiphi Analytics, Cognizant Credit Pro
             <h2 class="content-card-title">
               <i class="fa-solid fa-images" aria-hidden="true"></i> Glimpses of Event
             </h2>
-            <span class="content-card-badge">Photo Gallery</span>
           </div>
           <div class="aiml-gallery-grid">
             <div class="aiml-gallery-card" data-lightbox-src="assets/images/Industry%20Interaction/Quantiphi/quantiphi-co-teaching-students.webp"
@@ -186,7 +184,6 @@ $pageKeywords = 'Industry Co-Teaching, Quantiphi Analytics, Cognizant Credit Pro
             <h2 class="content-card-title">
               <i class="fa-solid fa-certificate" aria-hidden="true"></i> Cognizant Credit Program - Final Year B.Tech
             </h2>
-            <span class="content-card-badge">Credit Program</span>
           </div>
           <ul class="program-features mb-0">
             <li><i class="fa-solid fa-check"></i> The Cognizant Credit Program is mandatory for all the students.</li>

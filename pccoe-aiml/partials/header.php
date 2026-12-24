@@ -123,10 +123,17 @@
 <nav class="site-navigation" role="navigation" aria-label="Main Navigation">
   <div class="container nav-container">
 
-    <!-- Mobile Brand Label (visible <= 992px) -->
-    <a href="index.php" class="mobile-nav-brand">
-      <span>PCCOE CSE (AI &amp; ML)</span>
-    </a>
+    <!-- Mobile Quick Menu Strip in Header (visible <= 1199.98px) -->
+    <div class="mobile-quick-menu" aria-label="Quick Mobile Navigation">
+      <a href="index.php" class="mobile-quick-link">Home</a>
+      <a href="about-department.php" class="mobile-quick-link">About Us</a>
+      <a href="faculty-profile.php" class="mobile-quick-link">Faculty</a>
+      <a href="academic-coordinator.php" class="mobile-quick-link">Academics</a>
+      <a href="research-and-innovation-coordinator.php" class="mobile-quick-link">Research</a>
+      <a href="student-activities.php" class="mobile-quick-link">Students</a>
+      <a href="placement.php" class="mobile-quick-link">Placement</a>
+      <a href="contact.php" class="mobile-quick-link">Contact</a>
+    </div>
 
     <!-- Navigation Links (Exact 9-item Sitemap) -->
     <div class="nav-links-wrapper" id="mobileNavDrawer">

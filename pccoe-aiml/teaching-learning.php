@@ -42,7 +42,6 @@ $pageKeywords = 'Teaching Learning AI ML, MDM Generative AI, Open Elective AI fo
             <h2 class="content-card-title">
               <i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i> Teaching Learning Pedagogy
             </h2>
-            <span class="content-card-badge">6 Slides</span>
           </div>
 
           <div id="teachingCarousel" class="carousel slide fdp-carousel" data-bs-ride="carousel">
@@ -109,7 +108,6 @@ $pageKeywords = 'Teaching Learning AI ML, MDM Generative AI, Open Elective AI fo
             <h2 class="content-card-title">
               <i class="fa-solid fa-book-open" aria-hidden="true"></i> Courses Offered
             </h2>
-            <span class="content-card-badge">MDM &amp; Open Elective</span>
           </div>
 
           <div class="row g-4">

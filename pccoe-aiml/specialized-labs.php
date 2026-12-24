@@ -42,7 +42,6 @@ $pageKeywords = 'artificial intelligence laboratory, data science lab, embedded 
             <h2 class="content-card-title">
               <i class="fa-solid fa-desktop" aria-hidden="true"></i> SPECIALIZED LABS
             </h2>
-            <span class="content-card-badge">6 Gallery Views</span>
           </div>
 
           <div id="labsCarousel" class="carousel slide fdp-carousel" data-bs-ride="carousel">
@@ -91,7 +90,6 @@ $pageKeywords = 'artificial intelligence laboratory, data science lab, embedded 
             <h2 class="content-card-title">
               <i class="fa-solid fa-server" aria-hidden="true"></i> LABS
             </h2>
-            <span class="content-card-badge">5 Specialized Labs</span>
           </div>
 
           <div class="aiml-gallery-grid">

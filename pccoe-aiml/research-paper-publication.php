@@ -40,7 +40,6 @@ $pageKeywords = 'research publications, AI ML research, faculty profiles, Scopus
             <h2 class="content-card-title">
               <i class="fa-solid fa-file-lines" aria-hidden="true"></i> PUBLICATION
             </h2>
-            <span class="content-card-badge">Research Summary</span>
           </div>
 
           <div class="aiml-gallery-card"

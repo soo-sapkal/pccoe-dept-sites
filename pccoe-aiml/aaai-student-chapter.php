@@ -42,7 +42,6 @@ $pageKeywords = 'AAAI student chapter, AI ML PCCOE Pune, artificial intelligence
             <h2 class="content-card-title">
               <i class="fa-solid fa-brain" aria-hidden="true"></i> Association for the Advancement of Artificial Intelligence (AAAI) Student Chapter
             </h2>
-            <span class="content-card-badge">Student Chapter</span>
           </div>
 
           <p class="mb-4" style="text-align: justify;">
@@ -101,7 +100,6 @@ $pageKeywords = 'AAAI student chapter, AI ML PCCOE Pune, artificial intelligence
             <h2 class="content-card-title">
               <i class="fa-solid fa-users-gear" aria-hidden="true"></i> Student Coordinators 2026 - 2027
             </h2>
-            <span class="content-card-badge">2026 - 2027</span>
           </div>
 
           <div class="accordion bos-accordion" id="aaaiCoordAccordion">
@@ -156,7 +154,6 @@ $pageKeywords = 'AAAI student chapter, AI ML PCCOE Pune, artificial intelligence
             <h2 class="content-card-title">
               <i class="fa-solid fa-calendar-check" aria-hidden="true"></i> 1. AAAI Artimas Prompt Relay
             </h2>
-            <span class="content-card-badge">23-24 Jan 2026</span>
           </div>
 
           <!-- Preserved commented lottie block from source aaai-student-chapter:
@@ -206,7 +203,6 @@ $pageKeywords = 'AAAI student chapter, AI ML PCCOE Pune, artificial intelligence
             <h2 class="content-card-title">
               <i class="fa-solid fa-microphone-lines" aria-hidden="true"></i> 2. AAAI Student Chapter Young Researchers&rsquo; Conference
             </h2>
-            <span class="content-card-badge">29-30 Sep 2025</span>
           </div>
 
           <!-- Preserved commented lottie block from source aaai-student-chapter:
@@ -251,7 +247,6 @@ $pageKeywords = 'AAAI student chapter, AI ML PCCOE Pune, artificial intelligence
             <h2 class="content-card-title">
               <i class="fa-solid fa-handshake" aria-hidden="true"></i> 3. AAAI Student Chapter Induction
             </h2>
-            <span class="content-card-badge">29 Jul 2025</span>
           </div>
 
           <!-- Preserved commented lottie block from source aaai-student-chapter:
@@ -286,7 +281,6 @@ $pageKeywords = 'AAAI student chapter, AI ML PCCOE Pune, artificial intelligence
             <h2 class="content-card-title">
               <i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i> 4. AAAI Tech Talk Series 1
             </h2>
-            <span class="content-card-badge">28 Feb 2025</span>
           </div>
 
           <!-- Preserved commented lottie block from source aaai-student-chapter:

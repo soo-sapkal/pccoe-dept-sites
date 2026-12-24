@@ -40,7 +40,6 @@ $pageKeywords = 'industry collaborations, NVIDIA partnership, Quantiphi analytic
             <h2 class="content-card-title">
               <i class="fa-solid fa-building-columns" aria-hidden="true"></i> INDUSTRY ASSOCIATIONS
             </h2>
-            <span class="content-card-badge">9 Collaborations</span>
           </div>
 
           <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4">

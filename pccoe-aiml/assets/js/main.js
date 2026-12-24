@@ -568,35 +568,9 @@ function initLightbox() {
   const modalEl = document.getElementById('lightboxModal');
   const imgEl = document.getElementById('lightboxImage');
   const captionEl = document.getElementById('lightboxCaption');
-  const zoomBtn = document.getElementById('lightboxZoomBtn');
-  const openOrigEl = document.getElementById('lightboxOpenOriginal');
   if (!modalEl || !imgEl || typeof bootstrap === 'undefined') return;
 
   const modalInstance = bootstrap.Modal.getOrCreateInstance(modalEl);
-  let isZoomed = false;
-
-  function setZoom(zoomed) {
-    isZoomed = zoomed;
-    if (zoomed) {
-      imgEl.style.maxHeight = 'none';
-      imgEl.style.width = '150%';
-      imgEl.style.maxWidth = 'none';
-      imgEl.style.cursor = 'zoom-out';
-      if (zoomBtn) zoomBtn.innerHTML = '<i class="fa-solid fa-magnifying-glass-minus me-1"></i> <span>Reset</span>';
-    } else {
-      imgEl.style.maxHeight = '76vh';
-      imgEl.style.width = '';
-      imgEl.style.maxWidth = '';
-      imgEl.style.cursor = 'zoom-in';
-      if (zoomBtn) zoomBtn.innerHTML = '<i class="fa-solid fa-magnifying-glass-plus me-1"></i> <span>Zoom</span>';
-    }
-  }
-
-  if (zoomBtn) {
-    zoomBtn.addEventListener('click', () => setZoom(!isZoomed));
-  }
-  imgEl.addEventListener('click', () => setZoom(!isZoomed));
-  modalEl.addEventListener('hidden.bs.modal', () => setZoom(false));
 
   document.addEventListener('click', (e) => {
     const trigger = e.target.closest('[data-lightbox-src], .aiml-gallery-card');
@@ -609,11 +583,9 @@ function initLightbox() {
     if (!src) return;
 
     e.preventDefault();
-    setZoom(false);
     imgEl.src = src;
     imgEl.alt = caption || 'Gallery preview';
     if (captionEl) captionEl.textContent = caption || '';
-    if (openOrigEl) openOrigEl.href = src;
     modalInstance.show();
   });
 }

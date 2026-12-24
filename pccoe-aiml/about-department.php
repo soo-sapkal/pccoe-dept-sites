@@ -115,8 +115,8 @@ $extraHead = '<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/d
           </div>
 
           <!-- 3. VISION AND MISSION -->
-          <div class="faculty-accordion-item open mb-3" id="vision-mission">
-            <button type="button" class="faculty-accordion-header" aria-expanded="true">
+          <div class="faculty-accordion-item mb-3" id="vision-mission">
+            <button type="button" class="faculty-accordion-header" aria-expanded="false">
               <span><i class="fa-solid fa-bullseye me-2 text-warning"></i> VISION AND MISSION</span>
               <i class="fa-solid fa-chevron-down accordion-chevron"></i>
             </button>
@@ -148,8 +148,8 @@ $extraHead = '<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/d
           </div>
 
           <!-- 4. PROGRAM EDUCATIONAL OBJECTIVES (PEO'S) -->
-          <div class="faculty-accordion-item open mb-3" id="peos">
-            <button type="button" class="faculty-accordion-header" aria-expanded="true">
+          <div class="faculty-accordion-item mb-3" id="peos">
+            <button type="button" class="faculty-accordion-header" aria-expanded="false">
               <span><i class="fa-solid fa-award me-2 text-warning"></i> PROGRAM EDUCATIONAL OBJECTIVES (PEO'S)</span>
               <i class="fa-solid fa-chevron-down accordion-chevron"></i>
             </button>
@@ -200,8 +200,8 @@ $extraHead = '<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/d
           </div>
 
           <!-- 6. PROGRAM SPECIFIC OUTCOMES (PSO'S) -->
-          <div class="faculty-accordion-item open mb-3" id="psos">
-            <button type="button" class="faculty-accordion-header" aria-expanded="true">
+          <div class="faculty-accordion-item mb-3" id="psos">
+            <button type="button" class="faculty-accordion-header" aria-expanded="false">
               <span><i class="fa-solid fa-microchip me-2 text-warning"></i> PROGRAM SPECIFIC OUTCOMES (PSO'S)</span>
               <i class="fa-solid fa-chevron-down accordion-chevron"></i>
             </button>
@@ -220,8 +220,8 @@ $extraHead = '<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/d
           </div>
 
           <!-- 7. ADVISORY COMMITTEE (DEPARTMENT ADVISORY BOARD) (DAB) -->
-          <div class="faculty-accordion-item open mb-3" id="dab">
-            <button type="button" class="faculty-accordion-header" aria-expanded="true">
+          <div class="faculty-accordion-item mb-3" id="dab">
+            <button type="button" class="faculty-accordion-header" aria-expanded="false">
               <span><i class="fa-solid fa-people-group me-2 text-warning"></i> Advisory Committee (Department Advisory Board) (DAB)</span>
               <i class="fa-solid fa-chevron-down accordion-chevron"></i>
             </button>

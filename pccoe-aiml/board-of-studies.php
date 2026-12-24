@@ -264,7 +264,6 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
             <h2 class="content-card-title">
               <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Minutes Of Meeting
             </h2>
-            <span class="content-card-badge">Official Documents</span>
           </div>
 
           <div class="pdf-download-grid">

@@ -103,7 +103,6 @@ $pageKeywords = 'AiMSA, artificial intelligence students association, machine le
             <h2 class="content-card-title">
               <i class="fa-solid fa-award" aria-hidden="true"></i> AiMSA is now recognised as - NVIDIA Student Network
             </h2>
-            <span class="content-card-badge">Recognition</span>
           </div>
 
           <figure class="aiml-gallery-card mx-auto" style="max-width: 780px;">
@@ -121,7 +120,6 @@ $pageKeywords = 'AiMSA, artificial intelligence students association, machine le
             <h2 class="content-card-title">
               <i class="fa-solid fa-users-gear" aria-hidden="true"></i> AiMSA Student Coordinators (Batch-Wise)
             </h2>
-            <span class="content-card-badge">4 Batches</span>
           </div>
 
           <div class="accordion bos-accordion" id="aimsaCoordAccordion">

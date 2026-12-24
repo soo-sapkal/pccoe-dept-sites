@@ -40,7 +40,6 @@ $pageKeywords = 'Academic Calendar PCCOE, CSE AI ML academic calendar, 2025-26 c
             <h2 class="content-card-title">
               <i class="fa-solid fa-calendar-days" aria-hidden="true"></i> Academic Calendar
             </h2>
-            <span class="content-card-badge">PDF Downloads</span>
           </div>
 
           <div class="pdf-download-grid">

@@ -40,7 +40,6 @@ $pageKeywords = 'research opportunities, AI research, ML research, faculty profi
             <h2 class="content-card-title">
               <i class="fa-solid fa-microscope" aria-hidden="true"></i> RESEARCH AND INNOVATION COORDINATOR
             </h2>
-            <span class="content-card-badge">R&amp;I Cell</span>
           </div>
 
           <div class="hod-profile-layout">

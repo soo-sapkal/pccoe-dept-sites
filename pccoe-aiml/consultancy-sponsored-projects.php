@@ -40,7 +40,6 @@ $pageKeywords = 'consultancy projects, sponsored research, AI ML research, indus
             <h2 class="content-card-title">
               <i class="fa-solid fa-briefcase" aria-hidden="true"></i> CONSULTANCY PROJECT
             </h2>
-            <span class="content-card-badge">Total Rs. 1,45,455/-</span>
           </div>
 
           <div class="table-responsive syllabus-batch-table-wrap">
