@@ -34,7 +34,7 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
 <?php include __DIR__ . '/partials/sidebar.php'; ?>
       </aside>
 
-      <article id="article-start" tabindex="-1" class="col-lg-9 col-md-8 page-article">
+      <article id="article-start" tabindex="-1" class="col-lg-9 col-md-8 page-article ach-achievements-page">
 
         <!-- Preserved commented Highlighted Achievements marquee from source stud-achievements:
         <h5><u>Highlighted Achievements</u></h5>
@@ -70,17 +70,8 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
             <span class="content-card-badge">2025-26</span>
           </div>
 
-          <div class="aiml-table-toolbar">
-            <div class="input-group input-group-sm" style="max-width: 320px;">
-              <span class="input-group-text"><i class="fa-solid fa-magnifying-glass"></i></span>
-              <input type="search" class="form-control" placeholder="Filter 2025-26 achievements..."
-                aria-label="Filter 2025-26 achievements" data-table-filter="#ach2526Table">
-            </div>
-            <span class="small text-muted fw-semibold" data-table-count="#ach2526Table">10 entries</span>
-          </div>
-
-          <div class="syllabus-batch-table-wrap">
-            <table class="syllabus-batch-table" id="ach2526Table">
+          <div class="table-responsive syllabus-batch-table-wrap">
+            <table class="table align-middle syllabus-batch-table ipr-sr-table" id="ach2526Table">
               <thead>
                 <tr>
                   <th>Sr. No</th>
@@ -95,7 +86,6 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
               <tbody id="ach2526Body"></tbody>
             </table>
           </div>
-          <p class="small text-muted mt-2 mb-0 d-none" data-table-empty="#ach2526Table">No matching records found.</p>
         </section>
 
         <!-- Table 2: Extraordinary Achievements 2024-25 -->
@@ -107,17 +97,8 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
             <span class="content-card-badge">2024-25</span>
           </div>
 
-          <div class="aiml-table-toolbar">
-            <div class="input-group input-group-sm" style="max-width: 320px;">
-              <span class="input-group-text"><i class="fa-solid fa-magnifying-glass"></i></span>
-              <input type="search" class="form-control" placeholder="Filter 2024-25 achievements..."
-                aria-label="Filter 2024-25 achievements" data-table-filter="#ach2425Table">
-            </div>
-            <span class="small text-muted fw-semibold" data-table-count="#ach2425Table">27 entries</span>
-          </div>
-
-          <div class="syllabus-batch-table-wrap">
-            <table class="syllabus-batch-table" id="ach2425Table">
+          <div class="table-responsive syllabus-batch-table-wrap">
+            <table class="table align-middle syllabus-batch-table ipr-sr-table" id="ach2425Table">
               <thead>
                 <tr>
                   <th>Sr. No</th>
@@ -131,7 +112,6 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
               <tbody id="ach2425Body"></tbody>
             </table>
           </div>
-          <p class="small text-muted mt-2 mb-0 d-none" data-table-empty="#ach2425Table">No matching records found.</p>
         </section>
 
         <!-- Table 3: Third Year -->
@@ -143,17 +123,8 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
             <span class="content-card-badge">TY B.Tech</span>
           </div>
 
-          <div class="aiml-table-toolbar">
-            <div class="input-group input-group-sm" style="max-width: 320px;">
-              <span class="input-group-text"><i class="fa-solid fa-magnifying-glass"></i></span>
-              <input type="search" class="form-control" placeholder="Filter Third Year achievements..."
-                aria-label="Filter Third Year achievements" data-table-filter="#achTyTable">
-            </div>
-            <span class="small text-muted fw-semibold" data-table-count="#achTyTable">9 entries</span>
-          </div>
-
-          <div class="syllabus-batch-table-wrap">
-            <table class="syllabus-batch-table" id="achTyTable">
+          <div class="table-responsive syllabus-batch-table-wrap">
+            <table class="table align-middle syllabus-batch-table ipr-sr-table" id="achTyTable">
               <thead>
                 <tr>
                   <th>Sr. No</th>
@@ -166,7 +137,6 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
               <tbody id="achTyBody"></tbody>
             </table>
           </div>
-          <p class="small text-muted mt-2 mb-0 d-none" data-table-empty="#achTyTable">No matching records found.</p>
         </section>
 
         <!-- Table 4: Second Year -->
@@ -178,17 +148,8 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
             <span class="content-card-badge">SY B.Tech</span>
           </div>
 
-          <div class="aiml-table-toolbar">
-            <div class="input-group input-group-sm" style="max-width: 320px;">
-              <span class="input-group-text"><i class="fa-solid fa-magnifying-glass"></i></span>
-              <input type="search" class="form-control" placeholder="Filter Second Year achievements..."
-                aria-label="Filter Second Year achievements" data-table-filter="#achSyTable">
-            </div>
-            <span class="small text-muted fw-semibold" data-table-count="#achSyTable">10 entries</span>
-          </div>
-
-          <div class="syllabus-batch-table-wrap">
-            <table class="syllabus-batch-table" id="achSyTable">
+          <div class="table-responsive syllabus-batch-table-wrap">
+            <table class="table align-middle syllabus-batch-table ipr-sr-table" id="achSyTable">
               <thead>
                 <tr>
                   <th>Sr. No</th>
@@ -201,7 +162,6 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
               <tbody id="achSyBody"></tbody>
             </table>
           </div>
-          <p class="small text-muted mt-2 mb-0 d-none" data-table-empty="#achSyTable">No matching records found.</p>
         </section>
 
       </article>
@@ -549,8 +509,10 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
             "assets/images/Student%20Achievements/atharva-joshi-best-speaker-03.webp"
           ],
           html: `
-            <div class="ratio ratio-16x9 mb-3" style="max-width: 560px;">
-              <iframe src="https://youtube.com/embed/UntanPU7tfk" title="Best Speaker Prose and Code - Atharva Joshi" allowfullscreen loading="lazy"></iframe>
+            <div class="ratio ratio-16x9 mb-3 w-100 rounded overflow-hidden shadow-sm border" style="max-width: 640px;">
+              <iframe src="https://www.youtube.com/embed/UntanPU7tfk" title="Best Speaker Prose and Code - Atharva Joshi"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy" style="border: 0;"></iframe>
             </div>
             <p class="mb-0" style="text-align: justify;">
               <b>Atharva Joshi</b> from <b>T.Y.B.Tech of CSE (AI &amp; ML) department</b> secured <b>1st Prize and a Cash Prize of Rs 5000/- in the Best Speaker competition</b> held by <b>Josh Software via Prose and Code</b> at <b>PCET/PCU/University level</b> for the topic <b>"MASTERING THE ART OF LEADERSHIP"</b>.

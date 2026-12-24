@@ -30,6 +30,23 @@
               <a href="mailto:head.cse@pccoepune.org">head.cse@pccoepune.org</a>
             </li>
           </ul>
+          <div class="footer-social-group mt-3" aria-label="PCCOE Social Media Links">
+            <a href="https://www.facebook.com/pages/PCCOE/725095680876531" target="_blank" rel="noopener noreferrer"
+              class="footer-social-link" title="Facebook" aria-label="PCCOE Facebook"><i
+                class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="https://www.linkedin.com/company/pccoe-pune?trk=biz-companies-cym" target="_blank"
+              rel="noopener noreferrer" class="footer-social-link" title="LinkedIn" aria-label="PCCOE LinkedIn"><i
+                class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+            <a href="https://twitter.com/pccoe_pune" target="_blank" rel="noopener noreferrer"
+              class="footer-social-link" title="X (Twitter)" aria-label="PCCOE Twitter"><i
+                class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+            <a href="https://www.instagram.com/pccoepune/" target="_blank" rel="noopener noreferrer"
+              class="footer-social-link" title="Instagram" aria-label="PCCOE Instagram"><i
+                class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+            <a href="https://www.youtube.com/channel/UCQiPDETOiteTLmAvvPk1WjA" target="_blank"
+              rel="noopener noreferrer" class="footer-social-link" title="YouTube" aria-label="PCCOE YouTube"><i
+                class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+          </div>
         </div>
 
         <!-- Column 2: Important Links -->
@@ -106,6 +123,30 @@
     </div>
   </div>
 </footer>
+
+<!-- Sticky Right-Side Quick Access Bar -->
+<aside class="pccoe-quick-access-bar" aria-label="Quick Access Bar">
+  <a href="https://www.facebook.com/pages/PCCOE/725095680876531" target="_blank" rel="noopener noreferrer"
+    class="quick-access-link facebook" title="Facebook" aria-label="PCCOE Facebook">
+    <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+  </a>
+  <a href="https://www.linkedin.com/company/pccoe-pune?trk=biz-companies-cym" target="_blank"
+    rel="noopener noreferrer" class="quick-access-link linkedin" title="LinkedIn" aria-label="PCCOE LinkedIn">
+    <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+  </a>
+  <a href="https://twitter.com/pccoe_pune" target="_blank" rel="noopener noreferrer"
+    class="quick-access-link twitter" title="X (Twitter)" aria-label="PCCOE Twitter">
+    <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+  </a>
+  <a href="https://www.instagram.com/pccoepune/" target="_blank" rel="noopener noreferrer"
+    class="quick-access-link instagram" title="Instagram" aria-label="PCCOE Instagram">
+    <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+  </a>
+  <a href="https://www.youtube.com/channel/UCQiPDETOiteTLmAvvPk1WjA" target="_blank" rel="noopener noreferrer"
+    class="quick-access-link youtube" title="YouTube" aria-label="PCCOE YouTube">
+    <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+  </a>
+</aside>
 
 <!-- Back to Top Button -->
 <button type="button" class="back-to-top-btn" id="backToTop" title="Back to top" aria-label="Back to top">

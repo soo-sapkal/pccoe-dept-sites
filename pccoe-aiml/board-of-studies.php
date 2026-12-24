@@ -44,15 +44,6 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
             </h2>
           </div>
 
-          <div class="aiml-table-toolbar">
-            <div class="input-group aiml-table-search">
-              <span class="input-group-text bg-white border-end-0 text-muted"><i class="fa-solid fa-magnifying-glass"></i></span>
-              <input type="search" id="bosSearchInput" class="form-control border-start-0 ps-0"
-                placeholder="Search BoS member by name, role, or organization..." aria-label="Search BoS members">
-            </div>
-            <span class="table-count-pill" id="bosCountBadge">Showing <span class="text-primary fw-bold">22</span> of 22 Members</span>
-          </div>
-
           <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3" id="bosCardsGrid">
 
             <div class="col bos-member-card-item">
@@ -355,19 +346,6 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
   </main>
 
 <?php include __DIR__ . '/partials/footer.php'; ?>
-  <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      if (window.PCCOE_UI) {
-        window.PCCOE_UI.bindSearchFilter({
-          inputSelector: '#bosSearchInput',
-          itemSelector: '.bos-member-card-item',
-          emptySelector: '#bosEmptyMsg',
-          countSelector: '#bosCountBadge',
-          totalLabel: 'Members'
-        });
-      }
-    });
-  </script>
 </body>
 
 </html>

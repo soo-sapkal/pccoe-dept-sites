@@ -50,7 +50,6 @@ $pageKeywords = 'Academic Calendar PCCOE, CSE AI ML academic calendar, 2025-26 c
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">Academic Calendar 2025-26</span>
-                  <span class="pdf-meta">Click Here to View / Download</span>
                 </div>
               </div>
               <span class="pdf-download-btn" aria-label="Open PDF"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
@@ -62,7 +61,6 @@ $pageKeywords = 'Academic Calendar PCCOE, CSE AI ML academic calendar, 2025-26 c
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">Academic Calendar 2024-25</span>
-                  <span class="pdf-meta">SY, TY, Final Year B.Tech &amp; B.Voc (Sem-I)</span>
                 </div>
               </div>
               <span class="pdf-download-btn" aria-label="Open PDF"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
@@ -74,7 +72,6 @@ $pageKeywords = 'Academic Calendar PCCOE, CSE AI ML academic calendar, 2025-26 c
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">Academic Calendar 2023-24</span>
-                  <span class="pdf-meta">Click Here to View / Download</span>
                 </div>
               </div>
               <span class="pdf-download-btn" aria-label="Open PDF"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
@@ -86,7 +83,6 @@ $pageKeywords = 'Academic Calendar PCCOE, CSE AI ML academic calendar, 2025-26 c
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">Event Calender for the Department 2023-24</span>
-                  <span class="pdf-meta">Department Event Timeline</span>
                 </div>
               </div>
               <span class="pdf-download-btn" aria-label="Open PDF"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>

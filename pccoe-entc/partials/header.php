@@ -92,7 +92,7 @@ $activePage = $currentPage ?? current_page();
 
       <!-- Center Identity Text & Accreditation -->
       <div class="brand-text-center">
-        <div class="trust-title">PIMPRI CHINCHWAD EDUCATION TRUST'S</div>
+        <div class="trust-title">PIMPRI CHINCHWAD EDUCATION TRUST's</div>
         <h1 class="college-name">PIMPRI CHINCHWAD COLLEGE OF ENGINEERING</h1>
         <h2 class="dept-title-text">
           <span>DEPARTMENT OF <span class="dept-highlight-name">ELECTRONICS AND TELECOMMUNICATION
@@ -102,28 +102,19 @@ $activePage = $currentPage ?? current_page();
         <!-- Accreditation Ribbon -->
         <div class="accreditation-ribbon">
           <span class="accreditation-item">
-            <i class="fa-solid fa-award"></i>
             <strong>NBA</strong> Accredited
           </span>
           <span class="accreditation-sep">&bull;</span>
           <span class="accreditation-item">
-            <i class="fa-solid fa-star"></i>
-            <strong>NAAC</strong> Accredited with <strong>'A'</strong> Grade
+            <strong>NAAC</strong> A Grade
           </span>
           <span class="accreditation-sep">&bull;</span>
           <span class="accreditation-item">
-            <i class="fa-solid fa-building-columns"></i>
-            An <strong>Autonomous</strong> Institute
+            Autonomous Institute
           </span>
           <span class="accreditation-sep">&bull;</span>
           <span class="accreditation-item">
-            <i class="fa-solid fa-check-double"></i>
-            <strong>AICTE</strong> Approved
-          </span>
-          <span class="accreditation-sep">&bull;</span>
-          <span class="accreditation-item">
-            <i class="fa-solid fa-university"></i>
-            Permanently Affiliated to <strong>SPPU</strong>, Pune
+            AICTE Approved
           </span>
         </div>
       </div>

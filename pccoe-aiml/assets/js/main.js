@@ -17,7 +17,6 @@ function initPortalInteractions() {
   initImageFallbacks();
   initPageTransitions();
   initLightbox();
-  initTableFilters();
   initContactForm();
 }
 
@@ -620,49 +619,7 @@ function initLightbox() {
 }
 
 /* ==========================================================================
-   13. GENERIC TABLE SEARCH & YEAR FILTER ([data-table-filter])
-   ========================================================================== */
-function initTableFilters() {
-  document.querySelectorAll('[data-table-filter]').forEach(input => {
-    const targetSelector = input.getAttribute('data-table-filter');
-    const table = document.querySelector(targetSelector);
-    if (!table) return;
-
-    const countEl = document.querySelector(`[data-table-count="${targetSelector}"]`);
-    const emptyEl = document.querySelector(`[data-table-empty="${targetSelector}"]`);
-    const yearSelect = document.querySelector(`[data-table-year="${targetSelector}"]`);
-    const rows = Array.from(table.querySelectorAll('tbody tr'));
-
-    function applyFilter() {
-      const q = input.value.toLowerCase().trim();
-      const y = yearSelect ? yearSelect.value.toLowerCase().trim() : '';
-      let visible = 0;
-
-      rows.forEach(row => {
-        const text = row.textContent.toLowerCase();
-        const rowYear = (row.getAttribute('data-year') || text).toLowerCase();
-        const matchQuery = !q || text.includes(q);
-        const matchYear = !y || y === 'all' || rowYear.includes(y);
-        const show = matchQuery && matchYear;
-        row.style.display = show ? '' : 'none';
-        if (show) visible++;
-      });
-
-      if (countEl) countEl.textContent = `Showing ${visible} of ${rows.length}`;
-      if (emptyEl) {
-        emptyEl.classList.toggle('d-none', visible !== 0);
-        emptyEl.style.display = visible === 0 ? 'block' : 'none';
-      }
-    }
-
-    input.addEventListener('input', applyFilter);
-    if (yearSelect) yearSelect.addEventListener('change', applyFilter);
-    applyFilter();
-  });
-}
-
-/* ==========================================================================
-   14. CONTACT FORM PHP-READY HANDLER (#contact-form)
+   13. CONTACT FORM PHP-READY HANDLER (#contact-form)
    ========================================================================== */
 function initContactForm() {
   const form = document.getElementById('contact-form');
@@ -727,31 +684,11 @@ window.PCCOE_UI = {
     if (collapseBtn) {
       collapseBtn.addEventListener('click', () => {
         container.querySelectorAll('.faculty-accordion-item').forEach(item => {
-          item.classList.remove('open');
-          const btn = item.querySelector('.faculty-accordion-header');
-          if (btn) btn.setAttribute('aria-expanded', 'false');
-        });
+        item.classList.remove('open');
+        const btn = item.querySelector('.faculty-accordion-header');
+        if (btn) btn.setAttribute('aria-expanded', 'false');
       });
-    }
-  },
-
-  bindSearchFilter({ inputSelector, itemSelector, emptySelector, countSelector, totalLabel = 'Items' }) {
-    const input = document.querySelector(inputSelector);
-    if (!input) return;
-    const items = Array.from(document.querySelectorAll(itemSelector));
-    const emptyEl = emptySelector ? document.querySelector(emptySelector) : null;
-    const countEl = countSelector ? document.querySelector(countSelector) : null;
-
-    input.addEventListener('input', () => {
-      const q = input.value.toLowerCase().trim();
-      let visible = 0;
-      items.forEach(el => {
-        const match = !q || el.textContent.toLowerCase().includes(q);
-        el.style.display = match ? '' : 'none';
-        if (match) visible++;
-      });
-      if (emptyEl) emptyEl.style.display = visible === 0 ? 'block' : 'none';
-      if (countEl) countEl.innerHTML = `Showing <span class="text-primary fw-bold">${visible}</span> of ${items.length} ${totalLabel}`;
     });
+  }
   }
 };

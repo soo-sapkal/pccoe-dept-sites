@@ -96,7 +96,7 @@ $pageKeywords = 'NVIDIA AI DL Embedded Lab, Jetson Nano PCCOE, NVIDIA DLI certif
           </div>
 
           <div class="table-responsive syllabus-batch-table-wrap mb-4">
-            <table class="table table-hover align-middle syllabus-batch-table">
+            <table class="table align-middle syllabus-batch-table">
               <thead>
                 <tr>
                   <th>Student Name</th>

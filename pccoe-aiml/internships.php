@@ -154,16 +154,8 @@ $pageKeywords = 'AI ML internships, industry training, placement statistics, PCC
             <!-- Batch 2027 -->
             <div class="tab-pane fade show active" id="panel-int-2027" role="tabpanel" aria-labelledby="tab-int-2027">
               <h3 class="h6 fw-bold text-uppercase mb-3" style="color: var(--pccoe-navy-darkest);">Internship Offers - Batch 2027</h3>
-              <div class="aiml-table-toolbar">
-                <div class="input-group aiml-table-search">
-                  <span class="input-group-text bg-white border-end-0 text-muted"><i class="fa-solid fa-magnifying-glass"></i></span>
-                  <input type="search" class="form-control border-start-0 ps-0" data-table-filter="#internshipTable2027"
-                    placeholder="Filter Batch 2027 offers by industry or stipend..." aria-label="Search Batch 2027 internships">
-                </div>
-                <span class="table-count-pill" data-table-count="#internshipTable2027">Showing 11 of 11</span>
-              </div>
               <div class="table-responsive syllabus-batch-table-wrap">
-                <table class="table table-hover align-middle syllabus-batch-table" id="internshipTable2027">
+                <table class="table align-middle syllabus-batch-table ipr-sr-table" id="internshipTable2027">
                   <thead>
                     <tr>
                       <th>S.N.</th>
@@ -187,22 +179,13 @@ $pageKeywords = 'AI ML internships, industry training, placement statistics, PCC
                   </tbody>
                 </table>
               </div>
-              <p class="text-center text-muted py-3 mb-0" data-table-empty="#internshipTable2027" style="display: none;">No matching offers found.</p>
             </div>
 
             <!-- Batch 2026 -->
             <div class="tab-pane fade" id="panel-int-2026" role="tabpanel" aria-labelledby="tab-int-2026">
               <h3 class="h6 fw-bold text-uppercase mb-3" style="color: var(--pccoe-navy-darkest);">Internship Offers - Batch 2026</h3>
-              <div class="aiml-table-toolbar">
-                <div class="input-group aiml-table-search">
-                  <span class="input-group-text bg-white border-end-0 text-muted"><i class="fa-solid fa-magnifying-glass"></i></span>
-                  <input type="search" class="form-control border-start-0 ps-0" data-table-filter="#internshipTable2026"
-                    placeholder="Filter Batch 2026 offers by industry or stipend..." aria-label="Search Batch 2026 internships">
-                </div>
-                <span class="table-count-pill" data-table-count="#internshipTable2026">Showing 13 of 13</span>
-              </div>
               <div class="table-responsive syllabus-batch-table-wrap">
-                <table class="table table-hover align-middle syllabus-batch-table" id="internshipTable2026">
+                <table class="table align-middle syllabus-batch-table ipr-sr-table" id="internshipTable2026">
                   <thead>
                     <tr>
                       <th>S.N.</th>
@@ -228,22 +211,13 @@ $pageKeywords = 'AI ML internships, industry training, placement statistics, PCC
                   </tbody>
                 </table>
               </div>
-              <p class="text-center text-muted py-3 mb-0" data-table-empty="#internshipTable2026" style="display: none;">No matching offers found.</p>
             </div>
 
             <!-- Batch 2025 -->
             <div class="tab-pane fade" id="panel-int-2025" role="tabpanel" aria-labelledby="tab-int-2025">
               <h3 class="h6 fw-bold text-uppercase mb-3" style="color: var(--pccoe-navy-darkest);">Internship Offers - Batch 2025</h3>
-              <div class="aiml-table-toolbar">
-                <div class="input-group aiml-table-search">
-                  <span class="input-group-text bg-white border-end-0 text-muted"><i class="fa-solid fa-magnifying-glass"></i></span>
-                  <input type="search" class="form-control border-start-0 ps-0" data-table-filter="#internshipTable2025"
-                    placeholder="Filter Batch 2025 offers by industry or stipend..." aria-label="Search Batch 2025 internships">
-                </div>
-                <span class="table-count-pill" data-table-count="#internshipTable2025">Showing 17 of 17</span>
-              </div>
               <div class="table-responsive syllabus-batch-table-wrap">
-                <table class="table table-hover align-middle syllabus-batch-table" id="internshipTable2025">
+                <table class="table align-middle syllabus-batch-table ipr-sr-table" id="internshipTable2025">
                   <thead>
                     <tr>
                       <th>S.N.</th>
@@ -273,7 +247,6 @@ $pageKeywords = 'AI ML internships, industry training, placement statistics, PCC
                   </tbody>
                 </table>
               </div>
-              <p class="text-center text-muted py-3 mb-0" data-table-empty="#internshipTable2025" style="display: none;">No matching offers found.</p>
             </div>
 
           </div>

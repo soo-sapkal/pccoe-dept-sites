@@ -137,9 +137,11 @@ $pageKeywords = 'Teaching Learning AI ML, MDM Generative AI, Open Elective AI fo
                     <!-- Preserved commented video tag from source:
                     <video controls><source src="https://drive.google.com/file/d/1bOxVUDSTSJLFncoYryrCIoh5dMjLOjD-/view" type="video/mp4"></video>
                     -->
-                    <div class="ratio ratio-16x9 rounded overflow-hidden shadow-sm border">
+                    <div class="course-video ratio ratio-16x9 rounded overflow-hidden shadow-sm border">
                       <iframe src="https://drive.google.com/file/d/1bOxVUDSTSJLFncoYryrCIoh5dMjLOjD-/preview"
-                        title="MDM Generative AI Course Overview" loading="lazy" allowfullscreen></iframe>
+                        title="MDM Generative AI Course Overview" loading="lazy"
+                        allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                     </div>
                   </div>
                 </div>
@@ -167,9 +169,11 @@ $pageKeywords = 'Teaching Learning AI ML, MDM Generative AI, Open Elective AI fo
                     </ul>
                   </div>
                   <div class="col-lg-5">
-                    <div class="ratio ratio-16x9 rounded overflow-hidden shadow-sm border">
+                    <div class="course-video ratio ratio-16x9 rounded overflow-hidden shadow-sm border">
                       <iframe src="https://drive.google.com/file/d/1L6EWJkRIITEqWnPU951cJZHP68sU4K0B/preview"
-                        title="Open Elective AI for Financial Modeling Overview" loading="lazy" allowfullscreen></iframe>
+                        title="Open Elective AI for Financial Modeling Overview" loading="lazy"
+                        allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                     </div>
                   </div>
                 </div>

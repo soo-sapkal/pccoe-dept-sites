@@ -226,17 +226,8 @@ $extraHead = '<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/d
               <i class="fa-solid fa-chevron-down accordion-chevron"></i>
             </button>
             <div class="faculty-accordion-body">
-              <div class="aiml-table-toolbar">
-                <div class="input-group aiml-table-search">
-                  <span class="input-group-text bg-white border-end-0 text-muted"><i class="fa-solid fa-magnifying-glass"></i></span>
-                  <input type="search" class="form-control border-start-0 ps-0" data-table-filter="#dabTable"
-                    placeholder="Search DAB member by name, organization, or role..." aria-label="Search DAB members">
-                </div>
-                <span class="table-count-pill" data-table-count="#dabTable">Showing 13 of 13</span>
-              </div>
-
               <div class="table-responsive dab-table-wrap">
-                <table class="table table-hover align-middle dab-table" id="dabTable">
+                <table class="table align-middle dab-table" id="dabTable">
                   <thead>
                     <tr>
                       <th>Name of the Member</th>
@@ -299,7 +290,6 @@ $extraHead = '<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/d
                   </tbody>
                 </table>
               </div>
-              <p class="text-center text-muted py-3 mb-0" data-table-empty="#dabTable" style="display: none;">No matching DAB members found.</p>
             </div>
           </div>
 

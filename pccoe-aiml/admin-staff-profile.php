@@ -35,7 +35,7 @@ $pageKeywords = 'admin staff, lab assistants, PCCOE CSE AI ML, technical support
       </aside>
 
       <article id="article-start" tabindex="-1" class="col-lg-9 col-md-8 page-article">
-        <section class="content-card">
+        <section class="content-card admin-staff-section">
           <div class="content-card-header">
             <h2 class="content-card-title">
               <i class="fa-solid fa-users-gear" aria-hidden="true"></i> Admin Staff

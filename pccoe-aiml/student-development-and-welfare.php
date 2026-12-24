@@ -489,8 +489,7 @@ $pageKeywords = 'student development welfare, PCCOE AI ML, career guidance, GATE
                 <div class="profile-photo-wrap">
                   <img class="profile-photo" src="assets/images/anuradha-thakare.webp" alt="Prof. Dr. Anuradha Thakare">
                 </div>
-                <h3 class="faculty-card-name">Prof. Dr. Anuradha Thakare</h3>
-                <p class="faculty-card-desig mb-0">SDW Advisor</p>
+                <h3 class="faculty-card-name mb-0">Prof. Dr. Anuradha Thakare</h3>
               </article>
             </div>
             <div class="col-md-4 col-sm-6">
@@ -498,8 +497,7 @@ $pageKeywords = 'student development welfare, PCCOE AI ML, career guidance, GATE
                 <div class="profile-photo-wrap">
                   <img class="profile-photo" src="assets/images/Student%20Development%20%26%20Welfare/sonal-gore.webp" alt="Dr. Sonal Gore">
                 </div>
-                <h3 class="faculty-card-name">Dr. Sonal Gore</h3>
-                <p class="faculty-card-desig mb-0">SDW Advisor</p>
+                <h3 class="faculty-card-name mb-0">Dr. Sonal Gore</h3>
               </article>
             </div>
             <div class="col-md-4 col-sm-6">
@@ -507,8 +505,7 @@ $pageKeywords = 'student development welfare, PCCOE AI ML, career guidance, GATE
                 <div class="profile-photo-wrap">
                   <img class="profile-photo" src="assets/images/pallavi-v-dhade.webp" alt="Prof. Pallavi Dhade">
                 </div>
-                <h3 class="faculty-card-name">Prof. Pallavi Dhade</h3>
-                <p class="faculty-card-desig mb-0">SDW Advisor</p>
+                <h3 class="faculty-card-name mb-0">Prof. Pallavi Dhade</h3>
               </article>
             </div>
           </div>

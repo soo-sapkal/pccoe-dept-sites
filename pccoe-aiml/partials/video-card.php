@@ -37,26 +37,32 @@
     <i class="fa-solid fa-video text-warning" aria-hidden="true"></i> <b>Video Section</b>
   </h6>
   <div class="card-body p-3">
-    <div class="aiml-video-item">
-      <div class="ratio ratio-16x9 rounded overflow-hidden shadow-sm">
+    <div class="aiml-video-item card border shadow-xs">
+      <div class="ratio ratio-16x9 aiml-video-frame">
         <iframe src="https://drive.google.com/file/d/1_IItQfIKuRyARV58DSNJiU2TV9LfFAt2/preview"
-          title="ARTIMAS 2024" loading="lazy" allowfullscreen></iframe>
+          title="ARTIMAS 2024" loading="lazy" allow="autoplay; encrypted-media; fullscreen"
+          referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
       </div>
-      <a href="https://drive.google.com/file/d/1_IItQfIKuRyARV58DSNJiU2TV9LfFAt2/view?usp=drive_link"
-        target="_blank" rel="noopener noreferrer" class="aiml-video-link">
-        <i class="fa-solid fa-play-circle" aria-hidden="true"></i> ARTIMAS 2024
-      </a>
+      <div class="card-body py-2 px-3 text-center">
+        <a href="https://drive.google.com/file/d/1_IItQfIKuRyARV58DSNJiU2TV9LfFAt2/view?usp=drive_link"
+          target="_blank" rel="noopener noreferrer" class="aiml-video-link">
+          <i class="fa-solid fa-play-circle" aria-hidden="true"></i> ARTIMAS 2024
+        </a>
+      </div>
     </div>
 
-    <div class="aiml-video-item">
-      <div class="ratio ratio-16x9 rounded overflow-hidden shadow-sm">
+    <div class="aiml-video-item card border shadow-xs">
+      <div class="ratio ratio-16x9 aiml-video-frame">
         <iframe src="https://drive.google.com/file/d/17Te-rBdNtFqrdw_ik_OVaphNV9ySGe3A/preview"
-          title="ARTIMAS 2023" loading="lazy" allowfullscreen></iframe>
+          title="ARTIMAS 2023" loading="lazy" allow="autoplay; encrypted-media; fullscreen"
+          referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
       </div>
-      <a href="https://drive.google.com/file/d/17Te-rBdNtFqrdw_ik_OVaphNV9ySGe3A/view?usp=drivesdk"
-        target="_blank" rel="noopener noreferrer" class="aiml-video-link">
-        <i class="fa-solid fa-play-circle" aria-hidden="true"></i> ARTIMAS 2023
-      </a>
+      <div class="card-body py-2 px-3 text-center">
+        <a href="https://drive.google.com/file/d/17Te-rBdNtFqrdw_ik_OVaphNV9ySGe3A/view?usp=drivesdk"
+          target="_blank" rel="noopener noreferrer" class="aiml-video-link">
+          <i class="fa-solid fa-play-circle" aria-hidden="true"></i> ARTIMAS 2023
+        </a>
+      </div>
     </div>
 
     <!-- <a href="https://www.youtube.com/embed/eYlLB8Pz87s" target="_blank">

@@ -42,17 +42,8 @@ $pageKeywords = 'AI book publications, machine learning research, Dr. Anuradha T
             </h2>
           </div>
 
-          <div class="aiml-table-toolbar">
-            <div class="input-group aiml-table-search">
-              <span class="input-group-text bg-white border-end-0 text-muted"><i class="fa-solid fa-magnifying-glass"></i></span>
-              <input type="search" class="form-control border-start-0 ps-0" data-table-filter="#booksTable"
-                placeholder="Search by book title, publisher, year, or author..." aria-label="Search book publications">
-            </div>
-            <span class="table-count-pill" data-table-count="#booksTable">Showing 7 of 7</span>
-          </div>
-
           <div class="table-responsive syllabus-batch-table-wrap">
-            <table class="table table-hover align-middle syllabus-batch-table" id="booksTable">
+            <table class="table align-middle books-table" id="booksTable">
               <thead>
                 <tr>
                   <th>Title</th>
@@ -63,51 +54,50 @@ $pageKeywords = 'AI book publications, machine learning research, Dr. Anuradha T
               </thead>
               <tbody>
                 <tr>
-                  <td data-label="Title" class="fw-semibold" style="color: var(--pccoe-navy-darkest);">Nature Inspired Methods for Smart Healthcare Systems and Medical Data (Edited Book)</td>
-                  <td data-label="Publication Date" class="text-nowrap">December 2023</td>
+                  <td data-label="Title">Nature Inspired Methods for Smart Healthcare Systems and Medical Data (Edited Book)</td>
+                  <td data-label="Publication Date">December 2023</td>
                   <td data-label="Publisher">Springer Publication</td>
                   <td data-label="Status">Dr. Anuradha Thakare</td>
                 </tr>
                 <tr>
-                  <td data-label="Title" class="fw-semibold" style="color: var(--pccoe-navy-darkest);">Artificial Intelligence Applications and Reconfigurable Architectures (Edited Book)</td>
-                  <td data-label="Publication Date" class="text-nowrap">2023/01/31</td>
+                  <td data-label="Title">Artificial Intelligence Applications and Reconfigurable Architectures (Edited Book)</td>
+                  <td data-label="Publication Date">2023/01/31</td>
                   <td data-label="Publisher">Scrivener - Wiley Publication</td>
                   <td data-label="Status">Dr. Anuradha Thakare</td>
                 </tr>
                 <tr>
-                  <td data-label="Title" class="fw-semibold" style="color: var(--pccoe-navy-darkest);">Object Detection by Stereo Vision Images (Edited Book)</td>
-                  <td data-label="Publication Date" class="text-nowrap">2022/08/15</td>
+                  <td data-label="Title">Object Detection by Stereo Vision Images (Edited Book)</td>
+                  <td data-label="Publication Date">2022/08/15</td>
                   <td data-label="Publisher">Scrivener - Wiley Publication</td>
                   <td data-label="Status">Dr. Anuradha Thakare</td>
                 </tr>
                 <tr>
-                  <td data-label="Title" class="fw-semibold" style="color: var(--pccoe-navy-darkest);">Hybrid Intelligent Systems for Information Retrieval (Authored Book)</td>
-                  <td data-label="Publication Date" class="text-nowrap">2022</td>
+                  <td data-label="Title">Hybrid Intelligent Systems for Information Retrieval (Authored Book)</td>
+                  <td data-label="Publication Date">2022</td>
                   <td data-label="Publisher">Taylor &amp; Francis/CRC Press</td>
                   <td data-label="Status">Dr. Anuradha Thakare</td>
                 </tr>
                 <tr>
-                  <td data-label="Title" class="fw-semibold" style="color: var(--pccoe-navy-darkest);">Energy Optimization Protocol Design for Sensor Networks in IoT Domains (Authored Book)</td>
-                  <td data-label="Publication Date" class="text-nowrap">2022/8/4</td>
+                  <td data-label="Title">Energy Optimization Protocol Design for Sensor Networks in IoT Domains (Authored Book)</td>
+                  <td data-label="Publication Date">2022/8/4</td>
                   <td data-label="Publisher">CRC Press</td>
                   <td data-label="Status">Dr. Anuradha Thakare</td>
                 </tr>
                 <tr>
-                  <td data-label="Title" class="fw-semibold" style="color: var(--pccoe-navy-darkest);">Fundamentals of Data Science (Authored Book)</td>
-                  <td data-label="Publication Date" class="text-nowrap">2021/9/26</td>
+                  <td data-label="Title">Fundamentals of Data Science (Authored Book)</td>
+                  <td data-label="Publication Date">2021/9/26</td>
                   <td data-label="Publisher">Chapman and Hall/CRC</td>
                   <td data-label="Status">Dr. Anuradha Thakare</td>
                 </tr>
                 <tr>
-                  <td data-label="Title" class="fw-semibold" style="color: var(--pccoe-navy-darkest);">Handbook of Research on Applied Intelligence for Health and Clinical Informatics (Edited Book)</td>
-                  <td data-label="Publication Date" class="text-nowrap">2021/10/22</td>
+                  <td data-label="Title">Handbook of Research on Applied Intelligence for Health and Clinical Informatics (Edited Book)</td>
+                  <td data-label="Publication Date">2021/10/22</td>
                   <td data-label="Publisher">IGI Global</td>
                   <td data-label="Status">Dr. Anuradha Thakare</td>
                 </tr>
               </tbody>
             </table>
           </div>
-          <p class="text-center text-muted py-3 mb-0" data-table-empty="#booksTable" style="display: none;">No matching book publications found.</p>
 
           <!-- Preserved commented-out publication stats & duplicate faculty publication accordions from source book-publication:
           - https://aiml.pccoepune.com/assets/images/Research/Publications/publicationstats.png (Scopus: 245+, Google Scholar: 425+)

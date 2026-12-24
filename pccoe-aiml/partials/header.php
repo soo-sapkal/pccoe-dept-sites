@@ -17,21 +17,6 @@
           <i class="fa-solid fa-envelope" aria-hidden="true"></i>
           <a href="mailto:pccoeadmin@gmail.com" title="Email PCCOE Admissions">pccoeadmin@gmail.com</a>
         </div>
-        <div class="top-social-group">
-          <a href="https://www.facebook.com/pages/PCCOE/725095680876531" target="_blank" rel="noopener noreferrer"
-            class="top-social-link" title="Facebook" aria-label="PCCOE Facebook"><i
-              class="fa-brands fa-facebook-f"></i></a>
-          <a href="https://www.linkedin.com/company/pccoe-pune?trk=biz-companies-cym" target="_blank"
-            rel="noopener noreferrer" class="top-social-link" title="LinkedIn" aria-label="PCCOE LinkedIn"><i
-              class="fa-brands fa-linkedin-in"></i></a>
-          <a href="https://twitter.com/pccoe_pune" target="_blank" rel="noopener noreferrer" class="top-social-link"
-            title="X (Twitter)" aria-label="PCCOE Twitter"><i class="fa-brands fa-x-twitter"></i></a>
-          <a href="https://www.instagram.com/pccoepune/" target="_blank" rel="noopener noreferrer"
-            class="top-social-link" title="Instagram" aria-label="PCCOE Instagram"><i
-              class="fa-brands fa-instagram"></i></a>
-          <a href="https://www.youtube.com/channel/UCQiPDETOiteTLmAvvPk1WjA" target="_blank" rel="noopener noreferrer"
-            class="top-social-link" title="YouTube" aria-label="PCCOE YouTube"><i class="fa-brands fa-youtube"></i></a>
-        </div>
       </div>
 
       <!-- Fast Admission Links & Accessibility -->
@@ -89,7 +74,7 @@
 
       <!-- Center Identity Text & Accreditation -->
       <div class="brand-text-center">
-        <div class="trust-title">PIMPRI CHINCHWAD EDUCATION TRUST'S (PCET)</div>
+        <div class="trust-title">PIMPRI CHINCHWAD EDUCATION TRUST's</div>
         <h1 class="college-name">PIMPRI CHINCHWAD COLLEGE OF ENGINEERING</h1>
         <h2 class="dept-title-text">
           <span>DEPARTMENT OF <span class="dept-highlight-name">COMPUTER SCIENCE &amp; ENGINEERING (AI &amp;
@@ -99,28 +84,23 @@
         <!-- Accreditation Ribbon -->
         <div class="accreditation-ribbon">
           <span class="accreditation-item">
-            <i class="fa-solid fa-award" aria-hidden="true"></i>
-            <strong>NBA</strong> Tier-1 Accredited
+            <strong>NBA</strong> Accredited
           </span>
           <span class="accreditation-sep">&bull;</span>
           <span class="accreditation-item">
-            <i class="fa-solid fa-star" aria-hidden="true"></i>
-            <strong>NAAC 'A++'</strong> Grade (CGPA 3.55)
+            <strong>NAAC</strong> Accredited with <strong>'A'</strong> Grade
           </span>
           <span class="accreditation-sep">&bull;</span>
           <span class="accreditation-item">
-            <i class="fa-solid fa-building-columns" aria-hidden="true"></i>
             An <strong>Autonomous</strong> Institute
           </span>
           <span class="accreditation-sep">&bull;</span>
           <span class="accreditation-item">
-            <i class="fa-solid fa-check-double" aria-hidden="true"></i>
             <strong>AICTE</strong> Approved
           </span>
           <span class="accreditation-sep">&bull;</span>
           <span class="accreditation-item">
-            <i class="fa-solid fa-university" aria-hidden="true"></i>
-            Permanently Affiliated to <strong>SPPU, Pune</strong>
+            Permanently Affiliated to <strong>SPPU</strong>, Pune
           </span>
         </div>
       </div>
@@ -192,8 +172,6 @@
                 Faculty Profile</a></li>
             <li><a class="dropdown-item-link" href="admin-staff-profile.php"><i class="fa-solid fa-angle-right"></i>
                 Admin Staff Profile</a></li>
-            <li><a class="dropdown-item-link" href="staff-satisfaction.php"><i class="fa-solid fa-angle-right"></i>
-                Staff Satisfaction Survey</a></li>
           </ul>
         </li>
 

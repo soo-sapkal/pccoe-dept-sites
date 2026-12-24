@@ -85,87 +85,18 @@ $ogImage = 'assets/images/Student%20Achievements/team-matru-seva-koita-health-a-
       </div>
 
       <!-- Caption Overlay Bar -->
-      <div class="position-absolute bottom-0 start-0 end-0 px-3 py-2 d-none d-md-flex align-items-center justify-content-between"
-        style="background: linear-gradient(transparent, rgba(3, 13, 26, 0.85)); z-index: 15; pointer-events: none;">
-        <span id="slideCaptionText" class="text-white fw-semibold small">Team MatruSeva Wins 1st Runner-Up at IIT Bombay Koita Health-a-thon 2026</span>
+      <div class="hero-caption-overlay">
+        <span id="slideCaptionText" class="hero-caption-text">Team MatruSeva Wins 1st Runner-Up at IIT Bombay Koita Health-a-thon 2026</span>
       </div>
 
       <!-- Arrow Controls -->
       <button type="button" class="slider-arrow-btn prev" aria-label="Previous Slide"><i class="fa-solid fa-chevron-left"></i></button>
       <button type="button" class="slider-arrow-btn next" aria-label="Next Slide"><i class="fa-solid fa-chevron-right"></i></button>
-
-      <!-- Dot Indicators -->
-      <div class="broad-slider-dots">
-        <button type="button" class="indicator-dot active" aria-label="Slide 1"></button>
-        <button type="button" class="indicator-dot" aria-label="Slide 2"></button>
-        <button type="button" class="indicator-dot" aria-label="Slide 3"></button>
-        <button type="button" class="indicator-dot" aria-label="Slide 4"></button>
-        <button type="button" class="indicator-dot" aria-label="Slide 5"></button>
-        <button type="button" class="indicator-dot" aria-label="Slide 6"></button>
-        <button type="button" class="indicator-dot" aria-label="Slide 7"></button>
-        <button type="button" class="indicator-dot" aria-label="Slide 8"></button>
-        <button type="button" class="indicator-dot" aria-label="Slide 9"></button>
-        <button type="button" class="indicator-dot" aria-label="Slide 10"></button>
-        <button type="button" class="indicator-dot" aria-label="Slide 11"></button>
-        <button type="button" class="indicator-dot" aria-label="Slide 12"></button>
-        <button type="button" class="indicator-dot" aria-label="Slide 13"></button>
-        <button type="button" class="indicator-dot" aria-label="Slide 14"></button>
-        <button type="button" class="indicator-dot" aria-label="Slide 15"></button>
-      </div>
     </div>
   </section>
 
   <!-- ==========================================================================
-       6. KEY METRICS COUNTER SECTION (Verified Department Highlights)
-       ========================================================================== -->
-  <section class="container metrics-section my-4" aria-label="Department Highlights">
-    <div class="row g-3 metrics-grid">
-
-      <div class="col-6 col-lg-3">
-        <div class="metric-card accent-red h-100">
-          <div class="metric-icon-box"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></div>
-          <div>
-            <div class="metric-number" data-target="4" data-suffix=" Years">4 Years</div>
-            <div class="metric-label">B.Tech CSE (AI &amp; ML)</div>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-6 col-lg-3">
-        <div class="metric-card h-100">
-          <div class="metric-icon-box"><i class="fa-solid fa-indian-rupee-sign" aria-hidden="true"></i></div>
-          <div>
-            <div class="metric-number" data-target="12" data-prefix="&#8377;" data-suffix=".25 LPA">&#8377;12.25 LPA</div>
-            <div class="metric-label">Highest Package (Batch 2026)</div>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-6 col-lg-3">
-        <div class="metric-card accent-gold h-100">
-          <div class="metric-icon-box"><i class="fa-solid fa-book-open-reader" aria-hidden="true"></i></div>
-          <div>
-            <div class="metric-number" data-target="425" data-suffix="+">425+</div>
-            <div class="metric-label">Google Scholar Publications</div>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-6 col-lg-3">
-        <div class="metric-card accent-cyan h-100">
-          <div class="metric-icon-box"><i class="fa-solid fa-microchip" aria-hidden="true"></i></div>
-          <div>
-            <div class="metric-number" data-target="245" data-suffix="+">245+</div>
-            <div class="metric-label">Scopus Indexed Publications</div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ==========================================================================
-       7. MAIN HOMEPAGE CONTENT & SIDEBAR GRID (Bootstrap 5 Grid)
+       6. MAIN HOMEPAGE CONTENT & SIDEBAR GRID (Bootstrap 5 Grid)
        ========================================================================== -->
   <div class="container main-layout-grid py-3">
     <div class="row g-4">
@@ -230,9 +161,9 @@ $ogImage = 'assets/images/Student%20Achievements/team-matru-seva-koita-health-a-
               </div>
 
               <div class="glance-card">
-                <div class="glance-media-box">
+                <div class="glance-media-box hod-glance-box">
                   <img src="assets/images/faculty/anuradha-thakare-homepage.webp"
-                    alt="From HOD Desk - Dr. Anuradha Thakare" class="glance-img">
+                    alt="From HOD Desk - Dr. Anuradha Thakare" class="glance-img hod-portrait-mode" width="943" height="853">
                 </div>
                 <div class="glance-content">
                   <h4 class="glance-title">From HOD Desk</h4>
@@ -255,32 +186,16 @@ $ogImage = 'assets/images/Student%20Achievements/team-matru-seva-koita-health-a-
           </div>
           <div class="block-body">
             <div class="row g-3">
-              <div class="col-md-6">
-                <div class="card h-100 border shadow-sm">
-                  <div class="card-body d-flex flex-column justify-content-between p-4">
+              <div class="col-12">
+                <div class="card border shadow-sm">
+                  <div class="card-body d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3 p-4">
                     <div>
-                      <h5 class="card-title fw-bold" style="color: var(--pccoe-navy-darkest);">AICTE Funding Scheme</h5>
-                      <p class="small text-muted mb-3">Explore official funding schemes and research grants offered by the All India Council for Technical Education.</p>
+                      <h5 class="card-title fw-bold mb-1" style="color: var(--pccoe-navy-darkest);">AICTE Funding Scheme</h5>
+                      <p class="small text-muted mb-0">Explore official funding schemes and research grants offered by the All India Council for Technical Education.</p>
                     </div>
-                    <div>
+                    <div class="flex-shrink-0">
                       <a target="_blank" rel="noopener noreferrer" href="https://www.aicte.gov.in/schemes" class="btn btn-danger btn-sm">
                         Click Here <i class="fa-solid fa-arrow-up-right-from-square ms-1"></i>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="col-md-6">
-                <div class="card h-100 border shadow-sm">
-                  <div class="card-body d-flex flex-column justify-content-between p-4">
-                    <div>
-                      <h5 class="card-title fw-bold" style="color: var(--pccoe-navy-darkest);">AICTE VAANI Sponsored Workshop</h5>
-                      <p class="small text-muted mb-3">Invitation: &ldquo;Advanced Computing for Industry 4.0&rdquo; at PCCOE Pune.</p>
-                    </div>
-                    <div>
-                      <a href="advanced-computing-industry.php" class="btn btn-primary btn-sm">
-                        View Details <i class="fa-solid fa-arrow-right ms-1"></i>
                       </a>
                     </div>
                   </div>

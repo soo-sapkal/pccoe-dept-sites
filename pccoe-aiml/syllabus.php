@@ -42,17 +42,8 @@ $pageKeywords = 'B.Tech AI ML syllabus, PCCOE CSE AIML syllabus, SY B.Tech sylla
             </h2>
           </div>
 
-          <div class="aiml-table-toolbar">
-            <div class="input-group aiml-table-search">
-              <span class="input-group-text bg-white border-end-0 text-muted"><i class="fa-solid fa-magnifying-glass"></i></span>
-              <input type="search" class="form-control border-start-0 ps-0" data-table-filter="#academicTable"
-                placeholder="Filter by batch (e.g., 2023-27) or regulation..." aria-label="Search syllabus table">
-            </div>
-            <span class="table-count-pill" data-table-count="#academicTable">Showing 5 of 5</span>
-          </div>
-
           <div class="table-responsive syllabus-batch-table-wrap">
-            <table class="table table-hover align-middle syllabus-batch-table" id="academicTable">
+            <table class="table align-middle syllabus-batch-table" id="academicTable">
               <thead>
                 <tr>
                   <th>Batch</th>
@@ -64,7 +55,6 @@ $pageKeywords = 'B.Tech AI ML syllabus, PCCOE CSE AIML syllabus, SY B.Tech sylla
               <tbody></tbody>
             </table>
           </div>
-          <p class="text-center text-muted py-3 mb-0" data-table-empty="#academicTable" style="display: none;">No matching syllabus found.</p>
 
           <!-- Preserved commented-out legacy syllabus cards & script from source syllabus:
           - B.Tech Second Year-Syllabus: https://aiml.pccoepune.com/assets/docs/Syllabus/SY-B.Tech-CSE-(AI-ML).pdf

@@ -94,7 +94,7 @@ $mcaIsActive = static function (array $pages) use ($mcaCurrentPage): bool {
 
       <!-- Center Identity Text & Accreditation -->
       <div class="brand-text-center">
-        <div class="trust-title">PIMPRI CHINCHWAD EDUCATION TRUST's (PCET)</div>
+        <div class="trust-title">PIMPRI CHINCHWAD EDUCATION TRUST's</div>
         <div class="college-name">PIMPRI CHINCHWAD COLLEGE OF ENGINEERING</div>
         <h2 class="dept-title-text">
           <span>DEPARTMENT OF <span class="dept-highlight-name">MASTER OF COMPUTER APPLICATION</span></span>
@@ -103,28 +103,23 @@ $mcaIsActive = static function (array $pages) use ($mcaCurrentPage): bool {
         <!-- Accreditation Ribbon -->
         <div class="accreditation-ribbon">
           <span class="accreditation-item">
-            <i class="fa-solid fa-award" aria-hidden="true"></i>
             <strong>NBA</strong> Accredited
           </span>
           <span class="accreditation-sep">&bull;</span>
           <span class="accreditation-item">
-            <i class="fa-solid fa-star" aria-hidden="true"></i>
             <strong>NAAC</strong> Accredited with <strong>'A'</strong> Grade
           </span>
           <span class="accreditation-sep">&bull;</span>
           <span class="accreditation-item">
-            <i class="fa-solid fa-building-columns" aria-hidden="true"></i>
             An <strong>Autonomous</strong> Institute
           </span>
           <span class="accreditation-sep">&bull;</span>
           <span class="accreditation-item">
-            <i class="fa-solid fa-check-double" aria-hidden="true"></i>
             <strong>AICTE</strong> Approved
           </span>
           <!-- Preserved Commented Accreditation: <span><strong>ISO 9001: 2015</strong> Certified</span> -->
           <span class="accreditation-sep">&bull;</span>
           <span class="accreditation-item">
-            <i class="fa-solid fa-university" aria-hidden="true"></i>
             Permanently Affiliated to <strong>SPPU</strong>, Pune
           </span>
         </div>

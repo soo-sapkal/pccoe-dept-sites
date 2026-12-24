@@ -83,7 +83,7 @@ $pageKeywords = 'advanced computing PCCOE, AICTE VAANI workshop, Industry 4.0, A
             <i class="fa-solid fa-calendar-days text-primary me-2" aria-hidden="true"></i> Important Dates
           </h3>
           <div class="table-responsive syllabus-batch-table-wrap mb-4">
-            <table class="table table-hover align-middle syllabus-batch-table">
+            <table class="table align-middle syllabus-batch-table">
               <tbody>
                 <tr>
                   <td><strong>Last date of application:</strong></td>

@@ -43,17 +43,8 @@ $pageKeywords = 'consultancy projects, sponsored research, AI ML research, indus
             <span class="content-card-badge">Total Rs. 1,45,455/-</span>
           </div>
 
-          <div class="aiml-table-toolbar">
-            <div class="input-group aiml-table-search">
-              <span class="input-group-text bg-white border-end-0 text-muted"><i class="fa-solid fa-magnifying-glass"></i></span>
-              <input type="search" class="form-control border-start-0 ps-0" data-table-filter="#consultancyTable"
-                placeholder="Search by year, faculty name, project title, or funding agency..." aria-label="Search consultancy projects">
-            </div>
-            <span class="table-count-pill" data-table-count="#consultancyTable">Showing 6 of 6</span>
-          </div>
-
           <div class="table-responsive syllabus-batch-table-wrap">
-            <table class="table table-hover align-middle syllabus-batch-table" id="consultancyTable">
+            <table class="table align-middle syllabus-batch-table" id="consultancyTable">
 <thead>
 <tr>
 <th scope="col">
@@ -99,7 +90,6 @@ Awec Foundation, Kothrud, Pune
 </tbody>
 </table>
           </div>
-          <p class="text-center text-muted py-3 mb-0" data-table-empty="#consultancyTable" style="display: none;">No matching consultancy projects found.</p>
 
           <!-- Preserved commented-out consultancy rows from source consultancy-sponsored-projects:
           - 2017-18 | Dr. Anuradha Thakare | App Development for Preschool | 6 Months | Impetus Venture | 25000

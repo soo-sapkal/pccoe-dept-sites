@@ -46,7 +46,7 @@ $pageKeywords = 'AI ML placements, PCCOE placement statistics, computer science 
           </div>
 
           <div class="table-responsive ssi-table-wrap mb-4">
-            <table class="ssi-table">
+            <table class="table ssi-table">
               <tbody>
                 <tr><td>Total Number of Students</td><td>76</td></tr>
                 <tr><td>Total Number of Students Placed</td><td>38</td></tr>
@@ -88,7 +88,7 @@ $pageKeywords = 'AI ML placements, PCCOE placement statistics, computer science 
             <i class="fa-solid fa-building me-2"></i> Major Recruiters for Batch-2025 Placements
           </h3>
           <div class="table-responsive syllabus-batch-table-wrap">
-            <table class="table table-hover align-middle syllabus-batch-table">
+            <table class="table align-middle syllabus-batch-table ipr-sr-table">
               <thead>
                 <tr>
                   <th style="width: 90px;">S.N.</th>
@@ -123,7 +123,7 @@ $pageKeywords = 'AI ML placements, PCCOE placement statistics, computer science 
           </div>
 
           <div class="table-responsive ssi-table-wrap mb-4">
-            <table class="ssi-table">
+            <table class="table ssi-table">
               <tbody>
                 <tr><td>Total Number of Students</td><td>65</td></tr>
                 <tr><td>Total Number of Students Placed</td><td>51</td></tr>

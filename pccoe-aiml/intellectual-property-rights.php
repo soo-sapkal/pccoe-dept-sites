@@ -45,32 +45,50 @@ $pageKeywords = 'intellectual property rights, AI ML patents, PCCOE research, fa
             <span class="content-card-badge">10 Patents &bull; 11 Copyrights</span>
           </div>
 
-          <div class="row g-4 align-items-center">
-            <div class="col-md-7">
-              <div class="aiml-gallery-card"
-                data-lightbox-src="assets/images/Research/patents-and-copyrights-overview.svg"
-                data-lightbox-caption="Patents &amp; Copyrights Visual Statistics">
-                <div class="p-3 bg-white text-center">
-                  <img src="assets/images/Research/patents-and-copyrights-overview.svg"
-                    alt="Intellectual Property Rights Summary Chart" class="img-fluid mx-auto" style="max-height: 290px;">
-                </div>
-                <div class="aiml-gallery-caption d-flex justify-content-between align-items-center">
-                  <span>IPR Distribution Chart</span>
-                  <span class="small text-primary"><i class="fa-solid fa-magnifying-glass-plus me-1"></i> Enlarge</span>
+          <div class="row g-3 mb-3">
+            <div class="col-md-4 col-sm-6">
+              <div class="ipr-stat-card ipr-stat-patents h-100">
+                <div class="ipr-stat-icon"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i></div>
+                <div class="ipr-stat-body">
+                  <div class="ipr-stat-value">10</div>
+                  <div class="ipr-stat-label">Total Patents Count till date</div>
+                  <div class="ipr-stat-meta">3 Granted &bull; 6 Published &bull; 1 Filed</div>
                 </div>
               </div>
             </div>
-            <div class="col-md-5">
-              <div class="d-flex flex-column gap-3">
-                <div class="metric-card text-start p-3">
-                  <div class="small text-muted fw-semibold mb-1">Total Patents Count till date</div>
-                  <div class="metric-number mb-0">10</div>
-                </div>
-                <div class="metric-card text-start p-3">
-                  <div class="small text-muted fw-semibold mb-1">Total Copyrights Count till date</div>
-                  <div class="metric-number mb-0">11</div>
+            <div class="col-md-4 col-sm-6">
+              <div class="ipr-stat-card ipr-stat-copyrights h-100">
+                <div class="ipr-stat-icon"><i class="fa-solid fa-copyright" aria-hidden="true"></i></div>
+                <div class="ipr-stat-body">
+                  <div class="ipr-stat-value">11</div>
+                  <div class="ipr-stat-label">Total Copyrights Count till date</div>
+                  <div class="ipr-stat-meta">Registered &amp; Filed Software / Literary</div>
                 </div>
               </div>
+            </div>
+            <div class="col-md-4 col-12">
+              <div class="ipr-stat-card ipr-stat-total h-100">
+                <div class="ipr-stat-icon"><i class="fa-solid fa-award" aria-hidden="true"></i></div>
+                <div class="ipr-stat-body">
+                  <div class="ipr-stat-value">21</div>
+                  <div class="ipr-stat-label">Combined IPR Portfolio</div>
+                  <div class="ipr-stat-meta">Faculty &amp; Student Innovations</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="ipr-breakdown-card p-3 rounded border bg-white">
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+              <span class="fw-bold small text-uppercase" style="color: var(--pccoe-navy-darkest);">IPR Portfolio Breakdown</span>
+              <div class="d-flex flex-wrap gap-3 small fw-semibold">
+                <span style="color: var(--pccoe-navy);"><i class="fa-solid fa-square me-1"></i> Patents (10)</span>
+                <span style="color: var(--pccoe-gold-dark);"><i class="fa-solid fa-square me-1"></i> Copyrights (11)</span>
+              </div>
+            </div>
+            <div class="progress" style="height: 12px;" role="img" aria-label="10 Patents and 11 Copyrights">
+              <div class="progress-bar" style="width: 47.6%; background-color: var(--pccoe-navy);"></div>
+              <div class="progress-bar" style="width: 52.4%; background-color: var(--pccoe-gold-primary);"></div>
             </div>
           </div>
         </section>
@@ -84,17 +102,8 @@ $pageKeywords = 'intellectual property rights, AI ML patents, PCCOE research, fa
             <span class="content-card-badge">10 Records</span>
           </div>
 
-          <div class="aiml-table-toolbar">
-            <div class="input-group aiml-table-search">
-              <span class="input-group-text bg-white border-end-0 text-muted"><i class="fa-solid fa-magnifying-glass"></i></span>
-              <input type="search" class="form-control border-start-0 ps-0" data-table-filter="#patentsTable"
-                placeholder="Search patents by application no., applicant, title, or status..." aria-label="Search patents table">
-            </div>
-            <span class="table-count-pill" data-table-count="#patentsTable">Showing 10 of 10</span>
-          </div>
-
           <div class="table-responsive syllabus-batch-table-wrap">
-            <table class="table table-hover align-middle syllabus-batch-table" id="patentsTable">
+            <table class="table align-middle syllabus-batch-table ipr-sr-table" id="patentsTable">
               <thead>
                 <tr>
                   <th>Sr. No.</th>
@@ -178,7 +187,6 @@ $pageKeywords = 'intellectual property rights, AI ML patents, PCCOE research, fa
               </tbody>
             </table>
           </div>
-          <p class="text-center text-muted py-3 mb-0" data-table-empty="#patentsTable" style="display: none;">No matching patent records found.</p>
 
           <!-- Preserved commented-out patent columns & Dr. Anuradha Thakare accordion from source ipr:
           Commented table columns: Name of Inventor/s, Date of Filing, Date of Publication, Date of Grant:
@@ -216,17 +224,8 @@ $pageKeywords = 'intellectual property rights, AI ML patents, PCCOE research, fa
             <span class="content-card-badge">13 Entries</span>
           </div>
 
-          <div class="aiml-table-toolbar">
-            <div class="input-group aiml-table-search">
-              <span class="input-group-text bg-white border-end-0 text-muted"><i class="fa-solid fa-magnifying-glass"></i></span>
-              <input type="search" class="form-control border-start-0 ps-0" data-table-filter="#copyrightsTable"
-                placeholder="Search copyrights by faculty name, title, or diary no..." aria-label="Search copyrights table">
-            </div>
-            <span class="table-count-pill" data-table-count="#copyrightsTable">Showing 13 of 13</span>
-          </div>
-
           <div class="table-responsive syllabus-batch-table-wrap">
-            <table class="table table-hover align-middle syllabus-batch-table" id="copyrightsTable">
+            <table class="table align-middle syllabus-batch-table ipr-sr-table" id="copyrightsTable">
               <thead>
                 <tr>
                   <th>Sr. No.</th>
@@ -331,7 +330,6 @@ $pageKeywords = 'intellectual property rights, AI ML patents, PCCOE research, fa
               </tbody>
             </table>
           </div>
-          <p class="text-center text-muted py-3 mb-0" data-table-empty="#copyrightsTable" style="display: none;">No matching copyright records found.</p>
         </section>
 
       </article>

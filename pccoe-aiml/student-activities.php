@@ -203,22 +203,22 @@ $pageKeywords = 'student activities, ARTIMAS, AiMSA, GeeksforGeeks chapter, tech
                 <p class="mb-3" style="text-align: justify;">${ev.desc}</p>
                 <div class="row g-2 text-center">
                   <div class="col-4">
-                    <div class="p-2 rounded border bg-white">
+                    <div class="p-2 rounded border bg-white h-100 d-flex flex-column justify-content-center">
                       <div class="small text-muted">Registrations</div>
                       <div class="fw-bold fs-5">${ev.reg}</div>
                       <div class="small text-muted">Students</div>
                     </div>
                   </div>
                   <div class="col-4">
-                    <div class="p-2 rounded border bg-white">
+                    <div class="p-2 rounded border bg-white h-100 d-flex flex-column justify-content-center">
                       <div class="small text-muted">Rounds</div>
-                      <div class="fw-bold">${ev.rounds}</div>
+                      <div class="fw-bold fs-5">${ev.rounds}</div>
                     </div>
                   </div>
                   <div class="col-4">
-                    <div class="p-2 rounded border bg-white">
+                    <div class="p-2 rounded border bg-white h-100 d-flex flex-column justify-content-center">
                       <div class="small text-muted">Prize Pool</div>
-                      <div class="fw-bold">${ev.prize}</div>
+                      <div class="fw-bold fs-5">${ev.prize}</div>
                     </div>
                   </div>
                 </div>
