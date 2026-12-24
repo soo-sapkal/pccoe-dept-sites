@@ -75,93 +75,93 @@ $ogUrl = 'https://mca.pccoepune.com/insperia.php';
           <p>Principal Dr. A. M. Fulambarkar addressed to the student participants by untiring efforts made by the students from MCA department. Sir highlighted on the importance of planning, coordinating, and controlling and motivated the students to keep up high pinnacle for every year of Insperia event. Sir also highlighted various sectors in IT industry, on which students need to explore and work for their future. His speech helped to sprout up the inner confidence and hidden talents in our students.</p>
           <p>The main attraction of the inaugural function was the speech by Chief Guest Mr. Samarth Phadnis, Technical Development Manager– HCL System. In his speech he briefed us about the innovation in IT. He encouraged us to support our theme of “Digital India”. He also brief students about various innovation going on in IT and students needs to think differently. He also brief about frugal innovations and different sensors for innovations. The inaugural function is completed with the vote of thanks proposed by Ms. Merlin Mathew, Student Convener of the event. The inaugural function concluded with the National Song Vande Mataram.</p>
           <div class="mca-gallery-grid">
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-inauguration-01.jpg" data-lightbox-caption="Day 1: Inauguration Function · Photo 1">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-inauguration-01.webp" data-lightbox-caption="Day 1: Inauguration Function · Photo 1">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/insperia-2017-inauguration-01.jpg" alt="Day 1: Inauguration Function · Photo 1" loading="lazy">
+                <img src="assets/images/insperia-2017-inauguration-01.webp" alt="Day 1: Inauguration Function · Photo 1" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-inauguration-02.jpg" data-lightbox-caption="Day 1: Inauguration Function · Photo 2">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-inauguration-02.webp" data-lightbox-caption="Day 1: Inauguration Function · Photo 2">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/insperia-2017-inauguration-02.jpg" alt="Day 1: Inauguration Function · Photo 2" loading="lazy">
+                <img src="assets/images/insperia-2017-inauguration-02.webp" alt="Day 1: Inauguration Function · Photo 2" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-inauguration-03.jpg" data-lightbox-caption="Day 1: Inauguration Function · Photo 3">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-inauguration-03.webp" data-lightbox-caption="Day 1: Inauguration Function · Photo 3">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/insperia-2017-inauguration-03.jpg" alt="Day 1: Inauguration Function · Photo 3" loading="lazy">
+                <img src="assets/images/insperia-2017-inauguration-03.webp" alt="Day 1: Inauguration Function · Photo 3" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-inauguration-04.jpg" data-lightbox-caption="Day 1: Inauguration Function · Photo 4">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-inauguration-04.webp" data-lightbox-caption="Day 1: Inauguration Function · Photo 4">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/insperia-2017-inauguration-04.jpg" alt="Day 1: Inauguration Function · Photo 4" loading="lazy">
+                <img src="assets/images/insperia-2017-inauguration-04.webp" alt="Day 1: Inauguration Function · Photo 4" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-inauguration-05.jpg" data-lightbox-caption="Day 1: Inauguration Function · Photo 5">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-inauguration-05.webp" data-lightbox-caption="Day 1: Inauguration Function · Photo 5">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/insperia-2017-inauguration-05.jpg" alt="Day 1: Inauguration Function · Photo 5" loading="lazy">
+                <img src="assets/images/insperia-2017-inauguration-05.webp" alt="Day 1: Inauguration Function · Photo 5" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-inauguration-06.jpg" data-lightbox-caption="Day 1: Inauguration Function · Photo 6">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-inauguration-06.webp" data-lightbox-caption="Day 1: Inauguration Function · Photo 6">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/insperia-2017-inauguration-06.jpg" alt="Day 1: Inauguration Function · Photo 6" loading="lazy">
+                <img src="assets/images/insperia-2017-inauguration-06.webp" alt="Day 1: Inauguration Function · Photo 6" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-inauguration-07.jpg" data-lightbox-caption="Day 1: Inauguration Function · Photo 7">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-inauguration-07.webp" data-lightbox-caption="Day 1: Inauguration Function · Photo 7">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/insperia-2017-inauguration-07.jpg" alt="Day 1: Inauguration Function · Photo 7" loading="lazy">
+                <img src="assets/images/insperia-2017-inauguration-07.webp" alt="Day 1: Inauguration Function · Photo 7" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-inauguration-08.jpg" data-lightbox-caption="Day 1: Inauguration Function · Photo 8">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-inauguration-08.webp" data-lightbox-caption="Day 1: Inauguration Function · Photo 8">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/insperia-2017-inauguration-08.jpg" alt="Day 1: Inauguration Function · Photo 8" loading="lazy">
+                <img src="assets/images/insperia-2017-inauguration-08.webp" alt="Day 1: Inauguration Function · Photo 8" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-inauguration-09.jpg" data-lightbox-caption="Day 1: Inauguration Function · Photo 9">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-inauguration-09.webp" data-lightbox-caption="Day 1: Inauguration Function · Photo 9">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/insperia-2017-inauguration-09.jpg" alt="Day 1: Inauguration Function · Photo 9" loading="lazy">
+                <img src="assets/images/insperia-2017-inauguration-09.webp" alt="Day 1: Inauguration Function · Photo 9" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-inauguration-10.jpg" data-lightbox-caption="Day 1: Inauguration Function · Photo 10">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-inauguration-10.webp" data-lightbox-caption="Day 1: Inauguration Function · Photo 10">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/insperia-2017-inauguration-10.jpg" alt="Day 1: Inauguration Function · Photo 10" loading="lazy">
+                <img src="assets/images/insperia-2017-inauguration-10.webp" alt="Day 1: Inauguration Function · Photo 10" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-inauguration-11.jpg" data-lightbox-caption="Day 1: Inauguration Function · Photo 11">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-inauguration-11.webp" data-lightbox-caption="Day 1: Inauguration Function · Photo 11">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/insperia-2017-inauguration-11.jpg" alt="Day 1: Inauguration Function · Photo 11" loading="lazy">
+                <img src="assets/images/insperia-2017-inauguration-11.webp" alt="Day 1: Inauguration Function · Photo 11" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-inauguration-12.jpg" data-lightbox-caption="Day 1: Inauguration Function · Photo 12">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-inauguration-12.webp" data-lightbox-caption="Day 1: Inauguration Function · Photo 12">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/insperia-2017-inauguration-12.jpg" alt="Day 1: Inauguration Function · Photo 12" loading="lazy">
+                <img src="assets/images/insperia-2017-inauguration-12.webp" alt="Day 1: Inauguration Function · Photo 12" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-inauguration-13.jpg" data-lightbox-caption="Day 1: Inauguration Function · Photo 13">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-inauguration-13.webp" data-lightbox-caption="Day 1: Inauguration Function · Photo 13">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/insperia-2017-inauguration-13.jpg" alt="Day 1: Inauguration Function · Photo 13" loading="lazy">
+                <img src="assets/images/insperia-2017-inauguration-13.webp" alt="Day 1: Inauguration Function · Photo 13" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-inauguration-14.jpg" data-lightbox-caption="Day 1: Inauguration Function · Photo 14">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-inauguration-14.webp" data-lightbox-caption="Day 1: Inauguration Function · Photo 14">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/insperia-2017-inauguration-14.jpg" alt="Day 1: Inauguration Function · Photo 14" loading="lazy">
+                <img src="assets/images/insperia-2017-inauguration-14.webp" alt="Day 1: Inauguration Function · Photo 14" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-inauguration-15.jpg" data-lightbox-caption="Day 1: Inauguration Function · Photo 15">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-inauguration-15.webp" data-lightbox-caption="Day 1: Inauguration Function · Photo 15">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/insperia-2017-inauguration-15.jpg" alt="Day 1: Inauguration Function · Photo 15" loading="lazy">
+                <img src="assets/images/insperia-2017-inauguration-15.webp" alt="Day 1: Inauguration Function · Photo 15" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
@@ -177,45 +177,45 @@ $ogUrl = 'https://mca.pccoepune.com/insperia.php';
           <p>Lastly the Overall Trophy was awarded by our HOD Prof. Anjana R. Arakerimath. Then Prof. Anand Jain, Prof. Rajkamal Sangole, Prof. Sopan Aghav, Prof. Prakash Ukhalkar, Prof. Suchita Borkar felicitate the student members in-charges of various committees.</p>
           <p>The video for making of Insperia-2017 was shown to all the dignitaries and audience. This video was prepared by student of MCA-II Mr. Allan Mascarenhas. The curtains were down on the Insperia-2017 by vote of thanks proposed by student Convener Ms. Merlin Mathew and Co-convener Mr.Niranjan Manur and ended with the National Anthem.</p>
           <div class="mca-gallery-grid">
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-valedictory-01.jpg" data-lightbox-caption="Day 2: Valedictory Function of Insperia-2017 · Photo 1">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-valedictory-01.webp" data-lightbox-caption="Day 2: Valedictory Function of Insperia-2017 · Photo 1">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/insperia-2017-valedictory-01.jpg" alt="Day 2: Valedictory Function of Insperia-2017 · Photo 1" loading="lazy">
+                <img src="assets/images/insperia-2017-valedictory-01.webp" alt="Day 2: Valedictory Function of Insperia-2017 · Photo 1" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-valedictory-02.jpg" data-lightbox-caption="Day 2: Valedictory Function of Insperia-2017 · Photo 2">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-valedictory-02.webp" data-lightbox-caption="Day 2: Valedictory Function of Insperia-2017 · Photo 2">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/insperia-2017-valedictory-02.jpg" alt="Day 2: Valedictory Function of Insperia-2017 · Photo 2" loading="lazy">
+                <img src="assets/images/insperia-2017-valedictory-02.webp" alt="Day 2: Valedictory Function of Insperia-2017 · Photo 2" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-valedictory-03.jpg" data-lightbox-caption="Day 2: Valedictory Function of Insperia-2017 · Photo 3">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-valedictory-03.webp" data-lightbox-caption="Day 2: Valedictory Function of Insperia-2017 · Photo 3">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/insperia-2017-valedictory-03.jpg" alt="Day 2: Valedictory Function of Insperia-2017 · Photo 3" loading="lazy">
+                <img src="assets/images/insperia-2017-valedictory-03.webp" alt="Day 2: Valedictory Function of Insperia-2017 · Photo 3" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-valedictory-05.jpg" data-lightbox-caption="Day 2: Valedictory Function of Insperia-2017 · Photo 4">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-valedictory-05.webp" data-lightbox-caption="Day 2: Valedictory Function of Insperia-2017 · Photo 4">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/insperia-2017-valedictory-05.jpg" alt="Day 2: Valedictory Function of Insperia-2017 · Photo 4" loading="lazy">
+                <img src="assets/images/insperia-2017-valedictory-05.webp" alt="Day 2: Valedictory Function of Insperia-2017 · Photo 4" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-valedictory-06.jpg" data-lightbox-caption="Day 2: Valedictory Function of Insperia-2017 · Photo 5">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-valedictory-06.webp" data-lightbox-caption="Day 2: Valedictory Function of Insperia-2017 · Photo 5">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/insperia-2017-valedictory-06.jpg" alt="Day 2: Valedictory Function of Insperia-2017 · Photo 5" loading="lazy">
+                <img src="assets/images/insperia-2017-valedictory-06.webp" alt="Day 2: Valedictory Function of Insperia-2017 · Photo 5" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-valedictory-07.jpg" data-lightbox-caption="Day 2: Valedictory Function of Insperia-2017 · Photo 6">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-valedictory-07.webp" data-lightbox-caption="Day 2: Valedictory Function of Insperia-2017 · Photo 6">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/insperia-2017-valedictory-07.jpg" alt="Day 2: Valedictory Function of Insperia-2017 · Photo 6" loading="lazy">
+                <img src="assets/images/insperia-2017-valedictory-07.webp" alt="Day 2: Valedictory Function of Insperia-2017 · Photo 6" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-valedictory-08.jpg" data-lightbox-caption="Day 2: Valedictory Function of Insperia-2017 · Photo 7">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-valedictory-08.webp" data-lightbox-caption="Day 2: Valedictory Function of Insperia-2017 · Photo 7">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/insperia-2017-valedictory-08.jpg" alt="Day 2: Valedictory Function of Insperia-2017 · Photo 7" loading="lazy">
+                <img src="assets/images/insperia-2017-valedictory-08.webp" alt="Day 2: Valedictory Function of Insperia-2017 · Photo 7" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
@@ -227,21 +227,21 @@ $ogUrl = 'https://mca.pccoepune.com/insperia.php';
             <h2 class="content-card-title"><i class="fa-solid fa-images"></i> Glimpses of Activity: A Guest Session on “DIGITAL INDIA – Opportunities for students”</h2>
           </div>
           <div class="mca-gallery-grid">
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-digital-india-session-01.jpg" data-lightbox-caption="Glimpses of Activity: A Guest Session on “DIGITAL INDIA – Opportunities for students” · Photo 1">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-digital-india-session-01.webp" data-lightbox-caption="Glimpses of Activity: A Guest Session on “DIGITAL INDIA – Opportunities for students” · Photo 1">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/insperia-2017-digital-india-session-01.jpg" alt="Glimpses of Activity: A Guest Session on “DIGITAL INDIA – Opportunities for students” · Photo 1" loading="lazy">
+                <img src="assets/images/insperia-2017-digital-india-session-01.webp" alt="Glimpses of Activity: A Guest Session on “DIGITAL INDIA – Opportunities for students” · Photo 1" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-digital-india-session-02.jpg" data-lightbox-caption="Glimpses of Activity: A Guest Session on “DIGITAL INDIA – Opportunities for students” · Photo 2">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-digital-india-session-02.webp" data-lightbox-caption="Glimpses of Activity: A Guest Session on “DIGITAL INDIA – Opportunities for students” · Photo 2">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/insperia-2017-digital-india-session-02.jpg" alt="Glimpses of Activity: A Guest Session on “DIGITAL INDIA – Opportunities for students” · Photo 2" loading="lazy">
+                <img src="assets/images/insperia-2017-digital-india-session-02.webp" alt="Glimpses of Activity: A Guest Session on “DIGITAL INDIA – Opportunities for students” · Photo 2" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-digital-india-session-03.jpg" data-lightbox-caption="Glimpses of Activity: A Guest Session on “DIGITAL INDIA – Opportunities for students” · Photo 3">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-digital-india-session-03.webp" data-lightbox-caption="Glimpses of Activity: A Guest Session on “DIGITAL INDIA – Opportunities for students” · Photo 3">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/insperia-2017-digital-india-session-03.jpg" alt="Glimpses of Activity: A Guest Session on “DIGITAL INDIA – Opportunities for students” · Photo 3" loading="lazy">
+                <img src="assets/images/insperia-2017-digital-india-session-03.webp" alt="Glimpses of Activity: A Guest Session on “DIGITAL INDIA – Opportunities for students” · Photo 3" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
@@ -253,21 +253,21 @@ $ogUrl = 'https://mca.pccoepune.com/insperia.php';
             <h2 class="content-card-title"><i class="fa-solid fa-images"></i> Promotional Activity at MIT Arts, Commerce and Science College , Alandhi</h2>
           </div>
           <div class="mca-gallery-grid">
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-alandhi-promotion-01.jpg" data-lightbox-caption="Promotional Activity at MIT Arts, Commerce and Science College , Alandhi · Photo 1">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-alandhi-promotion-01.webp" data-lightbox-caption="Promotional Activity at MIT Arts, Commerce and Science College , Alandhi · Photo 1">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/insperia-2017-alandhi-promotion-01.jpg" alt="Promotional Activity at MIT Arts, Commerce and Science College , Alandhi · Photo 1" loading="lazy">
+                <img src="assets/images/insperia-2017-alandhi-promotion-01.webp" alt="Promotional Activity at MIT Arts, Commerce and Science College , Alandhi · Photo 1" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-alandhi-promotion-02.jpg" data-lightbox-caption="Promotional Activity at MIT Arts, Commerce and Science College , Alandhi · Photo 2">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-alandhi-promotion-02.webp" data-lightbox-caption="Promotional Activity at MIT Arts, Commerce and Science College , Alandhi · Photo 2">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/insperia-2017-alandhi-promotion-02.jpg" alt="Promotional Activity at MIT Arts, Commerce and Science College , Alandhi · Photo 2" loading="lazy">
+                <img src="assets/images/insperia-2017-alandhi-promotion-02.webp" alt="Promotional Activity at MIT Arts, Commerce and Science College , Alandhi · Photo 2" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-alandhi-promotion-03.jpg" data-lightbox-caption="Promotional Activity at MIT Arts, Commerce and Science College , Alandhi · Photo 3">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-alandhi-promotion-03.webp" data-lightbox-caption="Promotional Activity at MIT Arts, Commerce and Science College , Alandhi · Photo 3">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/insperia-2017-alandhi-promotion-03.jpg" alt="Promotional Activity at MIT Arts, Commerce and Science College , Alandhi · Photo 3" loading="lazy">
+                <img src="assets/images/insperia-2017-alandhi-promotion-03.webp" alt="Promotional Activity at MIT Arts, Commerce and Science College , Alandhi · Photo 3" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
@@ -279,21 +279,21 @@ $ogUrl = 'https://mca.pccoepune.com/insperia.php';
             <h2 class="content-card-title"><i class="fa-solid fa-images"></i> Promotional Activity at Rayat Shikshan Sanstha, Dr. Babasaheb Ambedkar College, Aundh</h2>
           </div>
           <div class="mca-gallery-grid">
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-aundh-promotion-01.jpg" data-lightbox-caption="Promotional Activity at Rayat Shikshan Sanstha, Dr. Babasaheb Ambedkar College, Aundh · Photo 1">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-aundh-promotion-01.webp" data-lightbox-caption="Promotional Activity at Rayat Shikshan Sanstha, Dr. Babasaheb Ambedkar College, Aundh · Photo 1">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/insperia-2017-aundh-promotion-01.jpg" alt="Promotional Activity at Rayat Shikshan Sanstha, Dr. Babasaheb Ambedkar College, Aundh · Photo 1" loading="lazy">
+                <img src="assets/images/insperia-2017-aundh-promotion-01.webp" alt="Promotional Activity at Rayat Shikshan Sanstha, Dr. Babasaheb Ambedkar College, Aundh · Photo 1" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-aundh-promotion-02.jpg" data-lightbox-caption="Promotional Activity at Rayat Shikshan Sanstha, Dr. Babasaheb Ambedkar College, Aundh · Photo 2">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-aundh-promotion-02.webp" data-lightbox-caption="Promotional Activity at Rayat Shikshan Sanstha, Dr. Babasaheb Ambedkar College, Aundh · Photo 2">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/insperia-2017-aundh-promotion-02.jpg" alt="Promotional Activity at Rayat Shikshan Sanstha, Dr. Babasaheb Ambedkar College, Aundh · Photo 2" loading="lazy">
+                <img src="assets/images/insperia-2017-aundh-promotion-02.webp" alt="Promotional Activity at Rayat Shikshan Sanstha, Dr. Babasaheb Ambedkar College, Aundh · Photo 2" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-aundh-promotion-03.jpg" data-lightbox-caption="Promotional Activity at Rayat Shikshan Sanstha, Dr. Babasaheb Ambedkar College, Aundh · Photo 3">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2017-aundh-promotion-03.webp" data-lightbox-caption="Promotional Activity at Rayat Shikshan Sanstha, Dr. Babasaheb Ambedkar College, Aundh · Photo 3">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/insperia-2017-aundh-promotion-03.jpg" alt="Promotional Activity at Rayat Shikshan Sanstha, Dr. Babasaheb Ambedkar College, Aundh · Photo 3" loading="lazy">
+                <img src="assets/images/insperia-2017-aundh-promotion-03.webp" alt="Promotional Activity at Rayat Shikshan Sanstha, Dr. Babasaheb Ambedkar College, Aundh · Photo 3" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>

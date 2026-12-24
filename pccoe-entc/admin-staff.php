@@ -119,7 +119,7 @@ $sidebarSection  = 'people';
 </div>
 <div class="col staff-filter-item">
 <article class="faculty-card h-100">
-<div class="faculty-avatar-wrap"><img alt="Mr. Mangesh S. Garade" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/adminfaculty/mangesh-s-garade.png"/></div>
+<div class="faculty-avatar-wrap"><img alt="Mr. Mangesh S. Garade" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/adminfaculty/mangesh-s-garade.webp"/></div>
 <h3 class="faculty-name">Mr. Mangesh S. Garade</h3>
 <div class="faculty-designation">Lab Assistant</div>
 <div class="faculty-degree">ITI (Electronics) &amp; B.Com.</div>

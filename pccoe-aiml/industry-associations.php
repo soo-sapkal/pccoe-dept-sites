@@ -50,7 +50,7 @@ $pageKeywords = 'industry collaborations, NVIDIA partnership, Quantiphi analytic
               <div class="faculty-card profile-card h-100 d-flex flex-column text-start p-0 overflow-hidden">
                 <a href="dolphinlabs.php"
                   class="d-flex align-items-center justify-content-center p-3 bg-white border-bottom" style="height: 200px;">
-                  <img src="assets/images/Industry%20Interaction/dolphin-labs-logo.png"
+                  <img src="assets/images/Industry%20Interaction/dolphin-labs-logo.webp"
                     alt="Dolphin Labs Pvt Ltd, Pune" class="img-fluid" style="max-height: 170px; object-fit: contain;" loading="lazy">
                 </a>
                 <div class="p-3 d-flex flex-column flex-grow-1">
@@ -76,7 +76,7 @@ $pageKeywords = 'industry collaborations, NVIDIA partnership, Quantiphi analytic
               <div class="faculty-card profile-card h-100 d-flex flex-column text-start p-0 overflow-hidden">
                 <a href="hematite.php"
                   class="d-flex align-items-center justify-content-center p-3 bg-white border-bottom" style="height: 200px;">
-                  <img src="assets/images/Industry%20Interaction/hematite-infotech-logo.png"
+                  <img src="assets/images/Industry%20Interaction/hematite-infotech-logo.webp"
                     alt="Hematite Infotech Pvt. Ltd., Pune" class="img-fluid" style="max-height: 170px; object-fit: contain;" loading="lazy">
                 </a>
                 <div class="p-3 d-flex flex-column flex-grow-1">
@@ -101,7 +101,7 @@ $pageKeywords = 'industry collaborations, NVIDIA partnership, Quantiphi analytic
               <div class="faculty-card profile-card h-100 d-flex flex-column text-start p-0 overflow-hidden">
                 <a href="switch.php"
                   class="d-flex align-items-center justify-content-center p-3 bg-white border-bottom" style="height: 200px;">
-                  <img src="assets/images/Industry%20Interaction/switch-climate-tech-logo.png"
+                  <img src="assets/images/Industry%20Interaction/switch-climate-tech-logo.webp"
                     alt="Switch Climate Tech Private Limited Logo" class="img-fluid" style="max-height: 170px; object-fit: contain;" loading="lazy">
                 </a>
                 <div class="p-3 d-flex flex-column flex-grow-1">
@@ -126,7 +126,7 @@ $pageKeywords = 'industry collaborations, NVIDIA partnership, Quantiphi analytic
               <div class="faculty-card profile-card h-100 d-flex flex-column text-start p-0 overflow-hidden">
                 <a href="adyra.php"
                   class="d-flex align-items-center justify-content-center p-3 bg-white border-bottom" style="height: 200px;">
-                  <img src="assets/images/Industry%20Interaction/adyra-esg-logo.png"
+                  <img src="assets/images/Industry%20Interaction/adyra-esg-logo.webp"
                     alt="Adyra ESG Technologies Logo" class="img-fluid" style="max-height: 170px; object-fit: contain;" loading="lazy">
                 </a>
                 <div class="p-3 d-flex flex-column flex-grow-1">
@@ -151,7 +151,7 @@ $pageKeywords = 'industry collaborations, NVIDIA partnership, Quantiphi analytic
               <div class="faculty-card profile-card h-100 d-flex flex-column text-start p-0 overflow-hidden">
                 <a href="quantiphi.php"
                   class="d-flex align-items-center justify-content-center p-3 bg-white border-bottom" style="height: 200px;">
-                  <img src="assets/images/Industry%20Interaction/quantiphi-logo.png"
+                  <img src="assets/images/Industry%20Interaction/quantiphi-logo.webp"
                     alt="Quantiphi Analytics Solution Private Limited" class="img-fluid" style="max-height: 170px; object-fit: contain;" loading="lazy">
                 </a>
                 <div class="p-3 d-flex flex-column flex-grow-1">
@@ -175,7 +175,7 @@ $pageKeywords = 'industry collaborations, NVIDIA partnership, Quantiphi analytic
               <div class="faculty-card profile-card h-100 d-flex flex-column text-start p-0 overflow-hidden">
                 <a href="nvidia.php"
                   class="d-flex align-items-center justify-content-center p-3 bg-white border-bottom" style="height: 200px;">
-                  <img src="assets/images/Industry%20Interaction/nvidia-logo.png"
+                  <img src="assets/images/Industry%20Interaction/nvidia-logo.webp"
                     alt="NVIDIA Graphics Pvt. Limited" class="img-fluid" style="max-height: 170px; object-fit: contain;" loading="lazy">
                 </a>
                 <div class="p-3 d-flex flex-column flex-grow-1">
@@ -199,7 +199,7 @@ $pageKeywords = 'industry collaborations, NVIDIA partnership, Quantiphi analytic
               <div class="faculty-card profile-card h-100 d-flex flex-column text-start p-0 overflow-hidden">
                 <a href="muksrobotics.php"
                   class="d-flex align-items-center justify-content-center p-3 bg-white border-bottom" style="height: 200px;">
-                  <img src="assets/images/Industry%20Interaction/muks-robotics-logo.png"
+                  <img src="assets/images/Industry%20Interaction/muks-robotics-logo.webp"
                     alt="Muks Robotics" class="img-fluid" style="max-height: 170px; object-fit: contain;" loading="lazy">
                 </a>
                 <div class="p-3 d-flex flex-column flex-grow-1">
@@ -223,7 +223,7 @@ $pageKeywords = 'industry collaborations, NVIDIA partnership, Quantiphi analytic
               <div class="faculty-card profile-card h-100 d-flex flex-column text-start p-0 overflow-hidden">
                 <a href="industry-expert.php"
                   class="d-flex align-items-center justify-content-center p-3 bg-white border-bottom" style="height: 200px;">
-                  <img src="assets/images/Industry%20Interaction/industry-expert-session.jpg"
+                  <img src="assets/images/Industry%20Interaction/industry-expert-session.webp"
                     alt="Industry Expert Session" class="img-fluid" style="max-height: 170px; object-fit: contain;" loading="lazy">
                 </a>
                 <div class="p-3 d-flex flex-column flex-grow-1">
@@ -247,7 +247,7 @@ $pageKeywords = 'industry collaborations, NVIDIA partnership, Quantiphi analytic
               <div class="faculty-card profile-card h-100 d-flex flex-column text-start p-0 overflow-hidden">
                 <a href="bharat-software.php"
                   class="d-flex align-items-center justify-content-center p-3 bg-white border-bottom" style="height: 200px;">
-                  <img src="assets/images/Industry%20Interaction/bharat-software-solution-logo.png"
+                  <img src="assets/images/Industry%20Interaction/bharat-software-solution-logo.webp"
                     alt="Bharat Software Solution" class="img-fluid" style="max-height: 170px; object-fit: contain;" loading="lazy">
                 </a>
                 <div class="p-3 d-flex flex-column flex-grow-1">
@@ -267,7 +267,7 @@ $pageKeywords = 'industry collaborations, NVIDIA partnership, Quantiphi analytic
           </div>
 
           <!-- Preserved commented-out blocks from source industry-association:
-          1. Commented card: Industrial Visit (href="industry-visit", img="assets/images/unused-images/Industry%20Interaction/robotics_2.jpg")
+          1. Commented card: Industrial Visit (href="industry-visit", img="assets/images/unused-images/Industry%20Interaction/robotics_2.webp")
           2. Commented card: Association with NVIDIA Graphics Pvt. Limited
              "Our department has received an award of a few NVIDIA Jetson Nano Developer kits for developing “NVIDIA® AI/DL Embedded Lab”. And we are putting in planned efforts for collaborative engagement to realize the goals of this lab. The laboratory is set up with the primary goal to solve real-time problems by developing various projects using state-of-the-art NVIDIA technologies."
           -->

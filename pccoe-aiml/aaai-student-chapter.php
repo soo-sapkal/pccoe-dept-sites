@@ -84,7 +84,7 @@ $pageKeywords = 'AAAI student chapter, AI ML PCCOE Pune, artificial intelligence
           <div style='display:flex;flex-direction:row;flex-wrap:wrap;justify-content:space-evenly;width:100%'>
             <div class='flex' style='padding:10px align-items:centre' data-aos="fade-down">
               <div class="flex flex-col">
-                <img class="rounded-full" src="assets/images/unused-images/aaa/harshal-raut.png" width="250px" alt="Harshal Raut" style="height: 250px;" />
+                <img class="rounded-full" src="assets/images/unused-images/aaa/harshal-raut.webp" width="250px" alt="Harshal Raut" style="height: 250px;" />
                 <div class="text-center text-md font-semibold mt-2">
                   <p>Mr. Harshal Raut</p>
                   <p>Secretary,  AAAI Student Chapter</p>
@@ -170,28 +170,28 @@ $pageKeywords = 'AAAI student chapter, AI ML PCCOE Pune, artificial intelligence
 
           <div class="aiml-gallery-grid mb-3">
             <figure class="aiml-gallery-card">
-              <img src="assets/images/aaa/artimas-prompt-relay-2026-01.jpg" alt="AAAI Artimas Prompt Relay Photo 1"
-                data-lightbox-src="assets/images/aaa/artimas-prompt-relay-2026-01.jpg"
+              <img src="assets/images/aaa/artimas-prompt-relay-2026-01.webp" alt="AAAI Artimas Prompt Relay Photo 1"
+                data-lightbox-src="assets/images/aaa/artimas-prompt-relay-2026-01.webp"
                 data-lightbox-caption="AAAI Artimas Prompt Relay - 23th and 24th January 2026">
             </figure>
             <figure class="aiml-gallery-card">
-              <img src="assets/images/aaa/artimas-prompt-relay-2026-02.jpg" alt="AAAI Artimas Prompt Relay Photo 2"
-                data-lightbox-src="assets/images/aaa/artimas-prompt-relay-2026-02.jpg"
+              <img src="assets/images/aaa/artimas-prompt-relay-2026-02.webp" alt="AAAI Artimas Prompt Relay Photo 2"
+                data-lightbox-src="assets/images/aaa/artimas-prompt-relay-2026-02.webp"
                 data-lightbox-caption="AAAI Artimas Prompt Relay - 23th and 24th January 2026">
             </figure>
             <figure class="aiml-gallery-card">
-              <img src="assets/images/aaa/artimas-prompt-relay-2026-03.jpg" alt="AAAI Artimas Prompt Relay Photo 3"
-                data-lightbox-src="assets/images/aaa/artimas-prompt-relay-2026-03.jpg"
+              <img src="assets/images/aaa/artimas-prompt-relay-2026-03.webp" alt="AAAI Artimas Prompt Relay Photo 3"
+                data-lightbox-src="assets/images/aaa/artimas-prompt-relay-2026-03.webp"
                 data-lightbox-caption="AAAI Artimas Prompt Relay - 23th and 24th January 2026">
             </figure>
             <figure class="aiml-gallery-card">
-              <img src="assets/images/aaa/artimas-prompt-relay-2026-04.jpg" alt="AAAI Artimas Prompt Relay Photo 4"
-                data-lightbox-src="assets/images/aaa/artimas-prompt-relay-2026-04.jpg"
+              <img src="assets/images/aaa/artimas-prompt-relay-2026-04.webp" alt="AAAI Artimas Prompt Relay Photo 4"
+                data-lightbox-src="assets/images/aaa/artimas-prompt-relay-2026-04.webp"
                 data-lightbox-caption="AAAI Artimas Prompt Relay - 23th and 24th January 2026">
             </figure>
             <figure class="aiml-gallery-card">
-              <img src="assets/images/aaa/artimas-prompt-relay-2026-05.jpg" alt="AAAI Artimas Prompt Relay Photo 5"
-                data-lightbox-src="assets/images/aaa/artimas-prompt-relay-2026-05.jpg"
+              <img src="assets/images/aaa/artimas-prompt-relay-2026-05.webp" alt="AAAI Artimas Prompt Relay Photo 5"
+                data-lightbox-src="assets/images/aaa/artimas-prompt-relay-2026-05.webp"
                 data-lightbox-caption="AAAI Artimas Prompt Relay - 23th and 24th January 2026">
             </figure>
           </div>
@@ -220,23 +220,23 @@ $pageKeywords = 'AAAI student chapter, AI ML PCCOE Pune, artificial intelligence
 
           <div class="aiml-gallery-grid mb-3">
             <figure class="aiml-gallery-card">
-              <img src="assets/images/aaa/young-researchers-conference-2025-01.jpg" alt="Young Researchers Conference Photo 1"
-                data-lightbox-src="assets/images/aaa/young-researchers-conference-2025-01.jpg"
+              <img src="assets/images/aaa/young-researchers-conference-2025-01.webp" alt="Young Researchers Conference Photo 1"
+                data-lightbox-src="assets/images/aaa/young-researchers-conference-2025-01.webp"
                 data-lightbox-caption="Young Researchers' Conference - 29th and 30th September 2025">
             </figure>
             <figure class="aiml-gallery-card">
-              <img src="assets/images/aaa/young-researchers-conference-2025-02.jpg" alt="Young Researchers Conference Photo 2"
-                data-lightbox-src="assets/images/aaa/young-researchers-conference-2025-02.jpg"
+              <img src="assets/images/aaa/young-researchers-conference-2025-02.webp" alt="Young Researchers Conference Photo 2"
+                data-lightbox-src="assets/images/aaa/young-researchers-conference-2025-02.webp"
                 data-lightbox-caption="Young Researchers' Conference - 29th and 30th September 2025">
             </figure>
             <figure class="aiml-gallery-card">
-              <img src="assets/images/aaa/young-researchers-conference-2025-03.jpg" alt="Young Researchers Conference Photo 3"
-                data-lightbox-src="assets/images/aaa/young-researchers-conference-2025-03.jpg"
+              <img src="assets/images/aaa/young-researchers-conference-2025-03.webp" alt="Young Researchers Conference Photo 3"
+                data-lightbox-src="assets/images/aaa/young-researchers-conference-2025-03.webp"
                 data-lightbox-caption="Young Researchers' Conference - 29th and 30th September 2025">
             </figure>
             <figure class="aiml-gallery-card">
-              <img src="assets/images/aaa/young-researchers-conference-2025-04.jpg" alt="Young Researchers Conference Photo 4"
-                data-lightbox-src="assets/images/aaa/young-researchers-conference-2025-04.jpg"
+              <img src="assets/images/aaa/young-researchers-conference-2025-04.webp" alt="Young Researchers Conference Photo 4"
+                data-lightbox-src="assets/images/aaa/young-researchers-conference-2025-04.webp"
                 data-lightbox-caption="Young Researchers' Conference - 29th and 30th September 2025">
             </figure>
           </div>
@@ -265,13 +265,13 @@ $pageKeywords = 'AAAI student chapter, AI ML PCCOE Pune, artificial intelligence
 
           <div class="aiml-gallery-grid mb-3">
             <figure class="aiml-gallery-card">
-              <img src="assets/images/aaa/aaai-induction-2025.jpg" alt="AAAI Student Chapter Induction Photo 1"
-                data-lightbox-src="assets/images/aaa/aaai-induction-2025.jpg"
+              <img src="assets/images/aaa/aaai-induction-2025.webp" alt="AAAI Student Chapter Induction Photo 1"
+                data-lightbox-src="assets/images/aaa/aaai-induction-2025.webp"
                 data-lightbox-caption="AAAI Student Chapter Induction - 29th July 2025">
             </figure>
             <figure class="aiml-gallery-card">
-              <img src="assets/images/aaa/aaai-induction-2025.jpg" alt="AAAI Student Chapter Induction Photo 2"
-                data-lightbox-src="assets/images/aaa/aaai-induction-2025.jpg"
+              <img src="assets/images/aaa/aaai-induction-2025.webp" alt="AAAI Student Chapter Induction Photo 2"
+                data-lightbox-src="assets/images/aaa/aaai-induction-2025.webp"
                 data-lightbox-caption="AAAI Student Chapter Induction - 29th July 2025">
             </figure>
           </div>
@@ -300,8 +300,8 @@ $pageKeywords = 'AAAI student chapter, AI ML PCCOE Pune, artificial intelligence
 
           <div class="aiml-gallery-grid mb-3">
             <figure class="aiml-gallery-card">
-              <img src="assets/images/aaa/aaai-tech-talk-2025.png" alt="AAAI Tech Talk Series 1"
-                data-lightbox-src="assets/images/aaa/aaai-tech-talk-2025.png"
+              <img src="assets/images/aaa/aaai-tech-talk-2025.webp" alt="AAAI Tech Talk Series 1"
+                data-lightbox-src="assets/images/aaa/aaai-tech-talk-2025.webp"
                 data-lightbox-caption="AAAI Tech Talk Series 1 - 28th February 2025">
             </figure>
           </div>

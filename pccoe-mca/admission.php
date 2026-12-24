@@ -115,7 +115,7 @@ Many graduates begin their career at a junior level but are not in a position to
             </p>
             <div class="d-flex flex-column gap-3">
               <div class="p-3 bg-light rounded border-start border-4 border-primary">
-                <span class="badge bg-primary mb-2">(1) Maharashtra State Candidature Candidate</span>
+                <span class="badge bg-primary mb-2 text-wrap text-start">(1) Maharashtra State Candidature Candidate</span>
                 <ul class="small text-dark mb-0 ps-3">
                   <li><strong>A.</strong> The Candidate should be an Indian National;</li>
                   <li><strong>B.</strong> Passed any graduation degree (e.g.: B.E. / B.Tech. / B.Sc / B.Com. / B.Voc. / BCA etc., preferably with Mathematics at 10+2 level or at Graduation level) and obtained at least 50% marks in aggregate (at least 45% in case of candidates of Backward Class categories, Economically Weaker Section and Persons with Disability category belonging to Maharashtra State);</li>
@@ -123,7 +123,7 @@ Many graduates begin their career at a junior level but are not in a position to
                 </ul>
               </div>
               <div class="p-3 bg-light rounded border-start border-4 border-secondary">
-                <span class="badge bg-secondary mb-2">(2) All India Candidature Candidates / Jammu &amp; Kashmir Migrant Candidature Candidates</span>
+                <span class="badge bg-secondary mb-2 text-wrap text-start">(2) All India Candidature Candidates / Jammu &amp; Kashmir Migrant Candidature Candidates</span>
                 <ul class="small text-dark mb-0 ps-3">
                   <li><strong>A.</strong> The Candidate should be an Indian National;</li>
                   <li><strong>B.</strong> Passed any graduation degree with at least 50% marks in aggregate (at least 45% in case of backward class / EWS / PWD categories belonging to Maharashtra State) preferably with Mathematics as one of the subjects at (10+2) level or at Graduate level examination;</li>

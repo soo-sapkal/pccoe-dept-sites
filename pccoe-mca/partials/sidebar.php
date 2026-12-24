@@ -29,7 +29,7 @@ $sidePage = basename($_SERVER['SCRIPT_NAME']);
         <span>MCA Rules &amp; Regulations (2024-25)</span>
         <i class="fa-solid fa-file-pdf text-danger" aria-hidden="true"></i>
       </a>
-      <a href="assets/images/fymca-timetable-2025-26.jpeg" target="_blank"
+      <a href="assets/images/fymca-timetable-2025-26.webp" target="_blank"
         rel="noopener noreferrer" class="important-link-item">
         <span>Time Table for 2025-2026</span>
         <i class="fa-solid fa-calendar-days" aria-hidden="true"></i>
@@ -107,7 +107,7 @@ $sideItems = [
         ['SYMCA Calendar', 'symca-calendar.php'],
     ]],
     ['NEP Projection', 'academics-nep.php'],
-    ['Time Table', 'assets/images/fymca-timetable-2025-26.jpeg', true],
+    ['Time Table', 'assets/images/fymca-timetable-2025-26.webp', true],
 ];
 ?>
 <?php

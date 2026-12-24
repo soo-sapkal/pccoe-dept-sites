@@ -85,7 +85,7 @@ $extraHead = '<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/d
               <i class="fa-solid fa-chevron-down accordion-chevron"></i>
             </button>
             <div class="faculty-accordion-body">
-              <div class="outcomes-grid" style="grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));">
+              <div class="outcomes-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));">
                 <div class="outcome-card"><div class="outcome-desc">Builds a solid foundation in advanced technologies of machine learning through industry-oriented curriculum.</div></div>
                 <div class="outcome-card"><div class="outcome-desc">&lsquo;Industry-Academia Collaboration Framework&rsquo; encourages students to Learn, Collaborate and Discover.</div></div>
                 <div class="outcome-card"><div class="outcome-desc">Exposure of In-house Incubation Cell nurturing various Startups.</div></div>

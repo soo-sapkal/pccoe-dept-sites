@@ -59,7 +59,7 @@ $pageKeywords = 'industry training, full stack development, salesforce cloud tra
             </div>
             <div class="col-md-4 text-center">
               <img alt="Full Stack Logo" class="img-fluid rounded border shadow-sm"
-                src="assets/images/Teaching%20Learning/full-stack-logo.jpg">
+                src="assets/images/Teaching%20Learning/full-stack-logo.webp">
             </div>
           </div>
 
@@ -86,28 +86,28 @@ $pageKeywords = 'industry training, full stack development, salesforce cloud tra
 
           <div class="aiml-gallery-grid">
             <div class="aiml-gallery-card"
-              data-lightbox-src="assets/images/Teaching%20Learning/full-stack-week-1.png"
+              data-lightbox-src="assets/images/Teaching%20Learning/full-stack-week-1.webp"
               data-lightbox-caption="Full Stack Development Summer Training - Week 1">
               <div class="aiml-gallery-thumb">
-                <img src="assets/images/Teaching%20Learning/full-stack-week-1.png" alt="Week 1" loading="lazy">
+                <img src="assets/images/Teaching%20Learning/full-stack-week-1.webp" alt="Week 1" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
               <div class="aiml-gallery-caption text-center">Week 1 Highlights</div>
             </div>
             <div class="aiml-gallery-card"
-              data-lightbox-src="assets/images/Teaching%20Learning/full-stack-week-2.png"
+              data-lightbox-src="assets/images/Teaching%20Learning/full-stack-week-2.webp"
               data-lightbox-caption="Full Stack Development Summer Training - Week 2">
               <div class="aiml-gallery-thumb">
-                <img src="assets/images/Teaching%20Learning/full-stack-week-2.png" alt="Week 2" loading="lazy">
+                <img src="assets/images/Teaching%20Learning/full-stack-week-2.webp" alt="Week 2" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
               <div class="aiml-gallery-caption text-center">Week 2 Highlights</div>
             </div>
             <div class="aiml-gallery-card"
-              data-lightbox-src="assets/images/Teaching%20Learning/full-stack-week-3.png"
+              data-lightbox-src="assets/images/Teaching%20Learning/full-stack-week-3.webp"
               data-lightbox-caption="Full Stack Development Summer Training - Week 3">
               <div class="aiml-gallery-thumb">
-                <img src="assets/images/Teaching%20Learning/full-stack-week-3.png" alt="Week 3" loading="lazy">
+                <img src="assets/images/Teaching%20Learning/full-stack-week-3.webp" alt="Week 3" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
               <div class="aiml-gallery-caption text-center">Week 3 Highlights</div>
@@ -141,7 +141,7 @@ $pageKeywords = 'industry training, full stack development, salesforce cloud tra
               <div class="p-3 bg-white border rounded shadow-sm d-inline-flex flex-column align-items-center gap-2">
                 <img src="assets/images/faculty/rajesh-lomte.webp" alt="Mr. Rajesh Lomte"
                   class="rounded" style="max-height: 180px; object-fit: contain;">
-                <img src="assets/images/Industry%20Training/salesforce-certified-badge.png"
+                <img src="assets/images/Industry%20Training/salesforce-certified-badge.webp"
                   alt="Salesforce Certified Badge" style="max-height: 55px; object-fit: contain;">
                 <!-- <div class="profile-name">Mr. Rajesh Lomte</div> -->
               </div>
@@ -157,30 +157,30 @@ $pageKeywords = 'industry training, full stack development, salesforce cloud tra
 
           <div class="aiml-gallery-grid">
             <div class="aiml-gallery-card"
-              data-lightbox-src="assets/images/Industry%20Training/salesforce-marketing-cloud.png"
+              data-lightbox-src="assets/images/Industry%20Training/salesforce-marketing-cloud.webp"
               data-lightbox-caption="Salesforce Marketing Cloud">
               <div class="aiml-gallery-thumb p-3 bg-white d-flex align-items-center justify-content-center">
-                <img src="assets/images/Industry%20Training/salesforce-marketing-cloud.png"
+                <img src="assets/images/Industry%20Training/salesforce-marketing-cloud.webp"
                   alt="Marketing Cloud" style="object-fit: contain;" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
               <div class="aiml-gallery-caption text-center">Marketing Cloud</div>
             </div>
             <div class="aiml-gallery-card"
-              data-lightbox-src="assets/images/Industry%20Training/salesforce-sales-cloud.png"
+              data-lightbox-src="assets/images/Industry%20Training/salesforce-sales-cloud.webp"
               data-lightbox-caption="Salesforce Sales Cloud">
               <div class="aiml-gallery-thumb p-3 bg-white d-flex align-items-center justify-content-center">
-                <img src="assets/images/Industry%20Training/salesforce-sales-cloud.png"
+                <img src="assets/images/Industry%20Training/salesforce-sales-cloud.webp"
                   alt="Sales Cloud" style="object-fit: contain;" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
               <div class="aiml-gallery-caption text-center">Sales Cloud</div>
             </div>
             <div class="aiml-gallery-card"
-              data-lightbox-src="assets/images/Industry%20Training/salesforce-service-cloud.png"
+              data-lightbox-src="assets/images/Industry%20Training/salesforce-service-cloud.webp"
               data-lightbox-caption="Salesforce Service Cloud">
               <div class="aiml-gallery-thumb p-3 bg-white d-flex align-items-center justify-content-center">
-                <img src="assets/images/Industry%20Training/salesforce-service-cloud.png"
+                <img src="assets/images/Industry%20Training/salesforce-service-cloud.webp"
                   alt="Service Cloud" style="object-fit: contain;" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>

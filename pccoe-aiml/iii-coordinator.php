@@ -71,7 +71,7 @@ $pageKeywords = 'industry institute interaction, AI ML internships, industry col
             <div class="col-lg-4 order-1 order-lg-2">
               <article class="faculty-card profile-card text-center">
                 <div class="profile-photo-wrap">
-                  <img class="profile-photo" src="assets/images/sonal-gore.jpg"
+                  <img class="profile-photo" src="assets/images/sonal-gore.webp"
                     alt="Dr. Sonal A. Gore - Industry Institute Interaction Coordinator">
                 </div>
                 <h3 class="faculty-card-name">Dr. Sonal A. Gore</h3>

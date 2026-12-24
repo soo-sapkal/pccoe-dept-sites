@@ -67,9 +67,9 @@ $pageKeywords = 'Hematite Infotech Pune, PCCOE AI ML MoU, industry training, stu
                 <div class="carousel-inner">
                   <?php for ($i = 1; $i <= 3; $i++): ?>
                   <div class="carousel-item<?= $i === 1 ? ' active' : '' ?>">
-                    <img src="assets/images/Industry%20Interaction/hematite/hematite<?= $i ?>.jpg" class="d-block w-100"
+                    <img src="assets/images/Industry%20Interaction/hematite/hematite<?= $i ?>.webp" class="d-block w-100"
                       alt="Hematite Infotech MoU Photo <?= $i ?>" style="height: 300px; object-fit: cover;"
-                      data-lightbox-src="assets/images/Industry%20Interaction/hematite/hematite<?= $i ?>.jpg"
+                      data-lightbox-src="assets/images/Industry%20Interaction/hematite/hematite<?= $i ?>.webp"
                       data-lightbox-caption="Hematite Infotech Pvt. Ltd. Collaboration (<?= $i ?>/3)">
                   </div>
                   <?php endfor; ?>

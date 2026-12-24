@@ -38,7 +38,7 @@ $ogUrl = 'https://mca.pccoepune.com/newsandmedia.php';
             <h2 class="content-card-title"><i class="fa-solid fa-newspaper"></i> Faculty Development Programme on Data Science &amp; Technical Writing</h2>
           </div>
           <p>29–30 August 2024</p>
-          <a href="assets/images/faculty-development-data-science-technical-writing-2024.jpg" target="_blank" rel="noopener noreferrer"><img class="img-fluid rounded border d-block mx-auto" src="assets/images/faculty-development-data-science-technical-writing-2024.jpg" alt="Press clipping on the Data Science and Technical Writing programme"></a>
+          <a href="assets/images/faculty-development-data-science-technical-writing-2024.webp" target="_blank" rel="noopener noreferrer"><img class="img-fluid rounded border d-block mx-auto" src="assets/images/faculty-development-data-science-technical-writing-2024.webp" alt="Press clipping on the Data Science and Technical Writing programme"></a>
         </section>
 
         <a class="btn btn-outline-primary" href="https://youtu.be/FKXRu9yoPh4" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-video"></i> Campus tour</a>

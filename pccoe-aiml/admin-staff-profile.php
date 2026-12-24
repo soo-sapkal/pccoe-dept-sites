@@ -47,7 +47,7 @@ $pageKeywords = 'admin staff, lab assistants, PCCOE CSE AI ML, technical support
 
             <div class="col">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/Admin-staff/maya-bhosale.jpg" alt="Mrs. Maya Bhosale" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/Admin-staff/maya-bhosale.webp" alt="Mrs. Maya Bhosale" loading="lazy"></div>
                 <h3 class="faculty-card-name">Mrs. Maya Bhosale</h3>
                 <p class="faculty-card-desig">Jr. Clerk</p>
               </article>
@@ -55,7 +55,7 @@ $pageKeywords = 'admin staff, lab assistants, PCCOE CSE AI ML, technical support
 
             <div class="col">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/Admin-staff/saurabh-borhade.jpeg" alt="Mr. Saurabh borhade" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/Admin-staff/saurabh-borhade.webp" alt="Mr. Saurabh borhade" loading="lazy"></div>
                 <h3 class="faculty-card-name">Mr. Saurabh borhade</h3>
                 <p class="faculty-card-desig">Lab Assistant</p>
               </article>
@@ -63,7 +63,7 @@ $pageKeywords = 'admin staff, lab assistants, PCCOE CSE AI ML, technical support
 
             <div class="col">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/Admin-staff/vimal-jaykar.jpeg" alt="Mrs. Vimal Jaykar" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/Admin-staff/vimal-jaykar.webp" alt="Mrs. Vimal Jaykar" loading="lazy"></div>
                 <h3 class="faculty-card-name">Mrs. Vimal Jaykar</h3>
                 <p class="faculty-card-desig">Lab Assistant</p>
               </article>
@@ -71,7 +71,7 @@ $pageKeywords = 'admin staff, lab assistants, PCCOE CSE AI ML, technical support
 
             <div class="col">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/Admin-staff/rahul-vetale.jpeg" alt="Mr. Rahul Vetale" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/Admin-staff/rahul-vetale.webp" alt="Mr. Rahul Vetale" loading="lazy"></div>
                 <h3 class="faculty-card-name">Mr. Rahul Vetale</h3>
                 <p class="faculty-card-desig">Lab Assistant</p>
               </article>
@@ -79,7 +79,7 @@ $pageKeywords = 'admin staff, lab assistants, PCCOE CSE AI ML, technical support
 
             <div class="col">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/Admin-staff/rohan-landge.jpeg" alt="Mr. Rohan Landge" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/Admin-staff/rohan-landge.webp" alt="Mr. Rohan Landge" loading="lazy"></div>
                 <h3 class="faculty-card-name">Mr. Rohan Landge</h3>
                 <p class="faculty-card-desig">Lab Assistant</p>
               </article>
@@ -87,7 +87,7 @@ $pageKeywords = 'admin staff, lab assistants, PCCOE CSE AI ML, technical support
 
             <div class="col">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/Admin-staff/disha-kalbhor.jpeg" alt="Ms. Disha Kalbhor" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/Admin-staff/disha-kalbhor.webp" alt="Ms. Disha Kalbhor" loading="lazy"></div>
                 <h3 class="faculty-card-name">Ms. Disha Kalbhor</h3>
                 <p class="faculty-card-desig">Lab Assistant</p>
               </article>
@@ -95,7 +95,7 @@ $pageKeywords = 'admin staff, lab assistants, PCCOE CSE AI ML, technical support
 
             <div class="col">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/Admin-staff/asiya-moula-shaikh.jpg" alt="Ms. Asiya Moula Shaikh" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/Admin-staff/asiya-moula-shaikh.webp" alt="Ms. Asiya Moula Shaikh" loading="lazy"></div>
                 <h3 class="faculty-card-name">Ms. Asiya Moula Shaikh</h3>
                 <p class="faculty-card-desig">Lab Assistant</p>
               </article>
@@ -103,7 +103,7 @@ $pageKeywords = 'admin staff, lab assistants, PCCOE CSE AI ML, technical support
 
             <div class="col">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/Admin-staff/sachin-mane.jpg" alt="Mr. Sachin Mane" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/Admin-staff/sachin-mane.webp" alt="Mr. Sachin Mane" loading="lazy"></div>
                 <h3 class="faculty-card-name">Mr. Sachin Mane</h3>
                 <p class="faculty-card-desig">Peon</p>
               </article>

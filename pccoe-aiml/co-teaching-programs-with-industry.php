@@ -161,18 +161,18 @@ $pageKeywords = 'Industry Co-Teaching, Quantiphi Analytics, Cognizant Credit Pro
             <span class="content-card-badge">Photo Gallery</span>
           </div>
           <div class="aiml-gallery-grid">
-            <div class="aiml-gallery-card" data-lightbox-src="assets/images/Industry%20Interaction/Quantiphi/quantiphi-co-teaching-students.jpg"
+            <div class="aiml-gallery-card" data-lightbox-src="assets/images/Industry%20Interaction/Quantiphi/quantiphi-co-teaching-students.webp"
               data-lightbox-caption="Co-Teaching Program Event Photo 1">
               <div class="aiml-gallery-thumb">
-                <img src="assets/images/Industry%20Interaction/Quantiphi/quantiphi-co-teaching-students.jpg" alt="Co-Teaching Program Event Photo 1" loading="lazy">
+                <img src="assets/images/Industry%20Interaction/Quantiphi/quantiphi-co-teaching-students.webp" alt="Co-Teaching Program Event Photo 1" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
               <div class="aiml-gallery-caption">Co-Teaching Program Event Photo 1</div>
             </div>
-            <div class="aiml-gallery-card" data-lightbox-src="assets/images/Industry%20Interaction/Quantiphi/quantiphi-co-teaching-talk.jpg"
+            <div class="aiml-gallery-card" data-lightbox-src="assets/images/Industry%20Interaction/Quantiphi/quantiphi-co-teaching-talk.webp"
               data-lightbox-caption="Co-Teaching Program Event Photo 2">
               <div class="aiml-gallery-thumb">
-                <img src="assets/images/Industry%20Interaction/Quantiphi/quantiphi-co-teaching-talk.jpg" alt="Co-Teaching Program Event Photo 2" loading="lazy">
+                <img src="assets/images/Industry%20Interaction/Quantiphi/quantiphi-co-teaching-talk.webp" alt="Co-Teaching Program Event Photo 2" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
               <div class="aiml-gallery-caption">Co-Teaching Program Event Photo 2</div>

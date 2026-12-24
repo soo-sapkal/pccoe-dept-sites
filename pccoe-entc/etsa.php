@@ -29,7 +29,7 @@ $sidebarSection  = 'student';
 </div>
 <div class="row g-4 align-items-center">
 <div class="col-md-3 text-center">
-<img alt="ETSA Logo" class="img-fluid rounded-3 border p-3 bg-light" decoding="async" loading="lazy" src="assets/images/etsa-logo.png" style="max-height: 170px;"/>
+<img alt="ETSA Logo" class="img-fluid rounded-3 border p-3 bg-light" decoding="async" loading="lazy" src="assets/images/etsa-logo.webp" style="max-height: 170px;"/>
 </div>
 <div class="col-md-9">
 <p class="text-secondary">ETSA is Electronics &amp; Telecommunication Students Association run by students of Department of Electronics &amp; Telecommunication (E &amp; TC) at PCCOE, Pune. Team ETSA was formed in academic year 2008-09.</p>
@@ -53,21 +53,21 @@ $sidebarSection  = 'student';
 </div>
 <div class="col">
 <article class="faculty-card h-100">
-<div class="faculty-avatar-wrap"><img alt="Kaivalya Katti" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/kaivalya-katti.jpg"/></div>
+<div class="faculty-avatar-wrap"><img alt="Kaivalya Katti" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/kaivalya-katti.webp"/></div>
 <h3 class="faculty-name">Kaivalya Katti</h3>
 <div class="faculty-designation">Student Coordinator 1</div>
 </article>
 </div>
 <div class="col">
 <article class="faculty-card h-100">
-<div class="faculty-avatar-wrap"><img alt="Harshal Lohakare" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/harshal-lohakare.jpg"/></div>
+<div class="faculty-avatar-wrap"><img alt="Harshal Lohakare" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/harshal-lohakare.webp"/></div>
 <h3 class="faculty-name">Harshal Lohakare</h3>
 <div class="faculty-designation">Student Coordinator 2</div>
 </article>
 </div>
 <div class="col">
 <article class="faculty-card h-100">
-<div class="faculty-avatar-wrap"><img alt="Rewa Kulkarni" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/rewa-kulkarni.jpg"/></div>
+<div class="faculty-avatar-wrap"><img alt="Rewa Kulkarni" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/rewa-kulkarni.webp"/></div>
 <h3 class="faculty-name">Rewa Kulkarni</h3>
 <div class="faculty-designation">Student Coordinator 3</div>
 </article>

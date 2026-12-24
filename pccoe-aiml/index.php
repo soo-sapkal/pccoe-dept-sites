@@ -42,43 +42,43 @@ $ogImage = 'assets/images/Student%20Achievements/team-matru-seva-koita-health-a-
             alt="Program Overview" class="broad-slide-img">
         </div>
         <div class="slide-item" data-caption="PCCOE AiMSA, GFG Student Chapter and SDW Cells Student Co-ordinators (2024-25)">
-          <img src="assets/images/AIMSA-24/aimsa-gfg-sdw-student-coordinators-2024-25.jpg"
+          <img src="assets/images/AIMSA-24/aimsa-gfg-sdw-student-coordinators-2024-25.webp"
             alt="PCCOE AiMSA, GFG Student Chapter and SDW Cells Student Co-ordinators (2024-25)" class="broad-slide-img">
         </div>
         <div class="slide-item" data-caption="PCCOE AiMSA's flagship event ARTIMAS">
-          <img src="assets/images/slider/aimsa-artimas-highlights.jpg"
+          <img src="assets/images/slider/aimsa-artimas-highlights.webp"
             alt="PCCOE AiMSA's flagship event ARTIMAS" class="broad-slide-img">
         </div>
         <div class="slide-item" data-caption="GeeksForGeeks Student Chapter Induction">
-          <img src="assets/images/slider/geeksforgeeks-student-chapter-induction.jpg"
+          <img src="assets/images/slider/geeksforgeeks-student-chapter-induction.webp"
             alt="GeeksForGeeks Student Chapter Induction" class="broad-slide-img">
         </div>
         <div class="slide-item" data-caption="Quantiphi Mentored AI-ML Skill Enhancement">
-          <img src="assets/images/quantiphi-mentored-ai-ml-training.jpg"
+          <img src="assets/images/quantiphi-mentored-ai-ml-training.webp"
             alt="Quantiphi Mentored AI-ML Skill Enhancement" class="broad-slide-img">
         </div>
         <div class="slide-item" data-caption="Quantiphi Mentored AI-ML Skill Enhancement">
-          <img src="assets/images/quantiphi-skill-enhancement.jpg"
+          <img src="assets/images/quantiphi-skill-enhancement.webp"
             alt="Quantiphi Mentored AI-ML Skill Enhancement" class="broad-slide-img">
         </div>
         <div class="slide-item" data-caption="PCCOE Campus">
-          <img src="assets/images/slider/pccoe-campus.jpeg"
+          <img src="assets/images/slider/pccoe-campus.webp"
             alt="PCCOE Campus" class="broad-slide-img">
         </div>
         <div class="slide-item" data-caption="ARTIMAS 2023">
-          <img src="assets/images/slider/artimas-2023.jpg"
+          <img src="assets/images/slider/artimas-2023.webp"
             alt="ARTIMAS 2023" class="broad-slide-img">
         </div>
         <div class="slide-item" data-caption="NVIDIA AI/DL Embedded Lab">
-          <img src="assets/images/slider/nvidia-embedded-ai-lab.jpg"
+          <img src="assets/images/slider/nvidia-embedded-ai-lab.webp"
             alt="NVIDIA AI/DL Embedded Lab" class="broad-slide-img">
         </div>
         <div class="slide-item" data-caption="AiMSA Student Association">
-          <img src="assets/images/slider/aimsa-student-association.jpg"
+          <img src="assets/images/slider/aimsa-student-association.webp"
             alt="AiMSA" class="broad-slide-img">
         </div>
         <div class="slide-item" data-caption="BOS Members">
-          <img src="assets/images/slider/board-of-studies-members.jpg"
+          <img src="assets/images/slider/board-of-studies-members.webp"
             alt="BOS Members" class="broad-slide-img">
         </div>
 
@@ -188,7 +188,7 @@ $ogImage = 'assets/images/Student%20Achievements/team-matru-seva-koita-health-a-
           <div class="block-body">
             <!-- <div class="col-md-4">
               <center>
-                <img src="assets/images/unused-images/computerlogo.png" class="img-fluid" style="height:250px;width: 250px;" align="center">
+                <img src="assets/images/unused-images/computerlogo.webp" class="img-fluid" style="height:250px;width: 250px;" align="center">
               </center>
             </div> -->
             <p class="about-dept-intro">
@@ -214,11 +214,11 @@ $ogImage = 'assets/images/Student%20Achievements/team-matru-seva-koita-health-a-
             </h3>
           </div>
           <div class="block-body">
-            <div class="glance-grid" style="grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));">
+            <div class="glance-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));">
 
               <div class="glance-card">
                 <div class="glance-media-box">
-                  <img src="assets/images/logo/pccoe-aiml-department-logo.png"
+                  <img src="assets/images/logo/pccoe-aiml-department-logo.webp"
                     alt="Department of Computer Science &amp; Engineering (AI &amp; ML)" class="glance-img contain-mode">
                 </div>
                 <div class="glance-content">
@@ -306,7 +306,7 @@ $ogImage = 'assets/images/Student%20Achievements/team-matru-seva-koita-health-a-
     <div class="modal-dialog">
       <div class="modal-content">
         <div class="modal-body">
-          <img src="assets/images/unused-images/AiMSA/ARTIMAS/ARTIMAS.png" alt="ARTIMAS">
+          <img src="assets/images/unused-images/AiMSA/ARTIMAS/ARTIMAS.webp" alt="ARTIMAS">
         </div>
         <div class="modal-footer flex" style="justify-content: center;">
           <a href="http://pccoeaimsa.org" target="_blank" rel="noopener noreferrer">

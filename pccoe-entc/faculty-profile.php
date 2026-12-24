@@ -208,7 +208,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="senior associate">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Dr. Varsha S Bendre" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/varsha-s-bendre.png"/>
+<img alt="Dr. Varsha S Bendre" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/varsha-s-bendre.webp"/>
 </div>
 <h3 class="faculty-name">Dr. Varsha S Bendre</h3>
 <div class="faculty-designation">Associate Dean Academics - II &amp; Associate Professor</div>
@@ -780,7 +780,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="assistant">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Mr. S. S. Ayane" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/faculty-profile/swapnil-ayane.png"/>
+<img alt="Mr. S. S. Ayane" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/faculty-profile/swapnil-ayane.webp"/>
 </div>
 <h3 class="faculty-name">Mr. S. S. Ayane</h3>
 <div class="faculty-designation">Assistant Professor</div>
@@ -890,7 +890,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="assistant">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Mrs. Isha Vyas" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/isha-vyas.jpg"/>
+<img alt="Mrs. Isha Vyas" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/isha-vyas.webp"/>
 </div>
 <h3 class="faculty-name">Mrs. Isha Vyas</h3>
 <div class="faculty-designation">Assistant Professor</div>
@@ -912,7 +912,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="assistant">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Ms. Vaishnavi Pujari" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/vaishnavi-pujari-profile.jpg"/>
+<img alt="Ms. Vaishnavi Pujari" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/vaishnavi-pujari-profile.webp"/>
 </div>
 <h3 class="faculty-name">Ms. Vaishnavi Pujari</h3>
 <div class="faculty-designation">Assistant Professor</div>

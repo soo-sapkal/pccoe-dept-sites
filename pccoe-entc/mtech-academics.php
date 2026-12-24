@@ -88,7 +88,7 @@ $toppers = [
   <div class="col-md-6">
     <article class="faculty-card h-100">
       <div class="faculty-avatar-wrap">
-        <img alt="Rutuja V. Shende" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/rutuja-shende.jpg"/>
+        <img alt="Rutuja V. Shende" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/rutuja-shende.webp"/>
       </div>
       <h3 class="faculty-name">RUTUJA V. SHENDE</h3>
       <div class="faculty-designation">Topper — Batch 2023-2025</div>
@@ -98,7 +98,7 @@ $toppers = [
   <div class="col-md-6">
     <article class="faculty-card h-100">
       <div class="faculty-avatar-wrap">
-        <img alt="Bhagyashri Mahajan" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/bhagyashri-mahajan.jpg"/>
+        <img alt="Bhagyashri Mahajan" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/bhagyashri-mahajan.webp"/>
       </div>
       <h3 class="faculty-name">BHAGYASHRI MAHAJAN</h3>
       <div class="faculty-designation">Topper — Batch 2022-2024</div>

@@ -17,7 +17,7 @@
 
         <div class="ticker-item">
           <span class="ticker-tag">Achievers</span>
-          <a href="assets/images/spotlight-mca-toppers.jpg" target="_blank" rel="noopener noreferrer">
+          <a href="assets/images/spotlight-mca-toppers.webp" target="_blank" rel="noopener noreferrer">
             <strong>Congratulations to PCCOE MCA TOPPERS</strong> &rarr;
           </a>
         </div>
@@ -42,7 +42,7 @@
 
         <div class="ticker-item" aria-hidden="true">
           <span class="ticker-tag">Achievers</span>
-          <a href="assets/images/spotlight-mca-toppers.jpg" target="_blank" rel="noopener noreferrer"
+          <a href="assets/images/spotlight-mca-toppers.webp" target="_blank" rel="noopener noreferrer"
             tabindex="-1">
             <strong>Congratulations to PCCOE MCA TOPPERS</strong> &rarr;
           </a>

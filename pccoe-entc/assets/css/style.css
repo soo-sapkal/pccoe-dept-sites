@@ -74,6 +74,7 @@
 html {
   scroll-behavior: smooth;
   font-size: 16px;
+  overflow-x: clip;
 }
 
 html.nav-drawer-open {
@@ -87,6 +88,7 @@ body {
   margin: 0;
   padding: 0;
   line-height: 1.6;
+  overflow-x: clip;
 }
 
 /* WCAG 2.1 AA Contrast Harmonization & Skip Link */
@@ -521,7 +523,7 @@ body.high-contrast h6 {
 }
 
 /* A filter on the sticky bar would anchor the fixed mobile drawer to it. */
-@media (min-width: 992px) {
+@media (min-width: 1200px) {
   .site-navigation.scrolled {
     -webkit-backdrop-filter: blur(14px);
     backdrop-filter: blur(14px);
@@ -1004,6 +1006,7 @@ body.high-contrast h6 {
 }
 
 .indicator-dot {
+  position: relative;
   width: 9px;
   height: 9px;
   border-radius: 50%;
@@ -1011,6 +1014,12 @@ body.high-contrast h6 {
   border: none;
   cursor: pointer;
   transition: all var(--transition-fast);
+}
+
+.indicator-dot::after {
+  content: "";
+  position: absolute;
+  inset: -14px -6px;
 }
 
 .indicator-dot.active {
@@ -3150,21 +3159,11 @@ body.high-contrast h6 {
 /* ==========================================================================
    RESPONSIVE MEDIA QUERIES
    ========================================================================== */
-@media (max-width: 1199px) {
+@media (min-width: 1200px) and (max-width: 1399.98px) {
   .nav-link-btn {
-    padding: 0 7px;
-    font-size: 0.7rem;
-  }
-}
-
-@media (max-width: 1080px) {
-  .nav-container {
-    padding-inline: 0.75rem;
-  }
-  .nav-link-btn {
-    padding: 0 3px;
-    font-size: 0.67rem;
-    gap: 3px;
+    padding: 0 8px;
+    font-size: 0.74rem;
+    gap: 4px;
   }
 }
 
@@ -3243,6 +3242,24 @@ body.high-contrast h6 {
 }
 
 @media (max-width: 1199.98px) {
+  .hero-slider {
+    height: 400px;
+  }
+  .glance-showcase {
+    grid-template-columns: 1fr;
+  }
+  .glance-nav-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .testimonial-slide-page {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .faculty-btn,
+  .accordion-tool-btn,
+  .filter-pill {
+    min-height: 38px;
+  }
   .mobile-nav-brand {
     display: inline-flex;
     align-items: center;
@@ -3278,7 +3295,8 @@ body.high-contrast h6 {
   .nav-links-wrapper {
     position: fixed;
     top: 0;
-    right: -320px;
+    right: 0;
+    transform: translateX(100%);
     width: min(300px, 86vw);
     height: 100vh;
     height: 100dvh;
@@ -3291,13 +3309,13 @@ body.high-contrast h6 {
     align-items: stretch;
     padding: 16px 16px 28px;
     visibility: hidden;
-    transition: right var(--transition-normal), visibility var(--transition-normal);
+    transition: transform var(--transition-normal), visibility var(--transition-normal);
     z-index: 1060;
     overflow-y: auto;
     pointer-events: auto;
   }
   .nav-links-wrapper.open {
-    right: 0;
+    transform: translateX(0);
     visibility: visible;
   }
   .mobile-drawer-header {
@@ -3478,7 +3496,7 @@ body.high-contrast h6 {
   }
   .accreditation-ribbon { font-size: 0.73rem; gap: 4px 8px; }
   .hero-slider { height: 400px; }
-  .slider-arrow-btn { width: 34px; height: 34px; }
+  .slider-arrow-btn { width: 38px; height: 38px; }
   .slider-arrow-btn.prev { left: 10px; }
   .slider-arrow-btn.next { right: 10px; }
   .slide-caption-overlay { padding: 22px 58px 54px; }
@@ -3531,6 +3549,9 @@ body.high-contrast h6 {
     margin: -18px -16px 14px;
     padding: 12px 16px;
   }
+  .glance-nav-list {
+    grid-template-columns: 1fr;
+  }
   .accreditation-ribbon {
     font-size: 0.7rem;
     gap: 4px 6px;
@@ -3544,8 +3565,8 @@ body.high-contrast h6 {
     padding-left: 0.75rem;
     padding-right: 0.75rem;
   }
-  .hero-slider { height: 475px; }
-  .slider-arrow-btn { width: 30px; height: 30px; font-size: 0.85rem; }
+  .hero-slider { height: 410px; }
+  .slider-arrow-btn { width: 36px; height: 36px; font-size: 0.85rem; }
   .slider-arrow-btn.prev { left: 8px; }
   .slider-arrow-btn.next { right: 8px; }
   .slide-caption-overlay { padding: 18px 48px 52px; }
@@ -3646,7 +3667,7 @@ body.high-contrast h6 {
 /* Scoped typography helpers (moved from inline HTML font-size overrides) */
 .highlights-heading { font-size: 1.02rem; }
 .highlights-count-badge { font-size: 0.68rem; }
-.hero-btn-sm { font-size: var(--fs-label-lg); }
+.hero-btn-sm { font-size: var(--fs-label-lg); padding: 8px 16px; min-height: 38px; }
 .glance-title-lg { font-size: 1.3rem; }
 .lab-title-sm { font-size: 0.98rem; }
 .facility-sublabel { font-size: var(--fs-label); }

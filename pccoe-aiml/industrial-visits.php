@@ -47,37 +47,37 @@ $pageKeywords = 'industrial visits, AI applications, ML industry exposure, ISRO 
 
           <div class="aiml-gallery-grid mb-4">
             <div class="aiml-gallery-card"
-              data-lightbox-src="assets/images/Industry%20Interaction/seo-discovery-puncom-chandigarh-2026-01.jpg"
+              data-lightbox-src="assets/images/Industry%20Interaction/seo-discovery-puncom-chandigarh-2026-01.webp"
               data-lightbox-caption="Industrial Visit to SEO Discovery and PunCom, Chandigarh - Photo 1">
               <div class="aiml-gallery-thumb">
-                <img src="assets/images/Industry%20Interaction/seo-discovery-puncom-chandigarh-2026-01.jpg"
+                <img src="assets/images/Industry%20Interaction/seo-discovery-puncom-chandigarh-2026-01.webp"
                   alt="SEO Discovery and PunCom Chandigarh Visit Photo 1" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
             </div>
             <div class="aiml-gallery-card"
-              data-lightbox-src="assets/images/Industry%20Interaction/seo-discovery-puncom-chandigarh-2026-02.jpg"
+              data-lightbox-src="assets/images/Industry%20Interaction/seo-discovery-puncom-chandigarh-2026-02.webp"
               data-lightbox-caption="Industrial Visit to SEO Discovery and PunCom, Chandigarh - Photo 2">
               <div class="aiml-gallery-thumb">
-                <img src="assets/images/Industry%20Interaction/seo-discovery-puncom-chandigarh-2026-02.jpg"
+                <img src="assets/images/Industry%20Interaction/seo-discovery-puncom-chandigarh-2026-02.webp"
                   alt="SEO Discovery and PunCom Chandigarh Visit Photo 2" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
             </div>
             <div class="aiml-gallery-card"
-              data-lightbox-src="assets/images/Industry%20Interaction/seo-discovery-puncom-chandigarh-2026-03.jpg"
+              data-lightbox-src="assets/images/Industry%20Interaction/seo-discovery-puncom-chandigarh-2026-03.webp"
               data-lightbox-caption="Industrial Visit to SEO Discovery and PunCom, Chandigarh - Photo 3">
               <div class="aiml-gallery-thumb">
-                <img src="assets/images/Industry%20Interaction/seo-discovery-puncom-chandigarh-2026-03.jpg"
+                <img src="assets/images/Industry%20Interaction/seo-discovery-puncom-chandigarh-2026-03.webp"
                   alt="SEO Discovery and PunCom Chandigarh Visit Photo 3" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
             </div>
             <div class="aiml-gallery-card"
-              data-lightbox-src="assets/images/Industry%20Interaction/seo-discovery-puncom-chandigarh-2026-04.jpg"
+              data-lightbox-src="assets/images/Industry%20Interaction/seo-discovery-puncom-chandigarh-2026-04.webp"
               data-lightbox-caption="Industrial Visit to SEO Discovery and PunCom, Chandigarh - Photo 4">
               <div class="aiml-gallery-thumb">
-                <img src="assets/images/Industry%20Interaction/seo-discovery-puncom-chandigarh-2026-04.jpg"
+                <img src="assets/images/Industry%20Interaction/seo-discovery-puncom-chandigarh-2026-04.webp"
                   alt="SEO Discovery and PunCom Chandigarh Visit Photo 4" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
@@ -125,46 +125,46 @@ $pageKeywords = 'industrial visits, AI applications, ML industry exposure, ISRO 
 
           <div class="aiml-gallery-grid mb-4">
             <div class="aiml-gallery-card"
-              data-lightbox-src="assets/images/Industry%20Interaction/johari-digital-stpi-jodhpur-2024-25-01.jpg"
+              data-lightbox-src="assets/images/Industry%20Interaction/johari-digital-stpi-jodhpur-2024-25-01.webp"
               data-lightbox-caption="Johari Digital and STPI Jodhpur Visit - Photo 1">
               <div class="aiml-gallery-thumb">
-                <img src="assets/images/Industry%20Interaction/johari-digital-stpi-jodhpur-2024-25-01.jpg"
+                <img src="assets/images/Industry%20Interaction/johari-digital-stpi-jodhpur-2024-25-01.webp"
                   alt="Johari Digital and STPI Jodhpur Photo 1" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
             </div>
             <div class="aiml-gallery-card"
-              data-lightbox-src="assets/images/Industry%20Interaction/johari-digital-stpi-jodhpur-2024-25-02.jpg"
+              data-lightbox-src="assets/images/Industry%20Interaction/johari-digital-stpi-jodhpur-2024-25-02.webp"
               data-lightbox-caption="Johari Digital and STPI Jodhpur Visit - Photo 2">
               <div class="aiml-gallery-thumb">
-                <img src="assets/images/Industry%20Interaction/johari-digital-stpi-jodhpur-2024-25-02.jpg"
+                <img src="assets/images/Industry%20Interaction/johari-digital-stpi-jodhpur-2024-25-02.webp"
                   alt="Johari Digital and STPI Jodhpur Photo 2" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
             </div>
             <div class="aiml-gallery-card"
-              data-lightbox-src="assets/images/Industry%20Interaction/johari-digital-stpi-jodhpur-2024-25-03.jpg"
+              data-lightbox-src="assets/images/Industry%20Interaction/johari-digital-stpi-jodhpur-2024-25-03.webp"
               data-lightbox-caption="Johari Digital and STPI Jodhpur Visit - Photo 3">
               <div class="aiml-gallery-thumb">
-                <img src="assets/images/Industry%20Interaction/johari-digital-stpi-jodhpur-2024-25-03.jpg"
+                <img src="assets/images/Industry%20Interaction/johari-digital-stpi-jodhpur-2024-25-03.webp"
                   alt="Johari Digital and STPI Jodhpur Photo 3" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
             </div>
             <div class="aiml-gallery-card"
-              data-lightbox-src="assets/images/Industry%20Interaction/johari-digital-stpi-jodhpur-2024-25-04.jpg"
+              data-lightbox-src="assets/images/Industry%20Interaction/johari-digital-stpi-jodhpur-2024-25-04.webp"
               data-lightbox-caption="Johari Digital and STPI Jodhpur Visit - Photo 4">
               <div class="aiml-gallery-thumb">
-                <img src="assets/images/Industry%20Interaction/johari-digital-stpi-jodhpur-2024-25-04.jpg"
+                <img src="assets/images/Industry%20Interaction/johari-digital-stpi-jodhpur-2024-25-04.webp"
                   alt="Johari Digital and STPI Jodhpur Photo 4" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
             </div>
             <div class="aiml-gallery-card"
-              data-lightbox-src="assets/images/Industry%20Interaction/johari-digital-stpi-jodhpur-2024-25-05.jpg"
+              data-lightbox-src="assets/images/Industry%20Interaction/johari-digital-stpi-jodhpur-2024-25-05.webp"
               data-lightbox-caption="Johari Digital and STPI Jodhpur Visit - Photo 5">
               <div class="aiml-gallery-thumb">
-                <img src="assets/images/Industry%20Interaction/johari-digital-stpi-jodhpur-2024-25-05.jpg"
+                <img src="assets/images/Industry%20Interaction/johari-digital-stpi-jodhpur-2024-25-05.webp"
                   alt="Johari Digital and STPI Jodhpur Photo 5" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
@@ -207,37 +207,37 @@ $pageKeywords = 'industrial visits, AI applications, ML industry exposure, ISRO 
 
           <div class="aiml-gallery-grid mb-4">
             <div class="aiml-gallery-card"
-              data-lightbox-src="assets/images/Industry%20Interaction/isro%20and%20gvk%20visit/isro-sac-ahmedabad-2024-01.jpg"
+              data-lightbox-src="assets/images/Industry%20Interaction/isro%20and%20gvk%20visit/isro-sac-ahmedabad-2024-01.webp"
               data-lightbox-caption="ISRO Space Application Centre Visit - Photo 1">
               <div class="aiml-gallery-thumb">
-                <img src="assets/images/Industry%20Interaction/isro%20and%20gvk%20visit/isro-sac-ahmedabad-2024-01.jpg"
+                <img src="assets/images/Industry%20Interaction/isro%20and%20gvk%20visit/isro-sac-ahmedabad-2024-01.webp"
                   alt="ISRO-SAC Ahmedabad Visit Photo 1" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
             </div>
             <div class="aiml-gallery-card"
-              data-lightbox-src="assets/images/Industry%20Interaction/isro%20and%20gvk%20visit/isro-sac-ahmedabad-2024-02.jpg"
+              data-lightbox-src="assets/images/Industry%20Interaction/isro%20and%20gvk%20visit/isro-sac-ahmedabad-2024-02.webp"
               data-lightbox-caption="ISRO Space Application Centre Visit - Photo 2">
               <div class="aiml-gallery-thumb">
-                <img src="assets/images/Industry%20Interaction/isro%20and%20gvk%20visit/isro-sac-ahmedabad-2024-02.jpg"
+                <img src="assets/images/Industry%20Interaction/isro%20and%20gvk%20visit/isro-sac-ahmedabad-2024-02.webp"
                   alt="ISRO-SAC Ahmedabad Visit Photo 2" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
             </div>
             <div class="aiml-gallery-card"
-              data-lightbox-src="assets/images/Industry%20Interaction/isro%20and%20gvk%20visit/gvk-emri-ahmedabad-2024-01.jpg"
+              data-lightbox-src="assets/images/Industry%20Interaction/isro%20and%20gvk%20visit/gvk-emri-ahmedabad-2024-01.webp"
               data-lightbox-caption="GVK Emergency Management Research Institute (GVK EMRI) Visit - Photo 1">
               <div class="aiml-gallery-thumb">
-                <img src="assets/images/Industry%20Interaction/isro%20and%20gvk%20visit/gvk-emri-ahmedabad-2024-01.jpg"
+                <img src="assets/images/Industry%20Interaction/isro%20and%20gvk%20visit/gvk-emri-ahmedabad-2024-01.webp"
                   alt="GVK EMRI Ahmedabad Visit Photo 1" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
             </div>
             <div class="aiml-gallery-card"
-              data-lightbox-src="assets/images/Industry%20Interaction/isro%20and%20gvk%20visit/gvk-emri-ahmedabad-2024-02.jpg"
+              data-lightbox-src="assets/images/Industry%20Interaction/isro%20and%20gvk%20visit/gvk-emri-ahmedabad-2024-02.webp"
               data-lightbox-caption="GVK Emergency Management Research Institute (GVK EMRI) Visit - Photo 2">
               <div class="aiml-gallery-thumb">
-                <img src="assets/images/Industry%20Interaction/isro%20and%20gvk%20visit/gvk-emri-ahmedabad-2024-02.jpg"
+                <img src="assets/images/Industry%20Interaction/isro%20and%20gvk%20visit/gvk-emri-ahmedabad-2024-02.webp"
                   alt="GVK EMRI Ahmedabad Visit Photo 2" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
@@ -279,28 +279,28 @@ $pageKeywords = 'industrial visits, AI applications, ML industry exposure, ISRO 
 
           <div class="aiml-gallery-grid mb-4">
             <div class="aiml-gallery-card"
-              data-lightbox-src="assets/images/Industry%20Interaction/Minda%20CREAT/minda-creat-visit-2023-01.jpg"
+              data-lightbox-src="assets/images/Industry%20Interaction/Minda%20CREAT/minda-creat-visit-2023-01.webp"
               data-lightbox-caption="Minda CREAT Industrial Visit - Photo 1">
               <div class="aiml-gallery-thumb">
-                <img src="assets/images/Industry%20Interaction/Minda%20CREAT/minda-creat-visit-2023-01.jpg"
+                <img src="assets/images/Industry%20Interaction/Minda%20CREAT/minda-creat-visit-2023-01.webp"
                   alt="Minda CREAT Visit Photo 1" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
             </div>
             <div class="aiml-gallery-card"
-              data-lightbox-src="assets/images/Industry%20Interaction/Minda%20CREAT/minda-creat-visit-2023-02.jpg"
+              data-lightbox-src="assets/images/Industry%20Interaction/Minda%20CREAT/minda-creat-visit-2023-02.webp"
               data-lightbox-caption="Minda CREAT Industrial Visit - Photo 2">
               <div class="aiml-gallery-thumb">
-                <img src="assets/images/Industry%20Interaction/Minda%20CREAT/minda-creat-visit-2023-02.jpg"
+                <img src="assets/images/Industry%20Interaction/Minda%20CREAT/minda-creat-visit-2023-02.webp"
                   alt="Minda CREAT Visit Photo 2" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
             </div>
             <div class="aiml-gallery-card"
-              data-lightbox-src="assets/images/Industry%20Interaction/Minda%20CREAT/minda-creat-visit-2023-03.jpg"
+              data-lightbox-src="assets/images/Industry%20Interaction/Minda%20CREAT/minda-creat-visit-2023-03.webp"
               data-lightbox-caption="Minda CREAT Industrial Visit - Photo 3">
               <div class="aiml-gallery-thumb">
-                <img src="assets/images/Industry%20Interaction/Minda%20CREAT/minda-creat-visit-2023-03.jpg"
+                <img src="assets/images/Industry%20Interaction/Minda%20CREAT/minda-creat-visit-2023-03.webp"
                   alt="Minda CREAT Visit Photo 3" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>

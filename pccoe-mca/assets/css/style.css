@@ -90,6 +90,7 @@ html {
   scroll-behavior: smooth;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
 }
 
 body {
@@ -97,6 +98,7 @@ body {
   background-color: var(--bg-page);
   color: var(--text-main);
   line-height: 1.6;
+  overflow-x: clip;
 }
 
 [data-pccoe-header] {
@@ -423,9 +425,14 @@ button {
 
 .site-navigation.scrolled {
   background: rgba(7, 56, 96, 0.96);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
   box-shadow: 0 8px 24px rgba(3, 90, 145, 0.35);
+}
+
+@media (min-width: 1200px) {
+  .site-navigation.scrolled {
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+  }
 }
 
 .site-navigation.drawer-open {
@@ -2285,7 +2292,7 @@ button {
 /* PEO & PSO Outcome Grid */
 .outcomes-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
   gap: 1.25rem;
   margin-top: 14px;
 }
@@ -2393,7 +2400,7 @@ button {
 /* Labs Showcase Grid */
 .labs-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
   gap: 1.25rem;
   margin-top: 14px;
 }
@@ -2487,7 +2494,7 @@ button {
 /* Minutes of Meeting (MoM) Grid */
 .pdf-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
   gap: 14px;
   margin-top: 14px;
 }
@@ -2976,6 +2983,19 @@ button {
 }
 
 @media (max-width: 1199.98px) {
+  .faculty-btn,
+  .filter-pill,
+  .section-toggle-btn,
+  .page-article .btn-sm,
+  .main-content-stream .btn-sm {
+    min-height: 38px;
+    min-width: 38px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+  }
+
   .mobile-nav-brand {
     display: inline-flex;
     align-items: center;
@@ -3044,7 +3064,8 @@ button {
   .nav-links-wrapper {
     position: fixed;
     top: 0;
-    right: -320px;
+    right: 0;
+    transform: translateX(100%);
     width: min(300px, 86vw);
     height: 100vh;
     height: 100dvh;
@@ -3054,14 +3075,15 @@ button {
     flex-direction: column;
     align-items: stretch;
     padding: 16px 16px 28px;
-    transition: right var(--transition-normal);
+    transition: transform var(--transition-normal), visibility var(--transition-normal);
     z-index: 1060;
     overflow-y: auto;
     pointer-events: auto;
   }
 
   .nav-links-wrapper.open {
-    right: 0;
+    transform: translateX(0);
+    visibility: visible;
   }
 
   .nav-list {
@@ -3128,12 +3150,18 @@ button {
     white-space: normal;
   }
 
-  .glance-grid,
+  .glance-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 991.98px) {
   .programs-grid {
     grid-template-columns: 1fr;
+  }
+
+  .glance-grid {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .overview-details-grid {
@@ -3263,7 +3291,12 @@ button {
   }
 
   .metric-number {
-    font-size: 1.25rem;
+    font-size: clamp(1rem, 4.4vw, 1.25rem);
+    overflow-wrap: anywhere;
+  }
+
+  #eventCalendarTable td.text-nowrap {
+    white-space: normal !important;
   }
 
   .metric-label {
@@ -3374,7 +3407,7 @@ main.homepage-content-wrapper {
 /* Impact Metrics Strip */
 .faculty-impact-strip {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
   gap: 1rem;
   margin-bottom: 2rem;
 }
@@ -3462,8 +3495,10 @@ main.homepage-content-wrapper {
 
 .faculty-search-box {
   position: relative;
-  flex: 1;
-  min-width: 280px;
+  flex: 1 1 200px;
+  min-width: 0;
+  width: 100%;
+  max-width: 100%;
 }
 
 .faculty-search-box i {
@@ -3649,7 +3684,7 @@ main.homepage-content-wrapper {
 /* Faculty Cards Grid */
 .faculty-cards-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr));
   gap: 1.5rem;
   margin-bottom: 3rem;
 }
@@ -5219,7 +5254,7 @@ a:hover {
 .sdw-page .sdw-sidebar-heading { font-size: 1rem; font-weight: 700; line-height: 1.35; }
 .sdw-coordinators-page .faculty-avatar-box { width: 140px; height: 140px; }
 .sdw-coordinators-page .faculty-card { padding: 1.75rem 1.25rem 1.25rem; }
-.sdw-page .chapter-officers-grid { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; margin-bottom: 0; }
+.sdw-page .chapter-officers-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 1rem; margin-bottom: 0; }
 .chapter-tabs { gap: 0.75rem; padding: 0.2rem 0 0.5rem; }
 .chapter-tabs .nav-link { min-width: 120px; padding: 0.75rem 1.35rem; color: #ffffff; background: #858b91; border-radius: var(--radius-sm); font-size: 0.85rem; font-weight: 700; text-transform: uppercase; transition: background-color var(--transition-fast), box-shadow var(--transition-fast); }
 .chapter-tabs .nav-link:hover { color: #ffffff; background: var(--pccoe-navy-mid); }
@@ -5711,7 +5746,7 @@ a:hover {
 }
 .exam-timetable-body {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
   gap: 0.75rem;
   padding: 1rem;
   background: #ffffff;
@@ -7553,7 +7588,7 @@ body.contrast-high .list-group-item.active span {
     }
 
 /* Consolidated from sdw-coordinators-desk.html */
-.sdw-profile-photo{width:100%;max-width:270px;aspect-ratio:1;object-fit:cover;object-position:center 20%;border:1px solid var(--border-light);border-radius:var(--radius-md);box-shadow:var(--shadow-sm)}.sdw-profile-card{height:100%;padding:1rem;background:#fff;border:1px solid var(--border-light);border-radius:var(--radius-md);box-shadow:var(--shadow-xs)}.sdw-page .faculty-cards-grid{grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1rem;margin-bottom:0}.sdw-page .site-section-heading{padding:12px 18px;border-bottom:3px solid var(--pccoe-gold-primary);border-radius:var(--radius-sm) var(--radius-sm) 0 0;font-weight:700}.sdw-page .sdw-sidebar-heading{font-size:1rem;font-weight:700;line-height:1.35}@media(max-width:767.98px){.sdw-profile-photo{max-width:220px}}
+.sdw-profile-photo{width:100%;max-width:270px;aspect-ratio:1;object-fit:cover;object-position:center 20%;border:1px solid var(--border-light);border-radius:var(--radius-md);box-shadow:var(--shadow-sm)}.sdw-profile-card{height:100%;padding:1rem;background:#fff;border:1px solid var(--border-light);border-radius:var(--radius-md);box-shadow:var(--shadow-xs)}.sdw-page .faculty-cards-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%, 230px),1fr));gap:1rem;margin-bottom:0}.sdw-page .site-section-heading{padding:12px 18px;border-bottom:3px solid var(--pccoe-gold-primary);border-radius:var(--radius-sm) var(--radius-sm) 0 0;font-weight:700}.sdw-page .sdw-sidebar-heading{font-size:1rem;font-weight:700;line-height:1.35}@media(max-width:767.98px){.sdw-profile-photo{max-width:220px}}
 
 /* Consolidated from sdw-student-achievements.html */
 .achievement-section {
@@ -8009,13 +8044,21 @@ body.contrast-high .list-group-item.active span {
   border: 1px solid var(--pccoe-gold-wash);
   font-size: 0.76rem;
   font-weight: 700;
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.35;
+}
+
+td .mca-year-badge,
+th .mca-year-badge {
   white-space: nowrap;
 }
 
 /* NEW COMPONENT 4: Interactive Photo Gallery Grid & Lightbox */
 .mca-gallery-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
   gap: 16px;
 }
 
@@ -8194,7 +8237,7 @@ body.contrast-high .list-group-item.active span {
 /* NEW COMPONENT 7: Book Publication, Recruiter Logo & Learning Video Grids */
 .mca-book-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr));
   gap: 18px;
 }
 
@@ -8274,7 +8317,7 @@ body.contrast-high .list-group-item.active span {
 
 .mca-video-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
   gap: 18px;
 }
 

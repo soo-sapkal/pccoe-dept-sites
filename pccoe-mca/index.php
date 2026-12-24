@@ -27,7 +27,7 @@ $ogUrl = 'https://mca.pccoepune.com/';
   <!-- ========================================================================
        5. MCA HERO STAGE
        ======================================================================== -->
-  <section class="mca-hero-stage" style="background-image: url('assets/images/home-mca-hero.jpg');" aria-label="PCCOE MCA Department Hero">
+  <section class="mca-hero-stage" style="background-image: url('assets/images/home-mca-hero.webp');" aria-label="PCCOE MCA Department Hero">
     <div class="container">
       <div class="mca-hero-content">
         <div class="mca-hero-kicker">
@@ -160,48 +160,48 @@ $ogUrl = 'https://mca.pccoepune.com/';
                   <div class="carousel-inner">
                     
                   <div class="carousel-item active">
-                    <div class="mca-gallery-card border-0 rounded-0" data-lightbox-src="assets/images/home-department-at-a-glance.jpg" data-lightbox-caption="MCA Department">
-                      <img src="assets/images/home-department-at-a-glance.jpg" class="d-block w-100" alt="MCA Department" style="height: 360px; object-fit: cover;">
+                    <div class="mca-gallery-card border-0 rounded-0" data-lightbox-src="assets/images/home-department-at-a-glance.webp" data-lightbox-caption="MCA Department">
+                      <img src="assets/images/home-department-at-a-glance.webp" class="d-block w-100" alt="MCA Department" style="height: 360px; object-fit: cover;">
                     </div>
                     <div class="carousel-caption d-block bg-dark bg-opacity-75 rounded px-3 py-2 mb-2">
                       <h5 class="mb-0 fs-6 fw-bold text-warning">MCA Department</h5>
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div class="mca-gallery-card border-0 rounded-0" data-lightbox-src="assets/images/home-insperia-state-level-event.jpg" data-lightbox-caption="Insperia — State Level Event">
-                      <img src="assets/images/home-insperia-state-level-event.jpg" class="d-block w-100" alt="Insperia — State Level Event" style="height: 360px; object-fit: cover;">
+                    <div class="mca-gallery-card border-0 rounded-0" data-lightbox-src="assets/images/home-insperia-state-level-event.webp" data-lightbox-caption="Insperia — State Level Event">
+                      <img src="assets/images/home-insperia-state-level-event.webp" class="d-block w-100" alt="Insperia — State Level Event" style="height: 360px; object-fit: cover;">
                     </div>
                     <div class="carousel-caption d-block bg-dark bg-opacity-75 rounded px-3 py-2 mb-2">
                       <h5 class="mb-0 fs-6 fw-bold text-warning">Insperia — State Level Event</h5>
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div class="mca-gallery-card border-0 rounded-0" data-lightbox-src="assets/images/home-mca-students.jpg" data-lightbox-caption="Our Students">
-                      <img src="assets/images/home-mca-students.jpg" class="d-block w-100" alt="Our Students" style="height: 360px; object-fit: cover;">
+                    <div class="mca-gallery-card border-0 rounded-0" data-lightbox-src="assets/images/home-mca-students.webp" data-lightbox-caption="Our Students">
+                      <img src="assets/images/home-mca-students.webp" class="d-block w-100" alt="Our Students" style="height: 360px; object-fit: cover;">
                     </div>
                     <div class="carousel-caption d-block bg-dark bg-opacity-75 rounded px-3 py-2 mb-2">
                       <h5 class="mb-0 fs-6 fw-bold text-warning">Our Students</h5>
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div class="mca-gallery-card border-0 rounded-0" data-lightbox-src="assets/images/home-industry-visit.jpg" data-lightbox-caption="Industry Visit">
-                      <img src="assets/images/home-industry-visit.jpg" class="d-block w-100" alt="Industry Visit" style="height: 360px; object-fit: cover;">
+                    <div class="mca-gallery-card border-0 rounded-0" data-lightbox-src="assets/images/home-industry-visit.webp" data-lightbox-caption="Industry Visit">
+                      <img src="assets/images/home-industry-visit.webp" class="d-block w-100" alt="Industry Visit" style="height: 360px; object-fit: cover;">
                     </div>
                     <div class="carousel-caption d-block bg-dark bg-opacity-75 rounded px-3 py-2 mb-2">
                       <h5 class="mb-0 fs-6 fw-bold text-warning">Industry Visit</h5>
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div class="mca-gallery-card border-0 rounded-0" data-lightbox-src="assets/images/home-mca-faculty.jpg" data-lightbox-caption="Our Staff">
-                      <img src="assets/images/home-mca-faculty.jpg" class="d-block w-100" alt="Our Staff" style="height: 360px; object-fit: cover;">
+                    <div class="mca-gallery-card border-0 rounded-0" data-lightbox-src="assets/images/home-mca-faculty.webp" data-lightbox-caption="Our Staff">
+                      <img src="assets/images/home-mca-faculty.webp" class="d-block w-100" alt="Our Staff" style="height: 360px; object-fit: cover;">
                     </div>
                     <div class="carousel-caption d-block bg-dark bg-opacity-75 rounded px-3 py-2 mb-2">
                       <h5 class="mb-0 fs-6 fw-bold text-warning">Our Staff</h5>
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div class="mca-gallery-card border-0 rounded-0" data-lightbox-src="assets/images/home-felicitation-of-achievers.jpg" data-lightbox-caption="Felicitation of Achievers">
-                      <img src="assets/images/home-felicitation-of-achievers.jpg" class="d-block w-100" alt="Felicitation of Achievers" style="height: 360px; object-fit: cover;">
+                    <div class="mca-gallery-card border-0 rounded-0" data-lightbox-src="assets/images/home-felicitation-of-achievers.webp" data-lightbox-caption="Felicitation of Achievers">
+                      <img src="assets/images/home-felicitation-of-achievers.webp" class="d-block w-100" alt="Felicitation of Achievers" style="height: 360px; object-fit: cover;">
                     </div>
                     <div class="carousel-caption d-block bg-dark bg-opacity-75 rounded px-3 py-2 mb-2">
                       <h5 class="mb-0 fs-6 fw-bold text-warning">Felicitation of Achievers</h5>
@@ -251,7 +251,7 @@ $ogUrl = 'https://mca.pccoepune.com/';
               <div class="col-md-6">
                 <div class="testimonial-modern-card h-100">
                   <div class="testi-avatar-frame">
-                    <img src="assets/images/testimonial-anupam-sharma.jpg" alt="Anupam Sharma" class="testi-avatar-img">
+                    <img src="assets/images/testimonial-anupam-sharma.webp" alt="Anupam Sharma" class="testi-avatar-img">
                   </div>
                   <h3 class="testi-name">Anupam Sharma</h3>
                   <div class="testi-role">Alumni</div>
@@ -266,7 +266,7 @@ $ogUrl = 'https://mca.pccoepune.com/';
               <div class="col-md-6">
                 <div class="testimonial-modern-card h-100">
                   <div class="testi-avatar-frame">
-                    <img src="assets/images/testimonial-ajinkya-pathak.jpg" alt="Ajinkya Pathak" class="testi-avatar-img">
+                    <img src="assets/images/testimonial-ajinkya-pathak.webp" alt="Ajinkya Pathak" class="testi-avatar-img">
                   </div>
                   <h3 class="testi-name">Ajinkya Pathak</h3>
                   <div class="testi-role">Alumni</div>

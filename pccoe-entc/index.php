@@ -152,7 +152,7 @@ $sidebarSection  = 'home';
 <div class="highlight-meta-row"><span class="highlight-tag">IEEE YP Grant • $250</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
 <div class="highlight-title">PCCOE IEEE SPS Student Branch Chapter got funding of 250$ from IEEE YP for Young Professionals in the Making.</div>
 </a>
-<a class="highlight-item" href="assets/images/adas-sttp-announcement-2025.jpg" rel="noopener" target="_blank">
+<a class="highlight-item" href="assets/images/adas-sttp-announcement-2025.webp" rel="noopener" target="_blank">
 <div class="highlight-meta-row"><span class="highlight-tag">STTP • Jun-Jul 2025</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
 <div class="highlight-title">Online STTP on Advancing Autonomous Mobility through ADAS (June 30 - July 04, 2025).</div>
 </a>
@@ -164,7 +164,7 @@ $sidebarSection  = 'home';
 <div class="highlight-meta-row"><span class="highlight-tag">Event • Jan 2024</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
 <div class="highlight-title">Event Announcement - FESTX 3.0 - 18, 19 January 2024. Reserve Your Spots Now.</div>
 </a>
-<a class="highlight-item" href="assets/images/nptel-elite-medals-2023.png" rel="noopener" target="_blank">
+<a class="highlight-item" href="assets/images/nptel-elite-medals-2023.webp" rel="noopener" target="_blank">
 <div class="highlight-meta-row"><span class="highlight-tag">NPTEL • 7 Medals</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
 <div class="highlight-title">7 Students Scored Elite, Elite + Silver Medal in NPTEL MOOC Courses (July - Oct 2023).</div>
 </a>
@@ -231,7 +231,7 @@ $sidebarSection  = 'home';
 </div>
 <div class="portal-callout-footer">
 <span class="small text-warning fw-semibold"><i class="fa-solid fa-users me-1"></i> ETSA &amp; IETE Forum</span>
-<a class="btn-hero-gold py-1 px-3 hero-btn-sm" href="https://etsaiete.github.io/FestX3.0/" rel="noopener" target="_blank">Explore FESTX <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+<a class="btn-hero-gold hero-btn-sm" href="https://etsaiete.github.io/FestX3.0/" rel="noopener" target="_blank">Explore FESTX <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
 </div>
 </div>
 </div>
@@ -247,7 +247,7 @@ $sidebarSection  = 'home';
 </div>
 <div class="portal-callout-footer">
 <span class="small text-white-50 fw-semibold"><i class="fa-solid fa-globe me-1"></i> pccoepune.com</span>
-<a class="btn-hero-outline py-1 px-3 hero-btn-sm" href="https://www.pccoepune.com/" rel="noopener noreferrer" target="_blank">Institute Website <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+<a class="btn-hero-outline hero-btn-sm" href="https://www.pccoepune.com/" rel="noopener noreferrer" target="_blank">Institute Website <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
 </div>
 </div>
 </div>

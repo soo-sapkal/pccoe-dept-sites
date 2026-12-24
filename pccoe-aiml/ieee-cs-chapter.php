@@ -84,7 +84,7 @@ $pageKeywords = 'IEEE CS PCCOE, computer society Pune, coding workshops engineer
           <div style='display:flex;flex-direction:row;flex-wrap:wrap;justify-content:space-evenly;width:100%'>
             <div class='flex' style='padding:10px align-items:centre' data-aos="fade-down">
               <div class="flex flex-col">
-                <img class="rounded-full" src="assets/images/unused-images/ieee-cs/ananya-rajankar.png" width="250px" alt="Ananya Rajankar" style="height: 250px;" />
+                <img class="rounded-full" src="assets/images/unused-images/ieee-cs/ananya-rajankar.webp" width="250px" alt="Ananya Rajankar" style="height: 250px;" />
                 <div class="text-center text-md font-semibold mt-2">
                   <p>Ananya Rajankar</p>
                   <p>Secretary,  IEEE CS </p>
@@ -93,7 +93,7 @@ $pageKeywords = 'IEEE CS PCCOE, computer society Pune, coding workshops engineer
             </div>
             <div class='flex' style='padding:10px align-items:centre' data-aos="fade-down">
               <div class="flex flex-col">
-                <img class="rounded-full" src="assets/images/unused-images/ieee-cs/om-pangaokar.png" width="250px" alt="Om Pangaokar" style="height: 250px;" />
+                <img class="rounded-full" src="assets/images/unused-images/ieee-cs/om-pangaokar.webp" width="250px" alt="Om Pangaokar" style="height: 250px;" />
                 <div class="text-center text-md font-semibold mt-2">
                   <p>Om Pangaokar</p>
                   <p>Treasurer,  IEEE CS </p>
@@ -197,33 +197,33 @@ $pageKeywords = 'IEEE CS PCCOE, computer society Pune, coding workshops engineer
 
           <div class="aiml-gallery-grid">
             <figure class="aiml-gallery-card">
-              <img src="assets/images/ieee-cs/ieee-cs-capture-the-flag-2026-01.jpg" alt="Capture the Flag 2026 Photo 1"
-                data-lightbox-src="assets/images/ieee-cs/ieee-cs-capture-the-flag-2026-01.jpg"
+              <img src="assets/images/ieee-cs/ieee-cs-capture-the-flag-2026-01.webp" alt="Capture the Flag 2026 Photo 1"
+                data-lightbox-src="assets/images/ieee-cs/ieee-cs-capture-the-flag-2026-01.webp"
                 data-lightbox-caption="IEEE CS Capture the Flag 2026 - 24th &amp; 25th Feb 2026">
             </figure>
             <figure class="aiml-gallery-card">
-              <img src="assets/images/ieee-cs/ieee-cs-capture-the-flag-2026-02.jpg" alt="Capture the Flag 2026 Photo 2"
-                data-lightbox-src="assets/images/ieee-cs/ieee-cs-capture-the-flag-2026-02.jpg"
+              <img src="assets/images/ieee-cs/ieee-cs-capture-the-flag-2026-02.webp" alt="Capture the Flag 2026 Photo 2"
+                data-lightbox-src="assets/images/ieee-cs/ieee-cs-capture-the-flag-2026-02.webp"
                 data-lightbox-caption="IEEE CS Capture the Flag 2026 - 24th &amp; 25th Feb 2026">
             </figure>
             <figure class="aiml-gallery-card">
-              <img src="assets/images/ieee-cs/ieee-cs-capture-the-flag-2026-03.jpg" alt="Capture the Flag 2026 Photo 3"
-                data-lightbox-src="assets/images/ieee-cs/ieee-cs-capture-the-flag-2026-03.jpg"
+              <img src="assets/images/ieee-cs/ieee-cs-capture-the-flag-2026-03.webp" alt="Capture the Flag 2026 Photo 3"
+                data-lightbox-src="assets/images/ieee-cs/ieee-cs-capture-the-flag-2026-03.webp"
                 data-lightbox-caption="IEEE CS Capture the Flag 2026 - 24th &amp; 25th Feb 2026">
             </figure>
             <figure class="aiml-gallery-card">
-              <img src="assets/images/ieee-cs/ieee-cs-capture-the-flag-2026-04.jpg" alt="Capture the Flag 2026 Photo 4"
-                data-lightbox-src="assets/images/ieee-cs/ieee-cs-capture-the-flag-2026-04.jpg"
+              <img src="assets/images/ieee-cs/ieee-cs-capture-the-flag-2026-04.webp" alt="Capture the Flag 2026 Photo 4"
+                data-lightbox-src="assets/images/ieee-cs/ieee-cs-capture-the-flag-2026-04.webp"
                 data-lightbox-caption="IEEE CS Capture the Flag 2026 - 24th &amp; 25th Feb 2026">
             </figure>
             <figure class="aiml-gallery-card">
-              <img src="assets/images/ieee-cs/ieee-cs-capture-the-flag-2026-05.jpg" alt="Capture the Flag 2026 Photo 5"
-                data-lightbox-src="assets/images/ieee-cs/ieee-cs-capture-the-flag-2026-05.jpg"
+              <img src="assets/images/ieee-cs/ieee-cs-capture-the-flag-2026-05.webp" alt="Capture the Flag 2026 Photo 5"
+                data-lightbox-src="assets/images/ieee-cs/ieee-cs-capture-the-flag-2026-05.webp"
                 data-lightbox-caption="IEEE CS Capture the Flag 2026 - 24th &amp; 25th Feb 2026">
             </figure>
             <figure class="aiml-gallery-card">
-              <img src="assets/images/ieee-cs/ieee-cs-capture-the-flag-2026-06.jpg" alt="Capture the Flag 2026 Photo 6"
-                data-lightbox-src="assets/images/ieee-cs/ieee-cs-capture-the-flag-2026-06.jpg"
+              <img src="assets/images/ieee-cs/ieee-cs-capture-the-flag-2026-06.webp" alt="Capture the Flag 2026 Photo 6"
+                data-lightbox-src="assets/images/ieee-cs/ieee-cs-capture-the-flag-2026-06.webp"
                 data-lightbox-caption="IEEE CS Capture the Flag 2026 - 24th &amp; 25th Feb 2026">
             </figure>
           </div>
@@ -249,38 +249,38 @@ $pageKeywords = 'IEEE CS PCCOE, computer society Pune, coding workshops engineer
 
           <div class="aiml-gallery-grid mb-3">
             <figure class="aiml-gallery-card">
-              <img src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-01.jpg" alt="SYP TECHXPUNE 25 Photo 1"
-                data-lightbox-src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-01.jpg"
+              <img src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-01.webp" alt="SYP TECHXPUNE 25 Photo 1"
+                data-lightbox-src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-01.webp"
                 data-lightbox-caption="IEEE Computer Society SYP TECHXPUNE'25 - 7th October 2025">
             </figure>
             <figure class="aiml-gallery-card">
-              <img src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-02.jpg" alt="SYP TECHXPUNE 25 Photo 2"
-                data-lightbox-src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-02.jpg"
+              <img src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-02.webp" alt="SYP TECHXPUNE 25 Photo 2"
+                data-lightbox-src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-02.webp"
                 data-lightbox-caption="IEEE Computer Society SYP TECHXPUNE'25 - 7th October 2025">
             </figure>
             <figure class="aiml-gallery-card">
-              <img src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-03.jpg" alt="SYP TECHXPUNE 25 Photo 3"
-                data-lightbox-src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-03.jpg"
+              <img src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-03.webp" alt="SYP TECHXPUNE 25 Photo 3"
+                data-lightbox-src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-03.webp"
                 data-lightbox-caption="IEEE Computer Society SYP TECHXPUNE'25 - 7th October 2025">
             </figure>
             <figure class="aiml-gallery-card">
-              <img src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-04.jpg" alt="SYP TECHXPUNE 25 Photo 4"
-                data-lightbox-src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-04.jpg"
+              <img src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-04.webp" alt="SYP TECHXPUNE 25 Photo 4"
+                data-lightbox-src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-04.webp"
                 data-lightbox-caption="IEEE Computer Society SYP TECHXPUNE'25 - 7th October 2025">
             </figure>
             <figure class="aiml-gallery-card">
-              <img src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-05.jpeg" alt="SYP TECHXPUNE 25 Photo 5"
-                data-lightbox-src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-05.jpeg"
+              <img src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-05.webp" alt="SYP TECHXPUNE 25 Photo 5"
+                data-lightbox-src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-05.webp"
                 data-lightbox-caption="IEEE Computer Society SYP TECHXPUNE'25 - 7th October 2025">
             </figure>
             <figure class="aiml-gallery-card">
-              <img src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-06.jpg" alt="SYP TECHXPUNE 25 Photo 6"
-                data-lightbox-src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-06.jpg"
+              <img src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-06.webp" alt="SYP TECHXPUNE 25 Photo 6"
+                data-lightbox-src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-06.webp"
                 data-lightbox-caption="IEEE Computer Society SYP TECHXPUNE'25 - 7th October 2025">
             </figure>
             <figure class="aiml-gallery-card">
-              <img src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-07.jpg" alt="SYP TECHXPUNE 25 Photo 7"
-                data-lightbox-src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-07.jpg"
+              <img src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-07.webp" alt="SYP TECHXPUNE 25 Photo 7"
+                data-lightbox-src="assets/images/ieee-cs/ieee-cs-techx-pune-2025-07.webp"
                 data-lightbox-caption="IEEE Computer Society SYP TECHXPUNE'25 - 7th October 2025">
             </figure>
           </div>
@@ -309,23 +309,23 @@ $pageKeywords = 'IEEE CS PCCOE, computer society Pune, coding workshops engineer
 
           <div class="aiml-gallery-grid mb-3">
             <figure class="aiml-gallery-card">
-              <img src="assets/images/ieee-cs/ieee-cis-induction-2025-26-01.jpeg" alt="IEEE Induction Program Photo 1"
-                data-lightbox-src="assets/images/ieee-cs/ieee-cis-induction-2025-26-01.jpeg"
+              <img src="assets/images/ieee-cs/ieee-cis-induction-2025-26-01.webp" alt="IEEE Induction Program Photo 1"
+                data-lightbox-src="assets/images/ieee-cs/ieee-cis-induction-2025-26-01.webp"
                 data-lightbox-caption="IEEE Induction Program 2025-26">
             </figure>
             <figure class="aiml-gallery-card">
-              <img src="assets/images/ieee-cs/ieee-cis-induction-2025-26-02.jpeg" alt="IEEE Induction Program Photo 2"
-                data-lightbox-src="assets/images/ieee-cs/ieee-cis-induction-2025-26-02.jpeg"
+              <img src="assets/images/ieee-cs/ieee-cis-induction-2025-26-02.webp" alt="IEEE Induction Program Photo 2"
+                data-lightbox-src="assets/images/ieee-cs/ieee-cis-induction-2025-26-02.webp"
                 data-lightbox-caption="IEEE Induction Program 2025-26">
             </figure>
             <figure class="aiml-gallery-card">
-              <img src="assets/images/ieee-cs/ieee-cis-induction-2025-26-03.jpeg" alt="IEEE Induction Program Photo 3"
-                data-lightbox-src="assets/images/ieee-cs/ieee-cis-induction-2025-26-03.jpeg"
+              <img src="assets/images/ieee-cs/ieee-cis-induction-2025-26-03.webp" alt="IEEE Induction Program Photo 3"
+                data-lightbox-src="assets/images/ieee-cs/ieee-cis-induction-2025-26-03.webp"
                 data-lightbox-caption="IEEE Induction Program 2025-26">
             </figure>
             <figure class="aiml-gallery-card">
-              <img src="assets/images/ieee-cs/ieee-cis-induction-2025-26-04.jpeg" alt="IEEE Induction Program Photo 4"
-                data-lightbox-src="assets/images/ieee-cs/ieee-cis-induction-2025-26-04.jpeg"
+              <img src="assets/images/ieee-cs/ieee-cis-induction-2025-26-04.webp" alt="IEEE Induction Program Photo 4"
+                data-lightbox-src="assets/images/ieee-cs/ieee-cis-induction-2025-26-04.webp"
                 data-lightbox-caption="IEEE Induction Program 2025-26">
             </figure>
           </div>

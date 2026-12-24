@@ -27,13 +27,13 @@ $sidebarSection  = 'mtech';
 </div>
 <div class="row g-4">
   <div class="col-md-6">
-    <div class="gallery-card" data-lightbox-caption="Shubham Gujar" data-lightbox-src="assets/images/mtech/shubham-gujar.jpg">
-      <img alt="Shubham Gujar" class="img-fluid w-100 rounded border shadow-sm" decoding="async" loading="lazy" src="assets/images/mtech/shubham-gujar.jpg" style="cursor: zoom-in;"/>
+    <div class="gallery-card" data-lightbox-caption="Shubham Gujar" data-lightbox-src="assets/images/mtech/shubham-gujar.webp">
+      <img alt="Shubham Gujar" class="img-fluid w-100 rounded border shadow-sm" decoding="async" loading="lazy" src="assets/images/mtech/shubham-gujar.webp" style="cursor: zoom-in;"/>
     </div>
   </div>
   <div class="col-md-6">
-    <div class="gallery-card" data-lightbox-caption="Tushar Ramesh Shekokar" data-lightbox-src="assets/images/mtech/tushar-ramesh-shekokar.jpg">
-      <img alt="Tushar Ramesh Shekokar" class="img-fluid w-100 rounded border shadow-sm" decoding="async" loading="lazy" src="assets/images/mtech/tushar-ramesh-shekokar.jpg" style="cursor: zoom-in;"/>
+    <div class="gallery-card" data-lightbox-caption="Tushar Ramesh Shekokar" data-lightbox-src="assets/images/mtech/tushar-ramesh-shekokar.webp">
+      <img alt="Tushar Ramesh Shekokar" class="img-fluid w-100 rounded border shadow-sm" decoding="async" loading="lazy" src="assets/images/mtech/tushar-ramesh-shekokar.webp" style="cursor: zoom-in;"/>
     </div>
   </div>
 </div>

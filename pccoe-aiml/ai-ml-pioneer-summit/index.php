@@ -14,7 +14,7 @@
          <!--nav class="navbar">
             <div class="icon">
                <h2 class="logo">
-                  <img src="../assets/images/ai-ml-pioneer-summit/ai-ml-pioneer-summit-2024-logo.jpeg" alt="Logo" class="logo-image" style="height: 40px; margin-right: 8px;">AI ML Pioneer Summit
+                  <img src="../assets/images/ai-ml-pioneer-summit/ai-ml-pioneer-summit-2024-logo.webp" alt="Logo" class="logo-image" style="height: 40px; margin-right: 8px;">AI ML Pioneer Summit
                </h2>
             </div>
             <div class="menu">
@@ -35,7 +35,7 @@
             </div->
          </nav-->
 		 <nav>
-			<center><h2 class="logo"><img src="../assets/images/ai-ml-pioneer-summit/ai-ml-pioneer-summit-2024-logo.jpeg" alt="Logo" class="logo-image" style="height: 40px; margin-right: 8px; margin-bottom: -10px;">AI ML Pioneer Summit</center></h2>
+			<center><h2 class="logo"><img src="../assets/images/ai-ml-pioneer-summit/ai-ml-pioneer-summit-2024-logo.webp" alt="Logo" class="logo-image" style="height: 40px; margin-right: 8px; margin-bottom: -10px;">AI ML Pioneer Summit</center></h2>
 		 </nav>
          <div class="main-text" id="home">
             <div class="main-text-div">
@@ -72,19 +72,19 @@
 			
 			<div id="slider">  
 				<div class="slides">  
-					<center><img src="../assets/images/ai-ml-pioneer-summit/ai-ml-pioneer-summit-2024-gallery-01.jpeg" width="60%"/></center>
+					<center><img src="../assets/images/ai-ml-pioneer-summit/ai-ml-pioneer-summit-2024-gallery-01.webp" width="60%"/></center>
 				</div>
 				  
 				<div class="slides">  
-					<center><img src="../assets/images/ai-ml-pioneer-summit/ai-ml-pioneer-summit-2024-gallery-02.jpeg" width="60%"/></center>
+					<center><img src="../assets/images/ai-ml-pioneer-summit/ai-ml-pioneer-summit-2024-gallery-02.webp" width="60%"/></center>
 				</div>
 				  
 				<div class="slides">  
-					<center><img src="../assets/images/ai-ml-pioneer-summit/ai-ml-pioneer-summit-2024-gallery-03.jpeg" width="60%"/></center>
+					<center><img src="../assets/images/ai-ml-pioneer-summit/ai-ml-pioneer-summit-2024-gallery-03.webp" width="60%"/></center>
 				</div> 
 				  
 				<div class="slides">  
-					<center><img src="../assets/images/ai-ml-pioneer-summit/ai-ml-pioneer-summit-2024-gallery-04.jpeg" width="60%"/></center>
+					<center><img src="../assets/images/ai-ml-pioneer-summit/ai-ml-pioneer-summit-2024-gallery-04.webp" width="60%"/></center>
 				</div>  
 				  
 				<div id="dot"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
@@ -164,7 +164,7 @@
 
 					<p class="sub-text"><i class='fas fa-caret-right'></i> 123B1C051: Piyush Daspute &nbsp; <i class='fas fa-caret-right'></i> 123B1C004: Om Deshmukh &nbsp; <i class='fas fa-caret-right'></i> 123B1C025: Om Pangaonkar</p>
 					
-					<img src="../assets/images/ai-ml-pioneer-summit/ai-ml-pioneer-summit-2024-ads-25-winners.jpeg" width="350px">
+					<img src="../assets/images/ai-ml-pioneer-summit/ai-ml-pioneer-summit-2024-ads-25-winners.webp" style="width: 350px; max-width: 100%; height: auto;">
 				</div>
 				
 				<div class="event-date-time">
@@ -172,7 +172,7 @@
 
 					<p class="sub-text"><i class='fas fa-caret-right'></i> 123B1C024: Ruturaj Pandharkar &nbsp; <i class='fas fa-caret-right'></i> 123B1C053: Trupti Sukale &nbsp; <i class='fas fa-caret-right'></i>	123B1C059: Abhishek Nikam</p>
 					
-					<img src="../assets/images/ai-ml-pioneer-summit/ai-ml-pioneer-summit-2024-mlt-20-first-runner-up.jpeg" width="350px">
+					<img src="../assets/images/ai-ml-pioneer-summit/ai-ml-pioneer-summit-2024-mlt-20-first-runner-up.webp" style="width: 350px; max-width: 100%; height: auto;">
 				</div>
 				
 				<div class="event-date-time">
@@ -180,7 +180,7 @@
 	 
 					<p class="sub-text"><i class='fas fa-caret-right'></i> 123B1C031: Prasad Rajendra Pawar &nbsp; <i class='fas fa-caret-right'></i> 123B1C039: Om Rajesh Shrigiriwar &nbsp; <i class='fas fa-caret-right'></i> 123B1C048: Akhilesh Anand Mohorir </p>
 					
-					<img src="../assets/images/ai-ml-pioneer-summit/ai-ml-pioneer-summit-2024-ds3-second-runner-up.jpeg" width="350px">
+					<img src="../assets/images/ai-ml-pioneer-summit/ai-ml-pioneer-summit-2024-ds3-second-runner-up.webp" style="width: 350px; max-width: 100%; height: auto;">
 				</div>
 			
 			</div>			

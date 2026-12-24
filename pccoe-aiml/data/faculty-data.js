@@ -225,7 +225,7 @@ const pccoeAimlFacultyData = [
     scopus: "",
     googlescholar: "",
     wos: "",
-    image: "assets/images/faculty/sarika-milind-bartakke.jpg"
+    image: "assets/images/faculty/sarika-milind-bartakke.webp"
   },
   {
     id: 15,
@@ -241,7 +241,7 @@ const pccoeAimlFacultyData = [
     scopus: "",
     googlescholar: "",
     wos: "",
-    image: "assets/images/faculty/yogita-sharma.jpg"
+    image: "assets/images/faculty/yogita-sharma.webp"
   },
   {
     id: 16,
@@ -273,7 +273,7 @@ const pccoeAimlFacultyData = [
     scopus: "",
     googlescholar: "https://scholar.google.com/citations?user=tW9H2i8AAAAJ&hl=en",
     wos: "",
-    image: "assets/images/faculty/vaishnavi-pujari.jpg"
+    image: "assets/images/faculty/vaishnavi-pujari.webp"
   },
   {
     id: 18,
@@ -289,7 +289,7 @@ const pccoeAimlFacultyData = [
     scopus: "",
     googlescholar: "https://scholar.google.com/citations?user=ibnok1IAAAAJ&hl=en",
     wos: "",
-    image: "assets/images/faculty/isha-b-vyas.jpg"
+    image: "assets/images/faculty/isha-b-vyas.webp"
   },
   {
     id: 19,
@@ -305,7 +305,7 @@ const pccoeAimlFacultyData = [
     scopus: "https://www.scopus.com/authid/detail.uri?authorId=58894112000",
     googlescholar: "https://scholar.google.com/citations?user=O5Oox0UAAAAJ&hl=id",
     wos: "https://www.webofscience.com/wos/author/record/JRX-0465-2023",
-    image: "assets/images/faculty/deepti-gupta.jpeg"
+    image: "assets/images/faculty/deepti-gupta.webp"
   },
   {
     id: 20,
@@ -321,7 +321,7 @@ const pccoeAimlFacultyData = [
     scopus: "",
     googlescholar: "https://scholar.google.com/citations?view_op=list_works&hl=en&hl=en&user=mB1ZoSQAAAAJ",
     wos: "",
-    image: "assets/images/faculty/krutika-kushal-lohiya.jpg"
+    image: "assets/images/faculty/krutika-kushal-lohiya.webp"
   }
 ];
 

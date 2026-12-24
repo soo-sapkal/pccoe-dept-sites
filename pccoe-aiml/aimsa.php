@@ -60,7 +60,7 @@ $pageKeywords = 'AiMSA, artificial intelligence students association, machine le
             </div>
             <div class="col-lg-4 order-1 order-lg-2 text-center">
               <a href="https://www.pccoeaimsa.org/" target="_blank" rel="noopener" title="Visit pccoeaimsa.org">
-                <img src="assets/images/aimsa-logo.png" alt="AiMSA Logo"
+                <img src="assets/images/aimsa-logo.webp" alt="AiMSA Logo"
                   class="img-fluid rounded-3 border p-2 bg-white" style="max-height: 220px;">
               </a>
             </div>
@@ -107,9 +107,9 @@ $pageKeywords = 'AiMSA, artificial intelligence students association, machine le
           </div>
 
           <figure class="aiml-gallery-card mx-auto" style="max-width: 780px;">
-            <img src="assets/images/AiMSA/aimsa-nvidia-student-network-recognition.jpg"
+            <img src="assets/images/AiMSA/aimsa-nvidia-student-network-recognition.webp"
               alt="AiMSA Recognised as NVIDIA Student Network"
-              data-lightbox-src="assets/images/AiMSA/aimsa-nvidia-student-network-recognition.jpg"
+              data-lightbox-src="assets/images/AiMSA/aimsa-nvidia-student-network-recognition.webp"
               data-lightbox-caption="AiMSA is now recognised as - NVIDIA Student Network">
             <figcaption>AiMSA is now recognised as - NVIDIA Student Network</figcaption>
           </figure>

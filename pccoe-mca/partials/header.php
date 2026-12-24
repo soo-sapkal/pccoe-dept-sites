@@ -251,7 +251,7 @@ $mcaIsActive = static function (array $pages) use ($mcaCurrentPage): bool {
 
     <!-- Quick Nav Actions -->
     <div class="nav-actions">
-      <button type="button" class="mobile-menu-toggle" aria-label="Open Navigation Menu" aria-expanded="false">
+      <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Open Navigation Menu" aria-expanded="false">
         <i class="fa-solid fa-bars"></i>
       </button>
     </div>

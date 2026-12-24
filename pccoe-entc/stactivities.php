@@ -45,7 +45,7 @@ the promotion of such activities as are appropriate for the student body.</li>
 </div>
 </div>
 <div class="col-lg-6">
-<div class="text-center"><img alt="About" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="About" data-lightbox-src="assets/images/stactivities/event2.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event2.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/></div>
+<div class="text-center"><img alt="About" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="About" data-lightbox-src="assets/images/stactivities/event2.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event2.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/></div>
 </div>
 </div>
 <br/>
@@ -703,25 +703,25 @@ Post</td>
 <div class="row g-3 mb-3">
 <div class="col-lg-6">
 <div>
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/et11.png" decoding="async" loading="lazy" src="assets/images/stactivities/et11.png" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/et11.webp" decoding="async" loading="lazy" src="assets/images/stactivities/et11.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 <h3 class="content-card-title mb-3 mt-3">Resume Writing Workshop</h3>
 </div>
 </div>
 <div class="col-lg-6">
 <div>
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/et15.png" decoding="async" loading="lazy" src="assets/images/stactivities/et15.png" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/et15.webp" decoding="async" loading="lazy" src="assets/images/stactivities/et15.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 <h3 class="content-card-title mb-3 mt-3"> Explore the World of Higher Education</h3>
 </div>
 </div>
 <div class="col-lg-6">
 <div>
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/et13.png" decoding="async" loading="lazy" src="assets/images/stactivities/et13.png" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/et13.webp" decoding="async" loading="lazy" src="assets/images/stactivities/et13.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 <h3 class="content-card-title mb-3 mt-3">Specific Integrated Circuit Design</h3>
 </div>
 </div>
 <div class="col-lg-6">
 <div>
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/et14.png" decoding="async" loading="lazy" src="assets/images/stactivities/et14.png" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/et14.webp" decoding="async" loading="lazy" src="assets/images/stactivities/et14.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 <h3 class="content-card-title mb-3 mt-3"> Industry Expert session on Electric Vehicles.</h3>
 </div>
 </div>
@@ -875,16 +875,16 @@ groom overall personality development and management skills.<br/>
 </div>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event3.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event3.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event3.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event3.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event4.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event4.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event4.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event4.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event2.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event2.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event2.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event2.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event1.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event1.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event1.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event1.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 </div> <br/>
 </div>
@@ -962,7 +962,7 @@ ETSA student team successfully coordinated the event.<br/>
 </div>
 </div>
 <div class="text-center">
-<img alt="" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="" data-lightbox-src="assets/images/stactivities/image7.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/image7.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="" data-lightbox-src="assets/images/stactivities/image7.webp" decoding="async" loading="lazy" src="assets/images/stactivities/image7.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 </div> <br/>
 </div>
@@ -995,16 +995,16 @@ Prathamesh Phalke, Shreyas Murkute, Tejas Dave, Harshal Nikhade, Shashank Tiwari
 </div>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event7.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event7.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event7.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event7.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event8.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event8.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event8.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event8.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event9.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event9.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event9.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event9.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event10.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event10.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event10.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event10.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 </div> <br/>
 </div>
@@ -1038,16 +1038,16 @@ involvement towards society.<br/>
 </div>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event11.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event11.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event11.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event11.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event12.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event12.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event12.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event12.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event13.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event13.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event13.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event13.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event14.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event14.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event14.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event14.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 </div> <br/>
 </div>
@@ -1080,16 +1080,16 @@ Students:54)<br/>
 </div>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event15.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event15.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event15.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event15.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event16.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event16.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event16.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event16.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event17.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event17.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event17.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event17.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event19.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event19.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event19.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event19.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 </div>
 <br/>
@@ -1242,10 +1242,10 @@ Drawing techniques, Projector based teaching,Donation of used books</h3>
 </div>
 </div>
 <div class="col-lg-6">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event21.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event21.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event21.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event21.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-6">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event22.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event22.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event22.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event22.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 </div>
 <br/>
@@ -1255,10 +1255,10 @@ Drawing techniques, Projector based teaching,Donation of used books</h3>
 Demonstration of Robots made by our students at Matruseva Vidyamandir Akurdi,Pune</h3>
 </div>
 <div class="col-lg-6">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event23.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event23.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event23.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event23.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-6">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event24.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event24.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event24.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event24.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 </div>
 <div>
@@ -1326,16 +1326,16 @@ coordinated by Mrs.S.U. Deoghare Mrs.A.V.Bhamare,Mrs.A.S.Shinde Mrs.N.D.Garade.
 </div>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event25.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event25.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event25.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event25.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event26.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event26.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event26.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event26.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event27.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event27.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event27.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event27.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event28.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event28.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event28.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event28.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 </div> <br/>
 </div>
@@ -1359,7 +1359,7 @@ Harpale, Mrs. D. S. Khurge, Mrs. A. A. Shrivastava, Mrs. N. P. Sonar, Ms. Himani
 </div>
 </div>
 <div class="col-lg-7">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event29.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event29.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event29.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event29.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 </div>
 <div class="row g-3 mb-3">
@@ -1385,10 +1385,10 @@ was co-ordinated by Prof. S. L. Tade, Prof. Sonali Sawant, Jayashri Joshi.
 </p>
 </div>
 <div class="col-lg-6">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event30.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event30.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event30.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event30.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-6">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event31.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event31.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event31.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event31.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 </div> <br/>
 </div>
@@ -1405,7 +1405,7 @@ necessity of robotics, actuators, sensors which was followed by detailed session
 </p>
 </div>
 <div class="col-lg-6">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event32.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event32.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event32.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event32.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 </div> <br/>
 </div>
@@ -1425,13 +1425,13 @@ Varsha Bendre, Mrs. V. K. Harpale coordinated the event.
 </p>
 </div>
 <div class="col-lg-4">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event33.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event33.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event33.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event33.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-4">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event34.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event34.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event34.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event34.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-4">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event35.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event35.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event35.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event35.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 </div> <br/>
 </div><br/>
@@ -1450,10 +1450,10 @@ Somnath Birajdar, Harshal Chaudhari and Mayur Bankar were winners.
 </p>
 </div>
 <div class="col-lg-6">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event36.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event36.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event36.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event36.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-6">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event37.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event37.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event37.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event37.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 </div> <br/>
 </div><br/>
@@ -1484,16 +1484,16 @@ received certification.</p><br/>
 </p>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event38.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event38.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event38.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event38.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event39.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event39.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event39.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event39.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event40.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event40.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event40.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event40.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event41.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event41.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event41.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event41.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 </div> <br/>
 </div>
@@ -1514,28 +1514,28 @@ Incharge for organising these events.<br/><b>Glimpses:</b>
 </p>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event42.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event42.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event42.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event42.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event43.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event43.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event43.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event43.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event44.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event44.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event44.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event44.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event45.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event45.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event45.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event45.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event46.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event46.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event46.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event46.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event47.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event47.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event47.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event47.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event48.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event48.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event48.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event48.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event49.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event49.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event49.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event49.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 </div>
 <div class="row g-3 mb-3">
@@ -1574,16 +1574,16 @@ Shinde and Mrs.Neha Garade
 </br></p>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event50.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event50.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event50.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event50.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event51.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event51.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event51.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event51.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event52.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event52.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event52.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event52.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event53.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event53.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event53.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event53.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 </div> <br/>
 </div>
@@ -1601,16 +1601,16 @@ Mrs.M.S.Bhandarkar, Mrs. J.P.Joshi, Mrs.Neha Garade
 </p>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event54.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event54.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event54.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event54.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event55.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event55.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event55.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event55.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event56.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event56.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event56.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event56.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 <div class="col-lg-3">
-<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event57.jpg" decoding="async" loading="lazy" src="assets/images/stactivities/event57.jpg" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="Logo" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="Logo" data-lightbox-src="assets/images/stactivities/event57.webp" decoding="async" loading="lazy" src="assets/images/stactivities/event57.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
 </div>
 </div> <br/>
 </div>

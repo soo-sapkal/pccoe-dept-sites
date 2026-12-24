@@ -369,9 +369,9 @@ Street Lamp.”
           <div class="text-center">
             <div class="gallery-card d-inline-block mb-3" style="max-width: 720px;"
               data-lightbox-caption="Avishkar 2025-26 State Level First Prize"
-              data-lightbox-src="assets/images/student-achievements/avishkar25-26.jpeg">
+              data-lightbox-src="assets/images/student-achievements/avishkar25-26.webp">
               <img alt="Avishkar 2025-26 State Level First Prize" class="img-fluid rounded border shadow-sm"
-                decoding="async" loading="lazy" src="assets/images/student-achievements/avishkar25-26.jpeg"
+                decoding="async" loading="lazy" src="assets/images/student-achievements/avishkar25-26.webp"
                 style="cursor: zoom-in;" />
             </div>
             <p class="text-secondary mb-0"><strong>Avishkar 2025–26 Success:</strong> E&amp;TC department of Pimpri
@@ -392,17 +392,17 @@ Street Lamp.”
             <div class="row row-cols-1 row-cols-md-2 g-3">
               <div class="col">
                 <div class="gallery-card" data-lightbox-caption="Team Automatons - DD Robocon India 2024 Runner-Up"
-                  data-lightbox-src="assets/images/student-achievements/team-automatons-1.png">
+                  data-lightbox-src="assets/images/student-achievements/team-automatons-1.webp">
                   <img alt="Team Automatons - DD Robocon India 2024 Runner-Up" class="gallery-thumb" decoding="async"
-                    loading="lazy" src="assets/images/student-achievements/team-automatons-1.png" />
+                    loading="lazy" src="assets/images/student-achievements/team-automatons-1.webp" />
                   <div class="gallery-caption">Team Automatons — DD Robocon India 2024 Runner-Up</div>
                 </div>
               </div>
               <div class="col">
                 <div class="gallery-card" data-lightbox-caption="Team Automatons Robotics Showcase"
-                  data-lightbox-src="assets/images/student-achievements/team-automatons-2.png">
+                  data-lightbox-src="assets/images/student-achievements/team-automatons-2.webp">
                   <img alt="Team Automatons Robotics Showcase" class="gallery-thumb" decoding="async" loading="lazy"
-                    src="assets/images/student-achievements/team-automatons-2.png" />
+                    src="assets/images/student-achievements/team-automatons-2.webp" />
                   <div class="gallery-caption">Team Automatons Robotics Showcase</div>
                 </div>
               </div>
@@ -416,10 +416,10 @@ Street Lamp.”
               <div class="col-md-6">
                 <div class="gallery-card"
                   data-lightbox-caption="NIDAR 2026: Silver Winner in Disaster Management (Team Maverick)"
-                  data-lightbox-src="assets/images/student-achievements/nidar-2026.jpeg">
+                  data-lightbox-src="assets/images/student-achievements/nidar-2026.webp">
                   <img alt="NIDAR 2026: Silver Winner in Disaster Management (Team Maverick)"
                     class="img-fluid rounded border shadow-sm w-100" decoding="async" loading="lazy"
-                    src="assets/images/student-achievements/nidar-2026.jpeg" style="cursor: zoom-in;" />
+                    src="assets/images/student-achievements/nidar-2026.webp" style="cursor: zoom-in;" />
                 </div>
               </div>
               <div class="col-md-6">
@@ -436,9 +436,9 @@ Street Lamp.”
             <div class="row g-3 align-items-center">
               <div class="col-md-6">
                 <div class="gallery-card" data-lightbox-caption="Team Solarium - ISIE ESVC 3000+"
-                  data-lightbox-src="assets/images/student-achievements/team-solarium-01.jpeg">
+                  data-lightbox-src="assets/images/student-achievements/team-solarium-01.webp">
                   <img alt="Team Solarium - ISIE ESVC 3000+" class="img-fluid rounded border shadow-sm w-100"
-                    decoding="async" loading="lazy" src="assets/images/student-achievements/team-solarium-01.jpeg"
+                    decoding="async" loading="lazy" src="assets/images/student-achievements/team-solarium-01.webp"
                     style="cursor: zoom-in;" />
                 </div>
               </div>
@@ -466,9 +466,9 @@ Street Lamp.”
           <div class="text-center">
             <div class="gallery-card d-inline-block" style="max-width: 720px;"
               data-lightbox-caption="Higher Study Cell: GATE Qualified Students 2024"
-              data-lightbox-src="assets/images/student-achievements/gate-qualified-students-2024.png">
+              data-lightbox-src="assets/images/student-achievements/gate-qualified-students-2024.webp">
               <img alt="Higher Study Cell: GATE Qualified Students 2024" class="img-fluid rounded border shadow-sm"
-                decoding="async" loading="lazy" src="assets/images/student-achievements/gate-qualified-students-2024.png"
+                decoding="async" loading="lazy" src="assets/images/student-achievements/gate-qualified-students-2024.webp"
                 style="cursor: zoom-in;" />
               <div class="gallery-caption">Higher Study Cell — GATE Qualified Students (2024)</div>
             </div>
@@ -484,9 +484,9 @@ Street Lamp.”
               <article class="glance-card h-100">
                 <div class="gallery-card border-0 rounded-0"
                   data-lightbox-caption="IEEE Best Student Chapter Award of the Year 2025"
-                  data-lightbox-src="assets/images/achievements/ieee-sps-best-student-chapter-2025.jpg">
+                  data-lightbox-src="assets/images/achievements/ieee-sps-best-student-chapter-2025.webp">
                   <img alt="IEEE SPS Best Student Chapter Award 2025" class="gallery-thumb" decoding="async"
-                    loading="lazy" src="assets/images/achievements/ieee-sps-best-student-chapter-2025.jpg" />
+                    loading="lazy" src="assets/images/achievements/ieee-sps-best-student-chapter-2025.webp" />
                 </div>
                 <div class="glance-content">
                   <h3 class="glance-title">IEEE Best Student Chapter Award 2025</h3>
@@ -499,9 +499,9 @@ Street Lamp.”
               <article class="glance-card h-100">
                 <div class="gallery-card border-0 rounded-0"
                   data-lightbox-caption="2023 IEEE SPS Online Seasonal School on Explainable AI"
-                  data-lightbox-src="assets/images/achievements/ieee-sps-explainable-ai-school-2023.jpg">
+                  data-lightbox-src="assets/images/achievements/ieee-sps-explainable-ai-school-2023.webp">
                   <img alt="IEEE SPS Seasonal School on Explainable AI" class="gallery-thumb" decoding="async"
-                    loading="lazy" src="assets/images/achievements/ieee-sps-explainable-ai-school-2023.jpg" />
+                    loading="lazy" src="assets/images/achievements/ieee-sps-explainable-ai-school-2023.webp" />
                 </div>
                 <div class="glance-content">
                   <h3 class="glance-title">2023 IEEE SPS Seasonal School Funding</h3>

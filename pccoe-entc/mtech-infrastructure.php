@@ -20,12 +20,12 @@ $infraFacilities = [
 ];
 
 $researchBoards = [
-    ['assets/images/mtech/arm9-dev-board.png', 'ARM9 Development Board'],
-    ['assets/images/mtech/zedboard.png', 'ZedBoard (Zynq-7000 ARM/FPGA SoC)'],
-    ['assets/images/mtech/Atlys spartan 6.png', 'Atlys Spartan-6 FPGA Board'],
-    ['assets/images/mtech/NEXYS3.png', 'Nexys 3 Spartan-6 FPGA Board'],
-    ['assets/images/mtech/vertex5.png', 'Virtex-5 FPGA Development Platform'],
-    ['assets/images/mtech/XESYS2 Board.png', 'Xesys / FPGA Experimental Board'],
+    ['assets/images/mtech/arm9-dev-board.webp', 'ARM9 Development Board'],
+    ['assets/images/mtech/zedboard.webp', 'ZedBoard (Zynq-7000 ARM/FPGA SoC)'],
+    ['assets/images/mtech/Atlys spartan 6.webp', 'Atlys Spartan-6 FPGA Board'],
+    ['assets/images/mtech/NEXYS3.webp', 'Nexys 3 Spartan-6 FPGA Board'],
+    ['assets/images/mtech/vertex5.webp', 'Virtex-5 FPGA Development Platform'],
+    ['assets/images/mtech/XESYS2 Board.webp', 'Xesys / FPGA Experimental Board'],
 ];
 ?>
 <!DOCTYPE html>
@@ -57,13 +57,13 @@ $researchBoards = [
   <div class="col-lg-6">
     <div class="row g-3">
       <div class="col-12 col-sm-6 col-lg-12">
-        <div class="gallery-card" data-lightbox-caption="M.Tech PG Laboratory Facility (1)" data-lightbox-src="assets/images/mtech/infra3.jpg">
-          <img alt="M.Tech Lab Facility 1" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/mtech/infra3.jpg"/>
+        <div class="gallery-card" data-lightbox-caption="M.Tech PG Laboratory Facility (1)" data-lightbox-src="assets/images/mtech/infra3.webp">
+          <img alt="M.Tech Lab Facility 1" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/mtech/infra3.webp"/>
         </div>
       </div>
       <div class="col-12 col-sm-6 col-lg-12">
-        <div class="gallery-card" data-lightbox-caption="M.Tech PG Laboratory Facility (2)" data-lightbox-src="assets/images/mtech/infra4.jpg">
-          <img alt="M.Tech Lab Facility 2" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/mtech/infra4.jpg"/>
+        <div class="gallery-card" data-lightbox-caption="M.Tech PG Laboratory Facility (2)" data-lightbox-src="assets/images/mtech/infra4.webp">
+          <img alt="M.Tech Lab Facility 2" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/mtech/infra4.webp"/>
         </div>
       </div>
     </div>

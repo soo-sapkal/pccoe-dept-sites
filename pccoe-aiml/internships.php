@@ -299,7 +299,7 @@ $pageKeywords = 'AI ML internships, industry training, placement statistics, PCC
             </div>
             <div class="col">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/internships/manthan-barhate.jpg" alt="Manthan Barhate" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/internships/manthan-barhate.webp" alt="Manthan Barhate" loading="lazy"></div>
                 <h3 class="faculty-card-name">Manthan Barhate</h3>
                 <p class="faculty-card-desig mb-1">SAS R&amp;D</p>
                 <span class="aiml-year-badge">Stipend : &#8377;25,000 Rs. per month</span>

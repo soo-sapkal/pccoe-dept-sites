@@ -43,9 +43,9 @@ $pageKeywords = 'Switch Climate Tech, PCCOE AI ML MoU, collaboration for climate
           </div>
 
           <figure class="aiml-gallery-card mb-4">
-            <img src="assets/images/Industry%20Interaction/switch-company.png"
+            <img src="assets/images/Industry%20Interaction/switch-company.webp"
               alt="Collaboration for Climate Action - Switch Climate Tech Pvt. Ltd."
-              data-lightbox-src="assets/images/Industry%20Interaction/switch-company.png"
+              data-lightbox-src="assets/images/Industry%20Interaction/switch-company.webp"
               data-lightbox-caption="Academic-Industry Partnership with Switch Climate Tech Pvt. Ltd.">
             <figcaption>Academic-Industry Partnership for Sustainable and Climate-Ready Education</figcaption>
           </figure>

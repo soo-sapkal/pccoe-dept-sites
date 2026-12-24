@@ -44,7 +44,7 @@ $ogUrl = 'https://mca.pccoepune.com/academics.php';
             <div class="col-md-4 text-center">
               <div class="p-3 rounded-3 border bg-light">
                 <div class="small fw-bold text-uppercase mb-2" style="color: var(--pccoe-navy);">Academic Coordinator</div>
-                <img src="assets/images/academic-coordinator-suchita-borkar.jpg" alt="Prof. Suchita N. Borkar"
+                <img src="assets/images/academic-coordinator-suchita-borkar.webp" alt="Prof. Suchita N. Borkar"
                   class="img-fluid rounded-3 shadow-sm mx-auto mb-3" style="max-height: 220px; object-fit: cover;">
                 <h3 class="h5 fw-bold mb-1" style="color: var(--pccoe-navy-darkest);">Prof. Suchita N. Borkar</h3>
                 <div class="small text-muted mb-3">
@@ -158,7 +158,7 @@ $ogUrl = 'https://mca.pccoepune.com/academics.php';
             </div>
 
             <div class="col-sm-6 col-lg-4">
-              <a href="assets/images/fymca-timetable-2025-26.jpeg" target='_blank' rel='noopener noreferrer' class="important-link-item h-100">
+              <a href="assets/images/fymca-timetable-2025-26.webp" target='_blank' rel='noopener noreferrer' class="important-link-item h-100">
                 <span><i class="fa-solid fa-table me-2"></i>Time Table (FYMCA)</span>
                 <i class="fa-solid fa-arrow-up-right-from-square"></i>
               </a>
@@ -191,114 +191,114 @@ $ogUrl = 'https://mca.pccoepune.com/academics.php';
           </div>
           <div class="mca-gallery-grid">
             
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/industry-visit-2020-01.jpg" data-lightbox-caption="Academics &amp; Student Activities Photo 1">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/industry-visit-2020-01.webp" data-lightbox-caption="Academics &amp; Student Activities Photo 1">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/industry-visit-2020-01.jpg" alt="PCCOE MCA Academics Activity 1" loading="lazy">
+                <img src="assets/images/industry-visit-2020-01.webp" alt="PCCOE MCA Academics Activity 1" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
 
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/industry-visit-2020-02.jpg" data-lightbox-caption="Academics &amp; Student Activities Photo 2">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/industry-visit-2020-02.webp" data-lightbox-caption="Academics &amp; Student Activities Photo 2">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/industry-visit-2020-02.jpg" alt="PCCOE MCA Academics Activity 2" loading="lazy">
+                <img src="assets/images/industry-visit-2020-02.webp" alt="PCCOE MCA Academics Activity 2" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
 
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/industry-visit-2020-03.jpg" data-lightbox-caption="Academics &amp; Student Activities Photo 3">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/industry-visit-2020-03.webp" data-lightbox-caption="Academics &amp; Student Activities Photo 3">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/industry-visit-2020-03.jpg" alt="PCCOE MCA Academics Activity 3" loading="lazy">
+                <img src="assets/images/industry-visit-2020-03.webp" alt="PCCOE MCA Academics Activity 3" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
 
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/industry-visit-2020-04.jpg" data-lightbox-caption="Academics &amp; Student Activities Photo 4">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/industry-visit-2020-04.webp" data-lightbox-caption="Academics &amp; Student Activities Photo 4">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/industry-visit-2020-04.jpg" alt="PCCOE MCA Academics Activity 4" loading="lazy">
+                <img src="assets/images/industry-visit-2020-04.webp" alt="PCCOE MCA Academics Activity 4" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
 
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/mock-recruitment-drive-01.jpg" data-lightbox-caption="Academics &amp; Student Activities Photo 5">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/mock-recruitment-drive-01.webp" data-lightbox-caption="Academics &amp; Student Activities Photo 5">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/mock-recruitment-drive-01.jpg" alt="PCCOE MCA Academics Activity 5" loading="lazy">
+                <img src="assets/images/mock-recruitment-drive-01.webp" alt="PCCOE MCA Academics Activity 5" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
 
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/mock-recruitment-drive-02.jpg" data-lightbox-caption="Academics &amp; Student Activities Photo 6">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/mock-recruitment-drive-02.webp" data-lightbox-caption="Academics &amp; Student Activities Photo 6">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/mock-recruitment-drive-02.jpg" alt="PCCOE MCA Academics Activity 6" loading="lazy">
+                <img src="assets/images/mock-recruitment-drive-02.webp" alt="PCCOE MCA Academics Activity 6" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
 
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/mock-recruitment-drive-03.jpg" data-lightbox-caption="Academics &amp; Student Activities Photo 7">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/mock-recruitment-drive-03.webp" data-lightbox-caption="Academics &amp; Student Activities Photo 7">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/mock-recruitment-drive-03.jpg" alt="PCCOE MCA Academics Activity 7" loading="lazy">
+                <img src="assets/images/mock-recruitment-drive-03.webp" alt="PCCOE MCA Academics Activity 7" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
 
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/campus-recruitment-training-01.jpg" data-lightbox-caption="Academics &amp; Student Activities Photo 8">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/campus-recruitment-training-01.webp" data-lightbox-caption="Academics &amp; Student Activities Photo 8">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/campus-recruitment-training-01.jpg" alt="PCCOE MCA Academics Activity 8" loading="lazy">
+                <img src="assets/images/campus-recruitment-training-01.webp" alt="PCCOE MCA Academics Activity 8" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
 
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/campus-recruitment-training-02.jpg" data-lightbox-caption="Academics &amp; Student Activities Photo 9">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/campus-recruitment-training-02.webp" data-lightbox-caption="Academics &amp; Student Activities Photo 9">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/campus-recruitment-training-02.jpg" alt="PCCOE MCA Academics Activity 9" loading="lazy">
+                <img src="assets/images/campus-recruitment-training-02.webp" alt="PCCOE MCA Academics Activity 9" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
 
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/internet-of-things-workshop-01.jpg" data-lightbox-caption="Academics &amp; Student Activities Photo 10">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/internet-of-things-workshop-01.webp" data-lightbox-caption="Academics &amp; Student Activities Photo 10">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/internet-of-things-workshop-01.jpg" alt="PCCOE MCA Academics Activity 10" loading="lazy">
+                <img src="assets/images/internet-of-things-workshop-01.webp" alt="PCCOE MCA Academics Activity 10" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
 
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/internet-of-things-workshop-02.jpg" data-lightbox-caption="Academics &amp; Student Activities Photo 11">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/internet-of-things-workshop-02.webp" data-lightbox-caption="Academics &amp; Student Activities Photo 11">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/internet-of-things-workshop-02.jpg" alt="PCCOE MCA Academics Activity 11" loading="lazy">
+                <img src="assets/images/internet-of-things-workshop-02.webp" alt="PCCOE MCA Academics Activity 11" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
 
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-interaction-angular-js-01.jpg" data-lightbox-caption="Academics &amp; Student Activities Photo 12">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-interaction-angular-js-01.webp" data-lightbox-caption="Academics &amp; Student Activities Photo 12">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/alumni-interaction-angular-js-01.jpg" alt="PCCOE MCA Academics Activity 12" loading="lazy">
+                <img src="assets/images/alumni-interaction-angular-js-01.webp" alt="PCCOE MCA Academics Activity 12" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
 
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-interaction-angular-js-02.jpg" data-lightbox-caption="Academics &amp; Student Activities Photo 13">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-interaction-angular-js-02.webp" data-lightbox-caption="Academics &amp; Student Activities Photo 13">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/alumni-interaction-angular-js-02.jpg" alt="PCCOE MCA Academics Activity 13" loading="lazy">
+                <img src="assets/images/alumni-interaction-angular-js-02.webp" alt="PCCOE MCA Academics Activity 13" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
 
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/industry-visit-adlabs-imagica-01.jpg" data-lightbox-caption="Academics &amp; Student Activities Photo 14">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/industry-visit-adlabs-imagica-01.webp" data-lightbox-caption="Academics &amp; Student Activities Photo 14">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/industry-visit-adlabs-imagica-01.jpg" alt="PCCOE MCA Academics Activity 14" loading="lazy">
+                <img src="assets/images/industry-visit-adlabs-imagica-01.webp" alt="PCCOE MCA Academics Activity 14" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
 
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/industry-visit-adlabs-imagica-02.jpg" data-lightbox-caption="Academics &amp; Student Activities Photo 15">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/industry-visit-adlabs-imagica-02.webp" data-lightbox-caption="Academics &amp; Student Activities Photo 15">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/industry-visit-adlabs-imagica-02.jpg" alt="PCCOE MCA Academics Activity 15" loading="lazy">
+                <img src="assets/images/industry-visit-adlabs-imagica-02.webp" alt="PCCOE MCA Academics Activity 15" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
 
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/industrial-talk-sudhir-jadhav-02.jpg" data-lightbox-caption="Academics &amp; Student Activities Photo 16">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/industrial-talk-sudhir-jadhav-02.webp" data-lightbox-caption="Academics &amp; Student Activities Photo 16">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/industrial-talk-sudhir-jadhav-02.jpg" alt="PCCOE MCA Academics Activity 16" loading="lazy">
+                <img src="assets/images/industrial-talk-sudhir-jadhav-02.webp" alt="PCCOE MCA Academics Activity 16" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>

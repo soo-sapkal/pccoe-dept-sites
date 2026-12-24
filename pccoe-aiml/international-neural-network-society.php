@@ -77,7 +77,7 @@ $pageKeywords = 'International Neural Network Society, INNS PCCOE, neural networ
             <div class="col-md-4 col-sm-6">
               <article class="faculty-card profile-card text-center h-100">
                 <div class="profile-photo-wrap">
-                  <img class="profile-photo" src="assets/images/anuradha-thakare.jpeg" alt="Dr. Anuradha Thakare">
+                  <img class="profile-photo" src="assets/images/anuradha-thakare.webp" alt="Dr. Anuradha Thakare">
                 </div>
                 <h3 class="faculty-card-name">Dr. Anuradha Thakare</h3>
                 <p class="faculty-card-desig mb-0">Faculty Advisor</p>

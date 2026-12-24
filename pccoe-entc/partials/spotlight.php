@@ -20,7 +20,7 @@
         </div>
         <div class="ticker-item">
           <span class="ticker-tag">STTP</span>
-          <a href="assets/images/adas-sttp-announcement-2025.jpg" target="_blank" rel="noopener noreferrer">
+          <a href="assets/images/adas-sttp-announcement-2025.webp" target="_blank" rel="noopener noreferrer">
             <strong>Online STTP on Advancing Autonomous Mobility through ADAS (June 30 - July 04, 2025)</strong> &rarr;
           </a>
         </div>
@@ -38,7 +38,7 @@
         </div>
         <div class="ticker-item">
           <span class="ticker-tag">NPTEL</span>
-          <a href="assets/images/nptel-elite-medals-2023.png" target="_blank" rel="noopener noreferrer">
+          <a href="assets/images/nptel-elite-medals-2023.webp" target="_blank" rel="noopener noreferrer">
             <strong>7 Students Scored Elite / Elite + Silver Medal in NPTEL MOOC Courses</strong> &rarr;
           </a>
         </div>
@@ -63,7 +63,7 @@
         </div>
         <div class="ticker-item" aria-hidden="true">
           <span class="ticker-tag">STTP</span>
-          <a tabindex="-1" href="assets/images/adas-sttp-announcement-2025.jpg" target="_blank" rel="noopener noreferrer">
+          <a tabindex="-1" href="assets/images/adas-sttp-announcement-2025.webp" target="_blank" rel="noopener noreferrer">
             <strong>Online STTP on Advancing Autonomous Mobility through ADAS (June 30 - July 04, 2025)</strong> &rarr;
           </a>
         </div>

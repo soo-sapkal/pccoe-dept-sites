@@ -29,7 +29,7 @@ $sidebarSection  = 'portal';
 <div class="row g-4 align-items-start">
 <div class="col-lg-4">
 <article class="faculty-card">
-<div class="faculty-avatar-wrap"><img alt="Dr. Ujwal Shirode" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/ujwal-shirode-ipr.jpg"/></div>
+<div class="faculty-avatar-wrap"><img alt="Dr. Ujwal Shirode" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/ujwal-shirode-ipr.webp"/></div>
 <span class="badge bg-warning text-dark fw-bold mb-2">IPR Cell In-Charge</span>
 <h4 class="faculty-name">Dr. Ujwal Shirode</h4>
 <div class="faculty-designation">Assistant Professor, PCCOE</div>
@@ -266,8 +266,8 @@ $sidebarSection  = 'portal';
 <div class="content-card-header"><h2 class="content-card-title"><i class="fa-solid fa-trophy"></i> National Intellectual Property Award</h2></div>
 <p class="text-secondary">PCCOE was honoured with the National Intellectual Property Award by Union Minister for Commerce &amp; Industry, Shri Piyush Goyal, at Bharat Mandapam, New Delhi. The award, organized by the Office of the Controller General of Patents, Designs &amp; Trademarks, recognizes PCCOE’s excellence in IP development and commercialization. <strong>PCCOE is Maharashtra’s only private institution to receive this honour in 2024.</strong> The award was received by Dr. Ujwal R. Shirode and Mr. Ajjay Gaadhe, Intellectual Property Rights Cell In-Charge, PCCOE, Pune.</p>
 <div class="row g-3 mt-2">
-<div class="col-md-6"><div class="gallery-card" data-lightbox-caption="National Intellectual Property Award 2024" data-lightbox-src="assets/images/ipr/ipr-awards-1.jpg"><img alt="IPR Award 1" class="gallery-thumb ipr-award-thumb img-fluid" decoding="async" loading="lazy" src="assets/images/ipr/ipr-awards-1.jpg"/></div></div>
-<div class="col-md-6"><div class="gallery-card" data-lightbox-caption="National Intellectual Property Award Ceremony" data-lightbox-src="assets/images/ipr/ipr-awards-2.jpg"><img alt="IPR Award 2" class="gallery-thumb ipr-award-thumb img-fluid" decoding="async" loading="lazy" src="assets/images/ipr/ipr-awards-2.jpg"/></div></div>
+<div class="col-md-6"><div class="gallery-card" data-lightbox-caption="National Intellectual Property Award 2024" data-lightbox-src="assets/images/ipr/ipr-awards-1.webp"><img alt="IPR Award 1" class="gallery-thumb ipr-award-thumb img-fluid" decoding="async" loading="lazy" src="assets/images/ipr/ipr-awards-1.webp"/></div></div>
+<div class="col-md-6"><div class="gallery-card" data-lightbox-caption="National Intellectual Property Award Ceremony" data-lightbox-src="assets/images/ipr/ipr-awards-2.webp"><img alt="IPR Award 2" class="gallery-thumb ipr-award-thumb img-fluid" decoding="async" loading="lazy" src="assets/images/ipr/ipr-awards-2.webp"/></div></div>
 </div>
 </section>
 </main>

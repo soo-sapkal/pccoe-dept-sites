@@ -115,7 +115,7 @@ $sidebarSection  = 'research';
 <div class="col">
 <article class="glance-card h-100">
 <div class="glance-media-box glance-media-contain">
-<img alt="One Week BTP Mela" class="glance-img" data-lightbox-caption="One Week BTP Mela" data-lightbox-src="assets/images/btp-mela-2025.jpg" decoding="async" loading="lazy" src="assets/images/btp-mela-2025.jpg" style="cursor: zoom-in;"/>
+<img alt="One Week BTP Mela" class="glance-img" data-lightbox-caption="One Week BTP Mela" data-lightbox-src="assets/images/btp-mela-2025.webp" decoding="async" loading="lazy" src="assets/images/btp-mela-2025.webp" style="cursor: zoom-in;"/>
 </div>
 <div class="glance-content">
 <h3 class="glance-title">One Week BTP Mela</h3>
@@ -126,7 +126,7 @@ $sidebarSection  = 'research';
 <div class="col">
 <article class="glance-card h-100">
 <div class="glance-media-box glance-media-contain">
-<img alt="Awareness about Product Development" class="glance-img" data-lightbox-caption="Awareness about Product Development" data-lightbox-src="assets/images/research-innovation/awareness-about-product-development.jpg" decoding="async" loading="lazy" src="assets/images/research-innovation/awareness-about-product-development.jpg" style="cursor: zoom-in;"/>
+<img alt="Awareness about Product Development" class="glance-img" data-lightbox-caption="Awareness about Product Development" data-lightbox-src="assets/images/research-innovation/awareness-about-product-development.webp" decoding="async" loading="lazy" src="assets/images/research-innovation/awareness-about-product-development.webp" style="cursor: zoom-in;"/>
 </div>
 <div class="glance-content">
 <h3 class="glance-title">Awareness about Product Development</h3>
@@ -137,7 +137,7 @@ $sidebarSection  = 'research';
 <div class="col">
 <article class="glance-card h-100">
 <div class="glance-media-box glance-media-contain">
-<img alt="CEP Project Competition" class="glance-img" data-lightbox-caption="CEP Project Competition" data-lightbox-src="assets/images/research-innovation/cep-project-competition.jpg" decoding="async" loading="lazy" src="assets/images/research-innovation/cep-project-competition.jpg" style="cursor: zoom-in;"/>
+<img alt="CEP Project Competition" class="glance-img" data-lightbox-caption="CEP Project Competition" data-lightbox-src="assets/images/research-innovation/cep-project-competition.webp" decoding="async" loading="lazy" src="assets/images/research-innovation/cep-project-competition.webp" style="cursor: zoom-in;"/>
 </div>
 <div class="glance-content">
 <h3 class="glance-title">CEP Project Competition</h3>
@@ -148,7 +148,7 @@ $sidebarSection  = 'research';
 <div class="col">
 <article class="glance-card h-100">
 <div class="glance-media-box glance-media-contain">
-<img alt="Abhiyantrix 2025" class="glance-img" data-lightbox-caption="Abhiyantrix 2025" data-lightbox-src="assets/images/research-innovation/abhiyantrix-2025.jpg" decoding="async" loading="lazy" src="assets/images/research-innovation/abhiyantrix-2025.jpg" style="cursor: zoom-in;"/>
+<img alt="Abhiyantrix 2025" class="glance-img" data-lightbox-caption="Abhiyantrix 2025" data-lightbox-src="assets/images/research-innovation/abhiyantrix-2025.webp" decoding="async" loading="lazy" src="assets/images/research-innovation/abhiyantrix-2025.webp" style="cursor: zoom-in;"/>
 </div>
 <div class="glance-content">
 <h3 class="glance-title">Abhiyantrix 2025</h3>

@@ -65,7 +65,7 @@ $pageKeywords = 'AI ML placements, PCCOE placement statistics, computer science 
             <div class="col-sm-6">
               <article class="faculty-card profile-card h-100 text-center">
                 <div class="profile-photo-wrap">
-                  <img class="profile-photo" src="assets/images/placement/manthan-vijay-barhate.jpg"
+                  <img class="profile-photo" src="assets/images/placement/manthan-vijay-barhate.webp"
                     alt="BARHATE MANTHAN VIJAY">
                 </div>
                 <h4 class="faculty-card-name">BARHATE MANTHAN VIJAY</h4>
@@ -75,7 +75,7 @@ $pageKeywords = 'AI ML placements, PCCOE placement statistics, computer science 
             <div class="col-sm-6">
               <article class="faculty-card profile-card h-100 text-center">
                 <div class="profile-photo-wrap">
-                  <img class="profile-photo" src="assets/images/placement/sanika-sunil-bhalge.jpeg"
+                  <img class="profile-photo" src="assets/images/placement/sanika-sunil-bhalge.webp"
                     alt="BHALGE SANIKA SUNIL">
                 </div>
                 <h4 class="faculty-card-name">BHALGE SANIKA SUNIL</h4>

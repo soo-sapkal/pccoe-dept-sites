@@ -68,14 +68,14 @@ $pageKeywords = 'NVIDIA AI DL Embedded Lab, Jetson Nano PCCOE, NVIDIA DLI certif
           <div class="aiml-gallery-grid">
             <?php
             $nvGallery = [
-              ['DSCN1166.jpg', 'NVIDIA AI/DL Lab View 1'],
-              ['IMG_0162.jpg', 'NVIDIA AI/DL Lab View 2'],
-              ['IMG_0902 (1).jpg', 'NVIDIA AI/DL Lab View 3'],
-              ['IMG_0891.JPG', 'NVIDIA AI/DL Lab View 4'],
-              ['IMG_0138.jpg', 'NVIDIA AI/DL Lab View 5'],
-              ['IMG_0140.jpg', 'NVIDIA AI/DL Lab View 6'],
-              ['IMG_0143.jpg', 'NVIDIA AI/DL Lab View 7'],
-              ['IMG_0146.jpg', 'NVIDIA AI/DL Lab View 8'],
+              ['DSCN1166.webp', 'NVIDIA AI/DL Lab View 1'],
+              ['IMG_0162.webp', 'NVIDIA AI/DL Lab View 2'],
+              ['IMG_0902 (1).webp', 'NVIDIA AI/DL Lab View 3'],
+              ['IMG_0891.webp', 'NVIDIA AI/DL Lab View 4'],
+              ['IMG_0138.webp', 'NVIDIA AI/DL Lab View 5'],
+              ['IMG_0140.webp', 'NVIDIA AI/DL Lab View 6'],
+              ['IMG_0143.webp', 'NVIDIA AI/DL Lab View 7'],
+              ['IMG_0146.webp', 'NVIDIA AI/DL Lab View 8'],
             ];
             foreach ($nvGallery as [$file, $cap]):
               $src = 'assets/images/Industry%20Interaction/NVIDIA/' . rawurlencode($file);
@@ -144,18 +144,18 @@ $pageKeywords = 'NVIDIA AI DL Embedded Lab, Jetson Nano PCCOE, NVIDIA DLI certif
           <div class="row g-3">
             <div class="col-md-6">
               <figure class="aiml-gallery-card">
-                <img src="assets/images/Industry%20Interaction/NVIDIA/NVIDIA%20Certifications/Screenshot_20231011_113014.png"
+                <img src="assets/images/Industry%20Interaction/NVIDIA/NVIDIA%20Certifications/Screenshot_20231011_113014.webp"
                   alt="Sample NVIDIA DLI Certificate 1"
-                  data-lightbox-src="assets/images/Industry%20Interaction/NVIDIA/NVIDIA%20Certifications/Screenshot_20231011_113014.png"
+                  data-lightbox-src="assets/images/Industry%20Interaction/NVIDIA/NVIDIA%20Certifications/Screenshot_20231011_113014.webp"
                   data-lightbox-caption="NVIDIA DLI Certificate Sample 1">
                 <figcaption>Sample Certificate 1</figcaption>
               </figure>
             </div>
             <div class="col-md-6">
               <figure class="aiml-gallery-card">
-                <img src="assets/images/Industry%20Interaction/NVIDIA/NVIDIA%20Certifications/Screenshot_20231012_074140.png"
+                <img src="assets/images/Industry%20Interaction/NVIDIA/NVIDIA%20Certifications/Screenshot_20231012_074140.webp"
                   alt="Sample NVIDIA DLI Certificate 2"
-                  data-lightbox-src="assets/images/Industry%20Interaction/NVIDIA/NVIDIA%20Certifications/Screenshot_20231012_074140.png"
+                  data-lightbox-src="assets/images/Industry%20Interaction/NVIDIA/NVIDIA%20Certifications/Screenshot_20231012_074140.webp"
                   data-lightbox-caption="NVIDIA DLI Certificate Sample 2">
                 <figcaption>Sample Certificate 2</figcaption>
               </figure>
@@ -184,8 +184,8 @@ $pageKeywords = 'NVIDIA AI DL Embedded Lab, Jetson Nano PCCOE, NVIDIA DLI certif
             </div>
             <div class="col-lg-5">
               <figure class="aiml-gallery-card mb-0">
-                <img src="assets/images/Industry%20Interaction/NVIDIA/IMG_0836.JPG" alt="NVIDIA Jetson Nano Kits Lab"
-                  data-lightbox-src="assets/images/Industry%20Interaction/NVIDIA/IMG_0836.JPG"
+                <img src="assets/images/Industry%20Interaction/NVIDIA/IMG_0836.webp" alt="NVIDIA Jetson Nano Kits Lab"
+                  data-lightbox-src="assets/images/Industry%20Interaction/NVIDIA/IMG_0836.webp"
                   data-lightbox-caption="NVIDIA Jetson Nano Developer Kits">
               </figure>
             </div>
@@ -209,13 +209,13 @@ $pageKeywords = 'NVIDIA AI DL Embedded Lab, Jetson Nano PCCOE, NVIDIA DLI certif
                   </p>
                   <div class="aiml-gallery-grid">
                     <figure class="aiml-gallery-card">
-                      <img src="assets/images/Industry%20Interaction/NVIDIA/IMG_0881.JPG" alt="ADAS Project 1"
-                        data-lightbox-src="assets/images/Industry%20Interaction/NVIDIA/IMG_0881.JPG"
+                      <img src="assets/images/Industry%20Interaction/NVIDIA/IMG_0881.webp" alt="ADAS Project 1"
+                        data-lightbox-src="assets/images/Industry%20Interaction/NVIDIA/IMG_0881.webp"
                         data-lightbox-caption="Advanced Safety Assistance System For Autonomous Vehicles - Photo 1">
                     </figure>
                     <figure class="aiml-gallery-card">
-                      <img src="assets/images/Industry%20Interaction/NVIDIA/IMG_0845.JPG" alt="ADAS Project 2"
-                        data-lightbox-src="assets/images/Industry%20Interaction/NVIDIA/IMG_0845.JPG"
+                      <img src="assets/images/Industry%20Interaction/NVIDIA/IMG_0845.webp" alt="ADAS Project 2"
+                        data-lightbox-src="assets/images/Industry%20Interaction/NVIDIA/IMG_0845.webp"
                         data-lightbox-caption="Advanced Safety Assistance System For Autonomous Vehicles - Photo 2">
                     </figure>
                   </div>
@@ -241,13 +241,13 @@ $pageKeywords = 'NVIDIA AI DL Embedded Lab, Jetson Nano PCCOE, NVIDIA DLI certif
                   </p>
                   <div class="aiml-gallery-grid">
                     <figure class="aiml-gallery-card">
-                      <img src="assets/images/Industry%20Interaction/NVIDIA/IMG_0881.JPG" alt="ParSight Project 1"
-                        data-lightbox-src="assets/images/Industry%20Interaction/NVIDIA/IMG_0881.JPG"
+                      <img src="assets/images/Industry%20Interaction/NVIDIA/IMG_0881.webp" alt="ParSight Project 1"
+                        data-lightbox-src="assets/images/Industry%20Interaction/NVIDIA/IMG_0881.webp"
                         data-lightbox-caption="ParSight Jetson Implementation - Photo 1">
                     </figure>
                     <figure class="aiml-gallery-card">
-                      <img src="assets/images/Industry%20Interaction/NVIDIA/IMG_0845.JPG" alt="ParSight Project 2"
-                        data-lightbox-src="assets/images/Industry%20Interaction/NVIDIA/IMG_0845.JPG"
+                      <img src="assets/images/Industry%20Interaction/NVIDIA/IMG_0845.webp" alt="ParSight Project 2"
+                        data-lightbox-src="assets/images/Industry%20Interaction/NVIDIA/IMG_0845.webp"
                         data-lightbox-caption="ParSight Jetson Implementation - Photo 2">
                     </figure>
                   </div>
@@ -273,8 +273,8 @@ $pageKeywords = 'NVIDIA AI DL Embedded Lab, Jetson Nano PCCOE, NVIDIA DLI certif
                   </p>
                   <div class="aiml-gallery-grid">
                     <figure class="aiml-gallery-card">
-                      <img src="assets/images/Industry%20Interaction/NVIDIA/IMG_0839.JPG" alt="Store Navigation Project"
-                        data-lightbox-src="assets/images/Industry%20Interaction/NVIDIA/IMG_0839.JPG"
+                      <img src="assets/images/Industry%20Interaction/NVIDIA/IMG_0839.webp" alt="Store Navigation Project"
+                        data-lightbox-src="assets/images/Industry%20Interaction/NVIDIA/IMG_0839.webp"
                         data-lightbox-caption="Store Navigation Application using Voice Assistant">
                     </figure>
                   </div>

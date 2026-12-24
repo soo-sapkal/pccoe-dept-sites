@@ -52,21 +52,21 @@ $extraHead = '<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>';
               </span>
               <div class="d-flex align-items-center gap-2">
                 <button type="button" class="btn btn-primary btn-sm"
-                  data-lightbox-src="assets/images/academic-results-last-4-years.png"
+                  data-lightbox-src="assets/images/academic-results-last-4-years.webp"
                   data-lightbox-caption="Academic Results - Last 4 Years">
                   <i class="fa-solid fa-expand me-1"></i> Interactive Zoom View
                 </button>
-                <a href="assets/images/academic-results-last-4-years.png"
+                <a href="assets/images/academic-results-last-4-years.webp"
                   target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm">
                   <i class="fa-solid fa-arrow-up-right-from-square me-1"></i> Open Full Image
                 </a>
               </div>
             </div>
             <div class="position-relative p-3 bg-white text-center" role="button" tabindex="0"
-              data-lightbox-src="assets/images/academic-results-last-4-years.png"
+              data-lightbox-src="assets/images/academic-results-last-4-years.webp"
               data-lightbox-caption="Academic Results - Last 4 Years"
               aria-label="Open Academic Results Summary in interactive zoom modal">
-              <img src="assets/images/academic-results-last-4-years.png"
+              <img src="assets/images/academic-results-last-4-years.webp"
                 alt="Academic Results - Last 4 Years" class="img-fluid rounded mx-auto" style="cursor: zoom-in;">
             </div>
           </div>

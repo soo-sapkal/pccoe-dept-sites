@@ -38,72 +38,72 @@ $ogUrl = 'https://mca.pccoepune.com/infrastructure.php';
             <h2 class="content-card-title"><i class="fa-solid fa-building-columns"></i> Campus &amp; Academic Facilities</h2>
           </div>
           <div class="mca-gallery-grid">
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/infrastructure-pccoe-campus.jpg" data-lightbox-caption="PCCOE Campus">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/infrastructure-pccoe-campus.webp" data-lightbox-caption="PCCOE Campus">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/infrastructure-pccoe-campus.jpg" alt="PCCOE Campus" loading="lazy">
+                <img src="assets/images/infrastructure-pccoe-campus.webp" alt="PCCOE Campus" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
               <figcaption>PCCOE Campus</figcaption>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/infrastructure-admin-office.jpg" data-lightbox-caption="Admin Office">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/infrastructure-admin-office.webp" data-lightbox-caption="Admin Office">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/infrastructure-admin-office.jpg" alt="Admin Office" loading="lazy">
+                <img src="assets/images/infrastructure-admin-office.webp" alt="Admin Office" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
               <figcaption>Admin Office</figcaption>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/infrastructure-computer-center.jpg" data-lightbox-caption="Computer Center">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/infrastructure-computer-center.webp" data-lightbox-caption="Computer Center">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/infrastructure-computer-center.jpg" alt="Computer Center" loading="lazy">
+                <img src="assets/images/infrastructure-computer-center.webp" alt="Computer Center" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
               <figcaption>Computer Center</figcaption>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/infrastructure-central-library.jpg" data-lightbox-caption="Central Library">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/infrastructure-central-library.webp" data-lightbox-caption="Central Library">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/infrastructure-central-library.jpg" alt="Central Library" loading="lazy">
+                <img src="assets/images/infrastructure-central-library.webp" alt="Central Library" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
               <figcaption>Central Library</figcaption>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/infrastructure-digital-library.jpg" data-lightbox-caption="Digital Library">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/infrastructure-digital-library.webp" data-lightbox-caption="Digital Library">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/infrastructure-digital-library.jpg" alt="Digital Library" loading="lazy">
+                <img src="assets/images/infrastructure-digital-library.webp" alt="Digital Library" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
               <figcaption>Digital Library</figcaption>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/infrastructure-reference-section.jpg" data-lightbox-caption="Reference Section">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/infrastructure-reference-section.webp" data-lightbox-caption="Reference Section">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/infrastructure-reference-section.jpg" alt="Reference Section" loading="lazy">
+                <img src="assets/images/infrastructure-reference-section.webp" alt="Reference Section" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
               <figcaption>Reference Section</figcaption>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/infrastructure-reading-hall.jpg" data-lightbox-caption="Reading Hall">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/infrastructure-reading-hall.webp" data-lightbox-caption="Reading Hall">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/infrastructure-reading-hall.jpg" alt="Reading Hall" loading="lazy">
+                <img src="assets/images/infrastructure-reading-hall.webp" alt="Reading Hall" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
               <figcaption>Reading Hall</figcaption>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/infrastructure-seminar-hall.jpg" data-lightbox-caption="Seminar Hall">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/infrastructure-seminar-hall.webp" data-lightbox-caption="Seminar Hall">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/infrastructure-seminar-hall.jpg" alt="Seminar Hall" loading="lazy">
+                <img src="assets/images/infrastructure-seminar-hall.webp" alt="Seminar Hall" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
               <figcaption>Seminar Hall</figcaption>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/infrastructure-computer-lab-a.jpg" data-lightbox-caption="Computer Lab - A">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/infrastructure-computer-lab-a.webp" data-lightbox-caption="Computer Lab - A">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/infrastructure-computer-lab-a.jpg" alt="Computer Lab - A" loading="lazy">
+                <img src="assets/images/infrastructure-computer-lab-a.webp" alt="Computer Lab - A" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
               <figcaption>Computer Lab - A</figcaption>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/infrastructure-computer-lab-b.jpg" data-lightbox-caption="Computer Lab - B">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/infrastructure-computer-lab-b.webp" data-lightbox-caption="Computer Lab - B">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/infrastructure-computer-lab-b.jpg" alt="Computer Lab - B" loading="lazy">
+                <img src="assets/images/infrastructure-computer-lab-b.webp" alt="Computer Lab - B" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
               <figcaption>Computer Lab - B</figcaption>
@@ -116,44 +116,44 @@ $ogUrl = 'https://mca.pccoepune.com/infrastructure.php';
             <h2 class="content-card-title"><i class="fa-solid fa-building"></i> Student Amenities</h2>
           </div>
           <div class="mca-gallery-grid">
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/infrastructure-boys-hostel.jpg" data-lightbox-caption="Boys Hostel">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/infrastructure-boys-hostel.webp" data-lightbox-caption="Boys Hostel">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/infrastructure-boys-hostel.jpg" alt="Boys Hostel" loading="lazy">
+                <img src="assets/images/infrastructure-boys-hostel.webp" alt="Boys Hostel" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
               <figcaption>Boys Hostel</figcaption>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/infrastructure-girls-hostel.jpg" data-lightbox-caption="Girls Hostel">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/infrastructure-girls-hostel.webp" data-lightbox-caption="Girls Hostel">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/infrastructure-girls-hostel.jpg" alt="Girls Hostel" loading="lazy">
+                <img src="assets/images/infrastructure-girls-hostel.webp" alt="Girls Hostel" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
               <figcaption>Girls Hostel</figcaption>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/infrastructure-canteen.jpg" data-lightbox-caption="Canteen">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/infrastructure-canteen.webp" data-lightbox-caption="Canteen">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/infrastructure-canteen.jpg" alt="Canteen" loading="lazy">
+                <img src="assets/images/infrastructure-canteen.webp" alt="Canteen" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
               <figcaption>Canteen</figcaption>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/infrastructure-well-equipped-gym.jpg" data-lightbox-caption="Well Equipped Gym">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/infrastructure-well-equipped-gym.webp" data-lightbox-caption="Well Equipped Gym">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/infrastructure-well-equipped-gym.jpg" alt="Well Equipped Gym" loading="lazy">
+                <img src="assets/images/infrastructure-well-equipped-gym.webp" alt="Well Equipped Gym" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
               <figcaption>Well Equipped Gym</figcaption>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/infrastructure-ground-for-physical-activities.jpg" data-lightbox-caption="Ground for Physical Activities">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/infrastructure-ground-for-physical-activities.webp" data-lightbox-caption="Ground for Physical Activities">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/infrastructure-ground-for-physical-activities.jpg" alt="Ground for Physical Activities" loading="lazy">
+                <img src="assets/images/infrastructure-ground-for-physical-activities.webp" alt="Ground for Physical Activities" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
               <figcaption>Ground for Physical Activities</figcaption>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/infrastructure-stationery-shop.jpg" data-lightbox-caption="Stationery Shop">
+            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/infrastructure-stationery-shop.webp" data-lightbox-caption="Stationery Shop">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/infrastructure-stationery-shop.jpg" alt="Stationery Shop" loading="lazy">
+                <img src="assets/images/infrastructure-stationery-shop.webp" alt="Stationery Shop" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
               <figcaption>Stationery Shop</figcaption>
@@ -176,7 +176,7 @@ $ogUrl = 'https://mca.pccoepune.com/infrastructure.php';
             <li class="mb-2">Water Cooler on every floor</li>
             <li class="mb-2">P. A. System and Woofers</li>
             <li class="mb-2">High Speed Internet</li>
-            <li class="mb-2">ERP System for Students and Staff <img class="img-fluid ms-2" width="140" src="assets/images/infrastructure/educamp.png" alt=""/></li>
+            <li class="mb-2">ERP System for Students and Staff <img class="img-fluid ms-2" width="140" src="assets/images/infrastructure/educamp.webp" alt=""/></li>
             <li class="mb-2">CCTV Camera in class rooms, labs and passages</li>
           </ul>
         </section>

@@ -305,8 +305,8 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
           <div class="mca-book-grid">
             
           <div class="mca-book-card">
-            <div class="mca-book-cover" data-lightbox-src="assets/images/book-advanced-dbms-prof-bali-s-khurana.jpg" data-lightbox-caption="Data warehouse and data mining(Prof. Bali S. Khurana)">
-              <img src="assets/images/book-advanced-dbms-prof-bali-s-khurana.jpg" alt="Data warehouse and data mining(Prof. Bali S. Khurana)" loading="lazy">
+            <div class="mca-book-cover" data-lightbox-src="assets/images/book-advanced-dbms-prof-bali-s-khurana.webp" data-lightbox-caption="Data warehouse and data mining(Prof. Bali S. Khurana)">
+              <img src="assets/images/book-advanced-dbms-prof-bali-s-khurana.webp" alt="Data warehouse and data mining(Prof. Bali S. Khurana)" loading="lazy">
             </div>
             <div class="mca-book-body">
               <div class="mb-1"><p><b>Name of Faculty </b>:<br/> Prof. Bali S. Khurana</p>
@@ -315,8 +315,8 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
             </div>
           </div>
           <div class="mca-book-card">
-            <div class="mca-book-cover" data-lightbox-src="assets/images/book-data-warehouse-and-data-mining-prof-bali-s-khurana.jpg" data-lightbox-caption="Data warehouse and data mining(Prof. Bali S. Khurana)">
-              <img src="assets/images/book-data-warehouse-and-data-mining-prof-bali-s-khurana.jpg" alt="Data warehouse and data mining(Prof. Bali S. Khurana)" loading="lazy">
+            <div class="mca-book-cover" data-lightbox-src="assets/images/book-data-warehouse-and-data-mining-prof-bali-s-khurana.webp" data-lightbox-caption="Data warehouse and data mining(Prof. Bali S. Khurana)">
+              <img src="assets/images/book-data-warehouse-and-data-mining-prof-bali-s-khurana.webp" alt="Data warehouse and data mining(Prof. Bali S. Khurana)" loading="lazy">
             </div>
             <div class="mca-book-body">
               <div class="mb-1"><p><b>Name of Faculty </b>:<br/> Prof. Bali S. Khurana</p>
@@ -327,8 +327,8 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
             </div>
           </div>
           <div class="mca-book-card">
-            <div class="mca-book-cover" data-lightbox-src="assets/images/book-mobile-technologies-prof-rajkamal-sangole.jpg" data-lightbox-caption="Mobile Technologies(Prof. Rajkamal Sangole)">
-              <img src="assets/images/book-mobile-technologies-prof-rajkamal-sangole.jpg" alt="Mobile Technologies(Prof. Rajkamal Sangole)" loading="lazy">
+            <div class="mca-book-cover" data-lightbox-src="assets/images/book-mobile-technologies-prof-rajkamal-sangole.webp" data-lightbox-caption="Mobile Technologies(Prof. Rajkamal Sangole)">
+              <img src="assets/images/book-mobile-technologies-prof-rajkamal-sangole.webp" alt="Mobile Technologies(Prof. Rajkamal Sangole)" loading="lazy">
             </div>
             <div class="mca-book-body">
               <div class="mb-1"><p><b>Name of Faculty </b>:<br/> Prof. Rajkamal Sangole</p>
@@ -337,8 +337,8 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
             </div>
           </div>
           <div class="mca-book-card">
-            <div class="mca-book-cover" data-lightbox-src="assets/images/book-recent-trends-in-it-prof-bali-s-khurana.jpg" data-lightbox-caption="Recent Trends in IT(Prof. Bali S. Khurana)">
-              <img src="assets/images/book-recent-trends-in-it-prof-bali-s-khurana.jpg" alt="Recent Trends in IT(Prof. Bali S. Khurana)" loading="lazy">
+            <div class="mca-book-cover" data-lightbox-src="assets/images/book-recent-trends-in-it-prof-bali-s-khurana.webp" data-lightbox-caption="Recent Trends in IT(Prof. Bali S. Khurana)">
+              <img src="assets/images/book-recent-trends-in-it-prof-bali-s-khurana.webp" alt="Recent Trends in IT(Prof. Bali S. Khurana)" loading="lazy">
             </div>
             <div class="mca-book-body">
               <div class="mb-1"><p><b>Name of Faculty </b>:<br/> Prof. Bali S. Khurana</p>
@@ -347,8 +347,8 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
             </div>
           </div>
           <div class="mca-book-card">
-            <div class="mca-book-cover" data-lightbox-src="assets/images/book-fundamentals-of-computer-prof-anand-jain.jpg" data-lightbox-caption="fundamentals-of-computer(Prof. Anand Jain)">
-              <img src="assets/images/book-fundamentals-of-computer-prof-anand-jain.jpg" alt="fundamentals-of-computer(Prof. Anand Jain)" loading="lazy">
+            <div class="mca-book-cover" data-lightbox-src="assets/images/book-fundamentals-of-computer-prof-anand-jain.webp" data-lightbox-caption="fundamentals-of-computer(Prof. Anand Jain)">
+              <img src="assets/images/book-fundamentals-of-computer-prof-anand-jain.webp" alt="fundamentals-of-computer(Prof. Anand Jain)" loading="lazy">
             </div>
             <div class="mca-book-body">
               <div class="mb-1"><p><b>Name of Faculty </b>:<br/> Prof. Anand Jain</p>
@@ -359,8 +359,8 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
             </div>
           </div>
           <div class="mca-book-card">
-            <div class="mca-book-cover" data-lightbox-src="assets/images/book-business-communication-skills-prof-anand-jain.jpg" data-lightbox-caption="business-communication-skills(Prof. Anand Jain)">
-              <img src="assets/images/book-business-communication-skills-prof-anand-jain.jpg" alt="business-communication-skills(Prof. Anand Jain)" loading="lazy">
+            <div class="mca-book-cover" data-lightbox-src="assets/images/book-business-communication-skills-prof-anand-jain.webp" data-lightbox-caption="business-communication-skills(Prof. Anand Jain)">
+              <img src="assets/images/book-business-communication-skills-prof-anand-jain.webp" alt="business-communication-skills(Prof. Anand Jain)" loading="lazy">
             </div>
             <div class="mca-book-body">
               <div class="mb-1"><p><b>Name of Faculty </b>:<br/> Prof. Anand Jain</p>
@@ -371,8 +371,8 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
             </div>
           </div>
           <div class="mca-book-card">
-            <div class="mca-book-cover" data-lightbox-src="assets/images/book-software-engineering-with-uml-prof-anand-jain.jpg" data-lightbox-caption="software-engineering-with-uml(Prof. Anand Jain)">
-              <img src="assets/images/book-software-engineering-with-uml-prof-anand-jain.jpg" alt="software-engineering-with-uml(Prof. Anand Jain)" loading="lazy">
+            <div class="mca-book-cover" data-lightbox-src="assets/images/book-software-engineering-with-uml-prof-anand-jain.webp" data-lightbox-caption="software-engineering-with-uml(Prof. Anand Jain)">
+              <img src="assets/images/book-software-engineering-with-uml-prof-anand-jain.webp" alt="software-engineering-with-uml(Prof. Anand Jain)" loading="lazy">
             </div>
             <div class="mca-book-body">
               <div class="mb-1"><p><b>Name of Faculty </b>:<br/> Prof. Anand Jain</p>
@@ -383,8 +383,8 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
             </div>
           </div>
           <div class="mca-book-card">
-            <div class="mca-book-cover" data-lightbox-src="assets/images/book-mobile-computing-prof-rajkamal-sangole.jpg" data-lightbox-caption="mobile-computing(Prof. Rajkamal Sangole)">
-              <img src="assets/images/book-mobile-computing-prof-rajkamal-sangole.jpg" alt="mobile-computing(Prof. Rajkamal Sangole)" loading="lazy">
+            <div class="mca-book-cover" data-lightbox-src="assets/images/book-mobile-computing-prof-rajkamal-sangole.webp" data-lightbox-caption="mobile-computing(Prof. Rajkamal Sangole)">
+              <img src="assets/images/book-mobile-computing-prof-rajkamal-sangole.webp" alt="mobile-computing(Prof. Rajkamal Sangole)" loading="lazy">
             </div>
             <div class="mca-book-body">
               <div class="mb-1"><p><b>Name of Faculty </b>:<br/> Prof. Rajkamal Sangole</p>
@@ -393,8 +393,8 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
             </div>
           </div>
           <div class="mca-book-card">
-            <div class="mca-book-cover" data-lightbox-src="assets/images/book-web-technology-prof-rajkamal-sangole.jpg" data-lightbox-caption="web-technology(Prof. Rajkaml Sangole)">
-              <img src="assets/images/book-web-technology-prof-rajkamal-sangole.jpg" alt="web-technology(Prof. Rajkaml Sangole)" loading="lazy">
+            <div class="mca-book-cover" data-lightbox-src="assets/images/book-web-technology-prof-rajkamal-sangole.webp" data-lightbox-caption="web-technology(Prof. Rajkaml Sangole)">
+              <img src="assets/images/book-web-technology-prof-rajkamal-sangole.webp" alt="web-technology(Prof. Rajkaml Sangole)" loading="lazy">
             </div>
             <div class="mca-book-body">
               <div class="mb-1"><p><b>Name of Faculty </b>:<br/> Prof. Rajkamal Sangole</p>
@@ -403,8 +403,8 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
             </div>
           </div>
           <div class="mca-book-card">
-            <div class="mca-book-cover" data-lightbox-src="assets/images/book-programming-with-dot-net-prof-anand-jain.jpg" data-lightbox-caption="programming-with-dot-net(Prof. Anand Jain)">
-              <img src="assets/images/book-programming-with-dot-net-prof-anand-jain.jpg" alt="programming-with-dot-net(Prof. Anand Jain)" loading="lazy">
+            <div class="mca-book-cover" data-lightbox-src="assets/images/book-programming-with-dot-net-prof-anand-jain.webp" data-lightbox-caption="programming-with-dot-net(Prof. Anand Jain)">
+              <img src="assets/images/book-programming-with-dot-net-prof-anand-jain.webp" alt="programming-with-dot-net(Prof. Anand Jain)" loading="lazy">
             </div>
             <div class="mca-book-body">
               <div class="mb-1"><p><b>Name of Faculty </b>:<br/> Prof. Anand Jain</p>

@@ -19,7 +19,7 @@ $pageKeywords = $pageKeywords ?? '';
 $pageAuthor = $pageAuthor ?? 'Pimpri Chinchwad College of Engineering - Department of MCA';
 $ogUrl = $ogUrl ?? '';
 $ogImage = $ogImage ?? 'https://mca.pccoepune.com/assets/images/pccoe-logo.png';
-$assetVersion = '20261223b';
+$assetVersion = '20261224a';
 $canonicalPage = basename($_SERVER['SCRIPT_NAME']);
 ?>
 <head>
@@ -51,7 +51,7 @@ $canonicalPage = basename($_SERVER['SCRIPT_NAME']);
 <?php endif; ?>
 
   <!-- Favicons -->
-  <link href="assets/images/favicon.png" rel="icon">
+  <link href="assets/images/favicon.webp" rel="icon">
 
   <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">

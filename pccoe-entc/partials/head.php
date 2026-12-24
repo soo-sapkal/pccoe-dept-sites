@@ -17,7 +17,7 @@ $canonical   = $pageCanonical ?? (SITE_BASE_URL . '/' . current_page());
 $ogImage     = $pageOgImage ?? DEFAULT_OG_IMAGE;
 $favicon     = $pageFavicon ?? DEFAULT_FAVICON;
 $faviconRel  = $pageFaviconRel ?? 'shortcut icon';
-$faviconType = $pageFaviconType ?? 'image/png';
+$faviconType = $pageFaviconType ?? 'image/webp';
 ?>
 <head>
 <meta charset="utf-8"/>

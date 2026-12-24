@@ -63,10 +63,10 @@ $pageKeywords = 'Quantiphi PCCOE, AI-ML Skill Enhancement Program, NLP co-teachi
                 <div class="carousel-inner">
                   <?php
                   $qSlides = [
-                    ['inaugration.jpg', 'AI-ML Skill Enhancement Program Inauguration'],
-                    ['mou.jpg', 'Quantiphi MoU Signing'],
-                    ['talk.jpg', 'Quantiphi Expert Talk'],
-                    ['students.jpg', 'Students at Quantiphi Session'],
+                    ['inaugration.webp', 'AI-ML Skill Enhancement Program Inauguration'],
+                    ['mou.webp', 'Quantiphi MoU Signing'],
+                    ['talk.webp', 'Quantiphi Expert Talk'],
+                    ['students.webp', 'Students at Quantiphi Session'],
                   ];
                   foreach ($qSlides as $idx => [$file, $cap]):
                     $src = 'assets/images/Industry%20Interaction/Quantiphi/' . $file;
@@ -154,13 +154,13 @@ $pageKeywords = 'Quantiphi PCCOE, AI-ML Skill Enhancement Program, NLP co-teachi
           <h3 class="h5 fw-bold mb-3" style="color: var(--pccoe-navy-darkest);">Glimpses of Event</h3>
           <div class="aiml-gallery-grid mb-4">
             <figure class="aiml-gallery-card">
-              <img src="assets/images/Industry%20Interaction/Quantiphi/students.jpg" alt="Co-Teaching Program Event Photo 1"
-                data-lightbox-src="assets/images/Industry%20Interaction/Quantiphi/students.jpg"
+              <img src="assets/images/Industry%20Interaction/Quantiphi/students.webp" alt="Co-Teaching Program Event Photo 1"
+                data-lightbox-src="assets/images/Industry%20Interaction/Quantiphi/students.webp"
                 data-lightbox-caption="Quantiphi Co-Teaching Program - Photo 1">
             </figure>
             <figure class="aiml-gallery-card">
-              <img src="assets/images/Industry%20Interaction/Quantiphi/talk.jpg" alt="Co-Teaching Program Event Photo 2"
-                data-lightbox-src="assets/images/Industry%20Interaction/Quantiphi/talk.jpg"
+              <img src="assets/images/Industry%20Interaction/Quantiphi/talk.webp" alt="Co-Teaching Program Event Photo 2"
+                data-lightbox-src="assets/images/Industry%20Interaction/Quantiphi/talk.webp"
                 data-lightbox-caption="Quantiphi Co-Teaching Program - Photo 2">
             </figure>
           </div>

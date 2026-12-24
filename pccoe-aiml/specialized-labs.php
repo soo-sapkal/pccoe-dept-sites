@@ -96,10 +96,10 @@ $pageKeywords = 'artificial intelligence laboratory, data science lab, embedded 
 
           <div class="aiml-gallery-grid">
             <div class="aiml-gallery-card"
-              data-lightbox-src="assets/images/Research/Specialized%20Labs/artificial-intelligence-lab.jpg"
+              data-lightbox-src="assets/images/Research/Specialized%20Labs/artificial-intelligence-lab.webp"
               data-lightbox-caption="Artificial Intelligence Laboratory">
               <div class="aiml-gallery-thumb">
-                <img src="assets/images/Research/Specialized%20Labs/artificial-intelligence-lab.jpg"
+                <img src="assets/images/Research/Specialized%20Labs/artificial-intelligence-lab.webp"
                   alt="Artificial Intelligence Laboratory" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
@@ -118,10 +118,10 @@ $pageKeywords = 'artificial intelligence laboratory, data science lab, embedded 
             </div>
 
             <div class="aiml-gallery-card"
-              data-lightbox-src="assets/images/Research/Specialized%20Labs/embedded-ai-lab.png"
+              data-lightbox-src="assets/images/Research/Specialized%20Labs/embedded-ai-lab.webp"
               data-lightbox-caption="Embedded AI Laboratory">
               <div class="aiml-gallery-thumb">
-                <img src="assets/images/Research/Specialized%20Labs/embedded-ai-lab.png"
+                <img src="assets/images/Research/Specialized%20Labs/embedded-ai-lab.webp"
                   alt="Embedded AI Laboratory" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
@@ -129,10 +129,10 @@ $pageKeywords = 'artificial intelligence laboratory, data science lab, embedded 
             </div>
 
             <div class="aiml-gallery-card"
-              data-lightbox-src="assets/images/Research/Specialized%20Labs/data-science-lab.jpg"
+              data-lightbox-src="assets/images/Research/Specialized%20Labs/data-science-lab.webp"
               data-lightbox-caption="Data Science Laboratory">
               <div class="aiml-gallery-thumb">
-                <img src="assets/images/Research/Specialized%20Labs/data-science-lab.jpg"
+                <img src="assets/images/Research/Specialized%20Labs/data-science-lab.webp"
                   alt="Data Science Laboratory" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
