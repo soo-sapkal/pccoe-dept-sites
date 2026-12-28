@@ -1,5 +1,5 @@
 <!-- Shared spotlight updates ticker -->
-<div class="elem-container spotlight-container">
+<div class="container spotlight-container">
   <div class="spotlight-wrapper" role="region" aria-label="Department Highlights Spotlight Ticker">
     <div class="spotlight-badge">
       <i class="fa-solid fa-bullhorn" aria-hidden="true"></i> Spotlight

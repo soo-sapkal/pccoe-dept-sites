@@ -11,12 +11,12 @@ $pageKeywords = $pageTitle;
 <body>
 <?php include __DIR__ . '/partials/header.php'; ?>
 <section class="page-header-banner">
-  <div class="elem-container">
+  <div class="container">
     <nav class="breadcrumbs-nav" aria-label="Breadcrumb"><a href="index.php"><i class="fa-solid fa-house-chimney"></i> Home</a> <span class="breadcrumb-sep">/</span> <span class="breadcrumb-current">Student Activities</span></nav>
     <h1 class="page-title">Student Activities</h1>
   </div>
 </section>
-<div class="elem-container">
+<div class="container">
 <div class="internal-page-grid">
 <?php include __DIR__ . '/partials/sidebar.php'; ?>
 <main class="page-article" id="main-content" tabindex="-1">
@@ -76,7 +76,7 @@ responsibility, loyalty and a high sense of honor of the students.</li>
 </div>
 <div class="row g-3 mb-3">
 <div class="col-lg-12">
-<div class="table-responsive bos-table-wrap mb-4"><table class="bos-table table table-striped table-hover align-middle mb-0">
+<div class="table-responsive bos-table-wrap mb-4"><table class="bos-table table table-striped align-middle mb-0">
 <tr>
 <td>Sr. No. </td>
 <td>
@@ -236,7 +236,7 @@ Post</td>
 </div>
 <div class="row g-3 mb-3">
 <div class="col-lg-12">
-<div class="table-responsive bos-table-wrap mb-4"><table class="bos-table table table-striped table-hover align-middle mb-0">
+<div class="table-responsive bos-table-wrap mb-4"><table class="bos-table table table-striped align-middle mb-0">
 <tr>
 <td>Sr. No. </td>
 <td>
@@ -388,7 +388,7 @@ Post</td>
 </div>
 <div class="row g-3 mb-3">
 <div class="col-lg-12">
-<div class="table-responsive bos-table-wrap mb-4"><table class="bos-table table table-striped table-hover align-middle mb-0">
+<div class="table-responsive bos-table-wrap mb-4"><table class="bos-table table table-striped align-middle mb-0">
 <tr>
 <td>Sr. No. </td>
 <td>
@@ -544,7 +544,7 @@ Post</td>
 <div class="row g-3 mb-3">
 <div class="col-lg-12">
 <div>
-<div class="table-responsive bos-table-wrap mb-4"><table class="bos-table table table-striped table-hover align-middle mb-0">
+<div class="table-responsive bos-table-wrap mb-4"><table class="bos-table table table-striped align-middle mb-0">
 <tr>
 <td>Sr. No. </td>
 <td>Activity</td>
@@ -735,7 +735,7 @@ Post</td>
 <div>
 <h3 class="content-card-title mb-3 mt-3">
 2019-20 (SEM-I and SEM-II) with Photographs</h3><br/>
-<div class="table-responsive bos-table-wrap mb-4"><table class="bos-table table table-striped table-hover align-middle mb-0">
+<div class="table-responsive bos-table-wrap mb-4"><table class="bos-table table table-striped align-middle mb-0">
 <tr>
 <td>Cell
 No.</td>
@@ -916,7 +916,7 @@ ideas in various domain.<br/>
 </div>
 <div class="row g-3 mb-3">
 <div class="col-lg-12">
-<div class="table-responsive bos-table-wrap mb-4"><table class="bos-table table table-striped table-hover align-middle mb-0">
+<div class="table-responsive bos-table-wrap mb-4"><table class="bos-table table table-striped align-middle mb-0">
 <tr>
 <td>Sr. No. </td>
 <td>

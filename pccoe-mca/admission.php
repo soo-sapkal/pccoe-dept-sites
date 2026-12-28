@@ -48,7 +48,6 @@ Many graduates begin their career at a junior level but are not in a position to
           <section class="content-card" id="admission-overview">
             <div class="content-card-header">
               <h2 class="content-card-title"><i class="fa-solid fa-graduation-cap"></i> Master of Computer Applications (M. C. A.) Admission</h2>
-              <span class="content-card-badge">DTE Code: 6175</span>
             </div>
             <p class="lead-paragraph">
               The basic objective of the education of the Masters programme in Computer Application (M.C.A) is to provide to the country a steady stream of the necessary knowledge, skills and foundation for acquiring a wide range of rewarding careers into the rapidly expanding world of the Information Technology.
@@ -107,7 +106,6 @@ Many graduates begin their career at a junior level but are not in a position to
           <section class="content-card" id="EligibilityCriteria">
             <div class="content-card-header">
               <h2 class="content-card-title"><i class="fa-solid fa-circle-check"></i> Eligibility Criteria</h2>
-              <span class="content-card-badge">DTE Norms</span>
             </div>
             <p class="small text-muted">
               The information is given below in brief. For details about MCA Admission and Eligibility Criteria, refer to the
@@ -137,17 +135,9 @@ Many graduates begin their career at a junior level but are not in a position to
           <section class="content-card" id="DocumentsRequired">
             <div class="content-card-header">
               <h2 class="content-card-title"><i class="fa-solid fa-file-lines"></i> Documents Required for First Year MCA (AY 2026-27)</h2>
-              <span class="content-card-badge">17 Documents</span>
-            </div>
-            <div class="mca-table-toolbar">
-              <div class="mca-table-search input-group input-group-sm">
-                <span class="input-group-text bg-white"><i class="fa-solid fa-magnifying-glass"></i></span>
-                <input type="search" class="form-control" placeholder="Filter document..." data-table-filter="#admissionDocsTable" data-table-count="#admissionDocsCount" data-table-empty="#admissionDocsEmpty" aria-label="Filter documents list">
-              </div>
-              <span class="table-count-pill" id="admissionDocsCount">Showing 17 of 17</span>
             </div>
             <div class="table-responsive">
-              <table class="table table-bordered table-hover align-middle small mb-2" id="admissionDocsTable">
+              <table class="table table-bordered align-middle small mb-2" id="admissionDocsTable">
                 <thead class="table-primary">
                   <tr>
                     <th class="text-center" style="width: 80px;">Sr. No.</th>
@@ -171,7 +161,6 @@ Many graduates begin their career at a junior level but are not in a position to
           <section class="content-card" id="FeeStructure">
             <div class="content-card-header">
               <h2 class="content-card-title"><i class="fa-solid fa-indian-rupee-sign"></i> Fee Structure for First Year MCA (AY 2026-27)</h2>
-              <span class="content-card-badge">AY 2026-27</span>
             </div>
             <div class="table-responsive mt-3">
               <table class="table table-bordered table-striped align-middle small mb-3">
@@ -372,10 +361,9 @@ Other Maharashtra State Students Total Fees
           <section class="content-card" id="HostelFees">
             <div class="content-card-header">
               <h2 class="content-card-title"><i class="fa-solid fa-building-user"></i> Hostel &amp; Mess Fees and DD Details</h2>
-              <span class="content-card-badge">Accommodation</span>
             </div>
             <div class="table-responsive mt-3 mb-4">
-              <table class="table table-bordered table-hover align-middle small">
+              <table class="table table-bordered align-middle small">
                 <thead class="table-primary">
                   <tr>
                     <th>Particular</th>

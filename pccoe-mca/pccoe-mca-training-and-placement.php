@@ -37,7 +37,6 @@ $ogUrl = 'https://mca.pccoepune.com/pccoe-mca-training-and-placement.php';
           <section class="content-card" id="iii-tpo">
             <div class="content-card-header">
               <h2 class="content-card-title"><i class="fa-solid fa-handshake"></i> Industry Institute Interaction</h2>
-              <span class="content-card-badge">Training &amp; Placement Cell</span>
             </div>
             <div class="row g-4 align-items-start">
               <div class="col-md-4 text-center">
@@ -63,7 +62,6 @@ $ogUrl = 'https://mca.pccoepune.com/pccoe-mca-training-and-placement.php';
           <section class="content-card" id="placement-stats">
             <div class="content-card-header">
               <h2 class="content-card-title"><i class="fa-solid fa-chart-column"></i> Placement Statistics &amp; Outcomes</h2>
-              <span class="content-card-badge">5-Year Record</span>
             </div>
             <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3 mb-4">
               <div class="col">
@@ -127,16 +125,8 @@ $ogUrl = 'https://mca.pccoepune.com/pccoe-mca-training-and-placement.php';
           <section class="content-card" id="placement-notices">
             <div class="content-card-header">
               <h2 class="content-card-title"><i class="fa-solid fa-bullhorn"></i> Important Notices &amp; Recent Selections</h2>
-              <span class="content-card-badge">22 Updates</span>
             </div>
             <p class="small text-muted mb-3">Verified student placement selections across Workday, Seclore, Evaao, Integrichain, Firstcry, TCS, Capgemini &amp; more.</p>
-            <div class="mca-table-toolbar">
-              <div class="mca-table-search input-group input-group-sm">
-                <span class="input-group-text bg-white"><i class="fa-solid fa-magnifying-glass"></i></span>
-                <input type="search" class="form-control" placeholder="Filter company / student / batch..." data-table-filter="#placementNoticesFeed" data-table-count="#placementNoticesCount" data-table-empty="#placementNoticesEmpty" aria-label="Filter placement notices">
-              </div>
-              <span class="table-count-pill" id="placementNoticesCount">Showing 22 of 22</span>
-            </div>
             <div class="important-links-feed" id="placementNoticesFeed" style="max-height: 420px; overflow-y: auto;">
               
                   <div class="important-link-item justify-content-start align-items-start gap-2">
@@ -235,7 +225,6 @@ $ogUrl = 'https://mca.pccoepune.com/pccoe-mca-training-and-placement.php';
           <section class="content-card" id="tnp-activities">
             <div class="content-card-header">
               <h2 class="content-card-title"><i class="fa-solid fa-images"></i> Training &amp; Placement Activities</h2>
-              <span class="content-card-badge">20 Glimpses</span>
             </div>
             <div id="tnpCarousel" class="carousel slide shadow-sm rounded overflow-hidden" data-bs-ride="carousel">
               <div class="carousel-inner">
@@ -357,7 +346,6 @@ $ogUrl = 'https://mca.pccoepune.com/pccoe-mca-training-and-placement.php';
           <section class="content-card" id="tnp-team">
             <div class="content-card-header">
               <h2 class="content-card-title"><i class="fa-solid fa-users"></i> Meet Our T&amp;P Team</h2>
-              <span class="content-card-badge">8 Student Coordinators</span>
             </div>
             <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-4 g-3">
               
@@ -472,7 +460,6 @@ $ogUrl = 'https://mca.pccoepune.com/pccoe-mca-training-and-placement.php';
           <section class="content-card" id="major-recruiters">
             <div class="content-card-header">
               <h2 class="content-card-title"><i class="fa-solid fa-building-columns"></i> Major Recruiters</h2>
-              <span class="content-card-badge">12 Industry Partners</span>
             </div>
             <div class="mca-recruiter-grid">
               

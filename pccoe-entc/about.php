@@ -12,20 +12,19 @@ $sidebarSection  = 'about';
 <body>
 <?php include __DIR__ . '/partials/header.php'; ?>
 <section aria-label="Page Title &amp; Hierarchy" class="page-header-banner">
-<div class="elem-container">
+<div class="container">
 <nav class="breadcrumbs-nav" aria-label="Breadcrumb"><a href="index.php"><i class="fa-solid fa-house-chimney"></i> Home</a> <span class="breadcrumb-sep">/</span> <span>About us</span> <span class="breadcrumb-sep">/</span> <span class="breadcrumb-current">About Department</span></nav>
 <h1 class="page-title">About E&amp;TC Department</h1>
 <p class="page-subtitle">Overview, Vision, Mission, Program Educational Objectives (PEOs), Program Outcomes (POs), PSOs &amp; Academic Advisory Committee</p>
 </div>
 </section>
-<div class="elem-container">
+<div class="container">
 <div class="internal-page-grid">
 <?php include __DIR__ . '/partials/sidebar.php'; ?>
 <main class="page-article" id="main-content" tabindex="-1">
 <section class="content-card">
 <div class="content-card-header">
 <h2 class="content-card-title"><i class="fa-solid fa-building-columns"></i> Welcome to Electronics &amp; Telecommunication Engineering</h2>
-<span class="content-card-badge">Since 1999</span>
 </div>
 <div class="row g-4 align-items-center">
 <div class="col-lg-7">
@@ -40,6 +39,7 @@ $sidebarSection  = 'about';
 </div>
 <div class="col-lg-5">
 <img alt="About E&amp;TC Department" class="img-fluid rounded-3 shadow-sm border" decoding="async" loading="lazy" src="assets/images/about/new2.webp"/>
+</div>
 </div>
 </div>
 </section>
@@ -91,16 +91,11 @@ $sidebarSection  = 'about';
 <button class="accordion-tool-btn" id="collapseAllBtn" type="button"><i class="fa-solid fa-angles-up"></i> Collapse All</button>
 </div>
 </div>
-<div class="collapsible-card open">
-<div aria-expanded="true" class="collapsible-header" role="button">
-<div class="collapsible-title-wrap">
-<div class="collapsible-icon-badge"><i class="fa-solid fa-bullseye"></i></div>
-<h3 class="collapsible-title">Programme Educational Objectives (PEO's)</h3>
-<span class="collapsible-meta-tag">4 Objectives</span>
-</div>
-<i class="fa-solid fa-chevron-down collapsible-chevron"></i>
-</div>
-<div class="collapsible-body">
+<div class="accordion" id="aboutOutcomesAccordion">
+<div class="accordion-item">
+<h3 class="accordion-header" id="aboutH1"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#aboutB1" aria-expanded="true" aria-controls="aboutB1"><i class="fa-solid fa-bullseye text-primary me-2"></i> Programme Educational Objectives (PEO's)</button></h3>
+<div id="aboutB1" class="accordion-collapse collapse show" aria-labelledby="aboutH1">
+<div class="accordion-body">
 <div class="outcome-items-list">
 <div class="outcome-row"><span class="outcome-code-tag">PEO-1</span><div class="outcome-desc-text">Establish a strong base in mathematics, basic sciences, and the fundamental principles of Electronics and Telecommunication Engineering for the students.</div></div>
 <div class="outcome-row"><span class="outcome-code-tag">PEO-2</span><div class="outcome-desc-text">Equip students with a comprehensive understanding of Electronics and Telecommunication Engineering, enabling them to effectively comprehend, analyse, design, and to innovate practical solutions for real-world challenges.</div></div>
@@ -109,34 +104,23 @@ $sidebarSection  = 'about';
 </div>
 </div>
 </div>
-<div class="collapsible-card">
-<div aria-expanded="false" class="collapsible-header" role="button">
-<div class="collapsible-title-wrap">
-<div class="collapsible-icon-badge"><i class="fa-solid fa-list-check"></i></div>
-<h3 class="collapsible-title">Program Outcomes (PO's)</h3>
-<span class="collapsible-meta-tag">12 Outcomes</span>
-</div>
-<i class="fa-solid fa-chevron-down collapsible-chevron"></i>
-</div>
-<div class="collapsible-body">
+<div class="accordion-item">
+<h3 class="accordion-header" id="aboutH2"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aboutB2" aria-expanded="false" aria-controls="aboutB2"><i class="fa-solid fa-list-check text-primary me-2"></i> Program Outcomes (PO's)</button></h3>
+<div id="aboutB2" class="accordion-collapse collapse" aria-labelledby="aboutH2">
+<div class="accordion-body">
 <p class="small text-muted mb-3">Engineering Graduates will be able to:</p>
 <div class="outcome-items-list"><div class="outcome-row"><span class="outcome-code-tag">PO1</span><div class="outcome-desc-text"><strong>Engineering knowledge:</strong> Apply the knowledge of mathematics, science, engineering fundamentals, and an engineering specialization to the solution of complex engineering problems.</div></div><div class="outcome-row"><span class="outcome-code-tag">PO2</span><div class="outcome-desc-text"><strong>Problem analysis:</strong> Identify, formulate, review research literature, and analyze complex engineering problems reaching substantiated conclusions using first principles of mathematics, natural sciences, and engineering sciences.</div></div><div class="outcome-row"><span class="outcome-code-tag">PO3</span><div class="outcome-desc-text"><strong>Design/development of solutions:</strong> Design solutions for complex engineering problems and design system components or processes that meet the specified needs with appropriate consideration for the public health and safety, and the cultural, societal, and environmental considerations.</div></div><div class="outcome-row"><span class="outcome-code-tag">PO4</span><div class="outcome-desc-text"><strong>Conduct investigations of complex problems:</strong> Use research-based knowledge and research methods including design of experiments, analysis and interpretation of data, and synthesis of the information to provide valid conclusions.</div></div><div class="outcome-row"><span class="outcome-code-tag">PO5</span><div class="outcome-desc-text"><strong>Modern tool usage:</strong> Create, select, and apply appropriate techniques, resources, and modern engineering and IT tools including prediction and modeling to complex engineering activities with an understanding of the limitations.</div></div><div class="outcome-row"><span class="outcome-code-tag">PO6</span><div class="outcome-desc-text"><strong>The engineer and society:</strong> Apply reasoning informed by the contextual knowledge to assess societal, health, safety, legal and cultural issues and the consequent responsibilities relevant to the professional engineering practice.</div></div><div class="outcome-row"><span class="outcome-code-tag">PO7</span><div class="outcome-desc-text"><strong>Environment and sustainability:</strong> Understand the impact of the professional engineering solutions in societal and environmental contexts, and demonstrate the knowledge of, and need for sustainable development.</div></div><div class="outcome-row"><span class="outcome-code-tag">PO8</span><div class="outcome-desc-text"><strong>Ethics:</strong> Apply ethical principles and commit to professional ethics and responsibilities and norms of the engineering practice.</div></div><div class="outcome-row"><span class="outcome-code-tag">PO9</span><div class="outcome-desc-text"><strong>Individual and team work:</strong> Function effectively as an individual, and as a member or leader in diverse teams, and in multidisciplinary settings.</div></div><div class="outcome-row"><span class="outcome-code-tag">PO10</span><div class="outcome-desc-text"><strong>Communication:</strong> Communicate effectively on complex engineering activities with the engineering community and with society at large, such as, being able to comprehend and write effective reports and design documentation, make effective presentations, and give and receive clear instructions.</div></div><div class="outcome-row"><span class="outcome-code-tag">PO11</span><div class="outcome-desc-text"><strong>Project management and finance:</strong> Demonstrate knowledge and understanding of the engineering and management principles and apply these to one’s own work, as a member and leader in a team, to manage projects and in multidisciplinary environments.</div></div><div class="outcome-row"><span class="outcome-code-tag">PO12</span><div class="outcome-desc-text"><strong>Life-long learning:</strong> Recognize the need for, and have the preparation and ability to engage in independent and life-long learning in the broadest context of technological change.</div></div></div>
 </div>
 </div>
-<div class="collapsible-card">
-<div aria-expanded="false" class="collapsible-header" role="button">
-<div class="collapsible-title-wrap">
-<div class="collapsible-icon-badge"><i class="fa-solid fa-compass-drafting"></i></div>
-<h3 class="collapsible-title">Program Specific Outcomes (PSOs)</h3>
-<span class="collapsible-meta-tag">3 PSOs</span>
-</div>
-<i class="fa-solid fa-chevron-down collapsible-chevron"></i>
-</div>
-<div class="collapsible-body">
+<div class="accordion-item">
+<h3 class="accordion-header" id="aboutH3"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#aboutB3" aria-expanded="false" aria-controls="aboutB3"><i class="fa-solid fa-compass-drafting text-primary me-2"></i> Program Specific Outcomes (PSOs)</button></h3>
+<div id="aboutB3" class="accordion-collapse collapse" aria-labelledby="aboutH3">
+<div class="accordion-body">
 <div class="outcome-items-list">
 <div class="outcome-row"><span class="outcome-code-tag">PSO1</span><div class="outcome-desc-text">Ability to exhibit the competency to solve the problems related to Electronics &amp; Telecommunications Engineering by applying advanced knowledge in the fields of VLSI, Embedded Systems, Signal Processing, Communication, Computing and Automation.</div></div>
 <div class="outcome-row"><span class="outcome-code-tag">PSO2</span><div class="outcome-desc-text">Ability to design and analyse Electronics &amp; Telecommunications systems using state of the art hardware and software tools to address the needs of the industry and society.</div></div>
 <div class="outcome-row"><span class="outcome-code-tag">PSO3</span><div class="outcome-desc-text">Ability to build research and problem-solving attitude through Project based learning to address the societal, environmental, health and safety issues.</div></div>
+</div>
 </div>
 </div>
 </div>

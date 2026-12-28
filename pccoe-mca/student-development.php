@@ -37,7 +37,6 @@ $ogUrl = 'https://mca.pccoepune.com/student-development.php';
         <section class="content-card mb-4">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-images"></i> Student Life &amp; Activities Showcase</h2>
-            <span class="content-card-badge">24 Highlights</span>
           </div>
           <div id="sdwHeroCarousel" class="carousel slide" data-bs-ride="carousel">
             <div class="carousel-inner">
@@ -72,7 +71,6 @@ $ogUrl = 'https://mca.pccoepune.com/student-development.php';
             <section class="content-card">
               <div class="content-card-header">
                 <h2 class="content-card-title"><i class="fa-solid fa-people-group"></i> Student Development &amp; Welfare</h2>
-                <span class="content-card-badge">Holistic Education</span>
               </div>
               <div class="row g-4 align-items-start">
                 <div class="col-md-4 text-center">
@@ -115,7 +113,6 @@ $ogUrl = 'https://mca.pccoepune.com/student-development.php';
             <section class="content-card">
               <div class="content-card-header">
                 <h2 class="content-card-title"><i class="fa-solid fa-handshake"></i> Professional Student Chapter</h2>
-                <span class="content-card-badge">PCCoE &amp; PMA</span>
               </div>
               <p class="lead-paragraph">The PCCoE MCA Department and PMA (Pune Management Association) Student Chapter Inauguration for the academic year 2024–25 was held on 16th April 2025 at 11:45 AM in the MCA classroom of Pimpri Chinchwad College of Engineering, under the Department of MCA.</p>
               <p class="lead-paragraph">Pune Management Association (PMA) is a body of Knowledge, a Centre of Excellence in the domain of Management that empowers the individuals and Enterprises. The program started with the signing of the Memorandum of Understanding (MoU). This MoU was an important step towards building a strong collaboration between the college and PMA.</p>
@@ -133,7 +130,6 @@ $ogUrl = 'https://mca.pccoepune.com/student-development.php';
             <section class="content-card">
               <div class="content-card-header">
                 <h2 class="content-card-title"><i class="fa-solid fa-users-rectangle"></i> MCASA - MCA Student Association</h2>
-                <span class="content-card-badge">A.Y. 2024-25</span>
               </div>
               <div class="text-center mb-4">
                 <img src="assets/images/mcasa-logo.webp" alt="MCASA Logo" class="mx-auto mb-3" style="max-height: 110px;">
@@ -227,7 +223,6 @@ $ogUrl = 'https://mca.pccoepune.com/student-development.php';
             <section class="content-card">
               <div class="content-card-header">
                 <h2 class="content-card-title"><i class="fa-solid fa-trophy"></i> INSPERIA — State Level Techno-Management Event</h2>
-                <span class="content-card-badge">2020 – 2026</span>
               </div>
 
               <div class="mb-4 pb-4 border-bottom">
@@ -408,7 +403,6 @@ $ogUrl = 'https://mca.pccoepune.com/student-development.php';
             <section class="content-card">
               <div class="content-card-header">
                 <h2 class="content-card-title"><i class="fa-solid fa-calendar-days"></i> Student, Industry, Entrepreneurship &amp; Social Activities</h2>
-                <span class="content-card-badge">Comprehensive Archive</span>
               </div>
               <h3 class="h5 fw-bold text-uppercase mt-4 mb-3 pb-2 border-bottom text-primary"><i class="fa-solid fa-layer-group me-2 text-warning"></i>Student Activities</h3>
 
@@ -1744,7 +1738,6 @@ $ogUrl = 'https://mca.pccoepune.com/student-development.php';
             <section class="content-card">
               <div class="content-card-header">
                 <h2 class="content-card-title"><i class="fa-solid fa-medal"></i> Student Achievements</h2>
-                <span class="content-card-badge">Gallery &amp; Records</span>
               </div>
               <div class="mb-4">
                 <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
@@ -1806,15 +1799,6 @@ $ogUrl = 'https://mca.pccoepune.com/student-development.php';
               
           <div class="mb-4">
             <h3 class="h6 fw-bold text-uppercase mb-2 text-navy-dark">Students Achievements 2023-24</h3>
-            <div class="mca-table-toolbar">
-              <div class="input-group mca-table-search">
-                <span class="input-group-text bg-white"><i class="fa-solid fa-magnifying-glass text-muted"></i></span>
-                <input type="search" class="form-control" placeholder="Search Students Achievements 2023-24..."
-                  aria-label="Search Students Achievements 2023-24"
-                  data-table-filter="#ach2324Table" data-table-count="#ach2324Count" data-table-empty="#ach2324Empty">
-              </div>
-              <span class="table-count-pill" id="ach2324Count">Showing 6 of 6</span>
-            </div>
             <div class="bos-table-wrap">
               <table class="bos-table" id="ach2324Table">
                 <thead><tr><th>Sr. No</th><th>Student Name</th><th>Year</th><th>Event</th><th>Organized By</th><th>Participation Details</th></tr></thead>
@@ -1827,15 +1811,6 @@ $ogUrl = 'https://mca.pccoepune.com/student-development.php';
           </div>
           <div class="mb-4">
             <h3 class="h6 fw-bold text-uppercase mb-2 text-navy-dark">Students Achievements 2022-23</h3>
-            <div class="mca-table-toolbar">
-              <div class="input-group mca-table-search">
-                <span class="input-group-text bg-white"><i class="fa-solid fa-magnifying-glass text-muted"></i></span>
-                <input type="search" class="form-control" placeholder="Search Students Achievements 2022-23..."
-                  aria-label="Search Students Achievements 2022-23"
-                  data-table-filter="#ach2223Table" data-table-count="#ach2223Count" data-table-empty="#ach2223Empty">
-              </div>
-              <span class="table-count-pill" id="ach2223Count">Showing 6 of 6</span>
-            </div>
             <div class="bos-table-wrap">
               <table class="bos-table" id="ach2223Table">
                 <thead><tr><th>Sr. No</th><th>Student Name</th><th>Year</th><th>Event</th><th>Organized By</th><th>Participation Details</th></tr></thead>
@@ -1852,15 +1827,6 @@ $ogUrl = 'https://mca.pccoepune.com/student-development.php';
           </div>
           <div class="mb-4">
             <h3 class="h6 fw-bold text-uppercase mb-2 text-navy-dark">Student Participations 2023-24</h3>
-            <div class="mca-table-toolbar">
-              <div class="input-group mca-table-search">
-                <span class="input-group-text bg-white"><i class="fa-solid fa-magnifying-glass text-muted"></i></span>
-                <input type="search" class="form-control" placeholder="Search Student Participations 2023-24..."
-                  aria-label="Search Student Participations 2023-24"
-                  data-table-filter="#part2324Table" data-table-count="#part2324Count" data-table-empty="#part2324Empty">
-              </div>
-              <span class="table-count-pill" id="part2324Count">Showing 34 of 34</span>
-            </div>
             <div class="bos-table-wrap">
               <table class="bos-table" id="part2324Table">
                 <thead><tr><th>Sr. No</th><th>Student Name</th><th>Year</th><th>Event</th><th>Organized By</th><th>Participation Details</th></tr></thead>
@@ -1892,15 +1858,6 @@ $ogUrl = 'https://mca.pccoepune.com/student-development.php';
           </div>
           <div class="mb-4">
             <h3 class="h6 fw-bold text-uppercase mb-2 text-navy-dark">Student Participation 2022-23</h3>
-            <div class="mca-table-toolbar">
-              <div class="input-group mca-table-search">
-                <span class="input-group-text bg-white"><i class="fa-solid fa-magnifying-glass text-muted"></i></span>
-                <input type="search" class="form-control" placeholder="Search Student Participation 2022-23..."
-                  aria-label="Search Student Participation 2022-23"
-                  data-table-filter="#part2223Table" data-table-count="#part2223Count" data-table-empty="#part2223Empty">
-              </div>
-              <span class="table-count-pill" id="part2223Count">Showing 27 of 27</span>
-            </div>
             <div class="bos-table-wrap">
               <table class="bos-table" id="part2223Table">
                 <thead><tr><th>Sr. No</th><th>Student Name</th><th>Year</th><th>Event</th><th>Organized By</th><th>Participation Details</th></tr></thead>
@@ -1951,15 +1908,6 @@ $ogUrl = 'https://mca.pccoepune.com/student-development.php';
           </div>
           <div class="mb-4">
             <h3 class="h6 fw-bold text-uppercase mb-2 text-navy-dark">Other Noteworthy Achievements (111+ Records)</h3>
-            <div class="mca-table-toolbar">
-              <div class="input-group mca-table-search">
-                <span class="input-group-text bg-white"><i class="fa-solid fa-magnifying-glass text-muted"></i></span>
-                <input type="search" class="form-control" placeholder="Search Other Noteworthy Achievements (111+ Records)..."
-                  aria-label="Search Other Noteworthy Achievements (111+ Records)"
-                  data-table-filter="#otherAchTable" data-table-count="#otherAchCount" data-table-empty="#otherAchEmpty">
-              </div>
-              <span class="table-count-pill" id="otherAchCount">Showing 111 of 111</span>
-            </div>
             <div class="bos-table-wrap">
               <table class="bos-table" id="otherAchTable">
                 <thead><tr><th>#</th><th>Name Of The Student</th><th>Event</th><th>Prize Details</th></tr></thead>
@@ -2000,7 +1948,6 @@ $ogUrl = 'https://mca.pccoepune.com/student-development.php';
             <section class="content-card">
               <div class="content-card-header">
                 <h2 class="content-card-title"><i class="fa-solid fa-chart-pie"></i> Student Satisfaction Index (SSI)</h2>
-                <span class="content-card-badge">2021-22 to 2024-25</span>
               </div>
               <h3 class="h6 fw-bold text-uppercase mt-3 mb-3 text-navy-dark">2024-25 - Student Satisfaction Index</h3><div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
               <div class="col">

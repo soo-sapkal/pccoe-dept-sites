@@ -475,6 +475,11 @@ function initAccordions() {
         const hdr = card.querySelector('.collapsible-header');
         if (hdr) hdr.setAttribute('aria-expanded', 'true');
       });
+      if (window.bootstrap) {
+        document.querySelectorAll('.accordion .accordion-collapse').forEach(el => {
+          window.bootstrap.Collapse.getOrCreateInstance(el, { toggle: false }).show();
+        });
+      }
     });
   }
 
@@ -485,6 +490,11 @@ function initAccordions() {
         const hdr = card.querySelector('.collapsible-header');
         if (hdr) hdr.setAttribute('aria-expanded', 'false');
       });
+      if (window.bootstrap) {
+        document.querySelectorAll('.accordion .accordion-collapse').forEach(el => {
+          window.bootstrap.Collapse.getOrCreateInstance(el, { toggle: false }).hide();
+        });
+      }
     });
   }
 }

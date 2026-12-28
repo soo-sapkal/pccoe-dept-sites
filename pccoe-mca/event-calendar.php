@@ -36,16 +36,6 @@ $ogUrl = 'https://mca.pccoepune.com/event-calendar.php';
         <section class="content-card">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-calendar-days"></i> Event Calendar SYMCA - Semester I - AY 2025 - 2026</h2>
-            <span class="content-card-badge">36 Activities</span>
-          </div>
-          <div class="mca-table-toolbar">
-            <div class="input-group mca-table-search">
-              <span class="input-group-text bg-white"><i class="fa-solid fa-magnifying-glass text-muted"></i></span>
-              <input type="search" class="form-control" placeholder="Search activity, date, or in-charge staff..."
-                aria-label="Search Event Calendar"
-                data-table-filter="#eventCalendarTable" data-table-count="#eventCount" data-table-empty="#eventEmpty">
-            </div>
-            <span class="table-count-pill" id="eventCount">Showing 36 of 36</span>
           </div>
           <div class="bos-table-wrap">
             <table class="bos-table" id="eventCalendarTable">

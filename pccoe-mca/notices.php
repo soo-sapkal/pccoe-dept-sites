@@ -35,14 +35,6 @@ $ogUrl = 'https://mca.pccoepune.com/notices.php';
         <section class="content-card" id="notices">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-bell"></i> Department Notices &amp; Circulars</h2>
-            <span class="content-card-badge">7 Official PDFs</span>
-          </div>
-          <div class="mca-table-toolbar">
-            <div class="input-group mca-table-search">
-              <span class="input-group-text bg-white"><i class="fa-solid fa-magnifying-glass text-muted"></i></span>
-              <input type="search" id="noticeSearch" class="form-control" placeholder="Search notices by title or category (e.g., OPAC, Scholarship, EBC, Academic)..." aria-label="Search Notices">
-            </div>
-            <span class="table-count-pill" id="noticeCount">Showing 7 of 7 Notices</span>
           </div>
           <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1" id="noticesGrid">
             
@@ -52,7 +44,6 @@ $ogUrl = 'https://mca.pccoepune.com/notices.php';
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">सूचना -कास्टच्या विद्यार्थ्यांना (VJNT,SBC &OBC) प्रथम ते अंतिम वर्ष सर्वांसाठी</span>
-                  <span class="pdf-meta"><i class="fa-solid fa-tag"></i> Scholarship Circular</span>
                 </div>
               </div>
               <div class="pdf-download-btn" title="Open Notice PDF"><i class="fa-solid fa-arrow-down"></i></div>
@@ -65,7 +56,6 @@ $ogUrl = 'https://mca.pccoepune.com/notices.php';
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">OPAC-Online Public Access Catalogue</span>
-                  <span class="pdf-meta"><i class="fa-solid fa-tag"></i> Library Resource</span>
                 </div>
               </div>
               <div class="pdf-download-btn" title="Open Notice PDF"><i class="fa-solid fa-arrow-down"></i></div>
@@ -78,7 +68,6 @@ $ogUrl = 'https://mca.pccoepune.com/notices.php';
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">Dr.Panjabrao Deshmukh Vastigruh Nirvah Bhatta Yojna -Notice</span>
-                  <span class="pdf-meta"><i class="fa-solid fa-tag"></i> DTE Scholarship</span>
                 </div>
               </div>
               <div class="pdf-download-btn" title="Open Notice PDF"><i class="fa-solid fa-arrow-down"></i></div>
@@ -91,7 +80,6 @@ $ogUrl = 'https://mca.pccoepune.com/notices.php';
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">अल्पसंख्यांक शिष्यवृत्तीसाठी -सूचना</span>
-                  <span class="pdf-meta"><i class="fa-solid fa-tag"></i> Minority Scholarship</span>
                 </div>
               </div>
               <div class="pdf-download-btn" title="Open Notice PDF"><i class="fa-solid fa-arrow-down"></i></div>
@@ -104,7 +92,6 @@ $ogUrl = 'https://mca.pccoepune.com/notices.php';
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">कास्टच्या विद्यार्थ्यांना अतिमहत्वाची सूचना</span>
-                  <span class="pdf-meta"><i class="fa-solid fa-tag"></i> Important Circular</span>
                 </div>
               </div>
               <div class="pdf-download-btn" title="Open Notice PDF"><i class="fa-solid fa-arrow-down"></i></div>
@@ -117,7 +104,6 @@ $ogUrl = 'https://mca.pccoepune.com/notices.php';
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">सूचना-(EWS,EBC,Open) राजर्षी छत्रपती शाहू महाराज शिक्षण शुल्क प्रतिपूर्ती योजना (EBC)</span>
-                  <span class="pdf-meta"><i class="fa-solid fa-tag"></i> EBC / EWS Scheme</span>
                 </div>
               </div>
               <div class="pdf-download-btn" title="Open Notice PDF"><i class="fa-solid fa-arrow-down"></i></div>
@@ -130,7 +116,6 @@ $ogUrl = 'https://mca.pccoepune.com/notices.php';
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">Commencement of Academic Session (A.Y. 2024-25 Sem - II)</span>
-                  <span class="pdf-meta"><i class="fa-solid fa-tag"></i> Academic Circular</span>
                 </div>
               </div>
               <div class="pdf-download-btn" title="Open Notice PDF"><i class="fa-solid fa-arrow-down"></i></div>

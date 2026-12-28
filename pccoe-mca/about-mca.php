@@ -68,7 +68,6 @@ $ogUrl = 'https://mca.pccoepune.com/about-mca.php';
         <section class="content-card" id="introduction">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-building-columns"></i> About Us</h2>
-            <span class="content-card-badge">Since 2007</span>
           </div>
           <div class="lead-paragraph mb-0">
             <p class="mb-3">
@@ -84,7 +83,6 @@ $ogUrl = 'https://mca.pccoepune.com/about-mca.php';
         <section class="content-card" id="overview">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-circle-info"></i> Overview</h2>
-            <span class="content-card-badge">DTE Code: 6175</span>
           </div>
           <div class="row g-3">
             <div class="col-md-4">
@@ -121,7 +119,6 @@ $ogUrl = 'https://mca.pccoepune.com/about-mca.php';
         <section class="content-card" id="hodDesk">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-user-tie"></i> HOD Desk</h2>
-            <span class="content-card-badge">Head of Department</span>
           </div>
           <div class="row g-4 align-items-start">
             <div class="col-md-4 text-center">

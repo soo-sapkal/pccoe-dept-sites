@@ -12,13 +12,13 @@ $sidebarSection  = 'mtech';
 <body>
 <?php include __DIR__ . '/partials/header.php'; ?>
 <section aria-label="Page Title &amp; Hierarchy" class="page-header-banner">
-<div class="elem-container">
+<div class="container">
 <nav class="breadcrumbs-nav" aria-label="Breadcrumb"><a href="index.php"><i class="fa-solid fa-house-chimney"></i> Home</a> <span class="breadcrumb-sep">/</span> <a href="btech-entc.php">Academics</a> <span class="breadcrumb-sep">/</span> <span class="breadcrumb-current">M.Tech E&amp;TC Engineering</span></nav>
 <h1 class="page-title">M.Tech VLSI &amp; Embedded Systems</h1>
 <p class="page-subtitle">Postgraduate Specialization established in 2012-13 preparing specialists in EDA, VLSI Design &amp; Embedded Systems</p>
 </div>
 </section>
-<div class="elem-container">
+<div class="container">
 <div class="internal-page-grid">
 <?php include __DIR__ . '/partials/sidebar.php'; ?>
 <main class="page-article" id="main-content" tabindex="-1">
@@ -133,12 +133,11 @@ $sidebarSection  = 'mtech';
 <button class="accordion-tool-btn" id="collapseAllBtn" type="button"><i class="fa-solid fa-angles-up"></i> Collapse All</button>
 </div>
 </div>
-<div class="collapsible-card open">
-<div aria-expanded="true" class="collapsible-header" role="button">
-<div class="collapsible-title-wrap"><div class="collapsible-icon-badge"><i class="fa-solid fa-list-check"></i></div><h3 class="collapsible-title">Program Outcomes (POs)</h3><span class="collapsible-meta-tag">4 POs</span></div>
-<i class="fa-solid fa-chevron-down collapsible-chevron"></i>
-</div>
-<div class="collapsible-body">
+<div class="accordion" id="mtechOutcomesAccordion">
+<div class="accordion-item">
+<h3 class="accordion-header" id="mtechH1"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#mtechB1" aria-expanded="true" aria-controls="mtechB1"><i class="fa-solid fa-list-check text-primary me-2"></i> Program Outcomes (POs)</button></h3>
+<div id="mtechB1" class="accordion-collapse collapse show" aria-labelledby="mtechH1">
+<div class="accordion-body">
 <div class="outcome-items-list">
 <div class="outcome-row"><span class="outcome-code-tag">PO1</span><div class="outcome-desc-text">An ability to independently carry out research /investigation and development work to solve practical problems.</div></div>
 <div class="outcome-row"><span class="outcome-code-tag">PO2</span><div class="outcome-desc-text">An ability to write and present a substantial technical report/document.</div></div>
@@ -147,16 +146,15 @@ $sidebarSection  = 'mtech';
 </div>
 </div>
 </div>
-<div class="collapsible-card open">
-<div aria-expanded="true" class="collapsible-header" role="button">
-<div class="collapsible-title-wrap"><div class="collapsible-icon-badge"><i class="fa-solid fa-bullseye"></i></div><h3 class="collapsible-title">Program Educational Objectives (PEOs)</h3><span class="collapsible-meta-tag">3 PEOs</span></div>
-<i class="fa-solid fa-chevron-down collapsible-chevron"></i>
-</div>
-<div class="collapsible-body">
+<div class="accordion-item">
+<h3 class="accordion-header" id="mtechH2"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mtechB2" aria-expanded="false" aria-controls="mtechB2"><i class="fa-solid fa-bullseye text-primary me-2"></i> Program Educational Objectives (PEOs)</button></h3>
+<div id="mtechB2" class="accordion-collapse collapse" aria-labelledby="mtechH2">
+<div class="accordion-body">
 <div class="outcome-items-list">
 <div class="outcome-row"><span class="outcome-code-tag">PEO1</span><div class="outcome-desc-text">The students will be able to identify and apply appropriate Electronic Design Automation (EDA) to solve real world problems in VLSI and Embedded Systems domain to create innovative products and systems.</div></div>
 <div class="outcome-row"><span class="outcome-code-tag">PEO2</span><div class="outcome-desc-text">The students will be able to develop managerial skill and apply appropriate approaches in the field of VLSI design and Embedded Systems and become a successful professional or an Entrepreneur.</div></div>
 <div class="outcome-row"><span class="outcome-code-tag">PEO3</span><div class="outcome-desc-text">The students will be able to pursue career in research in VLSI Design and Embedded Systems through self learning and self directed on cutting edge technologies.</div></div>
+</div>
 </div>
 </div>
 </div>

@@ -97,14 +97,16 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
           <!-- Campus Map Card -->
           <section class="content-card p-2 overflow-hidden" id="campus-map">
-            <iframe
-              src="https://maps.google.co.in/maps?f=q&source=s_q&hl=en&geocode=&q=Pimpri+Chinchwad+College+Of+Engineering,+Sector+No.+26,+Pimpri+Chinchwad,+Maharashtra&aq=0&oq=pccoe+pune&sll=18.815427,76.775144&sspn=12.002265,14.128418&ie=UTF8&hq=&hnear=&ll=18.658505,73.769374&spn=0.006295,0.006295&t=m&iwloc=A&output=embed"
-              title="PCCOE Campus Google Map"
-              style="border:0; width: 100%; height: 320px; border-radius: 0.5rem;"
-              allowfullscreen
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade">
-            </iframe>
+            <div class="ratio ratio-21x9 rounded overflow-hidden">
+              <iframe
+                src="https://maps.google.co.in/maps?f=q&source=s_q&hl=en&geocode=&q=Pimpri+Chinchwad+College+Of+Engineering,+Sector+No.+26,+Pimpri+Chinchwad,+Maharashtra&aq=0&oq=pccoe+pune&sll=18.815427,76.775144&sspn=12.002265,14.128418&ie=UTF8&hq=&hnear=&ll=18.658505,73.769374&spn=0.006295,0.006295&t=m&iwloc=A&output=embed"
+                title="PCCOE Campus Google Map"
+                class="border-0"
+                allowfullscreen
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
           </section>
 
           <!-- Contact Details + Message Form -->

@@ -12,13 +12,13 @@ $sidebarSection  = 'research';
 <body>
 <?php include __DIR__ . '/partials/header.php'; ?>
 <section aria-label="Page Title &amp; Hierarchy" class="page-header-banner">
-<div class="elem-container">
+<div class="container">
 <nav class="breadcrumbs-nav" aria-label="Breadcrumb"><a href="index.php"><i class="fa-solid fa-house-chimney"></i> Home</a> <span class="breadcrumb-sep">/</span> <a href="research-innovation.php">Research</a> <span class="breadcrumb-sep">/</span> <span class="breadcrumb-current">Publications and Patents</span></nav>
 <h1 class="page-title">Publications and Patents</h1>
 <p class="page-subtitle">5-year journal &amp; conference publication summary, quartile breakdown (Q1-Q4), and IPR patent links</p>
 </div>
 </section>
-<div class="elem-container">
+<div class="container">
 <div class="internal-page-grid">
 <?php include __DIR__ . '/partials/sidebar.php'; ?>
 <main class="page-article" id="main-content" tabindex="-1">

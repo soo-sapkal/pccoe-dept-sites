@@ -183,20 +183,19 @@ $mtechFaculty = [
 <body>
 <?php include __DIR__ . '/partials/header.php'; ?>
 <section aria-label="Page Title &amp; Hierarchy" class="page-header-banner">
-<div class="elem-container">
+<div class="container">
 <nav class="breadcrumbs-nav" aria-label="Breadcrumb"><a href="index.php"><i class="fa-solid fa-house-chimney"></i> Home</a> <span class="breadcrumb-sep">/</span> <a href="mtech-entc.php">M.Tech E&amp;TC</a> <span class="breadcrumb-sep">/</span> <span class="breadcrumb-current">M.Tech Faculty &amp; Staff</span></nav>
 <h1 class="page-title">Faculty &amp; Staff — M.Tech E&amp;TC</h1>
 <p class="page-subtitle">Meet our Faculty &amp; Admin Staff for the M.Tech VLSI and Embedded Systems Program</p>
 </div>
 </section>
-<div class="elem-container">
+<div class="container">
 <div class="internal-page-grid">
 <?php include __DIR__ . '/partials/sidebar.php'; ?>
 <main class="page-article" id="main-content" tabindex="-1">
 <section class="content-card">
 <div class="content-card-header">
 <h2 class="content-card-title"><i class="fa-solid fa-chalkboard-user"></i> Meet our Faculty</h2>
-<span class="content-card-badge">11 Faculty Members</span>
 </div>
 <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3">
 <?php foreach ($mtechFaculty as $fac): ?>

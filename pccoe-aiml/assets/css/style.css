@@ -8387,7 +8387,8 @@ html.nav-drawer-open, html.nav-drawer-open body { overflow: hidden; }
 }
 .sidebar-wrapper { position: static; max-height: none; overflow: visible; }
 .department-resources { display: grid; gap: 1rem; }
-.sidebar-wrapper a[aria-current=page] { color: var(--pccoe-navy); background: #fff4d7; font-weight: 700; }
+.sidebar-wrapper a[aria-current=page] { color: var(--pccoe-navy); background: #fff4d7; font-weight: 700; border-left: 3px solid var(--pccoe-gold-primary); }
+.sidebar-wrapper :is(.sidebar-header, .card-header.bg-info) i { color: var(--pccoe-gold-bright) !important; }
 .footer-counter-wrap { min-height: 24px; }
 .footer-columns-grid { row-gap: 0; }
 .ticker-control {

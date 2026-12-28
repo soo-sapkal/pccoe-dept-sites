@@ -39,7 +39,7 @@ $sideEscape = static function ($value) {
         <?php if ($sideGroup): ?>
           <button type="button" class="sidebar-acc-trigger" aria-expanded="false" aria-controls="side-group-<?= $sideIndex ?>">
             <span class="side-label">
-              <i class="fa-solid <?= $sideIcons[$sideLabel] ?? 'fa-file-lines' ?> text-warning me-1" aria-hidden="true"></i>
+              <i class="fa-solid <?= $sideIcons[$sideLabel] ?? 'fa-file-lines' ?> text-gold-dark me-1" aria-hidden="true"></i>
               <?= $sideEscape($sideLabel) ?>
             </span>
             <i class="fa-solid fa-chevron-down acc-arrow" aria-hidden="true"></i>
@@ -56,7 +56,7 @@ $sideEscape = static function ($value) {
         <?php else: ?>
           <a class="sidebar-top-link" href="<?= $sideEscape($sideTarget) ?>"<?= $sideActive ? ' aria-current="page"' : '' ?><?= !empty($sideItem[2]) ? ' target="_blank" rel="noopener noreferrer"' : '' ?>>
             <span class="side-label">
-              <i class="fa-solid <?= $sideIcons[$sideLabel] ?? 'fa-file-lines' ?> text-warning me-1" aria-hidden="true"></i>
+              <i class="fa-solid <?= $sideIcons[$sideLabel] ?? 'fa-file-lines' ?> text-gold-dark me-1" aria-hidden="true"></i>
               <?= $sideEscape($sideLabel) ?>
             </span>
             <i class="fa-solid fa-chevron-right fa-xs" aria-hidden="true"></i>

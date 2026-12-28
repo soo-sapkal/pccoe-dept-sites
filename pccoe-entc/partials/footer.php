@@ -5,7 +5,7 @@ if (!function_exists('e')) {
 ?>
 <footer class="site-master-footer" role="contentinfo">
   <div class="footer-main-body">
-    <div class="elem-container">
+    <div class="container">
       <div class="row g-4 footer-columns-grid">
 
         <!-- Column 1: Direct Contacts -->
@@ -27,6 +27,23 @@ if (!function_exists('e')) {
               <a href="mailto:<?= e(ADMIN_EMAIL) ?>"><?= e(ADMIN_EMAIL) ?></a>
             </li>
           </ul>
+          <div class="footer-social-group mt-3" aria-label="PCCOE Social Media Links">
+            <a href="https://www.facebook.com/pages/PCCOE/725095680876531" target="_blank" rel="noopener noreferrer"
+              class="footer-social-link" title="Facebook" aria-label="PCCOE Facebook"><i
+                class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="https://www.linkedin.com/school/pimpri-chinchwad-college-of-engineering" target="_blank"
+              rel="noopener noreferrer" class="footer-social-link" title="LinkedIn" aria-label="PCCOE LinkedIn"><i
+                class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+            <a href="https://twitter.com/pccoe_pune" target="_blank" rel="noopener noreferrer"
+              class="footer-social-link" title="X (Twitter)" aria-label="PCCOE Twitter"><i
+                class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+            <a href="https://www.instagram.com/pccoepune/" target="_blank" rel="noopener noreferrer"
+              class="footer-social-link" title="Instagram" aria-label="PCCOE Instagram"><i
+                class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+            <a href="https://www.youtube.com/channel/UCQiPDETOiteTLmAvvPk1WjA" target="_blank"
+              rel="noopener noreferrer" class="footer-social-link" title="YouTube" aria-label="PCCOE YouTube"><i
+                class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+          </div>
         </div>
 
         <!-- Column 2: Important Links -->
@@ -93,7 +110,7 @@ if (!function_exists('e')) {
 
   <!-- Slim Dark Legal Bar -->
   <div class="footer-bottom-strip">
-    <div class="elem-container footer-bottom-inner">
+    <div class="container footer-bottom-inner">
       <div>
         <span>Copyright &copy; <?= date('Y') ?> Pimpri Chinchwad College of Engineering <strong>(PCCOE)</strong></span>
       </div>
@@ -105,6 +122,30 @@ if (!function_exists('e')) {
   </div>
 </footer>
 
+<!-- Sticky Right-Side Quick Access Bar -->
+<aside class="pccoe-quick-access-bar" aria-label="Quick Access Bar">
+  <a href="https://www.facebook.com/pages/PCCOE/725095680876531" target="_blank" rel="noopener noreferrer"
+    class="quick-access-link facebook" title="Facebook" aria-label="PCCOE Facebook">
+    <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+  </a>
+  <a href="https://www.linkedin.com/school/pimpri-chinchwad-college-of-engineering" target="_blank"
+    rel="noopener noreferrer" class="quick-access-link linkedin" title="LinkedIn" aria-label="PCCOE LinkedIn">
+    <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+  </a>
+  <a href="https://twitter.com/pccoe_pune" target="_blank" rel="noopener noreferrer"
+    class="quick-access-link twitter" title="X (Twitter)" aria-label="PCCOE Twitter">
+    <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+  </a>
+  <a href="https://www.instagram.com/pccoepune/" target="_blank" rel="noopener noreferrer"
+    class="quick-access-link instagram" title="Instagram" aria-label="PCCOE Instagram">
+    <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+  </a>
+  <a href="https://www.youtube.com/channel/UCQiPDETOiteTLmAvvPk1WjA" target="_blank" rel="noopener noreferrer"
+    class="quick-access-link youtube" title="YouTube" aria-label="PCCOE YouTube">
+    <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+  </a>
+</aside>
+
 <!-- Back to Top Button -->
 <button id="backToTop" class="back-to-top-btn" type="button" title="Back to top" aria-label="Back to top">
   <i class="fa-solid fa-chevron-up"></i>
@@ -112,14 +153,14 @@ if (!function_exists('e')) {
 
 <!-- Gallery Lightbox Modal -->
 <div class="modal fade" id="lightboxModal" tabindex="-1" aria-hidden="true">
-  <div class="modal-dialog modal-dialog-centered modal-lg">
-    <div class="modal-content bg-dark text-white border-0">
-      <div class="modal-header border-secondary">
-        <h6 class="modal-title" id="lightboxCaption">Preview</h6>
-        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+  <div class="modal-dialog modal-dialog-centered lightbox-dialog">
+    <div class="modal-content bg-dark text-white border-0 shadow-lg overflow-hidden">
+      <div class="modal-header border-secondary py-2 px-3">
+        <h6 class="modal-title text-truncate mb-0" id="lightboxCaption">Preview</h6>
+        <button type="button" class="btn-close btn-close-white flex-shrink-0" data-bs-dismiss="modal" aria-label="Close"></button>
       </div>
       <div class="modal-body text-center p-2">
-        <img id="lightboxImg" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'/%3E" alt="Gallery Preview" class="img-fluid rounded" style="max-height: 75vh;">
+        <img id="lightboxImg" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'/%3E" alt="Gallery Preview" class="img-fluid rounded mx-auto">
       </div>
     </div>
   </div>

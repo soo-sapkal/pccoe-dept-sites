@@ -12,13 +12,13 @@ $sidebarSection  = 'student';
 <body>
 <?php include __DIR__ . '/partials/header.php'; ?>
 <section aria-label="Page Title &amp; Hierarchy" class="page-header-banner">
-<div class="elem-container">
+<div class="container">
 <nav class="breadcrumbs-nav" aria-label="Breadcrumb"><a href="index.php"><i class="fa-solid fa-house-chimney"></i> Home</a> <span class="breadcrumb-sep">/</span> <a href="student-development-welfare.php">Student Corner</a> <span class="breadcrumb-sep">/</span> <span class="breadcrumb-current">ETSA ISF Student Activities</span></nav>
 <h1 class="page-title">ETSA ISF Student Activities</h1>
 <p class="page-subtitle">Year-wise activities, Nexus TechFest, Abhiyantrix Student-Led Conferences, FestX 3.0 &amp; Euphoria (2022 - 2025)</p>
 </div>
 </section>
-<div class="elem-container">
+<div class="container">
 <div class="internal-page-grid">
 <?php include __DIR__ . '/partials/sidebar.php'; ?>
 <main class="page-article" id="main-content" tabindex="-1">

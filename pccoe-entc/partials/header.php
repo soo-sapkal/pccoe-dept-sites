@@ -10,7 +10,7 @@ $activePage = $currentPage ?? current_page();
        1. TOP UTILITY STRIP
        ========================================================================== -->
 <header class="top-strip" role="region" aria-label="Top Contact and Admission Strip">
-  <div class="elem-container">
+  <div class="container">
     <div class="top-strip-inner">
 
       <!-- Contact Highlights & Social Links -->
@@ -23,21 +23,6 @@ $activePage = $currentPage ?? current_page();
         <div class="top-contact-item">
           <i class="fa-solid fa-envelope"></i>
           <a href="mailto:<?= e(ADMIN_EMAIL) ?>" title="Email PCCOE Pune"><?= e(ADMIN_EMAIL) ?></a>
-        </div>
-        <div class="top-social-group">
-          <a href="https://www.facebook.com/pages/PCCOE/725095680876531" target="_blank" rel="noopener noreferrer"
-            class="top-social-link" title="Facebook" aria-label="PCCOE Facebook"><i
-              class="fa-brands fa-facebook-f"></i></a>
-          <a href="https://www.linkedin.com/school/pimpri-chinchwad-college-of-engineering" target="_blank"
-            rel="noopener noreferrer" class="top-social-link" title="LinkedIn" aria-label="PCCOE LinkedIn"><i
-              class="fa-brands fa-linkedin-in"></i></a>
-          <a href="https://twitter.com/pccoe_pune" target="_blank" rel="noopener noreferrer" class="top-social-link"
-            title="X (Twitter)" aria-label="PCCOE Twitter"><i class="fa-brands fa-x-twitter"></i></a>
-          <a href="https://www.instagram.com/pccoepune/" target="_blank" rel="noopener noreferrer"
-            class="top-social-link" title="Instagram" aria-label="PCCOE Instagram"><i
-              class="fa-brands fa-instagram"></i></a>
-          <a href="https://www.youtube.com/channel/UCQiPDETOiteTLmAvvPk1WjA" target="_blank" rel="noopener noreferrer"
-            class="top-social-link" title="YouTube" aria-label="PCCOE YouTube"><i class="fa-brands fa-youtube"></i></a>
         </div>
       </div>
 
@@ -80,7 +65,7 @@ $activePage = $currentPage ?? current_page();
        2. BRAND IDENTITY HEADER (Institutional Centerpiece)
        ========================================================================== -->
 <section class="brand-header" role="banner">
-  <div class="elem-container">
+  <div class="container">
     <div class="brand-header-grid">
 
       <!-- PCCOE Main Emblem -->
@@ -135,12 +120,19 @@ $activePage = $currentPage ?? current_page();
        3. PRIMARY NAVIGATION BAR
        ========================================================================== -->
 <nav class="site-navigation" role="navigation" aria-label="Main Navigation">
-  <div class="elem-container nav-container">
+  <div class="container nav-container">
 
-    <!-- Mobile Brand Label (visible <= 992px) -->
-    <a href="index.php" class="mobile-nav-brand">
-      <span>PCCOE E&amp;TC</span>
-    </a>
+    <!-- Mobile Quick Menu Strip in Header (visible <= 1100px) -->
+    <div class="mobile-quick-menu" aria-label="Quick Mobile Navigation">
+      <a href="index.php" class="mobile-quick-link">Home</a>
+      <a href="about.php" class="mobile-quick-link">About Us</a>
+      <a href="faculty-profile.php" class="mobile-quick-link">Faculty</a>
+      <a href="btech-entc.php" class="mobile-quick-link">Academics</a>
+      <a href="research-innovation.php" class="mobile-quick-link">Research</a>
+      <a href="stactivities.php" class="mobile-quick-link">Students</a>
+      <a href="industry-interaction.php" class="mobile-quick-link">Industry</a>
+      <a href="contact.php" class="mobile-quick-link">Contact</a>
+    </div>
 
     <!-- Navigation Links -->
     <div class="nav-links-wrapper" id="mobileNavDrawer">

@@ -42,56 +42,10 @@ $sidebarSection  = 'home';
 </img></div>
 <button aria-label="Previous slide" class="slider-arrow-btn prev" type="button"><i class="fa-solid fa-chevron-left"></i></button>
 <button aria-label="Next slide" class="slider-arrow-btn next" type="button"><i class="fa-solid fa-chevron-right"></i></button>
-<div class="broad-slider-dots"></div>
 </div>
 </div>
 </section>
-<!-- Element 05: Stats & Metrics Counters -->
-<section class="elem-container metrics-section">
-<div class="row g-3">
-<div class="col-6 col-lg-3">
-<article class="metric-card h-100">
-<div class="metric-icon-box"><i class="fa-solid fa-calendar-check"></i></div>
-<div>
-<div class="metric-number-wrap"><span class="metric-number" data-target="1999">1999</span></div>
-<div class="metric-label">Year Established</div>
-<div class="metric-subtext">UG 1999 • PG 2012 • Ph.D 2017</div>
-</div>
-</article>
-</div>
-<div class="col-6 col-lg-3">
-<article class="metric-card accent-gold h-100">
-<div class="metric-icon-box"><i class="fa-solid fa-chalkboard-user"></i></div>
-<div>
-<div class="metric-number-wrap"><span class="metric-number" data-target="45">45</span><span class="metric-suffix">+</span></div>
-<div class="metric-label">Experienced Faculty</div>
-<div class="metric-subtext">VLSI, Signal Processing &amp; Comms</div>
-</div>
-</article>
-</div>
-<div class="col-6 col-lg-3">
-<article class="metric-card accent-sky h-100">
-<div class="metric-icon-box"><i class="fa-solid fa-microchip"></i></div>
-<div>
-<div class="metric-number-wrap"><span class="metric-number" data-target="20">20</span><span class="metric-suffix">+</span></div>
-<div class="metric-label">Specialized Labs</div>
-<div class="metric-subtext">Including IITB e-Yantra Lab</div>
-</div>
-</article>
-</div>
-<div class="col-6 col-lg-3">
-<article class="metric-card accent-warm h-100">
-<div class="metric-icon-box"><i class="fa-solid fa-book-open"></i></div>
-<div>
-<div class="metric-number-wrap"><span class="metric-number" data-target="25000">25000</span><span class="metric-suffix">+</span></div>
-<div class="metric-label">Library Books</div>
-<div class="metric-subtext">IEEE, Elsevier &amp; Print Journals</div>
-</div>
-</article>
-</div>
-</div>
-</section>
-<div class="elem-container">
+<div class="container">
 <div class="portal-layout-grid">
 <?php include __DIR__ . '/partials/sidebar.php'; ?>
 <main class="main-content-stream" id="main-content" tabindex="-1">
@@ -101,7 +55,6 @@ $sidebarSection  = 'home';
 <div class="col-lg-7 d-flex flex-column">
 <div class="block-header">
 <h2 class="block-header-title"><i class="fa-solid fa-building-columns"></i> Electronics &amp; Telecommunication Engineering</h2>
-<span class="block-badge">About Us</span>
 </div>
 <p class="text-secondary mb-4 text-justify">
                 The Department of Electronics and Telecommunication Engineering has been playing a vital role in producing engineers of highest skills and caliber. Department of E&amp;TC has highly qualified and experienced faculty with expertise in the areas of Digital Image and Signal Processing, VLSI and Embedded System, Communication Engineering and Process Automation etc. The department has defined the programme outcomes and all the good initiatives are undertaken to facilitate and fulfill the same.
@@ -182,7 +135,6 @@ $sidebarSection  = 'home';
 <section class="content-block-card">
 <div class="block-header">
 <h2 class="block-header-title"><i class="fa-solid fa-gem"></i> Our Values</h2>
-<span class="block-badge">5 Core Pillars</span>
 </div>
 <div class="row row-cols-2 row-cols-md-5 g-3 text-center">
 <div class="col">

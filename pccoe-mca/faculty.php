@@ -69,7 +69,6 @@ $ogUrl = 'https://mca.pccoepune.com/faculty.php';
         <section class="content-card" id="staffDirectory">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-chalkboard-user"></i> Meet Our Faculty &amp; Staff Team</h2>
-            <span class="content-card-badge">10 Members</span>
           </div>
 
           <div class="faculty-toolbar-card">

@@ -273,7 +273,6 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">Minutes of Meeting (Dt. 26 May 2025)</span>
-                  <span class="pdf-meta">Official BoS MoM PDF</span>
                 </div>
               </div>
               <span class="pdf-download-btn" aria-label="Open PDF"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
@@ -286,7 +285,6 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">Minutes of Meeting (Dt. 30 November 2024)</span>
-                  <span class="pdf-meta">Official BoS MoM PDF</span>
                 </div>
               </div>
               <span class="pdf-download-btn" aria-label="Open PDF"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
@@ -299,7 +297,6 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">Minutes of Meeting (Dt. 7 May 2024)</span>
-                  <span class="pdf-meta">Official BoS MoM PDF</span>
                 </div>
               </div>
               <span class="pdf-download-btn" aria-label="Open PDF"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
@@ -312,7 +309,6 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">Minutes of Meeting (Dt. 23 May 2023)</span>
-                  <span class="pdf-meta">Official BoS MoM PDF</span>
                 </div>
               </div>
               <span class="pdf-download-btn" aria-label="Open PDF"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
@@ -325,7 +321,6 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">Minutes of Meeting (Dt. 14 June 2022)</span>
-                  <span class="pdf-meta">Official BoS MoM PDF</span>
                 </div>
               </div>
               <span class="pdf-download-btn" aria-label="Open PDF"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>

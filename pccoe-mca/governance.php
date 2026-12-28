@@ -68,22 +68,10 @@ $ogUrl = 'https://mca.pccoepune.com/governance.php';
         <section class="content-card" id="governance">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-users"></i> Governance — Board of Studies</h2>
-            <span class="content-card-badge">Term 2023-24 to 2025-26</span>
           </div>
           <p class="lead-paragraph">
             The Board of Studies of Pimpri Chinchwad College of Engineering (PCCoE) has been constituted for a term of three years commencing from 2023-2024 and 2025-2026 as per UGC Guidelines for Autonomous Colleges.
           </p>
-          <div class="mca-table-toolbar">
-            <div class="input-group mca-table-search">
-              <span class="input-group-text bg-white"><i class="fa-solid fa-magnifying-glass text-muted"></i></span>
-              <input type="search" class="form-control" placeholder="Search BOS member by name, specialization, category, or role..."
-                aria-label="Search BOS Members"
-                data-table-filter="#bosGovernanceTable"
-                data-table-count="#bosCountPill"
-                data-table-empty="#bosEmptyAlert">
-            </div>
-            <span class="table-count-pill" id="bosCountPill">Showing 15 of 15</span>
-          </div>
           <div class="bos-table-wrap">
             <table class="bos-table" id="bosGovernanceTable">
               <thead>
@@ -227,7 +215,6 @@ $ogUrl = 'https://mca.pccoepune.com/governance.php';
         <section class="content-card" id="functions">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-gears"></i> Functions of Board of Studies</h2>
-            <span class="content-card-badge">UGC Guidelines</span>
           </div>
           <div class="row g-3">
             
@@ -265,7 +252,6 @@ $ogUrl = 'https://mca.pccoepune.com/governance.php';
         <section class="content-card" id="meetings">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-file-pdf text-danger"></i> Minutes Of Meetings</h2>
-            <span class="content-card-badge">5 Official Documents</span>
           </div>
           <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1">
             
@@ -275,7 +261,6 @@ $ogUrl = 'https://mca.pccoepune.com/governance.php';
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">7th Meeting of Board of Studies</span>
-                  <span class="pdf-meta"><i class="fa-regular fa-calendar-days"></i> Date : 11 May 2024</span>
                 </div>
               </div>
               <div class="pdf-download-btn" title="Open PDF"><i class="fa-solid fa-arrow-down"></i></div>
@@ -288,7 +273,6 @@ $ogUrl = 'https://mca.pccoepune.com/governance.php';
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">6th Meeting of Board of Studies</span>
-                  <span class="pdf-meta"><i class="fa-regular fa-calendar-days"></i> Date : 27 May 2023</span>
                 </div>
               </div>
               <div class="pdf-download-btn" title="Open PDF"><i class="fa-solid fa-arrow-down"></i></div>
@@ -301,7 +285,6 @@ $ogUrl = 'https://mca.pccoepune.com/governance.php';
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">5th Meeting of Board of Studies</span>
-                  <span class="pdf-meta"><i class="fa-regular fa-calendar-days"></i> Date : 18 Jan 2023</span>
                 </div>
               </div>
               <div class="pdf-download-btn" title="Open PDF"><i class="fa-solid fa-arrow-down"></i></div>
@@ -314,7 +297,6 @@ $ogUrl = 'https://mca.pccoepune.com/governance.php';
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">2nd Meeting of Board of Studies</span>
-                  <span class="pdf-meta"><i class="fa-regular fa-calendar-days"></i> Date : 23 June 2021</span>
                 </div>
               </div>
               <div class="pdf-download-btn" title="Open PDF"><i class="fa-solid fa-arrow-down"></i></div>
@@ -327,7 +309,6 @@ $ogUrl = 'https://mca.pccoepune.com/governance.php';
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">1st Meeting of Board of Studies</span>
-                  <span class="pdf-meta"><i class="fa-regular fa-calendar-days"></i> Date : 6 Jan 2021</span>
                 </div>
               </div>
               <div class="pdf-download-btn" title="Open PDF"><i class="fa-solid fa-arrow-down"></i></div>

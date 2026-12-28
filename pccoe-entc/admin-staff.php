@@ -12,20 +12,19 @@ $sidebarSection  = 'people';
 <body>
 <?php include __DIR__ . '/partials/header.php'; ?>
 <section aria-label="Page Title &amp; Hierarchy" class="page-header-banner">
-<div class="elem-container">
+<div class="container">
 <nav class="breadcrumbs-nav" aria-label="Breadcrumb"><a href="index.php"><i class="fa-solid fa-house-chimney"></i> Home</a> <span class="breadcrumb-sep">/</span> <span>People</span> <span class="breadcrumb-sep">/</span> <span class="breadcrumb-current">Admin Staff Profile</span></nav>
 <h1 class="page-title">Admin &amp; Technical Staff Profile</h1>
 <p class="page-subtitle">Dedicated laboratory assistants, clerical staff, and technical support personnel powering E&amp;TC operations</p>
 </div>
 </section>
-<div class="elem-container">
+<div class="container">
 <div class="internal-page-grid">
 <?php include __DIR__ . '/partials/sidebar.php'; ?>
 <main class="page-article" id="main-content" tabindex="-1">
 <section class="content-card">
 <div class="content-card-header">
 <h2 class="content-card-title"><i class="fa-solid fa-users-cog"></i> Admin &amp; Lab Support Team</h2>
-<span class="content-card-badge">14 Staff Members</span>
 </div>
 <div class="faculty-toolbar-card"><div class="faculty-search-row"><div class="faculty-search-box"><i aria-hidden="true" class="fa-solid fa-magnifying-glass"></i><input class="faculty-search-input" data-filter-input=".staff-filter-item" placeholder="Search admin staff by name, role, qualification..." type="text"/><button aria-label="Clear search" class="faculty-search-clear" type="button"><i class="fa-solid fa-xmark"></i></button></div></div><div class="faculty-results-bar"><div class="faculty-count-text">Showing <strong data-visible-count="">14</strong> of <strong>14</strong> staff members</div><button class="reset-filters-btn" type="button"><i class="fa-solid fa-rotate-left"></i> Reset Filters</button></div></div>
 <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4">

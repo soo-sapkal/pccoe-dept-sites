@@ -26,18 +26,6 @@ $mcaIsActive = static function (array $pages) use ($mcaCurrentPage): bool {
           <i class="fa-solid fa-envelope" aria-hidden="true"></i>
           <a href="mailto:pccoeadmin@gmail.com" title="Email PCCOE Administration">pccoeadmin@gmail.com</a>
         </div>
-        <div class="top-social-group">
-          <a href="https://www.facebook.com/pages/PCCOE/725095680876531" target="_blank" rel="noopener noreferrer"
-            class="top-social-link" title="Facebook" aria-label="PCCOE Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-          <a href="https://www.linkedin.com/company/pccoe-pune?trk=biz-companies-cym" target="_blank" rel="noopener noreferrer"
-            class="top-social-link" title="LinkedIn" aria-label="PCCOE LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-          <a href="https://twitter.com/pccoe_pune" target="_blank" rel="noopener noreferrer" class="top-social-link"
-            title="X (Twitter)" aria-label="PCCOE Twitter"><i class="fa-brands fa-x-twitter"></i></a>
-          <a href="https://www.instagram.com/pccoepune/" target="_blank" rel="noopener noreferrer"
-            class="top-social-link" title="Instagram" aria-label="PCCOE Instagram"><i class="fa-brands fa-instagram"></i></a>
-          <a href="https://www.youtube.com/channel/UCQiPDETOiteTLmAvvPk1WjA" target="_blank" rel="noopener noreferrer"
-            class="top-social-link" title="YouTube" aria-label="PCCOE YouTube"><i class="fa-brands fa-youtube"></i></a>
-        </div>
       </div>
 
       <!-- Fast Institutional Links & Accessibility -->
@@ -95,7 +83,7 @@ $mcaIsActive = static function (array $pages) use ($mcaCurrentPage): bool {
       <!-- Center Identity Text & Accreditation -->
       <div class="brand-text-center">
         <div class="trust-title">PIMPRI CHINCHWAD EDUCATION TRUST's</div>
-        <div class="college-name">PIMPRI CHINCHWAD COLLEGE OF ENGINEERING</div>
+        <h1 class="college-name">PIMPRI CHINCHWAD COLLEGE OF ENGINEERING</h1>
         <h2 class="dept-title-text">
           <span>DEPARTMENT OF <span class="dept-highlight-name">MASTER OF COMPUTER APPLICATION</span></span>
         </h2>
@@ -144,10 +132,17 @@ $mcaIsActive = static function (array $pages) use ($mcaCurrentPage): bool {
 <nav class="site-navigation" role="navigation" aria-label="Main Navigation">
   <div class="container nav-container">
 
-    <!-- Mobile Brand Label (visible <= 992px) -->
-    <a href="index.php" class="mobile-nav-brand">
-      <span>PCCOE MCA</span>
-    </a>
+    <!-- Mobile Quick Menu Strip in Header (visible <= 1199.98px) -->
+    <div class="mobile-quick-menu" aria-label="Quick Mobile Navigation">
+      <a href="index.php" class="mobile-quick-link">Home</a>
+      <a href="about-mca.php" class="mobile-quick-link">About Us</a>
+      <a href="faculty.php" class="mobile-quick-link">Faculty</a>
+      <a href="academics.php" class="mobile-quick-link">Academics</a>
+      <a href="research.php" class="mobile-quick-link">Research</a>
+      <a href="student-development.php" class="mobile-quick-link">Students</a>
+      <a href="pccoe-mca-training-and-placement.php" class="mobile-quick-link">Placement</a>
+      <a href="governance.php" class="mobile-quick-link">Governance</a>
+    </div>
 
     <!-- Navigation Links -->
     <div class="nav-links-wrapper" id="mobileNavDrawer">

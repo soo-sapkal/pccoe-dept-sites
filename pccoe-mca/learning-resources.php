@@ -68,7 +68,6 @@ $ogUrl = 'https://mca.pccoepune.com/learning-resources.php';
         <section class="content-card" id="artificial-intelligence">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-robot"></i> Artificial Intelligence</h2>
-            <span class="content-card-badge">3 Lectures</span>
           </div>
           <div class="mca-video-grid">
             
@@ -106,7 +105,6 @@ $ogUrl = 'https://mca.pccoepune.com/learning-resources.php';
         <section class="content-card" id="cloud-computing">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-cloud"></i> Cloud Computing</h2>
-            <span class="content-card-badge">12 Lectures</span>
           </div>
           <div class="mca-video-grid">
             
@@ -234,7 +232,6 @@ $ogUrl = 'https://mca.pccoepune.com/learning-resources.php';
         <section class="content-card" id="android">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-brands fa-android"></i> Android</h2>
-            <span class="content-card-badge">3 Lectures</span>
           </div>
           <div class="mca-video-grid">
             

@@ -12,13 +12,13 @@ $sidebarSection  = 'academics';
 <body>
 <?php include __DIR__ . '/partials/header.php'; ?>
 <section aria-label="Page Title &amp; Hierarchy" class="page-header-banner">
-<div class="elem-container">
+<div class="container">
 <nav class="breadcrumbs-nav" aria-label="Breadcrumb"><a href="index.php"><i class="fa-solid fa-house-chimney"></i> Home</a> <span class="breadcrumb-sep">/</span> <span>Academics</span> <span class="breadcrumb-sep">/</span> <span class="breadcrumb-current">B.Tech E&amp;TC Engineering</span></nav>
 <h1 class="page-title">B.Tech E&amp;TC Engineering</h1>
 <p class="page-subtitle">Outcome-Based NEP 2020 Curriculum, Academic Coordinators, Result Toppers, 5-Year Result Trends &amp; Industry Co-Teaching</p>
 </div>
 </section>
-<div class="elem-container">
+<div class="container">
 <div class="internal-page-grid">
 <?php include __DIR__ . '/partials/sidebar.php'; ?>
 <main class="page-article" id="main-content" tabindex="-1">

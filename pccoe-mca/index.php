@@ -53,53 +53,6 @@ $ogUrl = 'https://mca.pccoepune.com/';
   </section>
 
   <!-- ========================================================================
-       6. KEY METRICS COUNTER SECTION
-       ======================================================================== -->
-  <section class="container metrics-section my-4" aria-label="MCA Department Key Metrics">
-    <div class="row g-3 metrics-grid">
-      <div class="col-6 col-lg-3">
-        <div class="metric-card accent-red h-100">
-          <div class="metric-icon-box"><i class="fa-solid fa-calendar-check"></i></div>
-          <div>
-            <div class="metric-number" data-target="2007">2007</div>
-            <div class="metric-label">Year of Establishment</div>
-          </div>
-        </div>
-      </div>
-      <div class="col-6 col-lg-3">
-        <div class="metric-card h-100">
-          <div class="metric-icon-box"><i class="fa-solid fa-user-graduate"></i></div>
-          <div>
-            <div class="metric-number" data-target="60">60</div>
-            <div class="metric-label">Annual MCA Intake</div>
-          </div>
-        </div>
-      </div>
-      <div class="col-6 col-lg-3">
-        <div class="metric-card accent-gold h-100">
-          <div class="metric-icon-box"><i class="fa-solid fa-indian-rupee-sign"></i></div>
-          <div>
-            <div class="metric-number" data-target="20" data-prefix="&#8377;" data-suffix=" LPA">&#8377;20 LPA</div>
-            <div class="metric-label">Highest Package (2026 Batch)</div>
-          </div>
-        </div>
-      </div>
-      <div class="col-6 col-lg-3">
-        <div class="metric-card accent-cyan h-100">
-          <div class="metric-icon-box"><i class="fa-solid fa-chart-line"></i></div>
-          <div>
-            <div class="metric-number" data-target="90.57" data-suffix="%">90.57%</div>
-            <div class="metric-label">5-Year Avg. Placement</div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <!-- Preserved Commented Counts Section from source home:
-    500 Our Alumni | 50 Projects | 50 Publications | 50 Recruiters
-    -->
-  </section>
-
-  <!-- ========================================================================
        7. MAIN PORTAL 2-COLUMN GRID (Sidebar + Content Stream)
        ======================================================================== -->
   <div class="container main-layout-grid py-3" id="main-content">
@@ -148,7 +101,6 @@ $ogUrl = 'https://mca.pccoepune.com/';
             <h2 class="block-header-title">
               <i class="fa-solid fa-shapes"></i> Master of Computer Application | At a Glance
             </h2>
-            <span class="block-badge">DTE Code: 6175</span>
           </div>
           <div class="block-body">
             <div class="row g-4 align-items-start">
@@ -244,7 +196,6 @@ $ogUrl = 'https://mca.pccoepune.com/';
             <h2 class="block-header-title">
               <i class="fa-solid fa-comments"></i> Alumni Testimonials
             </h2>
-            <span class="block-badge">Voices of MCA Alumni</span>
           </div>
           <div class="block-body">
             <div class="row g-4">

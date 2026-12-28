@@ -38,7 +38,6 @@ $ogUrl = 'https://mca.pccoepune.com/academics-res3.php';
         <section class="content-card">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-award"></i> FYMCA · Batch 2021-23</h2>
-            <span class="content-card-badge">95% passed</span>
           </div>
           <p><strong>Class size</strong> 69 students</p>
           <div class="bos-table-wrap">
@@ -60,7 +59,6 @@ $ogUrl = 'https://mca.pccoepune.com/academics-res3.php';
         <section class="content-card">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-award"></i> SYMCA · Batch 2021-23</h2>
-            <span class="content-card-badge">97% passed</span>
           </div>
           <p><strong>Class size</strong> 69 students</p>
           <div class="bos-table-wrap">

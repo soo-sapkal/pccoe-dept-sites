@@ -12,13 +12,13 @@ $sidebarSection  = 'phd';
 <body>
 <?php include __DIR__ . '/partials/header.php'; ?>
 <section aria-label="Page Title &amp; Hierarchy" class="page-header-banner">
-<div class="elem-container">
+<div class="container">
 <nav class="breadcrumbs-nav" aria-label="Breadcrumb"><a href="index.php"><i class="fa-solid fa-house-chimney"></i> Home</a> <span class="breadcrumb-sep">/</span> <a href="phd-entc.php">Ph.D. Research Centre</a> <span class="breadcrumb-sep">/</span> <span class="breadcrumb-current">Coursework Details</span></nav>
 <h1 class="page-title">Research Coursework Details</h1>
 <p class="page-subtitle">Essential Academic Calendar &amp; Research Methodology Lecture Plan Documents for Ph.D. Scholars</p>
 </div>
 </section>
-<div class="elem-container">
+<div class="container">
 <div class="internal-page-grid">
 <?php include __DIR__ . '/partials/sidebar.php'; ?>
 <main class="page-article" id="main-content" tabindex="-1">
@@ -34,7 +34,6 @@ $sidebarSection  = 'phd';
       <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div>
       <div class="pdf-info">
         <span class="pdf-title">Academic Calendar of Course Work</span>
-        <span class="pdf-meta">Ph.D. Coursework Document (PDF)</span>
       </div>
     </div>
     <span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true" class="fa-solid fa-arrow-down"></i></span>
@@ -46,7 +45,6 @@ $sidebarSection  = 'phd';
       <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div>
       <div class="pdf-info">
         <span class="pdf-title">Lecture Plan for Research Course work</span>
-        <span class="pdf-meta">Ph.D. Coursework Document (PDF)</span>
       </div>
     </div>
     <span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true" class="fa-solid fa-arrow-down"></i></span>

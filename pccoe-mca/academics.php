@@ -38,7 +38,6 @@ $ogUrl = 'https://mca.pccoepune.com/academics.php';
         <section class="content-card" id="philosophy">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-graduation-cap"></i> Academics at PCCOE MCA</h2>
-            <span class="content-card-badge">Outcome Based Education</span>
           </div>
           <div class="row g-4 align-items-center">
             <div class="col-md-4 text-center">
@@ -74,7 +73,6 @@ $ogUrl = 'https://mca.pccoepune.com/academics.php';
         <section class="content-card" id="academic-links">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-folder-open"></i> Academic Portals, Calendars &amp; Results</h2>
-            <span class="content-card-badge">Quick Access</span>
           </div>
           <div class="row g-2">
             
@@ -187,7 +185,6 @@ $ogUrl = 'https://mca.pccoepune.com/academics.php';
         <section class="content-card" id="academic-gallery">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-images"></i> Academic &amp; Training Glimpses</h2>
-            <span class="content-card-badge">16 Photos</span>
           </div>
           <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
             

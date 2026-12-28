@@ -36,7 +36,6 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
         <section class="content-card">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-book"></i> Batch Wise Syllabus</h2>
-            <span class="content-card-badge">Autonomous Regulations</span>
           </div>
           <ul class="nav mca-tabs" id="syllabusBatchTabs" role="tablist">
             <li class="nav-item" role="presentation"><button class="nav-link active" id="syl-2026-2028-tab" data-bs-toggle="tab" data-bs-target="#syl-2026-2028" type="button" role="tab">Batch 2026-2028</button></li><li class="nav-item" role="presentation"><button class="nav-link" id="syl-2025-2027-tab" data-bs-toggle="tab" data-bs-target="#syl-2025-2027" type="button" role="tab">Batch 2025-2027</button></li><li class="nav-item" role="presentation"><button class="nav-link" id="syl-2024-2026-tab" data-bs-toggle="tab" data-bs-target="#syl-2024-2026" type="button" role="tab">Batch 2024-2026</button></li><li class="nav-item" role="presentation"><button class="nav-link" id="syl-2023-2025-tab" data-bs-toggle="tab" data-bs-target="#syl-2023-2025" type="button" role="tab">Batch 2023-2025</button></li><li class="nav-item" role="presentation"><button class="nav-link" id="syl-2022-2024-tab" data-bs-toggle="tab" data-bs-target="#syl-2022-2024" type="button" role="tab">Batch 2022-2024</button></li><li class="nav-item" role="presentation"><button class="nav-link" id="syl-2021-2023-tab" data-bs-toggle="tab" data-bs-target="#syl-2021-2023" type="button" role="tab">Batch 2021-2023</button></li><li class="nav-item" role="presentation"><button class="nav-link" id="syl-2020-2022-tab" data-bs-toggle="tab" data-bs-target="#syl-2020-2022" type="button" role="tab">Batch 2020-2022</button></li>
@@ -49,7 +48,6 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">FYMCA Syllabus 2026-2027 (Regulations 2026)</span>
-                  <span class="pdf-meta"><i class="fa-regular fa-folder-open"></i> Batch 2026-2028</span>
                 </div>
               </div>
               <div class="pdf-download-btn" title="Download PDF"><i class="fa-solid fa-arrow-down"></i></div>
@@ -61,7 +59,6 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">FYMCA Syllabus 2025-2026 (Regulations 2024, Version 1.0)</span>
-                  <span class="pdf-meta"><i class="fa-regular fa-folder-open"></i> Batch 2025-2027</span>
                 </div>
               </div>
               <div class="pdf-download-btn" title="Download PDF"><i class="fa-solid fa-arrow-down"></i></div>
@@ -74,7 +71,6 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">SYMCA Syllabus 2026-2027 (Regulations 2024)</span>
-                  <span class="pdf-meta"><i class="fa-regular fa-folder-open"></i> Batch 2025-2027</span>
                 </div>
               </div>
               <div class="pdf-download-btn" title="Download PDF"><i class="fa-solid fa-arrow-down"></i></div>
@@ -86,7 +82,6 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">FYMCA Syllabus 2024-2025 (Regulations 2024)</span>
-                  <span class="pdf-meta"><i class="fa-regular fa-folder-open"></i> Batch 2024-2026</span>
                 </div>
               </div>
               <div class="pdf-download-btn" title="Download PDF"><i class="fa-solid fa-arrow-down"></i></div>
@@ -99,7 +94,6 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">SYMCA Syllabus 2025-2026 (Regulations 2024)</span>
-                  <span class="pdf-meta"><i class="fa-regular fa-folder-open"></i> Batch 2024-2026</span>
                 </div>
               </div>
               <div class="pdf-download-btn" title="Download PDF"><i class="fa-solid fa-arrow-down"></i></div>
@@ -111,7 +105,6 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">FYMCA Syllabus 2023-2024</span>
-                  <span class="pdf-meta"><i class="fa-regular fa-folder-open"></i> Batch 2023-2025</span>
                 </div>
               </div>
               <div class="pdf-download-btn" title="Download PDF"><i class="fa-solid fa-arrow-down"></i></div>
@@ -124,7 +117,6 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">SYMCA Syllabus 2024-2025</span>
-                  <span class="pdf-meta"><i class="fa-regular fa-folder-open"></i> Batch 2023-2025</span>
                 </div>
               </div>
               <div class="pdf-download-btn" title="Download PDF"><i class="fa-solid fa-arrow-down"></i></div>
@@ -136,7 +128,6 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">FYMCA Syllabus 2022-2023</span>
-                  <span class="pdf-meta"><i class="fa-regular fa-folder-open"></i> Batch 2022-2024</span>
                 </div>
               </div>
               <div class="pdf-download-btn" title="Download PDF"><i class="fa-solid fa-arrow-down"></i></div>
@@ -149,7 +140,6 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">SYMCA Syllabus 2023-2024</span>
-                  <span class="pdf-meta"><i class="fa-regular fa-folder-open"></i> Batch 2022-2024</span>
                 </div>
               </div>
               <div class="pdf-download-btn" title="Download PDF"><i class="fa-solid fa-arrow-down"></i></div>
@@ -161,7 +151,6 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">FYMCA Syllabus 2021-2022</span>
-                  <span class="pdf-meta"><i class="fa-regular fa-folder-open"></i> Batch 2021-2023</span>
                 </div>
               </div>
               <div class="pdf-download-btn" title="Download PDF"><i class="fa-solid fa-arrow-down"></i></div>
@@ -174,7 +163,6 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">SYMCA Syllabus 2022-2023</span>
-                  <span class="pdf-meta"><i class="fa-regular fa-folder-open"></i> Batch 2021-2023</span>
                 </div>
               </div>
               <div class="pdf-download-btn" title="Download PDF"><i class="fa-solid fa-arrow-down"></i></div>
@@ -186,7 +174,6 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">FYMCA Syllabus 2020-2021</span>
-                  <span class="pdf-meta"><i class="fa-regular fa-folder-open"></i> Batch 2020-2022</span>
                 </div>
               </div>
               <div class="pdf-download-btn" title="Download PDF"><i class="fa-solid fa-arrow-down"></i></div>

@@ -12,20 +12,19 @@ $sidebarSection  = 'student';
 <body>
 <?php include __DIR__ . '/partials/header.php'; ?>
 <section aria-label="Page Title &amp; Hierarchy" class="page-header-banner">
-<div class="elem-container">
+<div class="container">
 <nav class="breadcrumbs-nav" aria-label="Breadcrumb"><a href="index.php"><i class="fa-solid fa-house-chimney"></i> Home</a> <span class="breadcrumb-sep">/</span> <a href="student-development-welfare.php">Student Corner</a> <span class="breadcrumb-sep">/</span> <span class="breadcrumb-current">ETSA</span></nav>
 <h1 class="page-title">ETSA (Electronics &amp; Telecommunication Student Association)</h1>
 <p class="page-subtitle">Student-run departmental association formed in 2008-09 fostering technical, cultural, and leadership skills</p>
 </div>
 </section>
-<div class="elem-container">
+<div class="container">
 <div class="internal-page-grid">
 <?php include __DIR__ . '/partials/sidebar.php'; ?>
 <main class="page-article" id="main-content" tabindex="-1">
 <section class="content-card">
 <div class="content-card-header">
 <h2 class="content-card-title"><i class="fa-solid fa-users-rectangle"></i> E&amp;TC – ETSA</h2>
-<span class="content-card-badge">Formed 2008-09</span>
 </div>
 <div class="row g-4 align-items-center">
 <div class="col-md-3 text-center">
@@ -76,7 +75,6 @@ $sidebarSection  = 'student';
 <section class="content-card">
 <div class="content-card-header">
 <h2 class="content-card-title"><i class="fa-solid fa-people-group"></i> Student Team 2025-26</h2>
-<span class="content-card-badge">25 Office Bearers</span>
 </div>
 <div class="bos-table-wrap table-responsive">
 <table class="bos-table"><caption class="visually-hidden">Student Team 2025-26 (Sr. No., Name, Role in Team)</caption>

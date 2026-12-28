@@ -48,7 +48,6 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
         <section class="content-card" id="philosophy">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-brain"></i> Philosophy</h2>
-            <span class="content-card-badge">R&amp;D Culture</span>
           </div>
           <p class="lead-paragraph mb-0">The academic is well proven when combined with
                                 innovation and research. Students witness research culture in the department. Students
@@ -70,7 +69,6 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
         <section class="content-card" id="paper-publication">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-file-lines"></i> Year Wise Paper Publication</h2>
-            <span class="content-card-badge">2018 – 2025</span>
           </div>
           <ul class="nav mca-tabs" id="paperPubTabs" role="tablist">
             <li class="nav-item" role="presentation"><button class="nav-link active" id="pub-2025-tab" data-bs-toggle="tab" data-bs-target="#pub-2025" type="button" role="tab" aria-selected="true">2025 <span class="badge bg-warning text-dark ms-1">5</span></button></li><li class="nav-item" role="presentation"><button class="nav-link" id="pub-2024-tab" data-bs-toggle="tab" data-bs-target="#pub-2024" type="button" role="tab" aria-selected="false">2024 <span class="badge bg-warning text-dark ms-1">8</span></button></li><li class="nav-item" role="presentation"><button class="nav-link" id="pub-2023-tab" data-bs-toggle="tab" data-bs-target="#pub-2023" type="button" role="tab" aria-selected="false">2023 <span class="badge bg-warning text-dark ms-1">7</span></button></li><li class="nav-item" role="presentation"><button class="nav-link" id="pub-2022-tab" data-bs-toggle="tab" data-bs-target="#pub-2022" type="button" role="tab" aria-selected="false">2022 <span class="badge bg-warning text-dark ms-1">3</span></button></li><li class="nav-item" role="presentation"><button class="nav-link" id="pub-2021-tab" data-bs-toggle="tab" data-bs-target="#pub-2021" type="button" role="tab" aria-selected="false">2021 <span class="badge bg-warning text-dark ms-1">8</span></button></li><li class="nav-item" role="presentation"><button class="nav-link" id="pub-2020-tab" data-bs-toggle="tab" data-bs-target="#pub-2020" type="button" role="tab" aria-selected="false">2020 <span class="badge bg-warning text-dark ms-1">5</span></button></li><li class="nav-item" role="presentation"><button class="nav-link" id="pub-2019-tab" data-bs-toggle="tab" data-bs-target="#pub-2019" type="button" role="tab" aria-selected="false">2019 <span class="badge bg-warning text-dark ms-1">8</span></button></li><li class="nav-item" role="presentation"><button class="nav-link" id="pub-2018-tab" data-bs-toggle="tab" data-bs-target="#pub-2018" type="button" role="tab" aria-selected="false">2018 <span class="badge bg-warning text-dark ms-1">8</span></button></li>
@@ -300,7 +298,6 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
         <section class="content-card" id="book-publication">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-book-open"></i> Book Publication</h2>
-            <span class="content-card-badge">10 Books</span>
           </div>
           <div class="mca-book-grid">
             
@@ -424,7 +421,6 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
         <section class="content-card" id="copyright">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-copyright"></i> Copyrights</h2>
-            <span class="content-card-badge">3 Filed</span>
           </div>
           <ul class="spec-list mb-0">
             <li class="spec-item"><i class="fa-solid fa-copyright text-primary"></i><span>Prof. Anand Jain filed a copyright on "Form Validation using HTML and JavaScript" in
@@ -437,16 +433,6 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
         <section class="content-card" id="patent">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-certificate"></i> Patents</h2>
-            <span class="content-card-badge">6 Patents</span>
-          </div>
-          <div class="mca-table-toolbar">
-            <div class="input-group mca-table-search">
-              <span class="input-group-text bg-white"><i class="fa-solid fa-magnifying-glass text-muted"></i></span>
-              <input type="search" class="form-control" placeholder="Filter patents by inventor or title..."
-                aria-label="Filter Patents"
-                data-table-filter="#patentTable" data-table-count="#patentCount" data-table-empty="#patentEmpty">
-            </div>
-            <span class="table-count-pill" id="patentCount">Showing 6 of 6</span>
           </div>
           <div class="bos-table-wrap">
             <table class="bos-table" id="patentTable">
@@ -467,21 +453,11 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
         <section class="content-card" id="project-head">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-diagram-project"></i> Project Work At Department</h2>
-            <span class="content-card-badge">In-House, Avishkar &amp; Smart City</span>
           </div>
 
           <h3 class="h6 fw-bold text-uppercase mb-3 text-navy-dark">
             Software Project Development (Developed by Department)
           </h3>
-          <div class="mca-table-toolbar">
-            <div class="input-group mca-table-search">
-              <span class="input-group-text bg-white"><i class="fa-solid fa-magnifying-glass text-muted"></i></span>
-              <input type="search" class="form-control" placeholder="Filter software projects..."
-                aria-label="Filter Software Projects"
-                data-table-filter="#swProjectTable" data-table-count="#swCount" data-table-empty="#swEmpty">
-            </div>
-            <span class="table-count-pill" id="swCount">Showing 10 of 10</span>
-          </div>
           <div class="bos-table-wrap mb-4">
             <table class="bos-table" id="swProjectTable">
               <thead>
@@ -611,7 +587,6 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
         <section class="content-card" id="sig">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-users"></i> Special Interest Groups (Data Management)</h2>
-            <span class="content-card-badge">SIG</span>
           </div>
           <p class="lead-paragraph">
             Forming a Special Interest Group (SIG) for 'Data Management' is a great way to encourage faculty and students participation for creativity and learning.

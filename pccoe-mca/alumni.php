@@ -49,7 +49,6 @@ $ogUrl = 'https://mca.pccoepune.com/alumni.php';
           <section class="content-card" id="alumni-meet-2024">
             <div class="content-card-header">
               <h2 class="content-card-title"><i class="fa-solid fa-images"></i> Alumni Meet 2024 Glimpses</h2>
-              <span class="content-card-badge">12 Photos</span>
             </div>
             <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
               <div class="col">
@@ -167,7 +166,6 @@ $ogUrl = 'https://mca.pccoepune.com/alumni.php';
           <section class="content-card" id="alumni-meet-2023">
             <div class="content-card-header">
               <h2 class="content-card-title"><i class="fa-solid fa-images"></i> Alumni Meet 2023 Glimpses</h2>
-              <span class="content-card-badge">16 Photos</span>
             </div>
             <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
               <div class="col">

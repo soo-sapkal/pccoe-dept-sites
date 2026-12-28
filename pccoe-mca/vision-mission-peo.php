@@ -68,7 +68,6 @@ $ogUrl = 'https://mca.pccoepune.com/vision-mission-peo.php';
         <section class="content-card" id="visionMission">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-eye"></i> Vision &amp; Mission</h2>
-            <span class="content-card-badge">Core Philosophy</span>
           </div>
 
           <div class="mb-4">
@@ -113,16 +112,16 @@ $ogUrl = 'https://mca.pccoepune.com/vision-mission-peo.php';
           </div>
         </div>
 
+        <div class="accordion" id="mcaOutcomesAccordion">
         <!-- PEOs -->
-        <section class="collapsible-card open" id="peos">
-          <button class="collapsible-trigger" type="button" aria-expanded="true" aria-controls="peos-body">
-            <div class="collapsible-trigger-content">
-              <h2 class="collapsible-title"><i class="fa-solid fa-tasks"></i> Program Educational Objectives (PEOs)</h2>
-              <span class="content-card-badge">4 Objectives</span>
-            </div>
-            <div class="collapsible-chevron-box"><i class="fa-solid fa-chevron-down"></i></div>
-          </button>
-          <div class="collapsible-body" id="peos-body">
+        <div class="accordion-item" id="peos">
+          <h2 class="accordion-header" id="peosHeading">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#peos-body" aria-expanded="true" aria-controls="peos-body">
+              <i class="fa-solid fa-tasks text-primary me-2"></i> Program Educational Objectives (PEOs)
+            </button>
+          </h2>
+          <div id="peos-body" class="accordion-collapse collapse show" aria-labelledby="peosHeading" data-bs-parent="#mcaOutcomesAccordion">
+            <div class="accordion-body">
             <div class="outcomes-grid">
               
             <div class="outcome-card">
@@ -146,18 +145,17 @@ $ogUrl = 'https://mca.pccoepune.com/vision-mission-peo.php';
             </div>
             </div>
           </div>
-        </section>
+        </div>
 
         <!-- POs -->
-        <section class="collapsible-card open" id="pos">
-          <button class="collapsible-trigger" type="button" aria-expanded="true" aria-controls="pos-body">
-            <div class="collapsible-trigger-content">
-              <h2 class="collapsible-title"><i class="fa-solid fa-graduation-cap"></i> Program Outcomes (POs)</h2>
-              <span class="content-card-badge">12 Outcomes</span>
-            </div>
-            <div class="collapsible-chevron-box"><i class="fa-solid fa-chevron-down"></i></div>
-          </button>
-          <div class="collapsible-body" id="pos-body">
+        <div class="accordion-item" id="pos">
+          <h2 class="accordion-header" id="posHeading">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pos-body" aria-expanded="false" aria-controls="pos-body">
+              <i class="fa-solid fa-graduation-cap text-primary me-2"></i> Program Outcomes (POs)
+            </button>
+          </h2>
+          <div id="pos-body" class="accordion-collapse collapse" aria-labelledby="posHeading" data-bs-parent="#mcaOutcomesAccordion">
+            <div class="accordion-body">
             <p class="fw-bold mb-3 text-navy-dark">Students in the Programme will attain:</p>
             <div class="outcomes-grid">
               
@@ -222,7 +220,8 @@ $ogUrl = 'https://mca.pccoepune.com/vision-mission-peo.php';
             </div>
             </div>
           </div>
-        </section>
+        </div>
+        </div>
 
       </article>
     </div>

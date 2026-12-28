@@ -38,7 +38,6 @@ $ogUrl = 'https://mca.pccoepune.com/academics-res1.php';
         <section class="content-card">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-award"></i> FYMCA · Batch 2024-26</h2>
-            <span class="content-card-badge">95.65% passed</span>
           </div>
           <p><strong>Class size</strong> 69 students</p>
           <div class="bos-table-wrap">
@@ -60,7 +59,6 @@ $ogUrl = 'https://mca.pccoepune.com/academics-res1.php';
         <section class="content-card">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-award"></i> FYMCA · Batch 2023-25</h2>
-            <span class="content-card-badge">85.07% passed</span>
           </div>
           <p><strong>Class size</strong> 67 students</p>
           <div class="bos-table-wrap">
@@ -82,7 +80,6 @@ $ogUrl = 'https://mca.pccoepune.com/academics-res1.php';
         <section class="content-card">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-award"></i> SYMCA · Batch 2023-25</h2>
-            <span class="content-card-badge">98.46% passed</span>
           </div>
           <p><strong>Class size</strong> 65 students</p>
           <div class="bos-table-wrap">

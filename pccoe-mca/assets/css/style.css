@@ -4620,7 +4620,6 @@ a:hover {
 /* Table Harmonization */
 .table {
   --bs-table-bg: transparent;
-  --bs-table-hover-bg: rgba(3, 90, 145, 0.04);
   font-size: 0.9rem;
 }
 
@@ -8598,7 +8597,8 @@ html.nav-drawer-open, html.nav-drawer-open body { overflow: hidden; }
 }
 .sidebar-wrapper { position: static; max-height: none; overflow: visible; }
 .department-resources { display: grid; gap: 1rem; }
-.sidebar-wrapper a[aria-current=page] { color: var(--pccoe-navy); background: #fff4d7; font-weight: 700; }
+.sidebar-wrapper a[aria-current=page] { color: var(--pccoe-navy); background: #fff4d7; font-weight: 700; border-left: 3px solid var(--pccoe-gold-primary); }
+.sidebar-wrapper :is(.sidebar-header, .card-header.bg-info) i { color: var(--pccoe-gold-bright) !important; }
 .footer-counter-wrap { min-height: 24px; }
 .footer-columns-grid { row-gap: 0; }
 .ticker-control {
@@ -8680,3 +8680,84 @@ html.monochrome :focus-visible { outline: 3px solid white; box-shadow: 0 0 0 5px
 .bg-navy-gradient { background: linear-gradient(135deg, var(--pccoe-navy-darkest), var(--pccoe-navy)); color: #fff; }
 .lh-relaxed { line-height: 1.65; }
 .lh-loose { line-height: 1.75; }
+
+
+/* ==========================================================================
+   Cross-Site Parity: Mobile Quick Menu, Hero Caption, Quick Access & Lightbox
+   ========================================================================== */
+.mobile-quick-menu { display: none; }
+@media (max-width: 1199.98px) {
+  .mobile-quick-menu {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    flex: 1 1 auto;
+    min-width: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    padding-right: 6px;
+  }
+  .mobile-quick-menu::-webkit-scrollbar { display: none; }
+  .mobile-quick-link {
+    flex: 0 0 auto;
+    color: rgba(255, 255, 255, 0.94);
+    font-size: 0.74rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    padding: 6px 9px;
+    border-radius: var(--radius-sm);
+    white-space: nowrap;
+  }
+  .mobile-quick-link:hover,
+  .mobile-quick-link:focus-visible {
+    color: var(--pccoe-gold-bright);
+    background: rgba(212, 175, 55, 0.14);
+  }
+}
+
+.hero-caption-overlay {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: clamp(12px, 2vw, 22px) clamp(16px, 3vw, 28px);
+  background: linear-gradient(transparent, rgba(3, 13, 26, 0.86) 40%, rgba(3, 13, 26, 0.96));
+  z-index: 15;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+}
+.hero-caption-text {
+  color: #ffffff;
+  font-family: var(--font-display);
+  font-size: clamp(0.95rem, 1.55vw, 1.35rem);
+  font-weight: 700;
+  line-height: 1.35;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+.pccoe-quick-access-bar {
+  position: fixed; right: 0; top: 50%; transform: translateY(-50%); z-index: 1030;
+  display: flex; flex-direction: column; background: #ffffff;
+  border: 1px solid rgba(7, 56, 96, 0.18); border-right: none;
+  border-radius: 8px 0 0 8px; box-shadow: -3px 4px 14px rgba(4, 15, 29, 0.18); overflow: hidden;
+}
+.quick-access-link {
+  width: 38px; height: 38px; display: flex; align-items: center; justify-content: center;
+  color: #ffffff; font-size: 0.95rem;
+  transition: width var(--transition-fast), filter var(--transition-fast);
+}
+.quick-access-link.facebook { background: #1877f2; }
+.quick-access-link.linkedin { background: #0a66c2; }
+.quick-access-link.twitter { background: #0f172a; }
+.quick-access-link.instagram { background: #e1306c; }
+.quick-access-link.youtube { background: #dc2626; }
+.quick-access-link:hover { color: #ffffff; filter: brightness(1.12); }
+@media (max-width: 575.98px) {
+  .quick-access-link { width: 32px; height: 32px; font-size: 0.82rem; }
+}
+
+#lightboxModal .lightbox-dialog { width: fit-content; max-width: min(94vw, 960px); margin: 0.75rem auto; }
+#lightboxModal #lightboxImage { display: block; width: auto; max-width: 100%; height: auto; max-height: 78vh; }

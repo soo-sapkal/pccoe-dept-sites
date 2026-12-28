@@ -13,7 +13,7 @@ $sidebarSection = 'portal';
 <body>
     <?php include __DIR__ . '/partials/header.php'; ?>
     <section aria-label="Page Title &amp; Hierarchy" class="page-header-banner">
-        <div class="elem-container">
+        <div class="container">
             <nav class="breadcrumbs-nav" aria-label="Breadcrumb"><a href="index.php"><i
                         class="fa-solid fa-house-chimney"></i> Home</a> <span class="breadcrumb-sep">/</span> <span
                     class="breadcrumb-current">Downloads</span></nav>
@@ -22,7 +22,7 @@ $sidebarSection = 'portal';
                 Connect Newsletters</p>
         </div>
     </section>
-    <div class="elem-container">
+    <div class="container">
         <div class="internal-page-grid">
             <?php include __DIR__ . '/partials/sidebar.php'; ?>
             <main class="page-article" id="main-content" tabindex="-1">
@@ -55,7 +55,7 @@ $sidebarSection = 'portal';
                             <div class="pdf-card h-100-left">
                                 <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div>
                                 <div class="pdf-info"><span class="pdf-title">Academic calendar for AY 2025-26 Semester
-                                        1</span><span class="pdf-meta">Academic Document (PDF)</span></div>
+                                        1</span></div>
                             </div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true"
                                     class="fa-solid fa-arrow-down"></i></span>
                         </a>
@@ -66,7 +66,7 @@ $sidebarSection = 'portal';
                             <div class="pdf-card h-100-left">
                                 <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div>
                                 <div class="pdf-info"><span class="pdf-title">Academic calendar for AY
-                                        2025-26</span><span class="pdf-meta">Academic Document (PDF)</span></div>
+                                        2025-26</span></div>
                             </div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true"
                                     class="fa-solid fa-arrow-down"></i></span>
                         </a>
@@ -78,7 +78,7 @@ $sidebarSection = 'portal';
                             <div class="pdf-card h-100-left">
                                 <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div>
                                 <div class="pdf-info"><span class="pdf-title">Academic calendar for AY 2024-25 Sem
-                                        2</span><span class="pdf-meta">Academic Document (PDF)</span></div>
+                                        2</span></div>
                             </div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true"
                                     class="fa-solid fa-arrow-down"></i></span>
                         </a>
@@ -90,7 +90,7 @@ $sidebarSection = 'portal';
                             <div class="pdf-card h-100-left">
                                 <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div>
                                 <div class="pdf-info"><span class="pdf-title">Academic calendar for AY 2024-25 Sem
-                                        1</span><span class="pdf-meta">Academic Document (PDF)</span></div>
+                                        1</span></div>
                             </div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true"
                                     class="fa-solid fa-arrow-down"></i></span>
                         </a>
@@ -102,7 +102,7 @@ $sidebarSection = 'portal';
                             <div class="pdf-card h-100-left">
                                 <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div>
                                 <div class="pdf-info"><span class="pdf-title">Academic calendar for AY
-                                        2023-24</span><span class="pdf-meta">Academic Document (PDF)</span></div>
+                                        2023-24</span></div>
                             </div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true"
                                     class="fa-solid fa-arrow-down"></i></span>
                         </a>
@@ -115,8 +115,7 @@ $sidebarSection = 'portal';
                             <div class="pdf-card h-100-left">
                                 <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div>
                                 <div class="pdf-info"><span class="pdf-title">Academic Calendar for Third Year B.Tech
-                                        (A.Y. 2022-23, Semester-II)</span><span class="pdf-meta">Academic Document
-                                        (PDF)</span></div>
+                                        (A.Y. 2022-23, Semester-II)</span></div>
                             </div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true"
                                     class="fa-solid fa-arrow-down"></i></span>
                         </a>
@@ -129,8 +128,7 @@ $sidebarSection = 'portal';
                             <div class="pdf-card h-100-left">
                                 <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div>
                                 <div class="pdf-info"><span class="pdf-title">Academic calendar for Second Year B.Tech
-                                        (Academic Year 2023-24) Semester-I</span><span class="pdf-meta">Academic
-                                        Document (PDF)</span></div>
+                                        (Academic Year 2023-24) Semester-I</span></div>
                             </div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true"
                                     class="fa-solid fa-arrow-down"></i></span>
                         </a>
@@ -141,7 +139,7 @@ $sidebarSection = 'portal';
                             <div class="pdf-card h-100-left">
                                 <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div>
                                 <div class="pdf-info"><span class="pdf-title">Academic Calendar SY BTech (2022-23)
-                                        Sem-I</span><span class="pdf-meta">Academic Document (PDF)</span></div>
+                                        Sem-I</span></div>
                             </div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true"
                                     class="fa-solid fa-arrow-down"></i></span>
                         </a>
@@ -153,7 +151,7 @@ $sidebarSection = 'portal';
                             <div class="pdf-card h-100-left">
                                 <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div>
                                 <div class="pdf-info"><span class="pdf-title">Academic Calendar TY Btech (2022-23)
-                                        Sem-I</span><span class="pdf-meta">Academic Document (PDF)</span></div>
+                                        Sem-I</span></div>
                             </div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true"
                                     class="fa-solid fa-arrow-down"></i></span>
                         </a>
@@ -165,7 +163,7 @@ $sidebarSection = 'portal';
                             <div class="pdf-card h-100-left">
                                 <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div>
                                 <div class="pdf-info"><span class="pdf-title">Academic Calendar B.E (2022-23)
-                                        Sem-I</span><span class="pdf-meta">Academic Document (PDF)</span></div>
+                                        Sem-I</span></div>
                             </div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true"
                                     class="fa-solid fa-arrow-down"></i></span>
                         </a>
@@ -176,8 +174,7 @@ $sidebarSection = 'portal';
                             target="_blank">
                             <div class="pdf-card h-100-left">
                                 <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div>
-                                <div class="pdf-info"><span class="pdf-title">Ph.D. Course Work Scheme</span><span
-                                        class="pdf-meta">Academic Document (PDF)</span></div>
+                                <div class="pdf-info"><span class="pdf-title">Ph.D. Course Work Scheme</span></div>
                             </div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true"
                                     class="fa-solid fa-arrow-down"></i></span>
                         </a>
@@ -189,7 +186,7 @@ $sidebarSection = 'portal';
                             <div class="pdf-card h-100-left">
                                 <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div>
                                 <div class="pdf-info"><span class="pdf-title">Ph.D. Course work under Faculty of
-                                        Engineering</span><span class="pdf-meta">Academic Document (PDF)</span></div>
+                                        Engineering</span></div>
                             </div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true"
                                     class="fa-solid fa-arrow-down"></i></span>
                         </a>
@@ -206,8 +203,7 @@ $sidebarSection = 'portal';
                                         <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i>
                                         </div>
                                         <div class="pdf-info"><span class="pdf-title">E&amp;Tc Report
-                                                2024-25</span><span class="pdf-meta">Department Annual Report</span>
-                                        </div>
+                                                2024-25</span>                                        </div>
                                     </div><span class="pdf-download-btn" title="Open or download PDF"><i
                                             aria-hidden="true" class="fa-solid fa-arrow-down"></i></span>
                                 </a>
@@ -220,8 +216,7 @@ $sidebarSection = 'portal';
                                         <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i>
                                         </div>
                                         <div class="pdf-info"><span class="pdf-title">E&amp;Tc Report
-                                                2023-24</span><span class="pdf-meta">Department Annual Report</span>
-                                        </div>
+                                                2023-24</span>                                        </div>
                                     </div><span class="pdf-download-btn" title="Open or download PDF"><i
                                             aria-hidden="true" class="fa-solid fa-arrow-down"></i></span>
                                 </a>
@@ -234,8 +229,7 @@ $sidebarSection = 'portal';
                                         <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i>
                                         </div>
                                         <div class="pdf-info"><span class="pdf-title">E&amp;Tc Report
-                                                2022-23</span><span class="pdf-meta">Department Annual Report</span>
-                                        </div>
+                                                2022-23</span>                                        </div>
                                     </div><span class="pdf-download-btn" title="Open or download PDF"><i
                                             aria-hidden="true" class="fa-solid fa-arrow-down"></i></span>
                                 </a>
@@ -248,8 +242,7 @@ $sidebarSection = 'portal';
                                         <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i>
                                         </div>
                                         <div class="pdf-info"><span class="pdf-title">E&amp;Tc Report
-                                                2021-22</span><span class="pdf-meta">Department Annual Report</span>
-                                        </div>
+                                                2021-22</span>                                        </div>
                                     </div><span class="pdf-download-btn" title="Open or download PDF"><i
                                             aria-hidden="true" class="fa-solid fa-arrow-down"></i></span>
                                 </a>
@@ -266,7 +259,7 @@ $sidebarSection = 'portal';
                                         <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i>
                                         </div>
                                         <div class="pdf-info"><span class="pdf-title">ETSA Connect 2025-26 - Vol
-                                                1</span><span class="pdf-meta">ETSA Annual Report (PDF)</span></div>
+                                                1</span></div>
                                     </div><span class="pdf-download-btn" title="Open or download PDF"><i
                                             aria-hidden="true" class="fa-solid fa-arrow-down"></i></span>
                                 </a>
@@ -279,7 +272,7 @@ $sidebarSection = 'portal';
                                         <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i>
                                         </div>
                                         <div class="pdf-info"><span class="pdf-title">ETSA Connect 2024-25 - Vol
-                                                1</span><span class="pdf-meta">ETSA Annual Report (PDF)</span></div>
+                                                1</span></div>
                                     </div><span class="pdf-download-btn" title="Open or download PDF"><i
                                             aria-hidden="true" class="fa-solid fa-arrow-down"></i></span>
                                 </a>
@@ -292,7 +285,7 @@ $sidebarSection = 'portal';
                                         <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i>
                                         </div>
                                         <div class="pdf-info"><span class="pdf-title">ETSA Connect 2024-25 - Vol
-                                                2</span><span class="pdf-meta">ETSA Annual Report (PDF)</span></div>
+                                                2</span></div>
                                     </div><span class="pdf-download-btn" title="Open or download PDF"><i
                                             aria-hidden="true" class="fa-solid fa-arrow-down"></i></span>
                                 </a>
@@ -304,8 +297,7 @@ $sidebarSection = 'portal';
                                     <div class="pdf-card h-100-left">
                                         <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i>
                                         </div>
-                                        <div class="pdf-info"><span class="pdf-title">ETSA Connect 2023-24</span><span
-                                                class="pdf-meta">ETSA Annual Report (PDF)</span></div>
+                                        <div class="pdf-info"><span class="pdf-title">ETSA Connect 2023-24</span></div>
                                     </div><span class="pdf-download-btn" title="Open or download PDF"><i
                                             aria-hidden="true" class="fa-solid fa-arrow-down"></i></span>
                                 </a>
@@ -317,8 +309,7 @@ $sidebarSection = 'portal';
                                     <div class="pdf-card h-100-left">
                                         <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i>
                                         </div>
-                                        <div class="pdf-info"><span class="pdf-title">ETSA Connect 2022-23</span><span
-                                                class="pdf-meta">ETSA Annual Report (PDF)</span></div>
+                                        <div class="pdf-info"><span class="pdf-title">ETSA Connect 2022-23</span></div>
                                     </div><span class="pdf-download-btn" title="Open or download PDF"><i
                                             aria-hidden="true" class="fa-solid fa-arrow-down"></i></span>
                                 </a>
@@ -330,8 +321,7 @@ $sidebarSection = 'portal';
                                     <div class="pdf-card h-100-left">
                                         <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i>
                                         </div>
-                                        <div class="pdf-info"><span class="pdf-title">ETSA Connect 2021-22</span><span
-                                                class="pdf-meta">ETSA Annual Report (PDF)</span></div>
+                                        <div class="pdf-info"><span class="pdf-title">ETSA Connect 2021-22</span></div>
                                     </div><span class="pdf-download-btn" title="Open or download PDF"><i
                                             aria-hidden="true" class="fa-solid fa-arrow-down"></i></span>
                                 </a>

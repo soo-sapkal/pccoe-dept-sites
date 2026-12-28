@@ -37,7 +37,6 @@ $ogUrl = 'https://mca.pccoepune.com/pma-student-chapter.php';
         <section class="content-card">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-handshake"></i> Pune Management Association (PMA) Student Chapter</h2>
-            <span class="content-card-badge">PCCOE MCA | PMA</span>
           </div>
           <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-4">
             <img src="assets/images/pma-logo.webp" alt="PMA Logo" style="max-height: 95px;">
@@ -62,7 +61,6 @@ $ogUrl = 'https://mca.pccoepune.com/pma-student-chapter.php';
         <section class="content-card">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-camera"></i> MoU Signing Glimpses</h2>
-            <span class="content-card-badge">8 Photos</span>
           </div>
           <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3 mb-4">
             
@@ -143,7 +141,6 @@ $ogUrl = 'https://mca.pccoepune.com/pma-student-chapter.php';
         <section class="content-card">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-rocket"></i> PCCOE MCA Department Launches PMA Student Chapter 2025-26</h2>
-            <span class="content-card-badge">16 April 2025</span>
           </div>
           <div class="row g-4">
             <div class="col-lg-7">
@@ -188,7 +185,6 @@ $ogUrl = 'https://mca.pccoepune.com/pma-student-chapter.php';
         <section class="content-card">
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-images"></i> Past glimpses of PMA student chapter</h2>
-            <span class="content-card-badge">6 Photos</span>
           </div>
           <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
             

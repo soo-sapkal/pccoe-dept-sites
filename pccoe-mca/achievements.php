@@ -59,7 +59,7 @@ At IICMR, Nigdi
 <hr/>
 <div>
 <h3 class="content-card-title mb-3 mt-3" id="StudentAchievement2017-2018">Other Noteworthy Achievement:</h3>
-<div class="table-responsive bos-table-wrap mb-4"><table class="bos-table table table-striped table-hover align-middle mb-0">
+<div class="table-responsive bos-table-wrap mb-4"><table class="bos-table table table-striped align-middle mb-0">
 <tbody>
 <tr>
 <td>

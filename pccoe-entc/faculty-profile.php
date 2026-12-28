@@ -12,20 +12,19 @@ $sidebarSection  = 'people';
 <body>
 <?php include __DIR__ . '/partials/header.php'; ?>
 <section aria-label="Page Title &amp; Hierarchy" class="page-header-banner">
-<div class="elem-container">
+<div class="container">
 <nav class="breadcrumbs-nav" aria-label="Breadcrumb"><a href="index.php"><i class="fa-solid fa-house-chimney"></i> Home</a> <span class="breadcrumb-sep">/</span> <span>People</span> <span class="breadcrumb-sep">/</span> <span class="breadcrumb-current">Faculty Profile</span></nav>
 <h1 class="page-title">Faculty Profile</h1>
 <p class="page-subtitle">Meet our 41 dedicated Professors, Associate Professors, and Assistant Professors driving academic &amp; research excellence</p>
 </div>
 </section>
-<div class="elem-container">
+<div class="container">
 <div class="internal-page-grid">
 <?php include __DIR__ . '/partials/sidebar.php'; ?>
 <main class="page-article" id="main-content" tabindex="-1">
 <section class="content-card">
 <div class="content-card-header">
 <h2 class="content-card-title"><i class="fa-solid fa-chalkboard-user"></i> Meet Our Faculty Team</h2>
-<span class="content-card-badge">41 Faculty Members</span>
 </div>
 <div class="faculty-toolbar-card"><div class="faculty-search-row"><div class="faculty-search-box"><i aria-hidden="true" class="fa-solid fa-magnifying-glass"></i><input class="faculty-search-input" data-filter-input=".faculty-filter-item" placeholder="Search by name, area of interest, qualification..." type="text"/><button aria-label="Clear search" class="faculty-search-clear" type="button"><i class="fa-solid fa-xmark"></i></button></div></div><div class="faculty-filter-groups"><div class="filter-group-row"><span class="filter-group-label">Filter by Role:</span><div class="filter-pill-wrap" data-filter-group=".faculty-filter-item"><button class="filter-pill active" data-category-filter="all" type="button">All <span class="pill-count">41</span></button><button class="filter-pill" data-category-filter="senior" type="button">Professors &amp; Deans <span class="pill-count">13</span></button><button class="filter-pill" data-category-filter="associate" type="button">Associate Prof. <span class="pill-count">6</span></button><button class="filter-pill" data-category-filter="assistant" type="button">Assistant Prof. <span class="pill-count">28</span></button></div></div></div><div class="faculty-results-bar"><div class="faculty-count-text">Showing <strong data-visible-count="">41</strong> of <strong>41</strong> faculty members</div><button class="reset-filters-btn" type="button"><i class="fa-solid fa-rotate-left"></i> Reset Filters</button></div></div>
 <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4">

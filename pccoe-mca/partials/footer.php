@@ -122,16 +122,40 @@
   </div>
 </footer>
 
+<!-- Sticky Right-Side Quick Access Bar -->
+<aside class="pccoe-quick-access-bar" aria-label="Quick Access Bar">
+  <a href="https://www.facebook.com/pages/PCCOE/725095680876531" target="_blank" rel="noopener noreferrer"
+    class="quick-access-link facebook" title="Facebook" aria-label="PCCOE Facebook">
+    <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+  </a>
+  <a href="https://www.linkedin.com/company/pccoe-pune?trk=biz-companies-cym" target="_blank"
+    rel="noopener noreferrer" class="quick-access-link linkedin" title="LinkedIn" aria-label="PCCOE LinkedIn">
+    <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+  </a>
+  <a href="https://twitter.com/pccoe_pune" target="_blank" rel="noopener noreferrer"
+    class="quick-access-link twitter" title="X (Twitter)" aria-label="PCCOE Twitter">
+    <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+  </a>
+  <a href="https://www.instagram.com/pccoepune/" target="_blank" rel="noopener noreferrer"
+    class="quick-access-link instagram" title="Instagram" aria-label="PCCOE Instagram">
+    <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+  </a>
+  <a href="https://www.youtube.com/channel/UCQiPDETOiteTLmAvvPk1WjA" target="_blank" rel="noopener noreferrer"
+    class="quick-access-link youtube" title="YouTube" aria-label="PCCOE YouTube">
+    <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+  </a>
+</aside>
+
 <!-- Photo Lightbox Modal (#lightboxModal) -->
 <div class="modal fade" id="lightboxModal" tabindex="-1" aria-labelledby="lightboxCaption" aria-hidden="true">
-  <div class="modal-dialog modal-dialog-centered modal-lg">
-    <div class="modal-content bg-dark text-white border-0">
+  <div class="modal-dialog modal-dialog-centered lightbox-dialog">
+    <div class="modal-content bg-dark text-white border-0 shadow-lg overflow-hidden">
       <div class="modal-header border-secondary py-2 px-3">
-        <h6 class="modal-title small fw-semibold mb-0" id="lightboxCaption">PCCOE MCA Gallery</h6>
-        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        <h6 class="modal-title small fw-semibold text-truncate mb-0" id="lightboxCaption">PCCOE MCA Gallery</h6>
+        <button type="button" class="btn-close btn-close-white flex-shrink-0" data-bs-dismiss="modal" aria-label="Close"></button>
       </div>
       <div class="modal-body p-2 text-center bg-black">
-        <img id="lightboxImage" src="" alt="" class="img-fluid rounded" style="max-height: 75vh; margin: 0 auto;">
+        <img id="lightboxImage" src="" alt="" class="img-fluid rounded mx-auto">
       </div>
     </div>
   </div>
