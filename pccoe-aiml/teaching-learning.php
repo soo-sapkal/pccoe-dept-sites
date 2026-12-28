@@ -117,12 +117,12 @@ $pageKeywords = 'Teaching Learning AI ML, MDM Generative AI, Open Elective AI fo
                 <div class="row g-4 align-items-center">
                   <div class="col-lg-7">
                     <span class="aiml-year-badge mb-2">MDM - Multi Disciplinary Minor</span>
-                    <h3 class="h4 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);">Generative AI</h3>
+                    <h3 class="h4 fw-bold mb-2 text-navy-dark">Generative AI</h3>
                     <p class="text-secondary mb-3">
                       The Department of Computer Science and Engineering (AI and ML) is offering Multi Disciplinary Minor
                       in Generative AI for 5 Semesters and a total of 14 Credits.
                     </p>
-                    <h6 class="fw-bold text-uppercase small mb-2" style="color: var(--pccoe-navy);">Semester Wise Contents</h6>
+                    <h6 class="fw-bold text-uppercase small mb-2 text-primary">Semester Wise Contents</h6>
                     <ul class="program-features mb-0">
                       <li><i class="fa-solid fa-check"></i> SEM 3 : Introduction to Generative AI</li>
                       <li><i class="fa-solid fa-check"></i> SEM 4 : Generative AI Models</li>
@@ -152,13 +152,13 @@ $pageKeywords = 'Teaching Learning AI ML, MDM Generative AI, Open Elective AI fo
                 <div class="row g-4 align-items-center">
                   <div class="col-lg-7">
                     <span class="aiml-year-badge mb-2">Open Elective</span>
-                    <h3 class="h4 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);">AI for Financial Modeling</h3>
+                    <h3 class="h4 fw-bold mb-2 text-navy-dark">AI for Financial Modeling</h3>
                     <p class="text-secondary mb-3">
                       AI for Financial Modeling is designed to equip you with a strong foundation in Financial Basics,
                       Financial Modeling Techniques and Transformative AI Tools shaping the finance industry Today. Course
                       is offered in 3rd Semester for 2 Credits.
                     </p>
-                    <h6 class="fw-bold text-uppercase small mb-2" style="color: var(--pccoe-navy);">Course Contents</h6>
+                    <h6 class="fw-bold text-uppercase small mb-2 text-primary">Course Contents</h6>
                     <ul class="program-features mb-0">
                       <li><i class="fa-solid fa-check"></i> Financial Basics</li>
                       <li><i class="fa-solid fa-check"></i> Financial Modeling and Analysis</li>

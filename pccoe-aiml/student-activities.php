@@ -68,7 +68,7 @@ $pageKeywords = 'student activities, ARTIMAS, AiMSA, GeeksforGeeks chapter, tech
 
           <div class="row g-4 align-items-center">
             <div class="col-lg-7">
-              <p class="mb-3" style="text-align: justify;">
+              <p class="mb-3 text-justify">
                 The students’ association of CSE (AI &amp; ML) Department - <b>PCCOE’s AiMSA</b>
                 along with <b>PCCOE’s GFG Pccoe Student Chapter</b> had organized
                 a flagship event <b>“ARTIMAS 2024”</b> from <b>22nd February to 24th February
@@ -107,7 +107,7 @@ $pageKeywords = 'student activities, ARTIMAS, AiMSA, GeeksforGeeks chapter, tech
 
           <!-- AY 2025-26 -->
           <div class="mb-4">
-            <h3 class="h5 fw-bold text-center mb-3" style="color: var(--pccoe-navy-darkest);">Academic Year 2025 - 26</h3>
+            <h3 class="h5 fw-bold text-center mb-3 text-navy-dark">Academic Year 2025 - 26</h3>
             <div class="fdp-meta-box d-flex flex-wrap align-items-center justify-content-between gap-2">
               <span class="fw-bold">SDW Activities 2025-26 :</span>
               <a class="pdf-pill-btn" href="assets/pdf/sdw-activities-2025-26.pdf" target="_blank" rel="noopener">
@@ -118,19 +118,19 @@ $pageKeywords = 'student activities, ARTIMAS, AiMSA, GeeksforGeeks chapter, tech
 
           <!-- AY 2024-25 -->
           <div class="mb-4">
-            <h3 class="h5 fw-bold text-center mb-3" style="color: var(--pccoe-navy-darkest);">Academic Year 2024 - 25</h3>
+            <h3 class="h5 fw-bold text-center mb-3 text-navy-dark">Academic Year 2024 - 25</h3>
             <div class="accordion bos-accordion" id="actAy2425Accordion"></div>
           </div>
 
           <!-- AY 2023-24 -->
           <div class="mb-4">
-            <h3 class="h5 fw-bold text-center mb-3" style="color: var(--pccoe-navy-darkest);">Academic Year 2023 - 24</h3>
+            <h3 class="h5 fw-bold text-center mb-3 text-navy-dark">Academic Year 2023 - 24</h3>
             <div class="accordion bos-accordion" id="actAy2324Accordion"></div>
           </div>
 
           <!-- AY 2022-23 -->
           <div>
-            <h3 class="h5 fw-bold text-center mb-3" style="color: var(--pccoe-navy-darkest);">Academic Year 2022 - 23</h3>
+            <h3 class="h5 fw-bold text-center mb-3 text-navy-dark">Academic Year 2022 - 23</h3>
             <div class="accordion bos-accordion" id="actAy2223Accordion"></div>
           </div>
 
@@ -177,12 +177,14 @@ $pageKeywords = 'student activities, ARTIMAS, AiMSA, GeeksforGeeks chapter, tech
 
       function renderGallery(imgs, caption) {
         if (!imgs || !imgs.length) return "";
-        return `<div class="aiml-gallery-grid mb-3">` + imgs.map((p, i) => `
-          <figure class="aiml-gallery-card">
+        return `<div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3 mb-3">` + imgs.map((p, i) => `
+          <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
             <img src="${BASE}${p}" alt="${caption} photo ${i + 1}"
               data-lightbox-src="${BASE}${p}"
               data-lightbox-caption="${caption}">
           </figure>
+            </div>
         `).join("") + `</div>`;
       }
 
@@ -191,14 +193,16 @@ $pageKeywords = 'student activities, ARTIMAS, AiMSA, GeeksforGeeks chapter, tech
           <div class="fdp-meta-box mb-3">
             <div class="row g-3 align-items-center">
               <div class="col-md-4 text-center">
-                <figure class="aiml-gallery-card m-0">
+                <div class="col">
+              <figure class="aiml-gallery-card m-0 h-100 mb-0">
                   <img src="${BASE}${ev.img}" alt="${ev.name}"
                     data-lightbox-src="${BASE}${ev.img}"
                     data-lightbox-caption="${ev.name}">
                 </figure>
+            </div>
               </div>
               <div class="col-md-8">
-                <p class="mb-3" style="text-align: justify;">${ev.desc}</p>
+                <p class="mb-3 text-justify">${ev.desc}</p>
                 <div class="row g-2 text-center">
                   <div class="col-4">
                     <div class="p-2 rounded border bg-white h-100 d-flex flex-column justify-content-center">
@@ -309,7 +313,7 @@ $pageKeywords = 'student activities, ARTIMAS, AiMSA, GeeksforGeeks chapter, tech
         "assets/images/AiMSA/ARTIMAS%202024/artimas-sandeep-jain-2024-02.webp",
         "assets/images/AiMSA/ARTIMAS%202024/artimas-sandeep-jain-2024-01.webp"
       ], "ARTIMAS 2024 - Mr. Sandeep Jain") +
-      `<p class="mb-4" style="text-align: justify;">On <b>February 24th 2024 , Mr. Sandeep Jain, Founder and CEO of GeeksforGeeks</b>, shared his journey in building GFG. His inspiring tale of overcoming challenges resonated with attendees. The session ended with an engaging Q&amp;A followed by <b>Price Distribution</b> for the Events Conducted in ARTIMAS.</p>` +
+      `<p class="mb-4 text-justify">On <b>February 24th 2024 , Mr. Sandeep Jain, Founder and CEO of GeeksforGeeks</b>, shared his journey in building GFG. His inspiring tale of overcoming challenges resonated with attendees. The session ended with an engaging Q&amp;A followed by <b>Price Distribution</b> for the Events Conducted in ARTIMAS.</p>` +
       renderSubEvents([
         {
           name: "Hack Matrix",
@@ -560,7 +564,7 @@ $pageKeywords = 'student activities, ARTIMAS, AiMSA, GeeksforGeeks chapter, tech
           const hId = `${prefix}H${idx}`;
           const bId = `${prefix}B${idx}`;
           const isOpen = !!item.open;
-          const inner = item.customHtml || (renderGallery(item.imgs, item.title) + `<p class="mb-0" style="text-align: justify;">${item.body}</p>`);
+          const inner = item.customHtml || (renderGallery(item.imgs, item.title) + `<p class="mb-0 text-justify">${item.body}</p>`);
           return `
             <div class="accordion-item">
               <h4 class="accordion-header" id="${hId}">

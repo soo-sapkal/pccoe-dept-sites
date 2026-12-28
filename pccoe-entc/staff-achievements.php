@@ -219,37 +219,37 @@ Impaired</td>
 <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
 <div class="col">
 <div class="gallery-card" data-lightbox-caption="Faculty Achievement Recognition" data-lightbox-src="assets/images/achievements/faculty-appreciation-shirode-gaadhe.webp">
-<img alt="Faculty Achievement" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/achievements/faculty-appreciation-shirode-gaadhe.webp" style="object-fit: contain; background: #f8fafc;"/>
+<img alt="Faculty Achievement" class="gallery-thumb object-fit-contain bg-light" decoding="async" loading="lazy" src="assets/images/achievements/faculty-appreciation-shirode-gaadhe.webp"/>
 </div>
 </div>
 <div class="col">
 <div class="gallery-card" data-lightbox-caption="Faculty Achievement Recognition" data-lightbox-src="assets/images/achievements/faculty-appreciation-sonal-shirke.webp">
-<img alt="Faculty Achievement" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/achievements/faculty-appreciation-sonal-shirke.webp" style="object-fit: contain; background: #f8fafc;"/>
+<img alt="Faculty Achievement" class="gallery-thumb object-fit-contain bg-light" decoding="async" loading="lazy" src="assets/images/achievements/faculty-appreciation-sonal-shirke.webp"/>
 </div>
 </div>
 <div class="col">
 <div class="gallery-card" data-lightbox-caption="Faculty Achievement Recognition" data-lightbox-src="assets/images/achievements/faculty-appreciation-s-u-bhandari.webp">
-<img alt="Faculty Achievement" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/achievements/faculty-appreciation-s-u-bhandari.webp" style="object-fit: contain; background: #f8fafc;"/>
+<img alt="Faculty Achievement" class="gallery-thumb object-fit-contain bg-light" decoding="async" loading="lazy" src="assets/images/achievements/faculty-appreciation-s-u-bhandari.webp"/>
 </div>
 </div>
 <div class="col">
 <div class="gallery-card" data-lightbox-caption="Faculty Achievement Recognition" data-lightbox-src="assets/images/achievements/faculty-appreciation-varsha-harpale.webp">
-<img alt="Faculty Achievement" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/achievements/faculty-appreciation-varsha-harpale.webp" style="object-fit: contain; background: #f8fafc;"/>
+<img alt="Faculty Achievement" class="gallery-thumb object-fit-contain bg-light" decoding="async" loading="lazy" src="assets/images/achievements/faculty-appreciation-varsha-harpale.webp"/>
 </div>
 </div>
 <div class="col">
 <div class="gallery-card" data-lightbox-caption="Faculty Achievement Recognition" data-lightbox-src="assets/images/achievements/faculty-appreciation-varsha-bendre.webp">
-<img alt="Faculty Achievement" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/achievements/faculty-appreciation-varsha-bendre.webp" style="object-fit: contain; background: #f8fafc;"/>
+<img alt="Faculty Achievement" class="gallery-thumb object-fit-contain bg-light" decoding="async" loading="lazy" src="assets/images/achievements/faculty-appreciation-varsha-bendre.webp"/>
 </div>
 </div>
 <div class="col">
 <div class="gallery-card" data-lightbox-caption="Faculty Achievement Recognition" data-lightbox-src="assets/images/achievements/faculty-appreciation-kishor-kinage.webp">
-<img alt="Faculty Achievement" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/achievements/faculty-appreciation-kishor-kinage.webp" style="object-fit: contain; background: #f8fafc;"/>
+<img alt="Faculty Achievement" class="gallery-thumb object-fit-contain bg-light" decoding="async" loading="lazy" src="assets/images/achievements/faculty-appreciation-kishor-kinage.webp"/>
 </div>
 </div>
 <div class="col">
 <div class="gallery-card" data-lightbox-caption="Faculty Achievement Recognition" data-lightbox-src="assets/images/achievements/faculty-appreciation-varsha-harpale-collage.webp">
-<img alt="Faculty Achievement" class="gallery-thumb" decoding="async" loading="lazy" src="assets/images/achievements/faculty-appreciation-varsha-harpale-collage.webp" style="object-fit: contain; background: #f8fafc;"/>
+<img alt="Faculty Achievement" class="gallery-thumb object-fit-contain bg-light" decoding="async" loading="lazy" src="assets/images/achievements/faculty-appreciation-varsha-harpale-collage.webp"/>
 </div>
 </div></div>
 </section>

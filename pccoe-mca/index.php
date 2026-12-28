@@ -123,7 +123,7 @@ $ogUrl = 'https://mca.pccoepune.com/';
                   <img src="assets/images/faculty-anjana-arakerimath.webp"
                     alt="Dr. Anjana Arakerimath - Head of MCA Department"
                     class="img-fluid rounded-3 shadow-sm mx-auto mb-3" style="max-height: 240px; object-fit: cover;">
-                  <h3 class="h5 fw-bold mb-1" style="color: var(--pccoe-navy-darkest);">Dr. Anjana Arakerimath</h3>
+                  <h3 class="h5 fw-bold mb-1 text-navy-dark">Dr. Anjana Arakerimath</h3>
                   <div class="small fw-semibold text-muted">Head of Department (MCA)</div>
                 </div>
               </div>
@@ -161,7 +161,7 @@ $ogUrl = 'https://mca.pccoepune.com/';
                     
                   <div class="carousel-item active">
                     <div class="mca-gallery-card border-0 rounded-0" data-lightbox-src="assets/images/home-department-at-a-glance.webp" data-lightbox-caption="MCA Department">
-                      <img src="assets/images/home-department-at-a-glance.webp" class="d-block w-100" alt="MCA Department" style="height: 360px; object-fit: cover;">
+                      <img src="assets/images/home-department-at-a-glance.webp" class="d-block w-100 h-360 object-fit-cover" alt="MCA Department">
                     </div>
                     <div class="carousel-caption d-block bg-dark bg-opacity-75 rounded px-3 py-2 mb-2">
                       <h5 class="mb-0 fs-6 fw-bold text-warning">MCA Department</h5>
@@ -169,7 +169,7 @@ $ogUrl = 'https://mca.pccoepune.com/';
                   </div>
                   <div class="carousel-item">
                     <div class="mca-gallery-card border-0 rounded-0" data-lightbox-src="assets/images/home-insperia-state-level-event.webp" data-lightbox-caption="Insperia — State Level Event">
-                      <img src="assets/images/home-insperia-state-level-event.webp" class="d-block w-100" alt="Insperia — State Level Event" style="height: 360px; object-fit: cover;">
+                      <img src="assets/images/home-insperia-state-level-event.webp" class="d-block w-100 h-360 object-fit-cover" alt="Insperia — State Level Event">
                     </div>
                     <div class="carousel-caption d-block bg-dark bg-opacity-75 rounded px-3 py-2 mb-2">
                       <h5 class="mb-0 fs-6 fw-bold text-warning">Insperia — State Level Event</h5>
@@ -177,7 +177,7 @@ $ogUrl = 'https://mca.pccoepune.com/';
                   </div>
                   <div class="carousel-item">
                     <div class="mca-gallery-card border-0 rounded-0" data-lightbox-src="assets/images/home-mca-students.webp" data-lightbox-caption="Our Students">
-                      <img src="assets/images/home-mca-students.webp" class="d-block w-100" alt="Our Students" style="height: 360px; object-fit: cover;">
+                      <img src="assets/images/home-mca-students.webp" class="d-block w-100 h-360 object-fit-cover" alt="Our Students">
                     </div>
                     <div class="carousel-caption d-block bg-dark bg-opacity-75 rounded px-3 py-2 mb-2">
                       <h5 class="mb-0 fs-6 fw-bold text-warning">Our Students</h5>
@@ -185,7 +185,7 @@ $ogUrl = 'https://mca.pccoepune.com/';
                   </div>
                   <div class="carousel-item">
                     <div class="mca-gallery-card border-0 rounded-0" data-lightbox-src="assets/images/home-industry-visit.webp" data-lightbox-caption="Industry Visit">
-                      <img src="assets/images/home-industry-visit.webp" class="d-block w-100" alt="Industry Visit" style="height: 360px; object-fit: cover;">
+                      <img src="assets/images/home-industry-visit.webp" class="d-block w-100 h-360 object-fit-cover" alt="Industry Visit">
                     </div>
                     <div class="carousel-caption d-block bg-dark bg-opacity-75 rounded px-3 py-2 mb-2">
                       <h5 class="mb-0 fs-6 fw-bold text-warning">Industry Visit</h5>
@@ -193,7 +193,7 @@ $ogUrl = 'https://mca.pccoepune.com/';
                   </div>
                   <div class="carousel-item">
                     <div class="mca-gallery-card border-0 rounded-0" data-lightbox-src="assets/images/home-mca-faculty.webp" data-lightbox-caption="Our Staff">
-                      <img src="assets/images/home-mca-faculty.webp" class="d-block w-100" alt="Our Staff" style="height: 360px; object-fit: cover;">
+                      <img src="assets/images/home-mca-faculty.webp" class="d-block w-100 h-360 object-fit-cover" alt="Our Staff">
                     </div>
                     <div class="carousel-caption d-block bg-dark bg-opacity-75 rounded px-3 py-2 mb-2">
                       <h5 class="mb-0 fs-6 fw-bold text-warning">Our Staff</h5>
@@ -201,7 +201,7 @@ $ogUrl = 'https://mca.pccoepune.com/';
                   </div>
                   <div class="carousel-item">
                     <div class="mca-gallery-card border-0 rounded-0" data-lightbox-src="assets/images/home-felicitation-of-achievers.webp" data-lightbox-caption="Felicitation of Achievers">
-                      <img src="assets/images/home-felicitation-of-achievers.webp" class="d-block w-100" alt="Felicitation of Achievers" style="height: 360px; object-fit: cover;">
+                      <img src="assets/images/home-felicitation-of-achievers.webp" class="d-block w-100 h-360 object-fit-cover" alt="Felicitation of Achievers">
                     </div>
                     <div class="carousel-caption d-block bg-dark bg-opacity-75 rounded px-3 py-2 mb-2">
                       <h5 class="mb-0 fs-6 fw-bold text-warning">Felicitation of Achievers</h5>

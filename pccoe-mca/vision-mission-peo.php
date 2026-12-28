@@ -39,7 +39,7 @@ $ogUrl = 'https://mca.pccoepune.com/vision-mission-peo.php';
             <a href="#visionMission" class="metric-card h-100 text-decoration-none">
               <div class="metric-icon-box"><i class="fa-solid fa-paper-plane"></i></div>
               <div>
-                <div class="fw-bold" style="color: var(--pccoe-navy-darkest);">Vision &amp; Mission</div>
+                <div class="fw-bold text-navy-dark">Vision &amp; Mission</div>
                 <div class="small text-muted">Guiding Principles</div>
               </div>
             </a>
@@ -48,7 +48,7 @@ $ogUrl = 'https://mca.pccoepune.com/vision-mission-peo.php';
             <a href="#peos" class="metric-card accent-gold h-100 text-decoration-none">
               <div class="metric-icon-box"><i class="fa-solid fa-list-check"></i></div>
               <div>
-                <div class="fw-bold" style="color: var(--pccoe-navy-darkest);">PEOs (4)</div>
+                <div class="fw-bold text-navy-dark">PEOs (4)</div>
                 <div class="small text-muted">Program Educational Objectives</div>
               </div>
             </a>
@@ -57,7 +57,7 @@ $ogUrl = 'https://mca.pccoepune.com/vision-mission-peo.php';
             <a href="#pos" class="metric-card accent-cyan h-100 text-decoration-none">
               <div class="metric-icon-box"><i class="fa-solid fa-graduation-cap"></i></div>
               <div>
-                <div class="fw-bold" style="color: var(--pccoe-navy-darkest);">POs (12)</div>
+                <div class="fw-bold text-navy-dark">POs (12)</div>
                 <div class="small text-muted">Program Outcomes</div>
               </div>
             </a>
@@ -72,7 +72,7 @@ $ogUrl = 'https://mca.pccoepune.com/vision-mission-peo.php';
           </div>
 
           <div class="mb-4">
-            <h3 class="h6 fw-bold text-uppercase mb-2" style="color: var(--pccoe-navy-darkest);">
+            <h3 class="h6 fw-bold text-uppercase mb-2 text-navy-dark">
               <i class="fa-solid fa-eye text-warning me-2"></i> Vision
             </h3>
             <blockquote style="font-size: 0.98rem; line-height: 1.65; background: #fffbeb; border-left: 4px solid var(--pccoe-gold-primary); padding: 14px 18px; border-radius: 6px; color: var(--pccoe-navy-darkest); margin: 0;">
@@ -81,7 +81,7 @@ $ogUrl = 'https://mca.pccoepune.com/vision-mission-peo.php';
           </div>
 
           <div>
-            <h3 class="h6 fw-bold text-uppercase mb-3" style="color: var(--pccoe-navy-darkest);">
+            <h3 class="h6 fw-bold text-uppercase mb-3 text-navy-dark">
               <i class="fa-solid fa-bullseye text-primary me-2"></i> Mission
             </h3>
             <div class="mission-pillar-list">
@@ -158,7 +158,7 @@ $ogUrl = 'https://mca.pccoepune.com/vision-mission-peo.php';
             <div class="collapsible-chevron-box"><i class="fa-solid fa-chevron-down"></i></div>
           </button>
           <div class="collapsible-body" id="pos-body">
-            <p class="fw-bold mb-3" style="color: var(--pccoe-navy-darkest);">Students in the Programme will attain:</p>
+            <p class="fw-bold mb-3 text-navy-dark">Students in the Programme will attain:</p>
             <div class="outcomes-grid">
               
             <div class="outcome-card">

@@ -69,7 +69,7 @@ $pageKeywords = 'research opportunities, AI research, ML research, faculty profi
               </div>
             </article>
 
-            <div class="profile-message" style="text-align: justify;">
+            <div class="profile-message text-justify">
               <p>
                 In an increasingly technologically driven world, Research is the foundation of any nation&#39;s economic growth.
                 The Department of CSE (AI &amp; ML) is also committed to long-term basic research in frontier areas.

@@ -46,8 +46,8 @@ $sidebarSection  = 'phd';
     </article>
   </div>
   <div class="col-lg-8">
-    <h3 class="h5 fw-bold mb-3" style="color: var(--pccoe-navy);">Ph.D. Research at the Department of E&amp;TC Engineering</h3>
-    <div class="d-flex flex-column gap-3 text-secondary small" style="text-align: justify;">
+    <h3 class="h5 fw-bold mb-3 text-primary">Ph.D. Research at the Department of E&amp;TC Engineering</h3>
+    <div class="d-flex flex-column gap-3 text-secondary small text-justify">
       <p class="mb-0">The Department of Electronics and Telecommunication Engineering at Pimpri Chinchwad College of Engineering (PCCoE) encourages motivated and research-oriented scholars to pursue advanced studies and contribute to solving complex technological challenges. Research is a fundamental component of higher education, and PCCoE actively promotes a strong research culture across its departments and centers.</p>
       <p class="mb-0">The department has a team of experienced faculty members engaged in research across emerging areas such as communication systems, signal processing, VLSI design, embedded systems, Internet of Things (IoT), artificial intelligence, and next-generation wireless technologies. Faculty members integrate research with teaching and guide scholars in developing innovative solutions for real-world engineering problems.</p>
       <p class="mb-0">The Research and Development Centre regularly conducts progress review meetings for Ph.D. scholars and funded research projects. It also provides guidance in research proposal writing, scientific publications, and patent filing. Scholars are supported in disseminating their research outcomes through high-quality journals and international conferences.</p>
@@ -55,7 +55,7 @@ $sidebarSection  = 'phd';
     </div>
 
     <div class="p-3 rounded-3 border bg-light mt-4">
-      <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy);">Highlights of the Ph.D. Programme</h4>
+      <h4 class="h6 fw-bold mb-2 text-primary">Highlights of the Ph.D. Programme</h4>
       <ul class="small text-secondary mb-0 ps-3">
         <li>Experienced domain experts serving as research supervisors</li>
         <li>Dedicated research laboratories in communication, VLSI, embedded systems, and signal processing</li>

@@ -45,15 +45,15 @@ $pageKeywords = 'Dolphin Labs Pune, Applied AI Centre of Excellence, PCCOE AI ML
 
           <div class="row g-4 align-items-center">
             <div class="col-lg-6">
-              <p style="text-align: justify;">
+              <p class="text-justify">
                 Passionate about empowering innovation through cutting-edge embedded solutions. Founded with the vision
                 of making technology accessible, practical, and impactful, we specialize in designing, developing, and
                 implementing embedded systems across diverse industries.
               </p>
               <div class="p-3 rounded mb-3" style="background: var(--pccoe-navy-wash); border-left: 4px solid var(--pccoe-gold-primary);">
-                <div class="fw-bold" style="color: var(--pccoe-navy-darkest);">Centre of Excellence in &ldquo;Applied AI&rdquo;</div>
+                <div class="fw-bold text-navy-dark">Centre of Excellence in &ldquo;Applied AI&rdquo;</div>
               </div>
-              <h3 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);">Association with Dolphin Labs Pvt Ltd, Pune</h3>
+              <h3 class="h6 fw-bold mb-2 text-navy-dark">Association with Dolphin Labs Pvt Ltd, Pune</h3>
               <ul class="mb-0 ps-3">
                 <li class="mb-1">Sponsored &amp; Industry Research Projects</li>
                 <li class="mb-1">Industry Trainings</li>
@@ -69,22 +69,13 @@ $pageKeywords = 'Dolphin Labs Pune, Applied AI Centre of Excellence, PCCOE AI ML
                 aria-label="Dolphin Labs Collaboration Photos">
                 <div class="carousel-inner">
                   <div class="carousel-item active">
-                    <img src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs1.webp" class="d-block w-100"
-                      alt="Dolphin Labs Collaboration 1" style="height: 300px; object-fit: cover;"
-                      data-lightbox-src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs1.webp"
-                      data-lightbox-caption="Dolphin Labs Pvt Ltd Collaboration (1/3)">
+                    <img src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs1.webp" class="d-block w-100 h-300 object-fit-cover" alt="Dolphin Labs Collaboration 1" data-lightbox-src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs1.webp" data-lightbox-caption="Dolphin Labs Pvt Ltd Collaboration (1/3)">
                   </div>
                   <div class="carousel-item">
-                    <img src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs2.webp" class="d-block w-100"
-                      alt="Dolphin Labs Collaboration 2" style="height: 300px; object-fit: cover;"
-                      data-lightbox-src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs2.webp"
-                      data-lightbox-caption="Dolphin Labs Pvt Ltd Collaboration (2/3)">
+                    <img src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs2.webp" class="d-block w-100 h-300 object-fit-cover" alt="Dolphin Labs Collaboration 2" data-lightbox-src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs2.webp" data-lightbox-caption="Dolphin Labs Pvt Ltd Collaboration (2/3)">
                   </div>
                   <div class="carousel-item">
-                    <img src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs3.webp" class="d-block w-100"
-                      alt="Dolphin Labs Collaboration 3" style="height: 300px; object-fit: cover;"
-                      data-lightbox-src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs3.webp"
-                      data-lightbox-caption="Dolphin Labs Pvt Ltd Collaboration (3/3)">
+                    <img src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs3.webp" class="d-block w-100 h-300 object-fit-cover" alt="Dolphin Labs Collaboration 3" data-lightbox-src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs3.webp" data-lightbox-caption="Dolphin Labs Pvt Ltd Collaboration (3/3)">
                   </div>
                 </div>
                 <button class="carousel-control-prev" type="button" data-bs-target="#dolphinCarousel" data-bs-slide="prev">
@@ -108,19 +99,21 @@ $pageKeywords = 'Dolphin Labs Pune, Applied AI Centre of Excellence, PCCOE AI ML
           </div>
 
           <div class="mb-4">
-            <p class="fw-semibold" style="text-align: justify;">
+            <p class="fw-semibold text-justify">
               1. Department of CSE (AI &amp; ML) has successfully organized a One-Week Industry Training Program on
               &ldquo;Robotics&rdquo; for the students of CSE (AI &amp; ML), PCCoE in association with Dolphin Embedded Systems Lab
               Pvt. Ltd., Pune from 18th August 2025 to 23rd August 2025.
             </p>
-            <div class="aiml-gallery-grid">
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
               <?php for ($i = 1; $i <= 5; $i++): ?>
-              <figure class="aiml-gallery-card">
+              <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
                 <img src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs-mou1-<?= $i ?>.webp"
                   alt="Robotics Industry Training Program photo <?= $i ?>"
                   data-lightbox-src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs-mou1-<?= $i ?>.webp"
                   data-lightbox-caption="One-Week Robotics Industry Training (Aug 2025) - Photo <?= $i ?>">
               </figure>
+            </div>
               <?php endfor; ?>
             </div>
           </div>
@@ -128,19 +121,21 @@ $pageKeywords = 'Dolphin Labs Pune, Applied AI Centre of Excellence, PCCOE AI ML
           <hr class="my-4">
 
           <div class="mb-4">
-            <p class="fw-semibold" style="text-align: justify;">
+            <p class="fw-semibold text-justify">
               2. Department of CSE (AI &amp; ML) has successfully organized a One-Week Faculty Development Program on
               &ldquo;Robotics&rdquo; for the Faculties in association with Dolphin Embedded Systems Lab Pvt. Ltd., Pune
               from 9th Feb 2026 to 14th Feb 2026.
             </p>
-            <div class="aiml-gallery-grid">
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
               <?php for ($i = 1; $i <= 5; $i++): ?>
-              <figure class="aiml-gallery-card">
+              <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
                 <img src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs-mou2-<?= $i ?>.webp"
                   alt="Robotics Faculty Development Program photo <?= $i ?>"
                   data-lightbox-src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs-mou2-<?= $i ?>.webp"
                   data-lightbox-caption="One-Week Robotics FDP (Feb 2026) - Photo <?= $i ?>">
               </figure>
+            </div>
               <?php endfor; ?>
             </div>
           </div>

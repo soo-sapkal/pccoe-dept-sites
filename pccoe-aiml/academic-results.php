@@ -45,7 +45,7 @@ $extraHead = '<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>';
 
           <div class="rounded-3 border overflow-hidden shadow-sm bg-white">
             <div class="px-3 py-2 border-bottom" style="background: var(--pccoe-navy-wash);">
-              <span class="fw-semibold small" style="color: var(--pccoe-navy-darkest);">
+              <span class="fw-semibold small text-navy-dark">
                 <i class="fa-solid fa-table-list text-primary me-1" aria-hidden="true"></i> Academic Results Summary (Last 4 Years)
               </span>
             </div>

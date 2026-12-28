@@ -45,12 +45,12 @@ $pageKeywords = 'Quantiphi PCCOE, AI-ML Skill Enhancement Program, NLP co-teachi
 
           <div class="row g-4 align-items-center">
             <div class="col-lg-6">
-              <p style="text-align: justify;">
+              <p class="text-justify">
                 Established an MoU with <strong>Quantiphi Analytics Solution Private Limited</strong> for academic
                 collaboration. On September 26, 2023, we inaugurated the <strong>&ldquo;AI-ML Skill Enhancement Program&rdquo;</strong>
                 in this esteemed partnership.
               </p>
-              <h3 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);">The MoU has two major objectives:</h3>
+              <h3 class="h6 fw-bold mb-2 text-navy-dark">The MoU has two major objectives:</h3>
               <ol class="mb-0 ps-3" style="line-height: 1.75;">
                 <li>Quantiphi-mentored coding club.</li>
                 <li>Quantiphi-driven Elective Courses.</li>
@@ -99,8 +99,8 @@ $pageKeywords = 'Quantiphi PCCOE, AI-ML Skill Enhancement Program, NLP co-teachi
 
           <div class="row g-4 mb-4">
             <div class="col-md-6">
-              <div class="p-4 rounded border h-100" style="background: var(--pccoe-navy-wash); border-color: var(--pccoe-navy-subtle);">
-                <h3 class="h6 fw-bold mb-3" style="color: var(--pccoe-navy-darkest);">
+              <div class="p-4 rounded border h-100 bg-navy-wash">
+                <h3 class="h6 fw-bold mb-3 text-navy-dark">
                   &ldquo;Co-Teaching for Natural Language Processing by Team Quantiphi Analytics Solutions Pvt Ltd&rdquo;
                 </h3>
                 <ul class="list-unstyled small mb-3">
@@ -126,7 +126,7 @@ $pageKeywords = 'Quantiphi PCCOE, AI-ML Skill Enhancement Program, NLP co-teachi
 
             <div class="col-md-6">
               <div class="p-4 rounded border h-100" style="background: #fffbeb; border-color: var(--pccoe-gold-wash);">
-                <h3 class="h6 fw-bold mb-3" style="color: var(--pccoe-navy-darkest);">
+                <h3 class="h6 fw-bold mb-3 text-navy-dark">
                   &ldquo;Co-Teaching for Cloud Computing by Team Quantiphi Analytics Solutions Pvt Ltd&rdquo;
                 </h3>
                 <ul class="list-unstyled small mb-3">
@@ -151,18 +151,22 @@ $pageKeywords = 'Quantiphi PCCOE, AI-ML Skill Enhancement Program, NLP co-teachi
             </div>
           </div>
 
-          <h3 class="h5 fw-bold mb-3" style="color: var(--pccoe-navy-darkest);">Glimpses of Event</h3>
-          <div class="aiml-gallery-grid mb-4">
-            <figure class="aiml-gallery-card">
+          <h3 class="h5 fw-bold mb-3 text-navy-dark">Glimpses of Event</h3>
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3 mb-4">
+            <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
               <img src="assets/images/Industry%20Interaction/Quantiphi/students.webp" alt="Co-Teaching Program Event Photo 1"
                 data-lightbox-src="assets/images/Industry%20Interaction/Quantiphi/students.webp"
                 data-lightbox-caption="Quantiphi Co-Teaching Program - Photo 1">
             </figure>
-            <figure class="aiml-gallery-card">
+            </div>
+            <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
               <img src="assets/images/Industry%20Interaction/Quantiphi/talk.webp" alt="Co-Teaching Program Event Photo 2"
                 data-lightbox-src="assets/images/Industry%20Interaction/Quantiphi/talk.webp"
                 data-lightbox-caption="Quantiphi Co-Teaching Program - Photo 2">
             </figure>
+            </div>
           </div>
 
           <a href="industry-associations.php" class="btn btn-outline-primary btn-sm">

@@ -125,81 +125,81 @@ $sidebarSection  = 'student';
 <div class="tab-pane fade show active" id="ac-2526"><div class="row row-cols-1 row-cols-md-3 g-4">
 <div class="col">
 <article class="glance-card h-100">
-<div class="glance-media-box"><img alt="Pookalam Competition" class="glance-img" data-lightbox-caption="Pookalam Competition" data-lightbox-src="assets/images/art-circle/pookalam-competition.webp" decoding="async" loading="lazy" src="assets/images/art-circle/pookalam-competition.webp" style="cursor: zoom-in;"/></div>
+<div class="glance-media-box"><img alt="Pookalam Competition" class="glance-img img-zoomable" data-lightbox-caption="Pookalam Competition" data-lightbox-src="assets/images/art-circle/pookalam-competition.webp" decoding="async" loading="lazy" src="assets/images/art-circle/pookalam-competition.webp"/></div>
 <div class="glance-content"><h3 class="glance-title">Pookalam Competition</h3><p class="glance-text mb-0">The Pookalam Competition is a rangoli-making contest that combines traditional floral art with modern AI technology. Participants create vibrant designs while exploring how AI can inspire new patterns, colors, and ideas—blending cultural heritage with innovation.</p></div>
 </article>
 </div>
 <div class="col">
 <article class="glance-card h-100">
-<div class="glance-media-box"><img alt="Teachers' Day Celebration" class="glance-img" data-lightbox-caption="Teachers' Day Celebration" data-lightbox-src="assets/images/artcircle/teachers-day-2025-26.webp" decoding="async" loading="lazy" src="assets/images/artcircle/teachers-day-2025-26.webp" style="cursor: zoom-in;"/></div>
+<div class="glance-media-box"><img alt="Teachers' Day Celebration" class="glance-img img-zoomable" data-lightbox-caption="Teachers' Day Celebration" data-lightbox-src="assets/images/artcircle/teachers-day-2025-26.webp" decoding="async" loading="lazy" src="assets/images/artcircle/teachers-day-2025-26.webp"/></div>
 <div class="glance-content"><h3 class="glance-title">Teachers’ Day Celebration</h3><p class="glance-text mb-0">The Teachers’ Day Celebration will be marked with innovative games and fun activities involving the faculty, creating a lively and interactive atmosphere. Alongside this, there will be various performances by both students and teachers, showcasing talent, creativity, and mutual appreciation. The event aims to honor teachers in a joyful way, blending entertainment with heartfelt gratitude</p></div>
 </article>
 </div>
 <div class="col">
 <article class="glance-card h-100">
-<div class="glance-media-box"><img alt="Swartarang 2026" class="glance-img" data-lightbox-caption="Swartarang 2026" data-lightbox-src="assets/images/art-circle/swartarang-2026.webp" decoding="async" loading="lazy" src="assets/images/art-circle/swartarang-2026.webp" style="cursor: zoom-in;"/></div>
+<div class="glance-media-box"><img alt="Swartarang 2026" class="glance-img img-zoomable" data-lightbox-caption="Swartarang 2026" data-lightbox-src="assets/images/art-circle/swartarang-2026.webp" decoding="async" loading="lazy" src="assets/images/art-circle/swartarang-2026.webp"/></div>
 <div class="glance-content"><h3 class="glance-title">Swartarang 2026</h3><p class="glance-text mb-0">Swartarang 2026, conducted under the Art Circle, is a grand cultural festival celebrated over four exciting days. The event brings together creativity, tradition, and entertainment through a variety of themed celebrations. Each day offers something unique—such as Neon Day, filled with vibrant colors and glowing energy; Traditional Day, showcasing cultural attire and heritage; and DJ Night, where music and dance create an electrifying atmosphere. With numerous performances, competitions, and interactive activities, Swartarang becomes more than just a festival—it’s a platform for students to express talent, celebrate diversity, and create unforgettable memories together.</p></div>
 </article>
 </div></div></div>
 <div class="tab-pane fade" id="ac-2425"><div class="row row-cols-1 row-cols-md-3 g-4">
 <div class="col">
 <article class="glance-card h-100">
-<div class="glance-media-box"><img alt="Celebrated Guru Purnima" class="glance-img" data-lightbox-caption="Celebrated Guru Purnima" data-lightbox-src="assets/images/artcircle/guru-purnima-2024.webp" decoding="async" loading="lazy" src="assets/images/artcircle/guru-purnima-2024.webp" style="cursor: zoom-in;"/></div>
+<div class="glance-media-box"><img alt="Celebrated Guru Purnima" class="glance-img img-zoomable" data-lightbox-caption="Celebrated Guru Purnima" data-lightbox-src="assets/images/artcircle/guru-purnima-2024.webp" decoding="async" loading="lazy" src="assets/images/artcircle/guru-purnima-2024.webp"/></div>
 <div class="glance-content"><h3 class="glance-title">Celebrated Guru Purnima</h3><p class="glance-text mb-0">PCCOE EnTC department celebrated Guru Purnima online on July 22, 2024, with a sketch and song expressing gratitude to teachers</p></div>
 </article>
 </div>
 <div class="col">
 <article class="glance-card h-100">
-<div class="glance-media-box"><img alt="Celebrated Teacher's Day" class="glance-img" data-lightbox-caption="Celebrated Teacher's Day" data-lightbox-src="assets/images/art-circle/teachers-day-celebration-2024-25.webp" decoding="async" loading="lazy" src="assets/images/art-circle/teachers-day-celebration-2024-25.webp" style="cursor: zoom-in;"/></div>
+<div class="glance-media-box"><img alt="Celebrated Teacher's Day" class="glance-img img-zoomable" data-lightbox-caption="Celebrated Teacher's Day" data-lightbox-src="assets/images/art-circle/teachers-day-celebration-2024-25.webp" decoding="async" loading="lazy" src="assets/images/art-circle/teachers-day-celebration-2024-25.webp"/></div>
 <div class="glance-content"><h3 class="glance-title">Celebrated Teacher’s Day</h3><p class="glance-text mb-0">Teacher’s Day was celebrated on September 5, 2024, with a flute performance, poem, and skit honoring teachers, expressing gratitude, and promoting unity and respect.</p></div>
 </article>
 </div>
 <div class="col">
 <article class="glance-card h-100">
-<div class="glance-media-box"><img alt="Alumni Meet" class="glance-img" data-lightbox-caption="Alumni Meet" data-lightbox-src="assets/images/art-circle/alumni-meet.webp" decoding="async" loading="lazy" src="assets/images/art-circle/alumni-meet.webp" style="cursor: zoom-in;"/></div>
+<div class="glance-media-box"><img alt="Alumni Meet" class="glance-img img-zoomable" data-lightbox-caption="Alumni Meet" data-lightbox-src="assets/images/art-circle/alumni-meet.webp" decoding="async" loading="lazy" src="assets/images/art-circle/alumni-meet.webp"/></div>
 <div class="glance-content"><h3 class="glance-title">Alumni Meet</h3><p class="glance-text mb-0">An Alumni Meet on October 19, 2024 reunited alumni, students, and faculty, featuring rangoli decorations, dance performances, and shared memories celebrating college bonds</p></div>
 </article>
 </div>
 <div class="col">
 <article class="glance-card h-100">
-<div class="glance-media-box"><img alt="Pookalam Competition during Onam 2024" class="glance-img" data-lightbox-caption="Pookalam Competition during Onam 2024" data-lightbox-src="assets/images/art-circle/pookalam-competition-during-onam-2024.webp" decoding="async" loading="lazy" src="assets/images/art-circle/pookalam-competition-during-onam-2024.webp" style="cursor: zoom-in;"/></div>
+<div class="glance-media-box"><img alt="Pookalam Competition during Onam 2024" class="glance-img img-zoomable" data-lightbox-caption="Pookalam Competition during Onam 2024" data-lightbox-src="assets/images/art-circle/pookalam-competition-during-onam-2024.webp" decoding="async" loading="lazy" src="assets/images/art-circle/pookalam-competition-during-onam-2024.webp"/></div>
 <div class="glance-content"><h3 class="glance-title">Pookalam Competition during Onam 2024</h3><p class="glance-text mb-0">A Pookalam competition during Onam 2024 saw enthusiastic participation. Students created floral rangoli within one hour, judged creations, and winners received prizes and certificates.</p></div>
 </article>
 </div>
 <div class="col">
 <article class="glance-card h-100">
-<div class="glance-media-box"><img alt="Garba Workshop (8 Oct 2024)" class="glance-img" data-lightbox-caption="Garba Workshop (8 Oct 2024)" data-lightbox-src="assets/images/art-circle/garba-workshop-on-october-8-2024.webp" decoding="async" loading="lazy" src="assets/images/art-circle/garba-workshop-on-october-8-2024.webp" style="cursor: zoom-in;"/></div>
+<div class="glance-media-box"><img alt="Garba Workshop (8 Oct 2024)" class="glance-img img-zoomable" data-lightbox-caption="Garba Workshop (8 Oct 2024)" data-lightbox-src="assets/images/art-circle/garba-workshop-on-october-8-2024.webp" decoding="async" loading="lazy" src="assets/images/art-circle/garba-workshop-on-october-8-2024.webp"/></div>
 <div class="glance-content"><h3 class="glance-title">A Garba workshop on October 8, 2024</h3><p class="glance-text mb-0">A Garba workshop on October 8, 2024 guided students in Garba dance steps. With strong participation and positive feedback, the event promoted cultural engagement and unity.</p></div>
 </article>
 </div>
 <div class="col">
 <article class="glance-card h-100">
-<div class="glance-media-box"><img alt="Orphanage Visit (10 Apr 2025)" class="glance-img" data-lightbox-caption="Orphanage Visit (10 Apr 2025)" data-lightbox-src="assets/images/art-circle/art-circle-visited-an-orphanage.webp" decoding="async" loading="lazy" src="assets/images/art-circle/art-circle-visited-an-orphanage.webp" style="cursor: zoom-in;"/></div>
+<div class="glance-media-box"><img alt="Orphanage Visit (10 Apr 2025)" class="glance-img img-zoomable" data-lightbox-caption="Orphanage Visit (10 Apr 2025)" data-lightbox-src="assets/images/art-circle/art-circle-visited-an-orphanage.webp" decoding="async" loading="lazy" src="assets/images/art-circle/art-circle-visited-an-orphanage.webp"/></div>
 <div class="glance-content"><h3 class="glance-title">Art Circle visited an orphanage on April 10, 2025</h3><p class="glance-text mb-0">Art Circle visited an orphanage on April 10, 2025, donating books, interacting with children, and promoting learning, creativity, cultural activities, and community service.</p></div>
 </article>
 </div></div></div>
 <div class="tab-pane fade" id="ac-2324"><div class="row row-cols-1 row-cols-md-2 g-4">
 <div class="col">
 <article class="glance-card h-100">
-<div class="glance-media-box"><img alt="Garba Workshop (13 Oct 2023)" class="glance-img" data-lightbox-caption="Garba Workshop (13 Oct 2023)" data-lightbox-src="assets/images/art-circle/garba-workshop-2023-24.webp" decoding="async" loading="lazy" src="assets/images/art-circle/garba-workshop-2023-24.webp" style="cursor: zoom-in;"/></div>
+<div class="glance-media-box"><img alt="Garba Workshop (13 Oct 2023)" class="glance-img img-zoomable" data-lightbox-caption="Garba Workshop (13 Oct 2023)" data-lightbox-src="assets/images/art-circle/garba-workshop-2023-24.webp" decoding="async" loading="lazy" src="assets/images/art-circle/garba-workshop-2023-24.webp"/></div>
 <div class="glance-content"><h3 class="glance-title">Garba workshop</h3><p class="glance-text mb-0">A Garba workshop on October 13, 2023 taught students Garba dance steps. With strong participation and positive feedback, it promoted cultural engagement.</p></div>
 </article>
 </div>
 <div class="col">
 <article class="glance-card h-100">
-<div class="glance-media-box"><img alt="Hasya Jatra (14 Oct 2023)" class="glance-img" data-lightbox-caption="Hasya Jatra (14 Oct 2023)" data-lightbox-src="assets/images/artcircle/hasya-jatra-2023.webp" decoding="async" loading="lazy" src="assets/images/artcircle/hasya-jatra-2023.webp" style="cursor: zoom-in;"/></div>
+<div class="glance-media-box"><img alt="Hasya Jatra (14 Oct 2023)" class="glance-img img-zoomable" data-lightbox-caption="Hasya Jatra (14 Oct 2023)" data-lightbox-src="assets/images/artcircle/hasya-jatra-2023.webp" decoding="async" loading="lazy" src="assets/images/artcircle/hasya-jatra-2023.webp"/></div>
 <div class="glance-content"><h3 class="glance-title">Hasya Jatra on October 14, 2023</h3><p class="glance-text mb-0">Hasya Jatra on October 14, 2023 featured stand-up comedy, competitions, and performances, entertaining a large audience.</p></div>
 </article>
 </div>
 <div class="col">
 <article class="glance-card h-100">
-<div class="glance-media-box"><img alt="PCCoE Champions Competition" class="glance-img" data-lightbox-caption="PCCoE Champions Competition" data-lightbox-src="assets/images/artcircle/pccoe-champions-competition-2023-24.webp" decoding="async" loading="lazy" src="assets/images/artcircle/pccoe-champions-competition-2023-24.webp" style="cursor: zoom-in;"/></div>
+<div class="glance-media-box"><img alt="PCCoE Champions Competition" class="glance-img img-zoomable" data-lightbox-caption="PCCoE Champions Competition" data-lightbox-src="assets/images/artcircle/pccoe-champions-competition-2023-24.webp" decoding="async" loading="lazy" src="assets/images/artcircle/pccoe-champions-competition-2023-24.webp"/></div>
 <div class="glance-content"><h3 class="glance-title">PCCoE Champions Competition</h3><p class="glance-text mb-0">PCCoE Champions competition featured rangoli, painting, photography, elocution, dance, and quiz events, with Civil Engineering winning overall.</p></div>
 </article>
 </div>
 <div class="col">
 <article class="glance-card h-100">
-<div class="glance-media-box"><img alt="Garba Workshop (17 Oct 2023)" class="glance-img" data-lightbox-caption="Garba Workshop (17 Oct 2023)" data-lightbox-src="assets/images/artcircle/garba-workshop-2023-10-17.webp" decoding="async" loading="lazy" src="assets/images/artcircle/garba-workshop-2023-10-17.webp" style="cursor: zoom-in;"/></div>
+<div class="glance-media-box"><img alt="Garba Workshop (17 Oct 2023)" class="glance-img img-zoomable" data-lightbox-caption="Garba Workshop (17 Oct 2023)" data-lightbox-src="assets/images/artcircle/garba-workshop-2023-10-17.webp" decoding="async" loading="lazy" src="assets/images/artcircle/garba-workshop-2023-10-17.webp"/></div>
 <div class="glance-content"><h3 class="glance-title">Garba workshop on October 17, 2023</h3><p class="glance-text mb-0">A Garba workshop on October 17, 2023 taught Garba dance steps to students and faculty, encouraging cultural engagement, participation, and strengthening unity within the college community.</p></div>
 </article>
 </div></div></div>

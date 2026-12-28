@@ -60,7 +60,7 @@ $pageKeywords = 'industry institute interaction, AI ML internships, industry col
                 <li><i class="fa-solid fa-circle-check"></i> Development of Industry sponsored laboratory</li>
                 <li><i class="fa-solid fa-circle-check"></i> Placements of our graduating students, etc.</li>
               </ul>
-              <p class="mb-0" style="text-align: justify;">
+              <p class="mb-0 text-justify">
                 The MoUs or associations are being established with various Industries to achieve the above-mentioned
                 goals. For that, we keep exploring maximum possible opportunities to strengthen good relations with
                 industry for the sake of our students.

@@ -44,14 +44,14 @@ $pageKeywords = 'Hematite Infotech Pune, PCCOE AI ML MoU, industry training, stu
 
           <div class="row g-4 align-items-center mb-4">
             <div class="col-lg-6">
-              <p style="text-align: justify;">
+              <p class="text-justify">
                 Hematite Infotech Pvt. Ltd, represents the highest level of competence and expertise in delivering
                 technology training along with application development through multiple learning methodologies worldwide.
               </p>
               <div class="p-3 rounded mb-3" style="background: var(--pccoe-navy-wash); border-left: 4px solid var(--pccoe-gold-primary);">
-                <div class="fw-bold" style="color: var(--pccoe-navy-darkest);">MoU is set up for five years from Feb 2026 to July 2031</div>
+                <div class="fw-bold text-navy-dark">MoU is set up for five years from Feb 2026 to July 2031</div>
               </div>
-              <h3 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);">Association Highlights</h3>
+              <h3 class="h6 fw-bold mb-2 text-navy-dark">Association Highlights</h3>
               <ul class="mb-0 ps-3">
                 <li class="mb-1">Industry Research Projects</li>
                 <li class="mb-1">Industry Trainings</li>

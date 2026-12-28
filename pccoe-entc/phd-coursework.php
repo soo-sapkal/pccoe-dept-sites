@@ -27,9 +27,10 @@ $sidebarSection  = 'phd';
 <h2 class="content-card-title"><i class="fa-solid fa-book-open"></i> Research Coursework Details</h2>
 </div>
 <p class="text-secondary mb-4">Access and download the essential documents for the Ph.D. Research Coursework below:</p>
-<div class="pdf-download-grid">
-  <a aria-label="Open PDF: Academic Calendar of Course Work" class="pdf-card pdf-download-card pdf-compact-card" href="assets/pdf/Academic_calendar_coursework.pdf" rel="noopener noreferrer" target="_blank">
-    <div class="pdf-card-left">
+<div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1">
+  <div class="col">
+              <a aria-label="Open PDF: Academic Calendar of Course Work" class="pdf-card h-100 pdf-download-card pdf-compact-card" href="assets/pdf/Academic_calendar_coursework.pdf" rel="noopener noreferrer" target="_blank">
+    <div class="pdf-card h-100-left">
       <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div>
       <div class="pdf-info">
         <span class="pdf-title">Academic Calendar of Course Work</span>
@@ -38,8 +39,10 @@ $sidebarSection  = 'phd';
     </div>
     <span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true" class="fa-solid fa-arrow-down"></i></span>
   </a>
-  <a aria-label="Open PDF: Lecture Plan for Research Course work" class="pdf-card pdf-download-card pdf-compact-card" href="assets/pdf/Lecture%20plan%20RM.pdf" rel="noopener noreferrer" target="_blank">
-    <div class="pdf-card-left">
+            </div>
+  <div class="col">
+              <a aria-label="Open PDF: Lecture Plan for Research Course work" class="pdf-card h-100 pdf-download-card pdf-compact-card" href="assets/pdf/Lecture%20plan%20RM.pdf" rel="noopener noreferrer" target="_blank">
+    <div class="pdf-card h-100-left">
       <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div>
       <div class="pdf-info">
         <span class="pdf-title">Lecture Plan for Research Course work</span>
@@ -48,6 +51,7 @@ $sidebarSection  = 'phd';
     </div>
     <span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true" class="fa-solid fa-arrow-down"></i></span>
   </a>
+            </div>
 </div>
 </section>
 </main>

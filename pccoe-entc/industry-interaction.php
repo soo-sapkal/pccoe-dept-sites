@@ -24,11 +24,11 @@ $sidebarSection  = 'portal';
 <main class="page-article" id="main-content" tabindex="-1">
 <section class="content-card">
 <div class="content-card-header"><h2 class="content-card-title"><i class="fa-solid fa-industry"></i> E&amp;TC - Industry Institute Interaction</h2></div>
-<p class="text-secondary" style="text-align: justify;">Interaction between technical institutions and industry is the need of the hour. This has a strong impact on the engineering curriculum, gives exposure to industrial atmosphere for students and improves placement opportunities. To produce graduates ready for industry, it is necessary to align teaching with industry requirements. PCCoE has built strong rapport with multiple industries across sectors through Industry-Institute Interaction.</p>
-<p class="text-secondary" style="text-align: justify;">The Department of Electronics and Telecommunication received two Centres of Excellence from CoreEL Technologies Pvt. Ltd. (Bangalore) on 13th July 2017 for three years. CoreEL is an authorized training center (Sandeepani VLSI &amp; Embedded Training Center) and supports certified training programs (weekends, summer, evening classes). Students benefit with course/project completion certificates which improve job prospects.</p>
+<p class="text-secondary text-justify">Interaction between technical institutions and industry is the need of the hour. This has a strong impact on the engineering curriculum, gives exposure to industrial atmosphere for students and improves placement opportunities. To produce graduates ready for industry, it is necessary to align teaching with industry requirements. PCCoE has built strong rapport with multiple industries across sectors through Industry-Institute Interaction.</p>
+<p class="text-secondary text-justify">The Department of Electronics and Telecommunication received two Centres of Excellence from CoreEL Technologies Pvt. Ltd. (Bangalore) on 13th July 2017 for three years. CoreEL is an authorized training center (Sandeepani VLSI &amp; Embedded Training Center) and supports certified training programs (weekends, summer, evening classes). Students benefit with course/project completion certificates which improve job prospects.</p>
 <div class="row g-3 mt-2">
-<div class="col-md-6"><div class="p-3 rounded-3 border bg-light"><strong style="color: var(--pccoe-navy);">VLSI and Embedded Systems:</strong> Xilinx - CoreEL FPGA Center of Excellence</div></div>
-<div class="col-md-6"><div class="p-3 rounded-3 border bg-light"><strong style="color: var(--pccoe-navy);">Advanced VLSI and Embedded Lab:</strong> Mentor Graphics - CoreEL VLSI Center of Excellence</div></div>
+<div class="col-md-6"><div class="p-3 rounded-3 border bg-light"><strong class="text-primary">VLSI and Embedded Systems:</strong> Xilinx - CoreEL FPGA Center of Excellence</div></div>
+<div class="col-md-6"><div class="p-3 rounded-3 border bg-light"><strong class="text-primary">Advanced VLSI and Embedded Lab:</strong> Mentor Graphics - CoreEL VLSI Center of Excellence</div></div>
 </div>
 </section>
 <section class="content-card">
@@ -41,7 +41,7 @@ $sidebarSection  = 'portal';
 <span class="mou-num">01</span>
 <div>
 <div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">Xilinx - CoreEL FPGA Center of Excellence (VLSI Design Lab)</div>
-<span class="badge mt-1 partner-badge" style="background: var(--pccoe-gold-soft); color: var(--pccoe-gold-dark);">FPGA &amp; VLSI</span>
+<span class="badge mt-1 partner-badge bg-gold-soft">FPGA &amp; VLSI</span>
 </div>
 </div>
 </div>
@@ -50,7 +50,7 @@ $sidebarSection  = 'portal';
 <span class="mou-num">02</span>
 <div>
 <div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">Mentor Graphics - CoreEL VLSI Center of Excellence</div>
-<span class="badge mt-1 partner-badge" style="background: var(--pccoe-gold-soft); color: var(--pccoe-gold-dark);">EDA &amp; VLSI</span>
+<span class="badge mt-1 partner-badge bg-gold-soft">EDA &amp; VLSI</span>
 </div>
 </div>
 </div>
@@ -59,7 +59,7 @@ $sidebarSection  = 'portal';
 <span class="mou-num">03</span>
 <div>
 <div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">KPIT Technology</div>
-<span class="badge mt-1 partner-badge" style="background: var(--pccoe-gold-soft); color: var(--pccoe-gold-dark);">Automotive</span>
+<span class="badge mt-1 partner-badge bg-gold-soft">Automotive</span>
 </div>
 </div>
 </div>
@@ -68,7 +68,7 @@ $sidebarSection  = 'portal';
 <span class="mou-num">04</span>
 <div>
 <div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">Engikart Labs Pvt. Ltd</div>
-<span class="badge mt-1 partner-badge" style="background: var(--pccoe-gold-soft); color: var(--pccoe-gold-dark);">Embedded &amp; Robotics</span>
+<span class="badge mt-1 partner-badge bg-gold-soft">Embedded &amp; Robotics</span>
 </div>
 </div>
 </div>
@@ -77,7 +77,7 @@ $sidebarSection  = 'portal';
 <span class="mou-num">05</span>
 <div>
 <div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">Eduvance</div>
-<span class="badge mt-1 partner-badge" style="background: var(--pccoe-gold-soft); color: var(--pccoe-gold-dark);">ARM &amp; Microcontrollers</span>
+<span class="badge mt-1 partner-badge bg-gold-soft">ARM &amp; Microcontrollers</span>
 </div>
 </div>
 </div>
@@ -86,7 +86,7 @@ $sidebarSection  = 'portal';
 <span class="mou-num">06</span>
 <div>
 <div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">Mahindra Trucks &amp; Buses Division</div>
-<span class="badge mt-1 partner-badge" style="background: var(--pccoe-gold-soft); color: var(--pccoe-gold-dark);">Automotive R&amp;D</span>
+<span class="badge mt-1 partner-badge bg-gold-soft">Automotive R&amp;D</span>
 </div>
 </div>
 </div>
@@ -95,7 +95,7 @@ $sidebarSection  = 'portal';
 <span class="mou-num">07</span>
 <div>
 <div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">Nayan Electronics</div>
-<span class="badge mt-1 partner-badge" style="background: var(--pccoe-gold-soft); color: var(--pccoe-gold-dark);">Electronics Mfg</span>
+<span class="badge mt-1 partner-badge bg-gold-soft">Electronics Mfg</span>
 </div>
 </div>
 </div>
@@ -104,7 +104,7 @@ $sidebarSection  = 'portal';
 <span class="mou-num">08</span>
 <div>
 <div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">AIC Pinnacle</div>
-<span class="badge mt-1 partner-badge" style="background: var(--pccoe-gold-soft); color: var(--pccoe-gold-dark);">Incubation &amp; Innovation</span>
+<span class="badge mt-1 partner-badge bg-gold-soft">Incubation &amp; Innovation</span>
 </div>
 </div>
 </div>
@@ -113,7 +113,7 @@ $sidebarSection  = 'portal';
 <span class="mou-num">09</span>
 <div>
 <div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">3DPLM</div>
-<span class="badge mt-1 partner-badge" style="background: var(--pccoe-gold-soft); color: var(--pccoe-gold-dark);">PLM &amp; Simulation</span>
+<span class="badge mt-1 partner-badge bg-gold-soft">PLM &amp; Simulation</span>
 </div>
 </div>
 </div>
@@ -122,7 +122,7 @@ $sidebarSection  = 'portal';
 <span class="mou-num">10</span>
 <div>
 <div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">Masstrans Power Electronics</div>
-<span class="badge mt-1 partner-badge" style="background: var(--pccoe-gold-soft); color: var(--pccoe-gold-dark);">Power Electronics</span>
+<span class="badge mt-1 partner-badge bg-gold-soft">Power Electronics</span>
 </div>
 </div>
 </div>
@@ -131,7 +131,7 @@ $sidebarSection  = 'portal';
 <span class="mou-num">11</span>
 <div>
 <div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">Texas Instruments</div>
-<span class="badge mt-1 partner-badge" style="background: var(--pccoe-gold-soft); color: var(--pccoe-gold-dark);">Semiconductors</span>
+<span class="badge mt-1 partner-badge bg-gold-soft">Semiconductors</span>
 </div>
 </div>
 </div>
@@ -140,7 +140,7 @@ $sidebarSection  = 'portal';
 <span class="mou-num">12</span>
 <div>
 <div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">Infosys Campus Connect</div>
-<span class="badge mt-1 partner-badge" style="background: var(--pccoe-gold-soft); color: var(--pccoe-gold-dark);">IT &amp; Software</span>
+<span class="badge mt-1 partner-badge bg-gold-soft">IT &amp; Software</span>
 </div>
 </div>
 </div>
@@ -149,7 +149,7 @@ $sidebarSection  = 'portal';
 <span class="mou-num">13</span>
 <div>
 <div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">B &amp; R Industrial Automation Pvt Ltd.</div>
-<span class="badge mt-1 partner-badge" style="background: var(--pccoe-gold-soft); color: var(--pccoe-gold-dark);">Industrial Automation</span>
+<span class="badge mt-1 partner-badge bg-gold-soft">Industrial Automation</span>
 </div>
 </div>
 </div></div>
@@ -241,7 +241,7 @@ $sidebarSection  = 'portal';
 </table>
 </div>
 <div class="text-center">
-<img alt="Placement statistics" class="img-fluid rounded-3 border shadow-sm" data-lightbox-caption="Average Package (E&amp;TC) In Lakhs per annum" data-lightbox-src="assets/images/industry-placement-statistics.webp" decoding="async" loading="lazy" src="assets/images/industry-placement-statistics.webp" style="cursor: zoom-in;"/>
+<img alt="Placement statistics" class="img-fluid rounded-3 border shadow-sm img-zoomable" data-lightbox-caption="Average Package (E&amp;TC) In Lakhs per annum" data-lightbox-src="assets/images/industry-placement-statistics.webp" decoding="async" loading="lazy" src="assets/images/industry-placement-statistics.webp"/>
 </div>
 </section>
 </main>

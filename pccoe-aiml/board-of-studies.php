@@ -266,9 +266,10 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
             </h2>
           </div>
 
-          <div class="pdf-download-grid">
-            <a class="pdf-card" target="_blank" rel="noopener noreferrer" href="assets/docs/BOS/BoS-MoM-AI%26ML-26-may-2025.pdf">
-              <div class="pdf-card-left">
+          <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1">
+            <div class="col">
+              <a class="pdf-card h-100" target="_blank" rel="noopener noreferrer" href="assets/docs/BOS/BoS-MoM-AI%26ML-26-may-2025.pdf">
+              <div class="pdf-card h-100-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">Minutes of Meeting (Dt. 26 May 2025)</span>
@@ -277,9 +278,11 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
               </div>
               <span class="pdf-download-btn" aria-label="Open PDF"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
             </a>
+            </div>
 
-            <a class="pdf-card" target="_blank" rel="noopener noreferrer" href="assets/docs/BOS/BoS-MoM-AI%26ML-30-novenber-2024.pdf">
-              <div class="pdf-card-left">
+            <div class="col">
+              <a class="pdf-card h-100" target="_blank" rel="noopener noreferrer" href="assets/docs/BOS/BoS-MoM-AI%26ML-30-novenber-2024.pdf">
+              <div class="pdf-card h-100-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">Minutes of Meeting (Dt. 30 November 2024)</span>
@@ -288,9 +291,11 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
               </div>
               <span class="pdf-download-btn" aria-label="Open PDF"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
             </a>
+            </div>
 
-            <a class="pdf-card" target="_blank" rel="noopener noreferrer" href="assets/docs/BOS/BoS-MoM-AI%26ML-7-may-2024.pdf">
-              <div class="pdf-card-left">
+            <div class="col">
+              <a class="pdf-card h-100" target="_blank" rel="noopener noreferrer" href="assets/docs/BOS/BoS-MoM-AI%26ML-7-may-2024.pdf">
+              <div class="pdf-card h-100-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">Minutes of Meeting (Dt. 7 May 2024)</span>
@@ -299,9 +304,11 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
               </div>
               <span class="pdf-download-btn" aria-label="Open PDF"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
             </a>
+            </div>
 
-            <a class="pdf-card" target="_blank" rel="noopener noreferrer" href="assets/docs/BOS/BoS-MoM-AI%26ML-23-may-2023.pdf">
-              <div class="pdf-card-left">
+            <div class="col">
+              <a class="pdf-card h-100" target="_blank" rel="noopener noreferrer" href="assets/docs/BOS/BoS-MoM-AI%26ML-23-may-2023.pdf">
+              <div class="pdf-card h-100-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">Minutes of Meeting (Dt. 23 May 2023)</span>
@@ -310,9 +317,11 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
               </div>
               <span class="pdf-download-btn" aria-label="Open PDF"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
             </a>
+            </div>
 
-            <a class="pdf-card" target="_blank" rel="noopener noreferrer" href="assets/docs/BOS/BoS-MoM-AI%26ML%20%281%29.pdf">
-              <div class="pdf-card-left">
+            <div class="col">
+              <a class="pdf-card h-100" target="_blank" rel="noopener noreferrer" href="assets/docs/BOS/BoS-MoM-AI%26ML%20%281%29.pdf">
+              <div class="pdf-card h-100-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">Minutes of Meeting (Dt. 14 June 2022)</span>
@@ -321,6 +330,7 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
               </div>
               <span class="pdf-download-btn" aria-label="Open PDF"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
             </a>
+            </div>
           </div>
 
           <!-- Preserved commented-out MoM PDFs from source BOS:

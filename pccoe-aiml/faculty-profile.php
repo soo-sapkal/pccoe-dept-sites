@@ -42,15 +42,15 @@ $pageKeywords = 'PCCOE faculty, AI & ML faculty, machine learning researchers, d
             <div class="card shadow-sm border-0 h-100 p-3 text-center d-flex flex-column align-items-center justify-content-center"
               style="background: linear-gradient(135deg, #f0f8ff 0%, #ffffff 100%); border-left: 4px solid var(--pccoe-navy) !important;">
               <i class="fa-solid fa-chalkboard-user fs-3 text-primary mb-2"></i>
-              <h3 class="fw-bold mb-0" style="color: var(--pccoe-navy);">20</h3>
+              <h3 class="fw-bold mb-0 text-primary">20</h3>
               <span class="text-muted small text-uppercase fw-semibold">Faculty Mentors</span>
             </div>
           </div>
           <div class="col">
             <div class="card shadow-sm border-0 h-100 p-3 text-center d-flex flex-column align-items-center justify-content-center"
               style="background: linear-gradient(135deg, #fef3c7 0%, #ffffff 100%); border-left: 4px solid var(--pccoe-gold-primary) !important;">
-              <i class="fa-solid fa-graduation-cap fs-3 mb-2" style="color: var(--pccoe-gold-dark);"></i>
-              <h3 class="fw-bold mb-0" style="color: var(--pccoe-gold-dark);">7</h3>
+              <i class="fa-solid fa-graduation-cap fs-3 mb-2 text-gold-dark"></i>
+              <h3 class="fw-bold mb-0 text-gold-dark">7</h3>
               <span class="text-muted small text-uppercase fw-semibold">Ph.D. Doctorates</span>
             </div>
           </div>

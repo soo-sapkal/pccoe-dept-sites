@@ -92,7 +92,7 @@ $pageKeywords = 'artificial intelligence laboratory, data science lab, embedded 
             </h2>
           </div>
 
-          <div class="aiml-gallery-grid">
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
             <div class="aiml-gallery-card"
               data-lightbox-src="assets/images/Research/Specialized%20Labs/artificial-intelligence-lab.webp"
               data-lightbox-caption="Artificial Intelligence Laboratory">

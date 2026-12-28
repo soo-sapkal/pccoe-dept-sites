@@ -26,7 +26,7 @@ $pageKeywords = $pageTitle;
       </aside>
 
       <article id="article-start" tabindex="-1" class="col-lg-9 col-md-8 page-article">
-<section class="content-card" style="overflow-wrap: anywhere">
+<section class="content-card text-break">
 <div id="maindata">
 <div class="mb-3">
 <div>
@@ -34,7 +34,7 @@ $pageKeywords = $pageTitle;
 <h3 class="content-card-title mb-3 mt-3">
 <b>Staff Satisfaction Survey</b>
 </h3>
-<img alt="" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="" data-lightbox-src="assets/images/staff-satisfaction/staff-satisfaction-index-2023-24-sem-i.webp" decoding="async" loading="lazy" src="assets/images/staff-satisfaction/staff-satisfaction-index-2023-24-sem-i.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="" class="img-fluid rounded-3 my-2 d-block mx-auto img-zoomable mh-420 object-fit-contain" data-lightbox-caption="" data-lightbox-src="assets/images/staff-satisfaction/staff-satisfaction-index-2023-24-sem-i.webp" decoding="async" loading="lazy" src="assets/images/staff-satisfaction/staff-satisfaction-index-2023-24-sem-i.webp"/>
 </div>
 <br/>
 <br/>

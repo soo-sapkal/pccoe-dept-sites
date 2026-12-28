@@ -38,12 +38,12 @@ $sidebarSection  = 'portal';
 </article>
 </div>
 <div class="col-lg-8">
-<h3 class="h5 fw-bold" style="color: var(--pccoe-navy);">About</h3>
-<p class="text-secondary" style="text-align: justify;">The Intellectual Property Rights (IPR) Cell of Pimpri Chinchwad College of Engineering (PCCOE) is a dedicated institutional body established to promote innovation, creativity, and systematic protection of intellectual assets. The Cell facilitates patent filing, copyright and design registration, and supports technology transfer and commercialization initiatives for faculty, researchers, and students. It also conducts awareness programs, workshops, and expert guidance sessions on IP laws, drafting practices, filing procedures, and related legal frameworks.</p>
-<h3 class="h5 fw-bold mt-3" style="color: var(--pccoe-navy);">Preamble</h3>
-<p class="text-secondary" style="text-align: justify;">In alignment with the institute’s vision to strengthen research and innovation, the IPR Cell functions as a structured support system to identify, protect, and commercialize intellectual properties generated within the campus. The Cell ensures proper documentation, legal compliance, and strategic development of intellectual assets while fostering industry collaboration and entrepreneurial outcomes.</p>
-<h3 class="h5 fw-bold mt-3" style="color: var(--pccoe-navy);">Information &amp; Achievements</h3>
-<p class="text-secondary mb-0" style="text-align: justify;">To date, the Cell has facilitated the filing of 101 patents, all of which have been published, and 37 patents have been granted, with the institute as the applicant. In recognition of its outstanding contribution to IP creation and commercialization, PCCOE was honoured with the National Intellectual Property Award by Piyush Goyal, Union Minister for Commerce &amp; Industry, at Bharat Mandapam, New Delhi. The award was presented by the Office of the Controller General of Patents, Designs &amp; Trademarks, acknowledging the institute’s excellence in intellectual property development and commercialization.</p>
+<h3 class="h5 fw-bold text-primary">About</h3>
+<p class="text-secondary text-justify">The Intellectual Property Rights (IPR) Cell of Pimpri Chinchwad College of Engineering (PCCOE) is a dedicated institutional body established to promote innovation, creativity, and systematic protection of intellectual assets. The Cell facilitates patent filing, copyright and design registration, and supports technology transfer and commercialization initiatives for faculty, researchers, and students. It also conducts awareness programs, workshops, and expert guidance sessions on IP laws, drafting practices, filing procedures, and related legal frameworks.</p>
+<h3 class="h5 fw-bold mt-3 text-primary">Preamble</h3>
+<p class="text-secondary text-justify">In alignment with the institute’s vision to strengthen research and innovation, the IPR Cell functions as a structured support system to identify, protect, and commercialize intellectual properties generated within the campus. The Cell ensures proper documentation, legal compliance, and strategic development of intellectual assets while fostering industry collaboration and entrepreneurial outcomes.</p>
+<h3 class="h5 fw-bold mt-3 text-primary">Information &amp; Achievements</h3>
+<p class="text-secondary mb-0 text-justify">To date, the Cell has facilitated the filing of 101 patents, all of which have been published, and 37 patents have been granted, with the institute as the applicant. In recognition of its outstanding contribution to IP creation and commercialization, PCCOE was honoured with the National Intellectual Property Award by Piyush Goyal, Union Minister for Commerce &amp; Industry, at Bharat Mandapam, New Delhi. The award was presented by the Office of the Controller General of Patents, Designs &amp; Trademarks, acknowledging the institute’s excellence in intellectual property development and commercialization.</p>
 </div>
 </div>
 </section>
@@ -51,7 +51,7 @@ $sidebarSection  = 'portal';
 <div class="content-card-header"><h2 class="content-card-title"><i class="fa-solid fa-chart-column"></i> Patent Statistics</h2></div>
 <div class="row g-4">
 <div class="col-12 col-xl-6">
-<h3 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy);">E&amp;TC Department-wise PCCOE Patent</h3>
+<h3 class="h6 fw-bold mb-2 text-primary">E&amp;TC Department-wise PCCOE Patent</h3>
 <div class="bos-table-wrap table-responsive"><table class="bos-table">
 <thead class="table-primary"><tr>
 <th colspan="3">
@@ -151,7 +151,7 @@ $sidebarSection  = 'portal';
 </table></div>
 </div>
 <div class="col-12 col-xl-6">
-<h3 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy);">PCCOE: Patent Statistics</h3>
+<h3 class="h6 fw-bold mb-2 text-primary">PCCOE: Patent Statistics</h3>
 <div class="bos-table-wrap table-responsive"><table class="bos-table">
 <thead class="table-primary"><tr>
 <th colspan="4">

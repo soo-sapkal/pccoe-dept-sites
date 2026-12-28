@@ -47,34 +47,22 @@ $pageKeywords = 'industry expert sessions, PCCOE AI ML, campus to corporate, ver
             aria-label="Industry Expert Session Posters">
             <div class="carousel-inner">
               <div class="carousel-item active">
-                <img class="d-block w-100" alt="" src="assets/images/Industry%20Interaction/Version%20Control/apptitude-dev-placement.webp" data-lightbox-src="assets/images/Industry%20Interaction/Version%20Control/apptitude-dev-placement.webp" style="max-height: 360px; object-fit: contain; background: #0f172a;">
+                <img class="d-block w-100 mh-360 object-fit-contain bg-dark" alt="" src="assets/images/Industry%20Interaction/Version%20Control/apptitude-dev-placement.webp" data-lightbox-src="assets/images/Industry%20Interaction/Version%20Control/apptitude-dev-placement.webp">
               </div>
               <div class="carousel-item">
-                <img class="d-block w-100" alt="" src="assets/images/Industry%20Interaction/Version%20Control/industry-expert-session.webp" data-lightbox-src="assets/images/Industry%20Interaction/Version%20Control/industry-expert-session.webp" style="max-height: 360px; object-fit: contain; background: #0f172a;">
+                <img class="d-block w-100 mh-360 object-fit-contain bg-dark" alt="" src="assets/images/Industry%20Interaction/Version%20Control/industry-expert-session.webp" data-lightbox-src="assets/images/Industry%20Interaction/Version%20Control/industry-expert-session.webp">
               </div>
               <div class="carousel-item">
-                <img class="d-block w-100" alt="" src="assets/images/Industry%20Interaction/Version%20Control/Niraj_session_poster.webp" data-lightbox-src="assets/images/Industry%20Interaction/Version%20Control/Niraj_session_poster.webp" style="max-height: 360px; object-fit: contain; background: #0f172a;">
+                <img class="d-block w-100 mh-360 object-fit-contain bg-dark" alt="" src="assets/images/Industry%20Interaction/Version%20Control/Niraj_session_poster.webp" data-lightbox-src="assets/images/Industry%20Interaction/Version%20Control/Niraj_session_poster.webp">
               </div>
               <div class="carousel-item">
-                <img src="assets/images/Industry%20Interaction/Practical%20Approach/Purba_session_poster.webp"
-                  class="d-block w-100" alt="Campus to Corporate Session Poster"
-                  style="max-height: 360px; object-fit: contain; background: #0f172a;"
-                  data-lightbox-src="assets/images/Industry%20Interaction/Practical%20Approach/Purba_session_poster.webp"
-                  data-lightbox-caption="Practical Approach: Campus to Corporate Session Poster">
+                <img src="assets/images/Industry%20Interaction/Practical%20Approach/Purba_session_poster.webp" class="d-block w-100 mh-360 object-fit-contain bg-dark" alt="Campus to Corporate Session Poster" data-lightbox-src="assets/images/Industry%20Interaction/Practical%20Approach/Purba_session_poster.webp" data-lightbox-caption="Practical Approach: Campus to Corporate Session Poster">
               </div>
               <div class="carousel-item">
-                <img src="assets/images/Industry%20Interaction/Agile%20Development/agile_poster_croped.webp"
-                  class="d-block w-100" alt="Agile Development Session Poster"
-                  style="max-height: 360px; object-fit: contain; background: #0f172a;"
-                  data-lightbox-src="assets/images/Industry%20Interaction/Agile%20Development/agile_poster_croped.webp"
-                  data-lightbox-caption="Agile Development Session Poster">
+                <img src="assets/images/Industry%20Interaction/Agile%20Development/agile_poster_croped.webp" class="d-block w-100 mh-360 object-fit-contain bg-dark" alt="Agile Development Session Poster" data-lightbox-src="assets/images/Industry%20Interaction/Agile%20Development/agile_poster_croped.webp" data-lightbox-caption="Agile Development Session Poster">
               </div>
               <div class="carousel-item">
-                <img src="assets/images/Industry%20Interaction/Object%20detection%20on%20Edge%20devices%20using%20Machine%20Learning/Expert_session.webp"
-                  class="d-block w-100" alt="Object Detection on Edge Devices Session Poster"
-                  style="max-height: 360px; object-fit: contain; background: #0f172a;"
-                  data-lightbox-src="assets/images/Industry%20Interaction/Object%20detection%20on%20Edge%20devices%20using%20Machine%20Learning/Expert_session.webp"
-                  data-lightbox-caption="Object Detection on Edge Devices using ML - Expert Session">
+                <img src="assets/images/Industry%20Interaction/Object%20detection%20on%20Edge%20devices%20using%20Machine%20Learning/Expert_session.webp" class="d-block w-100 mh-360 object-fit-contain bg-dark" alt="Object Detection on Edge Devices Session Poster" data-lightbox-src="assets/images/Industry%20Interaction/Object%20detection%20on%20Edge%20devices%20using%20Machine%20Learning/Expert_session.webp" data-lightbox-caption="Object Detection on Edge Devices using ML - Expert Session">
               </div>
             </div>
             <button class="carousel-control-prev" type="button" data-bs-target="#expertPostersCarousel" data-bs-slide="prev">
@@ -108,15 +96,17 @@ $pageKeywords = 'industry expert sessions, PCCOE AI ML, campus to corporate, ver
                 <div class="accordion-body">
                   <div class="row g-3 align-items-center">
                     <div class="col-md-5">
-                      <figure class="aiml-gallery-card mb-0">
+                      <div class="col">
+              <figure class="aiml-gallery-card mb-0 h-100 mb-0">
                         <img src="assets/images/Industry%20Interaction/Practical%20Approach/apptitude-dev-placement-2024-25.webp"
                           alt="Importance of Aptitude Development for Placements"
                           data-lightbox-src="assets/images/Industry%20Interaction/Practical%20Approach/apptitude-dev-placement-2024-25.webp"
                           data-lightbox-caption="Session on Importance of Aptitude Development for Placements (AY 2024-25)">
                       </figure>
+            </div>
                     </div>
                     <div class="col-md-7">
-                      <p style="text-align: justify;" class="mb-0">
+                      <p class="mb-0 text-justify">
                         An industry guest session on &ldquo;Importance of Aptitude Development for Placements&rdquo; was
                         conducted on Monday, 17th Feb 2025 from 10:30 am to 12:00 pm. The session was delivered by Ms.
                         Purba Saha, Graduate Engineering Trainee, Johnson and Johnson, Aurangabad.
@@ -136,19 +126,21 @@ $pageKeywords = 'industry expert sessions, PCCOE AI ML, campus to corporate, ver
               </h3>
               <div id="expB2" class="accordion-collapse collapse" aria-labelledby="expH2" data-bs-parent="#expertSessionsAccordion">
                 <div class="accordion-body">
-                  <p style="text-align: justify;">
+                  <p class="text-justify">
                     An industry guest session on &ldquo;Personality Development, Soft Skills, Communication Skills&rdquo;
                     was conducted on Saturday, 22nd Feb 2025, from 11:30 am to 1:30 pm. The session was delivered by
                     Mr. Vijay Singh, Sr. Communication Trainer and Purpose Coach, Benefacto Consulting.
                   </p>
-                  <div class="aiml-gallery-grid">
+                  <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
                     <?php for ($i = 1; $i <= 3; $i++): ?>
-                    <figure class="aiml-gallery-card">
+                    <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
                       <img src="assets/images/Industry%20Interaction/Practical%20Approach/dsc-2024-25-0<?= $i ?>.webp"
                         alt="Personality Development Session Photo <?= $i ?>"
                         data-lightbox-src="assets/images/Industry%20Interaction/Practical%20Approach/dsc-2024-25-0<?= $i ?>.webp"
                         data-lightbox-caption="Personality Development &amp; Soft Skills Session (Feb 2025) - Photo <?= $i ?>">
                     </figure>
+            </div>
                     <?php endfor; ?>
                   </div>
                 </div>
@@ -166,15 +158,17 @@ $pageKeywords = 'industry expert sessions, PCCOE AI ML, campus to corporate, ver
                 <div class="accordion-body">
                   <div class="row g-3 align-items-center">
                     <div class="col-md-5">
-                      <figure class="aiml-gallery-card mb-0">
+                      <div class="col">
+              <figure class="aiml-gallery-card mb-0 h-100 mb-0">
                         <img src="assets/images/Industry%20Interaction/Practical%20Approach/IMG-20230914-WA0029.webp"
                           alt="Practical Approach: Campus To Corporate"
                           data-lightbox-src="assets/images/Industry%20Interaction/Practical%20Approach/IMG-20230914-WA0029.webp"
                           data-lightbox-caption="Practical Approach: Campus To Corporate (14th Sep 2023)">
                       </figure>
+            </div>
                     </div>
                     <div class="col-md-7">
-                      <p style="text-align: justify;" class="mb-0">
+                      <p class="mb-0 text-justify">
                         An industry guest session on <strong>&ldquo;Practical Approach : Campus To Corporate&rdquo;</strong>
                         was conducted on Thursday, 14th Sep 2023 from 11:15 am to 12:45 pm. The session was delivered by
                         Ms. Purba Saha, Graduate Engineering Trainee, Johnson and Johnson, Aurangabad.
@@ -196,15 +190,17 @@ $pageKeywords = 'industry expert sessions, PCCOE AI ML, campus to corporate, ver
                 <div class="accordion-body">
                   <div class="row g-3 align-items-center">
                     <div class="col-md-5">
-                      <figure class="aiml-gallery-card mb-0">
+                      <div class="col">
+              <figure class="aiml-gallery-card mb-0 h-100 mb-0">
                         <img src="assets/images/Industry%20Interaction/Version%20Control/IMG-20230912-WA0014.webp"
                           alt="Version Control System in Project Development"
                           data-lightbox-src="assets/images/Industry%20Interaction/Version%20Control/IMG-20230912-WA0014.webp"
                           data-lightbox-caption="Version Control System in Project Development (12th Sep 2023)">
                       </figure>
+            </div>
                     </div>
                     <div class="col-md-7">
-                      <p style="text-align: justify;" class="mb-0">
+                      <p class="mb-0 text-justify">
                         An industry guest session on <strong>&ldquo;Version Control System in Project Development&rdquo;</strong>
                         was conducted on Tuesday, 12th Sep 2023 from 3 pm to 4 pm. The session was delivered by Mr. Niraj
                         Garudkar, Senior Associate Product Developer, BMC Software, Pune.
@@ -224,19 +220,21 @@ $pageKeywords = 'industry expert sessions, PCCOE AI ML, campus to corporate, ver
               </h3>
               <div id="expB5" class="accordion-collapse collapse" aria-labelledby="expH5" data-bs-parent="#expertSessionsAccordion">
                 <div class="accordion-body">
-                  <p style="text-align: justify;">
+                  <p class="text-justify">
                     An industry guest session on &ldquo;Applications of NoSQL databases in Social Media&rdquo; was
                     conducted on Thursday, 18th May 2023 from 10 am to 12 pm. The session was delivered by Mr. Shubham
                     Londhe, Sr. Software Data Engineer at Vamstar (UK).
                   </p>
-                  <div class="aiml-gallery-grid">
+                  <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
                     <?php foreach (['IMG_1433.webp', 'IMG_1448.webp', 'IMG_1442.webp'] as $idx => $img): ?>
-                    <figure class="aiml-gallery-card">
+                    <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
                       <img src="assets/images/Industry%20Interaction/Applications%20of%20%20NoSQL%20databases%20in%20Social%20Media/<?= $img ?>"
                         alt="NoSQL Databases Session Photo <?= $idx + 1 ?>"
                         data-lightbox-src="assets/images/Industry%20Interaction/Applications%20of%20%20NoSQL%20databases%20in%20Social%20Media/<?= $img ?>"
                         data-lightbox-caption="Applications of NoSQL Databases in Social Media - Photo <?= $idx + 1 ?>">
                     </figure>
+            </div>
                     <?php endforeach; ?>
                   </div>
                 </div>
@@ -252,21 +250,23 @@ $pageKeywords = 'industry expert sessions, PCCOE AI ML, campus to corporate, ver
               </h3>
               <div id="expB6" class="accordion-collapse collapse" aria-labelledby="expH6" data-bs-parent="#expertSessionsAccordion">
                 <div class="accordion-body">
-                  <p style="text-align: justify;">
+                  <p class="text-justify">
                     An Industry expert session was conducted on &ldquo;Object detection on Edge devices using Machine
                     Learning&rdquo; for our SYBTech students. The demonstration of real-time work at Industry on edge
                     AI-powered object detection was given by Computer Vision and Machine Learning Engineers &ndash; Mr. Sujit
                     Nalawade and Mr. Atharva Pawar from Adagrad AI, Pune. Session was conducted on 31st May 2023 from
                     10 am to 1 pm.
                   </p>
-                  <div class="aiml-gallery-grid">
+                  <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
                     <?php for ($i = 1; $i <= 3; $i++): ?>
-                    <figure class="aiml-gallery-card">
+                    <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
                       <img src="assets/images/Industry%20Interaction/Object%20detection%20on%20Edge%20devices%20using%20Machine%20Learning/photo<?= $i ?>.webp"
                         alt="Edge ML Object Detection Photo <?= $i ?>"
                         data-lightbox-src="assets/images/Industry%20Interaction/Object%20detection%20on%20Edge%20devices%20using%20Machine%20Learning/photo<?= $i ?>.webp"
                         data-lightbox-caption="Object Detection on Edge Devices using ML - Photo <?= $i ?>">
                     </figure>
+            </div>
                     <?php endfor; ?>
                   </div>
                 </div>
@@ -282,19 +282,21 @@ $pageKeywords = 'industry expert sessions, PCCOE AI ML, campus to corporate, ver
               </h3>
               <div id="expB7" class="accordion-collapse collapse" aria-labelledby="expH7" data-bs-parent="#expertSessionsAccordion">
                 <div class="accordion-body">
-                  <p style="text-align: justify;">
+                  <p class="text-justify">
                     An industry guest session on &ldquo;Agile Development&rdquo; was conducted on Saturday, 8 April 2023
                     from 9:30 am to 11:30 am. The session was delivered by Mr. Pankaj Bharambe, Delivery Module Lead at
                     Mphasis Ltd.
                   </p>
-                  <div class="aiml-gallery-grid">
+                  <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
                     <?php foreach (['1686543783099.webp', '1686543783119.webp', '1686543783131.webp'] as $idx => $img): ?>
-                    <figure class="aiml-gallery-card">
+                    <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
                       <img src="assets/images/Industry%20Interaction/Agile%20Development/<?= $img ?>"
                         alt="Agile Development Session Photo <?= $idx + 1 ?>"
                         data-lightbox-src="assets/images/Industry%20Interaction/Agile%20Development/<?= $img ?>"
                         data-lightbox-caption="Agile Development Session - Photo <?= $idx + 1 ?>">
                     </figure>
+            </div>
                     <?php endforeach; ?>
                   </div>
                 </div>

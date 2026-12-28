@@ -46,8 +46,8 @@ $pageKeywords = 'industry training, full stack development, salesforce cloud tra
 
           <div class="row g-4 align-items-center mb-4">
             <div class="col-md-8">
-              <h3 class="h4 fw-bold mb-1" style="color: var(--pccoe-navy-darkest);">&quot;Full Stack Development&quot;</h3>
-              <p class="fw-semibold mb-2" style="color: var(--pccoe-navy);">
+              <h3 class="h4 fw-bold mb-1 text-navy-dark">&quot;Full Stack Development&quot;</h3>
+              <p class="fw-semibold mb-2 text-primary">
                 under Quantiphi Mentored Coding Club Activity by Team Quantiphi Analytics Solutions Pvt. Ltd.
               </p>
               <span class="aiml-year-badge mb-3">Duration: 3 Weeks (3rd June to 21st June 2024)</span>
@@ -63,7 +63,7 @@ $pageKeywords = 'industry training, full stack development, salesforce cloud tra
           </div>
 
           <div class="fdp-meta-box mb-4">
-            <h4 class="h6 fw-bold text-uppercase mb-3" style="color: var(--pccoe-navy-darkest);">
+            <h4 class="h6 fw-bold text-uppercase mb-3 text-navy-dark">
               <i class="fa-solid fa-users-gear me-1"></i> Subject Matter Experts
             </h4>
             <div class="row row-cols-1 row-cols-md-2 g-2 small">
@@ -83,7 +83,7 @@ $pageKeywords = 'industry training, full stack development, salesforce cloud tra
             </div>
           </div>
 
-          <div class="aiml-gallery-grid">
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
             <div class="aiml-gallery-card"
               data-lightbox-src="assets/images/Teaching%20Learning/full-stack-week-1.webp"
               data-lightbox-caption="Full Stack Development Summer Training - Week 1">
@@ -125,7 +125,7 @@ $pageKeywords = 'industry training, full stack development, salesforce cloud tra
           <!-- Preserved comment from source: Summer Term Training for Second Year B. Tech. -->
           <div class="row g-4 align-items-center mb-4">
             <div class="col-md-8">
-              <p class="fw-semibold mb-2" style="color: var(--pccoe-navy);">
+              <p class="fw-semibold mb-2 text-primary">
                 by Mr. Rajesh Lomte, Assistant Professor (Certfied in Salesforce),CSE(AI&amp;ML) PCCOE Pune
               </p>
               <span class="aiml-year-badge mb-3">Duration : 3 Weeks (24th June to 12th July 2024)</span>
@@ -147,19 +147,18 @@ $pageKeywords = 'industry training, full stack development, salesforce cloud tra
           </div>
 
           <div class="fdp-meta-box mb-4">
-            <h4 class="h6 fw-bold text-uppercase mb-2" style="color: var(--pccoe-navy-darkest);">Faculty Expert</h4>
+            <h4 class="h6 fw-bold text-uppercase mb-2 text-navy-dark">Faculty Expert</h4>
             <p class="mb-0 small">
               <strong>Mr. Rajesh Lomte</strong> <span class="text-muted">| Assistant Professor CSE(AI&amp;ML) , PCCOE Pune</span>
             </p>
           </div>
 
-          <div class="aiml-gallery-grid">
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
             <div class="aiml-gallery-card"
               data-lightbox-src="assets/images/Industry%20Training/salesforce-marketing-cloud.webp"
               data-lightbox-caption="Salesforce Marketing Cloud">
               <div class="aiml-gallery-thumb p-3 bg-white d-flex align-items-center justify-content-center">
-                <img src="assets/images/Industry%20Training/salesforce-marketing-cloud.webp"
-                  alt="Marketing Cloud" style="object-fit: contain;" loading="lazy">
+                <img class="object-fit-contain" src="assets/images/Industry%20Training/salesforce-marketing-cloud.webp" alt="Marketing Cloud" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
               <div class="aiml-gallery-caption text-center">Marketing Cloud</div>
@@ -168,8 +167,7 @@ $pageKeywords = 'industry training, full stack development, salesforce cloud tra
               data-lightbox-src="assets/images/Industry%20Training/salesforce-sales-cloud.webp"
               data-lightbox-caption="Salesforce Sales Cloud">
               <div class="aiml-gallery-thumb p-3 bg-white d-flex align-items-center justify-content-center">
-                <img src="assets/images/Industry%20Training/salesforce-sales-cloud.webp"
-                  alt="Sales Cloud" style="object-fit: contain;" loading="lazy">
+                <img class="object-fit-contain" src="assets/images/Industry%20Training/salesforce-sales-cloud.webp" alt="Sales Cloud" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
               <div class="aiml-gallery-caption text-center">Sales Cloud</div>
@@ -178,8 +176,7 @@ $pageKeywords = 'industry training, full stack development, salesforce cloud tra
               data-lightbox-src="assets/images/Industry%20Training/salesforce-service-cloud.webp"
               data-lightbox-caption="Salesforce Service Cloud">
               <div class="aiml-gallery-thumb p-3 bg-white d-flex align-items-center justify-content-center">
-                <img src="assets/images/Industry%20Training/salesforce-service-cloud.webp"
-                  alt="Service Cloud" style="object-fit: contain;" loading="lazy">
+                <img class="object-fit-contain" src="assets/images/Industry%20Training/salesforce-service-cloud.webp" alt="Service Cloud" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
               <div class="aiml-gallery-caption text-center">Service Cloud</div>

@@ -27,19 +27,19 @@ $sidebarSection  = 'research';
 <h2 class="content-card-title"><i class="fa-solid fa-rocket"></i> E&amp;TC Research &amp; Innovation Pillars</h2>
 </div>
 <div class="row row-cols-1 row-cols-md-3 g-3 mb-4">
-<div class="col"><div class="metric-card h-100"><div class="metric-icon-box"><i class="fa-solid fa-lightbulb"></i></div><div><h3 class="h5 fw-bold mb-1" style="color: var(--pccoe-navy);">Innovate</h3><p class="small text-secondary mb-0">Encourage new ideas, experiments and interdisciplinary research across E&amp;TC.</p></div></div></div>
-<div class="col"><div class="metric-card accent-gold h-100"><div class="metric-icon-box"><i class="fa-solid fa-gears"></i></div><div><h3 class="h5 fw-bold mb-1" style="color: var(--pccoe-navy);">Implement</h3><p class="small text-secondary mb-0">Turn concepts into projects, prototypes and industry collaborations for real outcomes.</p></div></div></div>
-<div class="col"><div class="metric-card accent-sky h-100"><div class="metric-icon-box"><i class="fa-solid fa-globe"></i></div><div><h3 class="h5 fw-bold mb-1" style="color: var(--pccoe-navy);">Impact</h3><p class="small text-secondary mb-0">Translate research into publications, patents and solutions that benefit society.</p></div></div></div>
+<div class="col"><div class="metric-card h-100"><div class="metric-icon-box"><i class="fa-solid fa-lightbulb"></i></div><div><h3 class="h5 fw-bold mb-1 text-primary">Innovate</h3><p class="small text-secondary mb-0">Encourage new ideas, experiments and interdisciplinary research across E&amp;TC.</p></div></div></div>
+<div class="col"><div class="metric-card accent-gold h-100"><div class="metric-icon-box"><i class="fa-solid fa-gears"></i></div><div><h3 class="h5 fw-bold mb-1 text-primary">Implement</h3><p class="small text-secondary mb-0">Turn concepts into projects, prototypes and industry collaborations for real outcomes.</p></div></div></div>
+<div class="col"><div class="metric-card accent-sky h-100"><div class="metric-icon-box"><i class="fa-solid fa-globe"></i></div><div><h3 class="h5 fw-bold mb-1 text-primary">Impact</h3><p class="small text-secondary mb-0">Translate research into publications, patents and solutions that benefit society.</p></div></div></div>
 </div>
 <div class="p-4 rounded-3 border bg-light">
 <div class="row g-4 align-items-center">
 <div class="col-md-3 text-center">
 <div class="faculty-avatar-wrap mx-auto"><img alt="Dr. Swati P. Jagtap" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/swati-p-jagtap.webp"/></div>
 <h3 class="faculty-name mt-2 mb-0">Dr. Swati P. Jagtap</h3>
-<small class="fw-bold" style="color: var(--pccoe-gold-dark);">R&amp;D Coordinator</small>
+<small class="fw-bold text-gold-dark">R&amp;D Coordinator</small>
 </div>
 <div class="col-md-9">
-<h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">R &amp; D Coordinator's Desk</h3>
+<h3 class="h5 fw-bold mb-2 text-primary">R &amp; D Coordinator's Desk</h3>
 <p class="fst-italic text-secondary mb-0">"The R&amp;D Cell of the Electronics and Telecommunication Engineering Department is dedicated to fostering innovation, research, and technical excellence. We encourage students and faculty to explore new ideas, undertake interdisciplinary projects, and collaborate with industry to solve real-world challenges. Our focus areas include communication systems, embedded technologies, VLSI, IoT, and AI applications in E&amp;TC. Through research projects, publications, patents, and innovation-driven activities, we aim to build a strong culture of creativity and problem-solving. Together, let us strive to transform ideas into innovations that define the future of technology."</p>
 </div>
 </div>
@@ -115,7 +115,7 @@ $sidebarSection  = 'research';
 <div class="col">
 <article class="glance-card h-100">
 <div class="glance-media-box glance-media-contain">
-<img alt="One Week BTP Mela" class="glance-img" data-lightbox-caption="One Week BTP Mela" data-lightbox-src="assets/images/btp-mela-2025.webp" decoding="async" loading="lazy" src="assets/images/btp-mela-2025.webp" style="cursor: zoom-in;"/>
+<img alt="One Week BTP Mela" class="glance-img img-zoomable" data-lightbox-caption="One Week BTP Mela" data-lightbox-src="assets/images/btp-mela-2025.webp" decoding="async" loading="lazy" src="assets/images/btp-mela-2025.webp"/>
 </div>
 <div class="glance-content">
 <h3 class="glance-title">One Week BTP Mela</h3>
@@ -126,7 +126,7 @@ $sidebarSection  = 'research';
 <div class="col">
 <article class="glance-card h-100">
 <div class="glance-media-box glance-media-contain">
-<img alt="Awareness about Product Development" class="glance-img" data-lightbox-caption="Awareness about Product Development" data-lightbox-src="assets/images/research-innovation/awareness-about-product-development.webp" decoding="async" loading="lazy" src="assets/images/research-innovation/awareness-about-product-development.webp" style="cursor: zoom-in;"/>
+<img alt="Awareness about Product Development" class="glance-img img-zoomable" data-lightbox-caption="Awareness about Product Development" data-lightbox-src="assets/images/research-innovation/awareness-about-product-development.webp" decoding="async" loading="lazy" src="assets/images/research-innovation/awareness-about-product-development.webp"/>
 </div>
 <div class="glance-content">
 <h3 class="glance-title">Awareness about Product Development</h3>
@@ -137,7 +137,7 @@ $sidebarSection  = 'research';
 <div class="col">
 <article class="glance-card h-100">
 <div class="glance-media-box glance-media-contain">
-<img alt="CEP Project Competition" class="glance-img" data-lightbox-caption="CEP Project Competition" data-lightbox-src="assets/images/research-innovation/cep-project-competition.webp" decoding="async" loading="lazy" src="assets/images/research-innovation/cep-project-competition.webp" style="cursor: zoom-in;"/>
+<img alt="CEP Project Competition" class="glance-img img-zoomable" data-lightbox-caption="CEP Project Competition" data-lightbox-src="assets/images/research-innovation/cep-project-competition.webp" decoding="async" loading="lazy" src="assets/images/research-innovation/cep-project-competition.webp"/>
 </div>
 <div class="glance-content">
 <h3 class="glance-title">CEP Project Competition</h3>
@@ -148,7 +148,7 @@ $sidebarSection  = 'research';
 <div class="col">
 <article class="glance-card h-100">
 <div class="glance-media-box glance-media-contain">
-<img alt="Abhiyantrix 2025" class="glance-img" data-lightbox-caption="Abhiyantrix 2025" data-lightbox-src="assets/images/research-innovation/abhiyantrix-2025.webp" decoding="async" loading="lazy" src="assets/images/research-innovation/abhiyantrix-2025.webp" style="cursor: zoom-in;"/>
+<img alt="Abhiyantrix 2025" class="glance-img img-zoomable" data-lightbox-caption="Abhiyantrix 2025" data-lightbox-src="assets/images/research-innovation/abhiyantrix-2025.webp" decoding="async" loading="lazy" src="assets/images/research-innovation/abhiyantrix-2025.webp"/>
 </div>
 <div class="glance-content">
 <h3 class="glance-title">Abhiyantrix 2025</h3>

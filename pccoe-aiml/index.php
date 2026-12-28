@@ -190,7 +190,7 @@ $ogImage = 'assets/images/Student%20Achievements/team-matru-seva-koita-health-a-
                 <div class="card border shadow-sm">
                   <div class="card-body d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3 p-4">
                     <div>
-                      <h5 class="card-title fw-bold mb-1" style="color: var(--pccoe-navy-darkest);">AICTE Funding Scheme</h5>
+                      <h5 class="card-title fw-bold mb-1 text-navy-dark">AICTE Funding Scheme</h5>
                       <p class="small text-muted mb-0">Explore official funding schemes and research grants offered by the All India Council for Technical Education.</p>
                     </div>
                     <div class="flex-shrink-0">

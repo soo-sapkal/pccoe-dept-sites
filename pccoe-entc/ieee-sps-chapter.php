@@ -30,7 +30,7 @@ $sidebarSection  = 'student';
 <div class="col-md-4">
 <div class="p-4 rounded-3 border bg-light h-100 d-flex flex-column align-items-center justify-content-center text-center">
 <img alt="IEEE SPS Chapter" class="img-fluid rounded-3 border bg-white p-2 shadow-sm mb-3" decoding="async" loading="lazy" src="assets/images/ieee-sps/ieee-sps-student-branch-chapter.webp" style="max-height: 150px;"/>
-<div class="fw-bold small" style="color: var(--pccoe-navy);">IEEE Signal Processing Society</div>
+<div class="fw-bold small text-primary">IEEE Signal Processing Society</div>
 <small class="text-muted">Student Branch Chapter • SBC62941</small>
 </div>
 </div>
@@ -41,7 +41,7 @@ $sidebarSection  = 'student';
 </div>
 </div>
 </div>
-<h3 class="h5 fw-bold mb-3" style="color: var(--pccoe-navy);"><i class="fa-solid fa-bullseye text-warning me-2"></i>Chapter Mission</h3>
+<h3 class="h5 fw-bold mb-3 text-primary"><i class="fa-solid fa-bullseye text-warning me-2"></i>Chapter Mission</h3>
 <div class="row row-cols-1 row-cols-md-2 g-3">
 <div class="col"><div class="outcome-row h-100"><span class="outcome-code-tag">M1</span><div class="outcome-desc-text">To Promote Knowledge &amp; Skills: Facilitate high-quality learning experiences in signal processing through workshops, webinars, technical talks, and hands-on projects.</div></div></div>
 <div class="col"><div class="outcome-row h-100"><span class="outcome-code-tag">M2</span><div class="outcome-desc-text">Encourage Research &amp; Innovation: Inspire and support students to engage in research, publish technical work, and participate in competitive events (conferences, hackathons, challenges).</div></div></div>
@@ -281,7 +281,7 @@ $sps2425Events = [
 <div class="tab-content">
 <div class="tab-pane fade show active" id="sps-2627">
   <div class="p-3 rounded-3 border bg-light-subtle mb-3">
-    <h3 class="h5 fw-bold" style="color: var(--pccoe-navy);">IEEE Young Professionals Sponsored TinyML Workshop (08 July 2026)</h3>
+    <h3 class="h5 fw-bold text-primary">IEEE Young Professionals Sponsored TinyML Workshop (08 July 2026)</h3>
 <ul class="small text-secondary mb-3"><li>IEEE Young Professionals Sponsored TinyML Workshop The IEEE SPS Student Branch Chapter, Department of Electronics &amp; Telecommunication Engineering, Pimpri Chinchwad College of Engineering (PCCOE), successfully organized the "Young Professionals in the Making: A Hands-On TinyML Workshop" on 08 July 2026.</li><li>The workshop was conducted in association with the IEEE Pune Section and sponsored by IEEE Young Professionals (IEEE YP) and IEEE Young Professionals Pune Section. Participants from PCCOE, MIT-WPU, D. Y. Patil Institute, Pimpri, and COEP attended the workshop and received hands-on training in TinyML and Embedded AI using the ESP32 platform.</li><li>The program covered the complete TinyML workflow, from model development to deployment on edge devices, enabling participants to gain practical exposure to Embedded AI and real-world TinyML applications. The event also included an online networking session introducing students to IEEE membership benefits and the IEEE Young Professionals community.</li><li>The workshop was coordinated by Ms. Eshal Shaikh and the IEEE SPS PCCOE Student Chapter organizing committee under the guidance of the faculty advisors and with the support of the institute management.</li></ul>
     <?php $renderEventGallery([
         ['src' => 'assets/images/ieee-sps-chapter/activities-2026-27-1.webp', 'caption' => 'TinyML Workshop (08 July 2026)'],
@@ -293,7 +293,7 @@ $sps2425Events = [
 <div class="tab-pane fade" id="sps-2526">
   <?php foreach ($sps2526Events as $ev): ?>
     <div class="mb-4 pb-4 border-bottom">
-      <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);"><?= e($ev['title']) ?></h3>
+      <h3 class="h5 fw-bold mb-2 text-primary"><?= e($ev['title']) ?></h3>
       <?php if (!empty($ev['desc'])): ?>
         <p class="text-secondary small mb-3"><?= e($ev['desc']) ?></p>
       <?php endif; ?>
@@ -310,7 +310,7 @@ $sps2425Events = [
 <div class="tab-pane fade" id="sps-2425">
   <?php foreach ($sps2425Events as $idx => $ev): ?>
     <div class="<?= $idx < count($sps2425Events) - 1 ? 'mb-4 pb-4 border-bottom' : '' ?>">
-      <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);"><?= e($ev['title']) ?></h3>
+      <h3 class="h5 fw-bold mb-2 text-primary"><?= e($ev['title']) ?></h3>
       <p class="text-secondary small mb-3"><?= e($ev['desc']) ?></p>
       <?php $renderEventGallery($ev['photos']); ?>
     </div>
@@ -327,19 +327,19 @@ $sps2425Events = [
   </div>
 
   <div class="mb-4 pb-4 border-bottom">
-    <h3 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy);">IEEE Pune Section Student Congress 2024 (28 September 2024)</h3>
+    <h3 class="h6 fw-bold mb-2 text-primary">IEEE Pune Section Student Congress 2024 (28 September 2024)</h3>
     <p class="small text-secondary mb-3">IEEE Pune Section Student Congress 2024: Vibhav J. Dalvi Collaborated with a team of 50 members from SAC and IEEE MIT WPU Student Branch. Organized a one-day event focused on Industry Insights on 28th September 2024, attended by 300+ students.</p>
     <?php $renderEventGallery([['src' => 'assets/images/ieee-sps-chapter/activities-2025-26-19.webp', 'caption' => 'IEEE Pune Section Student Congress 2024']]); ?>
   </div>
 
   <div class="mb-4 pb-4 border-bottom">
-    <h3 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy);">Kshiteej Talk Series — Digital India Infrastructure</h3>
+    <h3 class="h6 fw-bold mb-2 text-primary">Kshiteej Talk Series — Digital India Infrastructure</h3>
     <p class="small text-secondary mb-3">Kshiteej Talk Series: Vibhav J. Dalvi coordinated impactful sessions on Digital India Infrastructure with Mr. Dinanath Kholkar. Collaborated with IEEE Student Branch, Pune teams to ensure successful execution.</p>
     <?php $renderEventGallery([['src' => 'assets/images/ieee-sps-chapter/activities-2025-26-20.webp', 'caption' => 'Kshiteej Talk Series on Digital India Infrastructure']]); ?>
   </div>
 
   <div>
-    <h3 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy);">Volunteering of Webinars on Emerging Topics</h3>
+    <h3 class="h6 fw-bold mb-2 text-primary">Volunteering of Webinars on Emerging Topics</h3>
 <p class="small text-secondary mb-3">Volunteering of Webinars on Emerging Topics: Vibhav J. Dalvi volunteered for insightful webinars, including: o Cryogenics and Superconductivity by Ajit Nandawadekar. o Women in Smart Cities with Dr. Surekha Deshmukh and IEEE President-Elect Kathleen Kramer.</p>
     <?php $renderEventGallery([
         ['src' => 'assets/images/ieee-sps-chapter/activities-2025-26-21.webp', 'caption' => 'Cryogenics and Superconductivity Webinar'],

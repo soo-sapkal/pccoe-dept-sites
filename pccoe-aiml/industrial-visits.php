@@ -44,7 +44,7 @@ $pageKeywords = 'industrial visits, AI applications, ML industry exposure, ISRO 
             </h2>
           </div>
 
-          <div class="aiml-gallery-grid mb-4">
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3 mb-4">
             <div class="aiml-gallery-card"
               data-lightbox-src="assets/images/Industry%20Interaction/seo-discovery-puncom-chandigarh-2026-01.webp"
               data-lightbox-caption="Industrial Visit to SEO Discovery and PunCom, Chandigarh - Photo 1">
@@ -83,7 +83,7 @@ $pageKeywords = 'industrial visits, AI applications, ML industry exposure, ISRO 
             </div>
           </div>
 
-          <div style="text-align: justify;">
+          <div class="text-justify">
             <p>
               The Department of CSE (AI&amp;ML) organized an Industrial Visit for TYBTech students on
               <b>6th January 2026</b> to <b>SEO Discovery and Punjab Communications Ltd. (PunCom), Chandigarh</b>.
@@ -121,7 +121,7 @@ $pageKeywords = 'industrial visits, AI applications, ML industry exposure, ISRO 
             </h2>
           </div>
 
-          <div class="aiml-gallery-grid mb-4">
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3 mb-4">
             <div class="aiml-gallery-card"
               data-lightbox-src="assets/images/Industry%20Interaction/johari-digital-stpi-jodhpur-2024-25-01.webp"
               data-lightbox-caption="Johari Digital and STPI Jodhpur Visit - Photo 1">
@@ -169,7 +169,7 @@ $pageKeywords = 'industrial visits, AI applications, ML industry exposure, ISRO 
             </div>
           </div>
 
-          <div style="text-align: justify;">
+          <div class="text-justify">
             <p>
               The Department of CSE (AI&amp;ML) organized an Industrial Visit for TYBTech students from 31st Dec 2024 &ndash;
               7th Jan 2025 to <b>Johari Digital and Software Technology Parks of India (STPI), Jodhpur</b>. The visit aimed
@@ -202,7 +202,7 @@ $pageKeywords = 'industrial visits, AI applications, ML industry exposure, ISRO 
           <lottie-player src="https://assets10.lottiefiles.com/packages/lf20_zrqthn6o.json" background="transparent" speed="1" style="width: 300px; height: 300px;" loop autoplay></lottie-player>
           -->
 
-          <div class="aiml-gallery-grid mb-4">
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3 mb-4">
             <div class="aiml-gallery-card"
               data-lightbox-src="assets/images/Industry%20Interaction/isro%20and%20gvk%20visit/isro-sac-ahmedabad-2024-01.webp"
               data-lightbox-caption="ISRO Space Application Centre Visit - Photo 1">
@@ -241,7 +241,7 @@ $pageKeywords = 'industrial visits, AI applications, ML industry exposure, ISRO 
             </div>
           </div>
 
-          <div style="text-align: justify;">
+          <div class="text-justify">
             <p>
               Industrial Visit was scheduled for <b>TYBTech Students</b> by The <b>Department of CSE (AIML)</b> from
               <b>17th Jan - 25th Jan 2024</b> to <b>Indian Space Research Organisation&#39;s Space Application Centre
@@ -273,7 +273,7 @@ $pageKeywords = 'industrial visits, AI applications, ML industry exposure, ISRO 
           <lottie-player src="https://assets10.lottiefiles.com/packages/lf20_zrqthn6o.json" background="transparent" speed="1" style="width: 300px; height: 300px;" loop autoplay></lottie-player>
           -->
 
-          <div class="aiml-gallery-grid mb-4">
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3 mb-4">
             <div class="aiml-gallery-card"
               data-lightbox-src="assets/images/Industry%20Interaction/Minda%20CREAT/minda-creat-visit-2023-01.webp"
               data-lightbox-caption="Minda CREAT Industrial Visit - Photo 1">
@@ -303,7 +303,7 @@ $pageKeywords = 'industrial visits, AI applications, ML industry exposure, ISRO 
             </div>
           </div>
 
-          <div style="text-align: justify;">
+          <div class="text-justify">
             <p>
               &quot;<b>Industrial visit</b> at <b>Minda CREAT, Technology Centre</b>, was scheduled for
               <b>SY BTech CSE(AI&amp;ML) students</b> on <b>13th April 2023</b>. Minda CREAT is an innovation driven

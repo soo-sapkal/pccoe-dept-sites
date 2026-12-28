@@ -60,7 +60,7 @@ $pageKeywords = 'student development welfare, PCCOE AI ML, career guidance, GATE
               </article>
             </div>
             <div class="col-lg-7">
-              <p class="mb-0" style="text-align: justify;">
+              <p class="mb-0 text-justify">
                 Student Development and Welfare Cell ensures the academic and personal growth of
                 students in order to prepare them to make meaningful contributions to society in the
                 future. The Student and Welfare Development Cell's mission is to instill values by
@@ -114,7 +114,7 @@ $pageKeywords = 'student development welfare, PCCOE AI ML, career guidance, GATE
               <div id="sdwBody1" class="accordion-collapse collapse" aria-labelledby="sdwHeading1"
                 data-bs-parent="#sdwCellsAccordion">
                 <div class="accordion-body">
-                  <p style="text-align: justify;">
+                  <p class="text-justify">
                     With the objective to promote higher education awareness
                     Regarding GATE and IES among the students and motivate them for pursuing
                     higher education, this cell is formed. Higher Studies is always seen as a stepping stone for bright
@@ -178,7 +178,7 @@ $pageKeywords = 'student development welfare, PCCOE AI ML, career guidance, GATE
               <div id="sdwBody2" class="accordion-collapse collapse" aria-labelledby="sdwHeading2"
                 data-bs-parent="#sdwCellsAccordion">
                 <div class="accordion-body">
-                  <p style="text-align: justify;">
+                  <p class="text-justify">
                     ISR (Institutional Social Responsibility) Cell has the job of
                     inculcating social awareness, values, and environmentally responsible behavior amongst students and to
                     nurture students as citizens with moral, ethical and social values so as to provide service
@@ -240,14 +240,14 @@ $pageKeywords = 'student development welfare, PCCOE AI ML, career guidance, GATE
               <div id="sdwBody3" class="accordion-collapse collapse" aria-labelledby="sdwHeading3"
                 data-bs-parent="#sdwCellsAccordion">
                 <div class="accordion-body">
-                  <p style="text-align: justify;">
+                  <p class="text-justify">
                     NSS National Service Scheme comes under the Ministry of Youth Affairs
                     and Sports, Government of India, and NSS cell, Higher and technical education, Govt. of
                     Maharashtra. NSS was launched in Gandhiji's Centenary year, 1969-70. Understanding the need for social
                     development of youth from the technical field to serve society in an effective way, NSS was
                     started in the academic year 2008-09 in Pimpri Chinchwad College of Engineering, Nigdi.
                   </p>
-                  <p style="text-align: justify;">
+                  <p class="text-justify">
                     The scheme aims to inculcate social welfare in students and to provide
                     better service to society through voluntary work. NSS volunteers work to ensure that everyone who
                     is needy gets help to enhance their standard of living. While working for society volunteers
@@ -304,7 +304,7 @@ $pageKeywords = 'student development welfare, PCCOE AI ML, career guidance, GATE
               <div id="sdwBody4" class="accordion-collapse collapse" aria-labelledby="sdwHeading4"
                 data-bs-parent="#sdwCellsAccordion">
                 <div class="accordion-body">
-                  <p style="text-align: justify;">
+                  <p class="text-justify">
                     To promote cultural activities among students and to provide platform to
                     students to show case their various arts / skills / talents.
                   </p>
@@ -353,7 +353,7 @@ $pageKeywords = 'student development welfare, PCCOE AI ML, career guidance, GATE
               <div id="sdwBody5" class="accordion-collapse collapse" aria-labelledby="sdwHeading5"
                 data-bs-parent="#sdwCellsAccordion">
                 <div class="accordion-body">
-                  <p style="text-align: justify;">
+                  <p class="text-justify">
                     To increase the no. of students who participated in National and State
                     Level Sports and to organize various sports events on campus.
                   </p>
@@ -413,7 +413,7 @@ $pageKeywords = 'student development welfare, PCCOE AI ML, career guidance, GATE
               <div id="sdwBody6" class="accordion-collapse collapse" aria-labelledby="sdwHeading6"
                 data-bs-parent="#sdwCellsAccordion">
                 <div class="accordion-body">
-                  <p style="text-align: justify;">
+                  <p class="text-justify">
                     The mission of the SWAD Cell is to create a safe, supportive, and
                     disciplined environment that fosters student welfare by promoting respect, equality, and responsible
                     behavior on campus. The Cell is dedicated to preventing ragging, resolving student grievances,

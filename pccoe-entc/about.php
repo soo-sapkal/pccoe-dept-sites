@@ -29,7 +29,7 @@ $sidebarSection  = 'about';
 </div>
 <div class="row g-4 align-items-center">
 <div class="col-lg-7">
-<p class="text-secondary" style="text-align: justify;">
+<p class="text-secondary text-justify">
               The Department of Electronics and Telecommunication Engineering has been playing a vital role in producing engineers of highest skills and caliber. Department of E&amp;TC has highly qualified and experienced faculty with expertise in the areas of Digital Image and Signal Processing, VLSI and Embedded System, Communication Engineering and Process Automation etc. The department has defined the programme outcomes and all the good initiatives are undertaken to facilitate and fulfill the same.
             </p>
 <div class="row row-cols-1 row-cols-sm-3 g-3 mt-2">
@@ -67,7 +67,7 @@ $sidebarSection  = 'about';
 </div>
 <div class="row g-4">
 <div class="col-lg-5">
-<div class="p-4 rounded-3 h-100 border" style="background: linear-gradient(135deg, var(--pccoe-navy-darkest), var(--pccoe-navy)); color: #fff;">
+<div class="p-4 rounded-3 h-100 border bg-navy-gradient">
 <span class="badge bg-warning text-dark fw-bold mb-2">VISION</span>
 <p class="mb-0" style="line-height: 1.7;">To be recognized as a distinguished department in the field of electronics and telecommunication transforming students into competent technocrats by providing an Ethical, Sustainable and Value-Added Quality Education.</p>
 </div>

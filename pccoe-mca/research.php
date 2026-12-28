@@ -76,7 +76,7 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
             <li class="nav-item" role="presentation"><button class="nav-link active" id="pub-2025-tab" data-bs-toggle="tab" data-bs-target="#pub-2025" type="button" role="tab" aria-selected="true">2025 <span class="badge bg-warning text-dark ms-1">5</span></button></li><li class="nav-item" role="presentation"><button class="nav-link" id="pub-2024-tab" data-bs-toggle="tab" data-bs-target="#pub-2024" type="button" role="tab" aria-selected="false">2024 <span class="badge bg-warning text-dark ms-1">8</span></button></li><li class="nav-item" role="presentation"><button class="nav-link" id="pub-2023-tab" data-bs-toggle="tab" data-bs-target="#pub-2023" type="button" role="tab" aria-selected="false">2023 <span class="badge bg-warning text-dark ms-1">7</span></button></li><li class="nav-item" role="presentation"><button class="nav-link" id="pub-2022-tab" data-bs-toggle="tab" data-bs-target="#pub-2022" type="button" role="tab" aria-selected="false">2022 <span class="badge bg-warning text-dark ms-1">3</span></button></li><li class="nav-item" role="presentation"><button class="nav-link" id="pub-2021-tab" data-bs-toggle="tab" data-bs-target="#pub-2021" type="button" role="tab" aria-selected="false">2021 <span class="badge bg-warning text-dark ms-1">8</span></button></li><li class="nav-item" role="presentation"><button class="nav-link" id="pub-2020-tab" data-bs-toggle="tab" data-bs-target="#pub-2020" type="button" role="tab" aria-selected="false">2020 <span class="badge bg-warning text-dark ms-1">5</span></button></li><li class="nav-item" role="presentation"><button class="nav-link" id="pub-2019-tab" data-bs-toggle="tab" data-bs-target="#pub-2019" type="button" role="tab" aria-selected="false">2019 <span class="badge bg-warning text-dark ms-1">8</span></button></li><li class="nav-item" role="presentation"><button class="nav-link" id="pub-2018-tab" data-bs-toggle="tab" data-bs-target="#pub-2018" type="button" role="tab" aria-selected="false">2018 <span class="badge bg-warning text-dark ms-1">8</span></button></li>
           </ul>
           <div class="tab-content" id="paperPubContent">
-            <div class="tab-pane fade show active" id="pub-2025" role="tabpanel" aria-labelledby="pub-2025-tab"><ul class="ps-3 mb-0" style="line-height:1.75; color: var(--text-secondary);"><li class="mb-2">Prof. Anjana Arakerimath
+            <div class="tab-pane fade show active" id="pub-2025" role="tabpanel" aria-labelledby="pub-2025-tab"><ul class="ps-3 mb-0 lh-loose text-secondary"><li class="mb-2">Prof. Anjana Arakerimath
                                                     published a paper on “Review and Development of Innopreneurship
                                                     Model to Enhance the University Ecosystem”, International Journal of
                                                     Scientific Research in Engineering and Management (IJSREM), 2024,
@@ -92,7 +92,7 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
                                                     International Journal of Applied Mathematics, 2025, ISSN: 1314-8060.</li><li class="mb-2">Prof. Bali Shankar Khurana
                                                     published a paper on “CNN-Driven Smart System for Automated Plant
                                                     Disease Detection and Classification”, IEEE Xplore International
-                                                    Conference Proceedings, 2025, ISBN: 979-8-3315-4903-9.</li></ul></div><div class="tab-pane fade" id="pub-2024" role="tabpanel" aria-labelledby="pub-2024-tab"><ul class="ps-3 mb-0" style="line-height:1.75; color: var(--text-secondary);"><li class="mb-2">Rajkamal Sangole published
+                                                    Conference Proceedings, 2025, ISBN: 979-8-3315-4903-9.</li></ul></div><div class="tab-pane fade" id="pub-2024" role="tabpanel" aria-labelledby="pub-2024-tab"><ul class="ps-3 mb-0 lh-loose text-secondary"><li class="mb-2">Rajkamal Sangole published
                                                     the paper "Prediction of Selection of Communication Tools and
                                                     Platforms to Support Education 4.0 in India" in Online Learning
                                                     Systems by Taylor and Francis.</li><li class="mb-2">Rajkamal Sangole published
@@ -129,7 +129,7 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
                                                     for High Volume and High Velocity Packet Streams”, IEEE
                                                     International Conference Proceedings, 2024, Electronic ISSN:
                                                     2771-1358, Print on Demand (PoD) ISSN: 2771-134X, Electronic ISBN:
-                                                    979-8-3503-9177-0.</li></ul></div><div class="tab-pane fade" id="pub-2023" role="tabpanel" aria-labelledby="pub-2023-tab"><ul class="ps-3 mb-0" style="line-height:1.75; color: var(--text-secondary);"><li class="mb-2">Suchita Borkar published
+                                                    979-8-3503-9177-0.</li></ul></div><div class="tab-pane fade" id="pub-2023" role="tabpanel" aria-labelledby="pub-2023-tab"><ul class="ps-3 mb-0 lh-loose text-secondary"><li class="mb-2">Suchita Borkar published
                                                     the paper "A Systematic Review: Prediction of Students Academic
                                                     Performance Using Machine Learning" in the International Journal of
                                                     All Research Education &amp; Scientific Methods (IJARESM).</li><li class="mb-2">Anand Jain published the
@@ -153,7 +153,7 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
                                                     Latest Engineering and Management Research (IJLEMR).</li><li class="mb-2">Anjana R Arakerimath
                                                     published the paper "Parametric Analysis Of Innopreneurship In
                                                     University System Using Taguchi Method" in the European Chemical
-                                                    Bulletin, Scopus Q3 Journal.</li></ul></div><div class="tab-pane fade" id="pub-2022" role="tabpanel" aria-labelledby="pub-2022-tab"><ul class="ps-3 mb-0" style="line-height:1.75; color: var(--text-secondary);"><li class="mb-2">Prof. Prakash Ukhalkar
+                                                    Bulletin, Scopus Q3 Journal.</li></ul></div><div class="tab-pane fade" id="pub-2022" role="tabpanel" aria-labelledby="pub-2022-tab"><ul class="ps-3 mb-0 lh-loose text-secondary"><li class="mb-2">Prof. Prakash Ukhalkar
                                                     published the paper "A Study on the Changing Role of Internet Of
                                                     Things (IoT) in Businesses and the Various IoT Data Sources Utilized
                                                     to bring Value Addition in Telecom Industry" in the Journal of
@@ -164,7 +164,7 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
                                                     published the paper "A Comprehensive Literature Review Artificial
                                                     Intelligent Practices in the field of Penetration Testing" in the
                                                     International Journal of Scientific Research in Computer Science,
-                                                    Engineering and Information Technology.</li></ul></div><div class="tab-pane fade" id="pub-2021" role="tabpanel" aria-labelledby="pub-2021-tab"><ul class="ps-3 mb-0" style="line-height:1.75; color: var(--text-secondary);"><li class="mb-2">Prof. Prakash Ukhalkar
+                                                    Engineering and Information Technology.</li></ul></div><div class="tab-pane fade" id="pub-2021" role="tabpanel" aria-labelledby="pub-2021-tab"><ul class="ps-3 mb-0 lh-loose text-secondary"><li class="mb-2">Prof. Prakash Ukhalkar
                                                     published the paper "Business Intelligence and Analytics: Challenges
                                                     and Opportunities" in the International Journal of Advanced Science
                                                     and Technology.</li><li class="mb-2">Prof. Prakash Ukhalkar
@@ -188,7 +188,7 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
                                                     Scientific Methods (IJARESM).</li><li class="mb-2">Dr. Avinash A. Chormale
                                                     published the paper "Development of Cloud based IDS: a security
                                                     enhancement framework using FC-ANN" in the International Journal of
-                                                    Physics.</li></ul></div><div class="tab-pane fade" id="pub-2020" role="tabpanel" aria-labelledby="pub-2020-tab"><ul class="ps-3 mb-0" style="line-height:1.75; color: var(--text-secondary);"><li class="mb-2">Prof. Prakash Ukhalkar
+                                                    Physics.</li></ul></div><div class="tab-pane fade" id="pub-2020" role="tabpanel" aria-labelledby="pub-2020-tab"><ul class="ps-3 mb-0 lh-loose text-secondary"><li class="mb-2">Prof. Prakash Ukhalkar
                                                     published paper on “The role of Big data
                                                     in enhancing business value through
                                                     Business Intelligence and Big Data Analytics”, Our Heritage -
@@ -212,7 +212,7 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
                                                     Akshay Karkhile presented paper on
                                                     “Security Aspects in E-Business Applications"
                                                     in
-                                                    Research Review International Journal of Multidisciplinary.</li></ul></div><div class="tab-pane fade" id="pub-2019" role="tabpanel" aria-labelledby="pub-2019-tab"><ul class="ps-3 mb-0" style="line-height:1.75; color: var(--text-secondary);"><li class="mb-2">Prof. Prakash Ukhalkar
+                                                    Research Review International Journal of Multidisciplinary.</li></ul></div><div class="tab-pane fade" id="pub-2019" role="tabpanel" aria-labelledby="pub-2019-tab"><ul class="ps-3 mb-0 lh-loose text-secondary"><li class="mb-2">Prof. Prakash Ukhalkar
                                                     published paper on “Unexpected use of Big
                                                     Data and Analytics in Government and
                                                     Industry Domains”, International Research Journal I4 , Vol.13,
@@ -246,7 +246,7 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
                                                     potential benefits of big data in
                                                     government
                                                     and public sector domains” in International Journal of Advanced
-                                                    Science and Research (ISSN: 2455-4227)</li></ul></div><div class="tab-pane fade" id="pub-2018" role="tabpanel" aria-labelledby="pub-2018-tab"><ul class="ps-3 mb-0" style="line-height:1.75; color: var(--text-secondary);"><li class="mb-2">Prof. Prakash Ukhalkar
+                                                    Science and Research (ISSN: 2455-4227)</li></ul></div><div class="tab-pane fade" id="pub-2018" role="tabpanel" aria-labelledby="pub-2018-tab"><ul class="ps-3 mb-0 lh-loose text-secondary"><li class="mb-2">Prof. Prakash Ukhalkar
                                                     published paper on “The transformative
                                                     potential benefits of big data in
                                                     government
@@ -470,7 +470,7 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
             <span class="content-card-badge">In-House, Avishkar &amp; Smart City</span>
           </div>
 
-          <h3 class="h6 fw-bold text-uppercase mb-3" style="color: var(--pccoe-navy-darkest);">
+          <h3 class="h6 fw-bold text-uppercase mb-3 text-navy-dark">
             Software Project Development (Developed by Department)
           </h3>
           <div class="mca-table-toolbar">
@@ -499,7 +499,7 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
           <div id="swEmpty" class="alert alert-warning mb-4 small" style="display:none;">No matching software projects found.</div>
           <!-- Preserved Commented Columns from source Research: Name of Students Associated, Industry/Organization, Status (Mandar Phadke/Pride AluFab, Harshvardhan Joshi Tejas/Softbiszol, Allan M., Nivrutti B., Manjusha Viraj Akshay/Virdahsk, Amey Taksale, Lalit Sonawane, Yash Patekar). -->
 
-          <h3 class="h6 fw-bold text-uppercase mb-3" style="color: var(--pccoe-navy-darkest);">
+          <h3 class="h6 fw-bold text-uppercase mb-3 text-navy-dark">
             List of Projects Selected for Zonal Level and University Level in Avishkar State Level Project Competition
           </h3>
           <div class="bos-table-wrap mb-4">
@@ -516,7 +516,7 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
             </table>
           </div>
 
-          <h3 class="h6 fw-bold text-uppercase mb-3" style="color: var(--pccoe-navy-darkest);">
+          <h3 class="h6 fw-bold text-uppercase mb-3 text-navy-dark">
             Smart City Projects (12 Projects)
           </h3>
           <div class="row g-3 mb-4">
@@ -598,7 +598,7 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
           </div>
           </div>
 
-          <h3 class="h6 fw-bold text-uppercase mb-2" style="color: var(--pccoe-navy-darkest);">
+          <h3 class="h6 fw-bold text-uppercase mb-2 text-navy-dark">
             Coursera Project Network
           </h3>
           <p class="small text-secondary mb-2">Prof. Prakash Ukhalkar has successfully completed the following projects on Coursera Project Networks:</p>
@@ -618,12 +618,12 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
           </p>
           <!-- Preserved Commented Coordinator: Dr. Avinash Chormale, SIG Coordinator -->
 
-          <h3 class="h6 fw-bold text-uppercase mb-2" style="color: var(--pccoe-navy-darkest);">Philosophy</h3>
+          <h3 class="h6 fw-bold text-uppercase mb-2 text-navy-dark">Philosophy</h3>
           <p class="text-secondary mb-4" style="line-height: 1.75; text-align: justify;">
             The Data Management Special Interest Group is founded on the belief that data is a vital asset in the modern world, driving decision-making, innovation and research across all fields. Our philosophy is to cultivate an environment where students and faculty can collaborate, share knowledge and advance the understanding and application of data management principles and technologies. Our goal is to successfully bridge the gap between theoretical understanding and real-world application while encouraging a collaborative, rigorous and curious community.
           </p>
 
-          <h3 class="h6 fw-bold text-uppercase mb-3" style="color: var(--pccoe-navy-darkest);">SIG Committee</h3>
+          <h3 class="h6 fw-bold text-uppercase mb-3 text-navy-dark">SIG Committee</h3>
           <div class="bos-table-wrap mb-4">
             <table class="bos-table" id="sigCommitteeTable">
               <thead>
@@ -639,7 +639,7 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
 
           <div class="row g-4">
             <div class="col-lg-6">
-              <h3 class="h6 fw-bold text-uppercase mb-3" style="color: var(--pccoe-navy-darkest);">Objectives</h3>
+              <h3 class="h6 fw-bold text-uppercase mb-3 text-navy-dark">Objectives</h3>
               <div class="d-flex flex-column gap-3 small text-secondary" style="line-height:1.6;">
                 <div><strong>1. To Promote Research and Innovation:</strong><ul class="mb-0 mt-1"><li>Encourage a cooperative atmosphere where participants can engage in innovative data management studies.</li><li>Encourage interdisciplinary research by collaborating with other SIGs, departments and external organizations.</li></ul></div>
                 <div><strong>2. To Enhance Learning and Skills Development:</strong><ul class="mb-0 mt-1"><li>Organize workshops, seminars and guest lectures on various topics related to data management, including data analytics, data warehousing, big data technologies and data governance.</li><li>Provide hands-on training sessions and tutorials on popular data management tools and technologies such as SQL, NoSQL databases, Hadoop, Spark and data visualization tools.</li></ul></div>
@@ -650,7 +650,7 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
               </div>
             </div>
             <div class="col-lg-6">
-              <h3 class="h6 fw-bold text-uppercase mb-3" style="color: var(--pccoe-navy-darkest);">Activities and Initiatives</h3>
+              <h3 class="h6 fw-bold text-uppercase mb-3 text-navy-dark">Activities and Initiatives</h3>
               <div class="d-flex flex-column gap-3 small text-secondary" style="line-height:1.6;">
                 <div><strong>1. Research Groups:</strong><ul class="mb-0 mt-1"><li>Form small research groups focused on specific areas within data management such as data mining, data security, data analytics and data ethics.</li></ul></div>
                 <div><strong>2. Annual Data Management Symposium:</strong><ul class="mb-0 mt-1"><li>Host an annual symposium where members can present their research, participate in panel discussions and network with industry experts.</li></ul></div>

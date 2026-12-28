@@ -367,12 +367,8 @@ Street Lamp.”
 </table>
           </div>
           <div class="text-center">
-            <div class="gallery-card d-inline-block mb-3" style="max-width: 720px;"
-              data-lightbox-caption="Avishkar 2025-26 State Level First Prize"
-              data-lightbox-src="assets/images/student-achievements/avishkar25-26.webp">
-              <img alt="Avishkar 2025-26 State Level First Prize" class="img-fluid rounded border shadow-sm"
-                decoding="async" loading="lazy" src="assets/images/student-achievements/avishkar25-26.webp"
-                style="cursor: zoom-in;" />
+            <div class="gallery-card d-inline-block mb-3 mw-720" data-lightbox-caption="Avishkar 2025-26 State Level First Prize" data-lightbox-src="assets/images/student-achievements/avishkar25-26.webp">
+              <img alt="Avishkar 2025-26 State Level First Prize" class="img-fluid rounded border shadow-sm img-zoomable" decoding="async" loading="lazy" src="assets/images/student-achievements/avishkar25-26.webp" />
             </div>
             <p class="text-secondary mb-0"><strong>Avishkar 2025–26 Success:</strong> E&amp;TC department of Pimpri
               Chinchwad College of Engineering won the first prize at the State-Level Avishkar Competition representing
@@ -386,7 +382,7 @@ Street Lamp.”
           </div>
 
           <div class="mb-4 pb-4 border-bottom">
-            <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">Team Automatons — DD Robocon India 2024</h3>
+            <h3 class="h5 fw-bold mb-2 text-primary">Team Automatons — DD Robocon India 2024</h3>
             <p class="text-secondary small mb-3">Pimpri Chinchwad College of Engineering (PCCOE) Team Automatons in
               Pune, Maharashtra – Runner-Up in the DD Robocon India 2024.</p>
             <div class="row row-cols-1 row-cols-md-2 g-3">
@@ -410,16 +406,14 @@ Street Lamp.”
           </div>
 
           <div class="mb-4 pb-4 border-bottom">
-            <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">NIDAR 2026: Silver Winner in Disaster
+            <h3 class="h5 fw-bold mb-2 text-primary">NIDAR 2026: Silver Winner in Disaster
               Management (Team Maverick)</h3>
             <div class="row g-3 align-items-center">
               <div class="col-md-6">
                 <div class="gallery-card"
                   data-lightbox-caption="NIDAR 2026: Silver Winner in Disaster Management (Team Maverick)"
                   data-lightbox-src="assets/images/student-achievements/nidar-2026.webp">
-                  <img alt="NIDAR 2026: Silver Winner in Disaster Management (Team Maverick)"
-                    class="img-fluid rounded border shadow-sm w-100" decoding="async" loading="lazy"
-                    src="assets/images/student-achievements/nidar-2026.webp" style="cursor: zoom-in;" />
+                  <img alt="NIDAR 2026: Silver Winner in Disaster Management (Team Maverick)" class="img-fluid rounded border shadow-sm w-100 img-zoomable" decoding="async" loading="lazy" src="assets/images/student-achievements/nidar-2026.webp" />
                 </div>
               </div>
               <div class="col-md-6">
@@ -431,19 +425,17 @@ Street Lamp.”
           </div>
 
           <div>
-            <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">Team SOLARIUM: ISIE-Electric Solar Vehicle
+            <h3 class="h5 fw-bold mb-2 text-primary">Team SOLARIUM: ISIE-Electric Solar Vehicle
               Championship 2023-ESVC 3000+</h3>
             <div class="row g-3 align-items-center">
               <div class="col-md-6">
                 <div class="gallery-card" data-lightbox-caption="Team Solarium - ISIE ESVC 3000+"
                   data-lightbox-src="assets/images/student-achievements/team-solarium-01.webp">
-                  <img alt="Team Solarium - ISIE ESVC 3000+" class="img-fluid rounded border shadow-sm w-100"
-                    decoding="async" loading="lazy" src="assets/images/student-achievements/team-solarium-01.webp"
-                    style="cursor: zoom-in;" />
+                  <img alt="Team Solarium - ISIE ESVC 3000+" class="img-fluid rounded border shadow-sm w-100 img-zoomable" decoding="async" loading="lazy" src="assets/images/student-achievements/team-solarium-01.webp" />
                 </div>
               </div>
               <div class="col-md-6">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy);">Achievements</h4>
+                <h4 class="h6 fw-bold mb-2 text-primary">Achievements</h4>
                 <ul class="small text-secondary mb-0 ps-3">
                   <li>Second Runner Up</li>
                   <li>Best Solar Performance</li>
@@ -464,12 +456,8 @@ Street Lamp.”
             </h2>
           </div>
           <div class="text-center">
-            <div class="gallery-card d-inline-block" style="max-width: 720px;"
-              data-lightbox-caption="Higher Study Cell: GATE Qualified Students 2024"
-              data-lightbox-src="assets/images/student-achievements/gate-qualified-students-2024.webp">
-              <img alt="Higher Study Cell: GATE Qualified Students 2024" class="img-fluid rounded border shadow-sm"
-                decoding="async" loading="lazy" src="assets/images/student-achievements/gate-qualified-students-2024.webp"
-                style="cursor: zoom-in;" />
+            <div class="gallery-card d-inline-block mw-720" data-lightbox-caption="Higher Study Cell: GATE Qualified Students 2024" data-lightbox-src="assets/images/student-achievements/gate-qualified-students-2024.webp">
+              <img alt="Higher Study Cell: GATE Qualified Students 2024" class="img-fluid rounded border shadow-sm img-zoomable" decoding="async" loading="lazy" src="assets/images/student-achievements/gate-qualified-students-2024.webp" />
               <div class="gallery-caption">Higher Study Cell — GATE Qualified Students (2024)</div>
             </div>
           </div>
@@ -520,7 +508,7 @@ Street Lamp.”
           </div>
           <div class="p-3 rounded-3 border bg-light d-flex flex-wrap align-items-center justify-content-between gap-3">
             <div>
-              <h3 class="h6 fw-bold mb-1" style="color: var(--pccoe-navy);">Event Participation &amp; Awards Record</h3>
+              <h3 class="h6 fw-bold mb-1 text-primary">Event Participation &amp; Awards Record</h3>
               <p class="small text-secondary mb-0">Complete list of student participation and recognitions at national
                 &amp; international technical events.</p>
             </div>

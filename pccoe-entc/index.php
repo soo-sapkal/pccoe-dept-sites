@@ -103,7 +103,7 @@ $sidebarSection  = 'home';
 <h2 class="block-header-title"><i class="fa-solid fa-building-columns"></i> Electronics &amp; Telecommunication Engineering</h2>
 <span class="block-badge">About Us</span>
 </div>
-<p class="text-secondary mb-4" style="text-align: justify;">
+<p class="text-secondary mb-4 text-justify">
                 The Department of Electronics and Telecommunication Engineering has been playing a vital role in producing engineers of highest skills and caliber. Department of E&amp;TC has highly qualified and experienced faculty with expertise in the areas of Digital Image and Signal Processing, VLSI and Embedded System, Communication Engineering and Process Automation etc. The department has defined the programme outcomes and all the good initiatives are undertaken to facilitate and fulfill the same.
               </p>
 <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-3 g-3 mt-auto">
@@ -140,7 +140,7 @@ $sidebarSection  = 'home';
 <div class="highlights-panel">
 <h3 class="h4 fw-bold mb-3 d-flex align-items-center justify-content-between flex-shrink-0 highlights-heading" style="color: var(--pccoe-navy); font-family: var(--font-display);">
 <span><i class="fa-solid fa-bullhorn text-warning me-2"></i>Department Highlights</span>
-<span class="badge rounded-pill highlights-count-badge" style="background: var(--pccoe-gold-soft); color: var(--pccoe-gold-dark);">7 Updates</span>
+<span class="badge rounded-pill highlights-count-badge bg-gold-soft">7 Updates</span>
 </h3>
 <div class="highlights-feed-wrap">
 <div class="highlights-feed">
@@ -188,31 +188,31 @@ $sidebarSection  = 'home';
 <div class="col">
 <div class="p-3 rounded-3 border h-100 bg-light">
 <img alt="Project-based Learning" class="mb-2" decoding="async" height="56" loading="lazy" src="assets/images/values/project-based-learning.webp" width="56"/>
-<div class="fw-bold small" style="color: var(--pccoe-navy);">Project-based Learning</div>
+<div class="fw-bold small text-primary">Project-based Learning</div>
 </div>
 </div>
 <div class="col">
 <div class="p-3 rounded-3 border h-100 bg-light">
 <img alt="Excellent Academics" class="mb-2" decoding="async" height="56" loading="lazy" src="assets/images/values/excellent-academics.webp" width="56"/>
-<div class="fw-bold small" style="color: var(--pccoe-navy);">Excellent Academics</div>
+<div class="fw-bold small text-primary">Excellent Academics</div>
 </div>
 </div>
 <div class="col">
 <div class="p-3 rounded-3 border h-100 bg-light">
 <img alt="Research Orientation" class="mb-2" decoding="async" height="56" loading="lazy" src="assets/images/values/research-orientation.webp" width="56"/>
-<div class="fw-bold small" style="color: var(--pccoe-navy);">Research Orientation</div>
+<div class="fw-bold small text-primary">Research Orientation</div>
 </div>
 </div>
 <div class="col">
 <div class="p-3 rounded-3 border h-100 bg-light">
 <img alt="Good Infrastructure" class="mb-2" decoding="async" height="56" loading="lazy" src="assets/images/values/infrastructure.webp" width="56"/>
-<div class="fw-bold small" style="color: var(--pccoe-navy);">Good Infrastructure</div>
+<div class="fw-bold small text-primary">Good Infrastructure</div>
 </div>
 </div>
 <div class="col col-12">
 <div class="p-3 rounded-3 border h-100 bg-light">
 <img alt="Top Placements" class="mb-2" decoding="async" height="56" loading="lazy" src="assets/images/values/placements.webp" width="56"/>
-<div class="fw-bold small" style="color: var(--pccoe-navy);">Top Placements</div>
+<div class="fw-bold small text-primary">Top Placements</div>
 </div>
 </div>
 </div>
@@ -261,23 +261,23 @@ $sidebarSection  = 'home';
 <div aria-label="Department Highlights Selector" class="glance-nav-list" role="tablist">
 <button aria-controls="glanceStagePanel" aria-selected="true" class="glance-nav-item active" data-glance-desc="The influence of good Teacher can never be Erased. Connect with 41 experienced professors, deans, and domain researchers." data-glance-href="faculty-profile.php" data-glance-img="assets/images/index/faculty.webp" data-glance-title="Meet Our Team" role="tab" type="button">
 <span class="glance-nav-icon"><i class="fa-solid fa-chalkboard-user"></i></span>
-<div><div class="fw-bold small" style="color: var(--pccoe-navy);">Meet Our Team</div><small class="text-muted">41 Qualified Faculty</small></div>
+<div><div class="fw-bold small text-primary">Meet Our Team</div><small class="text-muted">41 Qualified Faculty</small></div>
 </button>
 <button aria-controls="glanceStagePanel" aria-selected="false" class="glance-nav-item" data-glance-desc="Our department organizes various technical, cultural, and professional chapter activities for active involvement of students." data-glance-href="etsa-isf-activities.php" data-glance-img="assets/images/student-activities.webp" data-glance-title="Student Activities" role="tab" type="button">
 <span class="glance-nav-icon"><i class="fa-solid fa-calendar-check"></i></span>
-<div><div class="fw-bold small" style="color: var(--pccoe-navy);">Student Activities</div><small class="text-muted">ETSA, ISF &amp; IEEE SPS</small></div>
+<div><div class="fw-bold small text-primary">Student Activities</div><small class="text-muted">ETSA, ISF &amp; IEEE SPS</small></div>
 </button>
 <button aria-controls="glanceStagePanel" aria-selected="false" class="glance-nav-item" data-glance-desc="The Goal of Education is advancement of knowledge. Read Dr. Ajit Patil's vision for E&amp;TC students." data-glance-href="hod-desk.php" data-glance-img="assets/images/ajit-patil-homepage.webp" data-glance-title="From HOD's Desk" role="tab" type="button">
 <span class="glance-nav-icon"><i class="fa-solid fa-user-tie"></i></span>
-<div><div class="fw-bold small" style="color: var(--pccoe-navy);">From HOD's Desk</div><small class="text-muted">Leadership Message</small></div>
+<div><div class="fw-bold small text-primary">From HOD's Desk</div><small class="text-muted">Leadership Message</small></div>
 </button>
 <button aria-controls="glanceStagePanel" aria-selected="false" class="glance-nav-item" data-glance-desc="Research papers published in IEEE, Scopus indexed journals, funded grants, and granted international patents." data-glance-href="research-innovation.php" data-glance-img="assets/images/department-research.webp" data-glance-title="Research" role="tab" type="button">
 <span class="glance-nav-icon"><i class="fa-solid fa-microscope"></i></span>
-<div><div class="fw-bold small" style="color: var(--pccoe-navy);">Research</div><small class="text-muted">IEEE &amp; Scopus Output</small></div>
+<div><div class="fw-bold small text-primary">Research</div><small class="text-muted">IEEE &amp; Scopus Output</small></div>
 </button>
 <button aria-controls="glanceStagePanel" aria-selected="false" class="glance-nav-item" data-glance-desc="Students have participated and won national and international competitions globally including Avishkar, SIH, Robocon, and SAE Aero." data-glance-href="student-achievements.php" data-glance-img="assets/images/student-achievements.webp" data-glance-title="Student Achievements" role="tab" type="button">
 <span class="glance-nav-icon"><i class="fa-solid fa-trophy"></i></span>
-<div><div class="fw-bold small" style="color: var(--pccoe-navy);">Student Achievements</div><small class="text-muted">Global Competitions</small></div>
+<div><div class="fw-bold small text-primary">Student Achievements</div><small class="text-muted">Global Competitions</small></div>
 </button>
 </div>
 <div class="glance-stage" id="glanceStagePanel" role="tabpanel">

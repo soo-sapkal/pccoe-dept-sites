@@ -69,7 +69,7 @@ $pageKeywords = 'Academic Coordinator AI ML, Prof. Santwana Gudadhe, PCCOE CSE A
               </div>
             </article>
 
-            <div class="profile-message" style="text-align: justify;">
+            <div class="profile-message text-justify">
               <p class="mb-0">
                 <strong>Computer Science &amp; Engineering (Artificial Intelligence and Machine Learning)</strong> Course started
                 with an aim to develop high quality professionals in the area of Artificial Intelligence and Machine

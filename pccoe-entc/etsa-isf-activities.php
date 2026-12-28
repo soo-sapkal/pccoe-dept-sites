@@ -191,7 +191,7 @@ $renderIsfPhotos = static function (array $photos): void {
 </table></div>
 
 <div class="mb-4 pb-4 border-bottom">
-  <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">Induction of ETSA, ISF, IEEE SPS Student Chapter (31 August 2024)</h3>
+  <h3 class="h5 fw-bold mb-2 text-primary">Induction of ETSA, ISF, IEEE SPS Student Chapter (31 August 2024)</h3>
   <?php $renderIsfPhotos([
       ['src' => 'assets/images/etsa/etsa-induction-yogiraj-deokar-2024.webp', 'caption' => 'Induction: Address by Mr. Yogiraj Deokar'],
       ['src' => 'assets/images/etsa/etsa-induction-felicitation-2024.webp', 'caption' => 'Induction: Felicitation'],
@@ -201,7 +201,7 @@ $renderIsfPhotos = static function (array $photos): void {
 </div>
 
 <div class="mb-4 pb-4 border-bottom">
-  <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">Nexus 2025 – PCCOE TechFest 2025 by E&amp;TC Dept (7th and 8th March 2025)</h3>
+  <h3 class="h5 fw-bold mb-2 text-primary">Nexus 2025 – PCCOE TechFest 2025 by E&amp;TC Dept (7th and 8th March 2025)</h3>
   <ul class="small text-secondary mb-3 ps-3">
     <li>RotorX – Two-days drone workshop conducted in collaboration with Team Maverick India, providing students with hands-on experience in drone technology and aerodynamics.</li>
     <li>12- Hour’s Hardware Hackathon – Organized in partnership with Yorbot, this competition encouraged participants to develop innovative hardware solutions to real-world problems.</li>
@@ -221,7 +221,7 @@ $renderIsfPhotos = static function (array $photos): void {
 </div>
 
 <div>
-  <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">Euphoria 2025: Farewell for Batch 24-25 (18th April 2025)</h3>
+  <h3 class="h5 fw-bold mb-2 text-primary">Euphoria 2025: Farewell for Batch 24-25 (18th April 2025)</h3>
   <p class="small text-secondary mb-3">In Euphoria 2025, Mr. Tejas Bhonde and Mr. Tushar Sadanad Alande grabbed the Best Outgoing student Award of 24_25 batch of E&amp;TC Department.</p>
   <?php $renderIsfPhotos([
       ['src' => 'assets/images/etsa-isf-activities/euphoria-2025-1.webp', 'caption' => 'Euphoria 2025: Lamp Lighting'],
@@ -362,7 +362,7 @@ $renderIsfPhotos = static function (array $photos): void {
 </table></div>
 
 <div class="mb-4 pb-4 border-bottom">
-  <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">ETSA-ISF-IEEE-SPS Induction Program (13th September 2023)</h3>
+  <h3 class="h5 fw-bold mb-2 text-primary">ETSA-ISF-IEEE-SPS Induction Program (13th September 2023)</h3>
   <p class="small text-secondary mb-3">ETSA-ISF-IEEE-SPS Induction, Address by Mr. Sahil Hemnani, Full stack Software Developer &amp; machine learning enthusiasts (13th September 2023)</p>
   <?php $renderIsfPhotos([
       ['src' => 'assets/images/etsa-isf-activities/sps-induction-1.webp', 'caption' => 'ETSA-ISF-IEEE-SPS Induction (13 Sep 2023)'],
@@ -371,7 +371,7 @@ $renderIsfPhotos = static function (array $photos): void {
 </div>
 
 <div class="mb-4 pb-4 border-bottom">
-  <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">Insights into Jetson Xavier Nx and its Applications (22nd August 2023)</h3>
+  <h3 class="h5 fw-bold mb-2 text-primary">Insights into Jetson Xavier Nx and its Applications (22nd August 2023)</h3>
   <p class="small text-secondary mb-3">Session on “Insights into Jetson Xavier Nx and its Applications by Mr. Aditya Yadav, Software Development Engineer at Josh Software(12th August 2023)</p>
   <?php $renderIsfPhotos([
       ['src' => 'assets/images/etsa/josh-software-jetson-xavier-nx-2023.webp', 'caption' => 'Insights into Jetson Xavier Nx - Josh Software'],
@@ -380,7 +380,7 @@ $renderIsfPhotos = static function (array $photos): void {
 </div>
 
 <div class="mb-4 pb-4 border-bottom">
-  <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">Two Day’s Technical Symposium FestX 3.0: Poster Competition on Embedded AI (18th-19th January 2024)</h3>
+  <h3 class="h5 fw-bold mb-2 text-primary">Two Day’s Technical Symposium FestX 3.0: Poster Competition on Embedded AI (18th-19th January 2024)</h3>
   <?php $renderIsfPhotos([
       ['src' => 'assets/images/etsa/festx-embedded-ai-first-prize-2024.webp', 'caption' => 'FestX 3.0: 1st Prize Winning Poster'],
       ['src' => 'assets/images/etsa/festx-embedded-ai-second-prize-2024.webp', 'caption' => 'FestX 3.0: 2nd Prize Winning Poster'],
@@ -390,7 +390,7 @@ $renderIsfPhotos = static function (array $photos): void {
 </div>
 
 <div>
-  <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">Deep Learning Model Deployment on Raspberry Pi (20th January 2024)</h3>
+  <h3 class="h5 fw-bold mb-2 text-primary">Deep Learning Model Deployment on Raspberry Pi (20th January 2024)</h3>
   <p class="small text-secondary mb-3">Online session on Demonstration on Deep Learning Model Deployment on Raspberry Pi by Mr. Kunal Khandelwal, Application Engineer MathWorks, DesignTech Systems Pvt. Ltd. (14th October 2023)</p>
   <?php $renderIsfPhotos([
       ['src' => 'assets/images/etsa/raspberry-pi-deep-learning-2023-01.webp', 'caption' => 'DL Model Deployment on Raspberry Pi (1)'],
@@ -639,7 +639,7 @@ $renderIsfPhotos = static function (array $photos): void {
 </table></div>
 
 <div class="mb-4 pb-4 border-bottom">
-  <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">1. ETSA Induction Program &amp; ISF Membership Drive (20th August 2022)</h3>
+  <h3 class="h5 fw-bold mb-2 text-primary">1. ETSA Induction Program &amp; ISF Membership Drive (20th August 2022)</h3>
   <p class="small text-secondary mb-3">1. ETSA Induction Program, ISF Membership Drive followed by address by Dr.D.G.Bhalke (20th August 2022)</p>
   <?php $renderIsfPhotos([
       ['src' => 'assets/images/etsa-isf-activities/induction-program-1.webp', 'caption' => 'ETSA Induction & ISF Membership Drive (2022)'],
@@ -648,14 +648,14 @@ $renderIsfPhotos = static function (array $photos): void {
 </div>
 
 <div class="mb-4 pb-4 border-bottom">
-  <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">2. Teachers Day Celebration (08th Sept, 2022)</h3>
+  <h3 class="h5 fw-bold mb-2 text-primary">2. Teachers Day Celebration (08th Sept, 2022)</h3>
   <?php $renderIsfPhotos([
       ['src' => 'assets/images/etsa-isf-activities/teachers-day-celebration.webp', 'caption' => 'Teachers Day Celebration (08 Sep 2022)'],
   ]); ?>
 </div>
 
 <div class="mb-4 pb-4 border-bottom">
-  <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">3. Engineer’s Day Celebration (14th and 15th September 2022)</h3>
+  <h3 class="h5 fw-bold mb-2 text-primary">3. Engineer’s Day Celebration (14th and 15th September 2022)</h3>
   <p class="small text-secondary mb-3">3. Engineer’s Day Celebration (14th and 15th September 2022) Organised online quiz (kahoot) competition, E-poster/ poster presentation competition, Hacker rank(online), Project Prototype/Idea etc. These competitions conducted on On 16th September 2022 ETSA-ISF organised the Prize distribution ceremony followed by guest lecture delivered by Mr. Sunil Kharate, Seagate pvt Ltd.</p>
   <?php $renderIsfPhotos([
       ['src' => 'assets/images/etsa-isf-activities/engineers-day-celebration-1.webp', 'caption' => "Engineer's Day Celebration (14-15 Sep 2022)"],
@@ -664,14 +664,14 @@ $renderIsfPhotos = static function (array $photos): void {
 </div>
 
 <div>
-  <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">Abhiyantrix’23 (10th April 2023 and 11th April 2023)</h3>
+  <h3 class="h5 fw-bold mb-2 text-primary">Abhiyantrix’23 (10th April 2023 and 11th April 2023)</h3>
 <p class="small text-secondary">First two days student led Conference, “Abhiyantrix’23,” organized by Electronics and Telecommunication Student Association (ETSA) in association with IETE-PCCOE Student Forum and Technically sponsored by IEEE SPS Chapter on 10th April 2023 and 11th April 2023.</p>
   <ul class="small text-secondary mb-3 ps-3">
     <li>Inauguration and a session on “Who will survive in the world of AI?” by Mr. Vinayak Pachlag (CEO of Vedbiz Technologies, YouTube Channel Think Bank).</li>
     <li>In this conference, there were 6 tracks; VLSI and Embedded systems, Communication, and Signal Processing, AIML and Cloud Computing, Energy and Automation</li>
     <li>Valedictory Keynote session was there by Mr. Vishal Jain, Deputy General Manager of VoIS, on “Industry use cases of Data Analytics.”</li>
   </ul>
-  <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy);">Glimpses of the Event:</h4>
+  <h4 class="h6 fw-bold mb-2 text-primary">Glimpses of the Event:</h4>
   <div class="bos-table-wrap mb-4 table-responsive"><table class="bos-table">
 <thead>
 <tr>

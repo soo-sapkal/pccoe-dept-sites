@@ -50,21 +50,21 @@ $pageKeywords = 'Switch Climate Tech, PCCOE AI ML MoU, collaboration for climate
             <figcaption>Academic-Industry Partnership for Sustainable and Climate-Ready Education</figcaption>
           </figure>
 
-          <h3 class="h5 fw-bold mb-3" style="color: var(--pccoe-navy-darkest);">
+          <h3 class="h5 fw-bold mb-3 text-navy-dark">
             Academic-Industry Partnership for Sustainable and Climate-Ready Education
           </h3>
-          <p style="text-align: justify;">
+          <p class="text-justify">
             The CSE (AI &amp; ML) department is pleased to announce the signing of Memorandum of Understanding (MoU)
             under Department SDG Cell, between PCCOE CSE (AI &amp; ML) and Switch Climate Tech Pvt. Ltd. This
             collaboration aims to promote academic excellence, research, innovation, and industry interaction for the
             benefit of students and faculty.
           </p>
-          <p style="text-align: justify;">
+          <p class="text-justify">
             Inputs in teaching/training methodology and suitably customize the curriculum so that the students fit into
             the sustainability and climate action scenario meaningfully. Support for curriculum integration of
             sustainability analytics, GHG accounting, and ESG strategy courses.
           </p>
-          <p style="text-align: justify;" class="mb-4">
+          <p class="mb-4 text-justify">
             This will provide major benefit to the students to enhance their skills and knowledge in ESG, carbon
             accounting, and climate technologies.
           </p>

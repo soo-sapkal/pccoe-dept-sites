@@ -45,7 +45,7 @@ $sidebarSection  = 'mtech';
     </article>
   </div>
   <div class="col-lg-8">
-    <div class="p-4 rounded-3 border bg-light-subtle h-100 d-flex flex-column gap-3 text-secondary" style="text-align: justify;">
+    <div class="p-4 rounded-3 border bg-light-subtle h-100 d-flex flex-column gap-3 text-secondary text-justify">
       <p class="mb-0">Welcome to the M.Tech (VLSI and Embedded Systems) program at PCCOE! As the coordinator of this specialized program, I am dedicated to ensuring that our students receive top-tier education and hands-on training in one of the most dynamic and critical fields of technology. With over 16 years of academic and research experience, my goal is to guide students toward academic excellence and professional success.</p>
       <p class="mb-0">Our program is designed to equip students with the technical expertise, analytical skills, and innovative mindset required to solve complex challenges in the rapidly evolving world of VLSI and embedded systems. We foster an environment that encourages research, collaboration, and industry interaction to ensure that our graduates are well-prepared to excel in their careers.</p>
       <p class="mb-0">For any queries or further information about the M.Tech program, feel free to reach out to me at the contact details provided.</p>

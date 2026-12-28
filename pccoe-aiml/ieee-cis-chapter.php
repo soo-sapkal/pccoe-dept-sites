@@ -44,7 +44,7 @@ $pageKeywords = 'IEEE CIS PCCOE, computational intelligence Pune, AI research so
             </h2>
           </div>
 
-          <p class="mb-4" style="text-align: justify;">
+          <p class="mb-4 text-justify">
             The IEEE Computational Intelligence Society (IEEE CIS) Student Branch Chapter is established at PCCoE to promote learning, research, and innovation in the field of Computational Intelligence, including areas such as Artificial Intelligence, Machine Learning, Neural Networks, and Evolutionary Computing. As a part of the global professional organization Institute of Electrical and Electronics Engineers (IEEE), the chapter provides students with opportunities to participate in technical workshops, seminars, research activities, and industry interactions.<br>
             The main purpose of the chapter is to enhance students’ technical knowledge beyond the classroom, encourage research and innovation, and develop professional and leadership skills. It also helps students connect with experts, access IEEE resources, and stay updated with emerging technologies, thereby preparing them for successful careers in advanced computing and intelligent systems
           </p>
@@ -80,19 +80,19 @@ $pageKeywords = 'IEEE CIS PCCOE, computational intelligence Pune, AI research so
           </div>
 
           <!-- Preserved commented leadership cards from source ieee-cis:
-          <div style='display:flex;flex-direction:row;flex-wrap:wrap;justify-content:space-evenly;width:100%'>
-            <div class='flex' style='padding:10px align-items:centre' data-aos="fade-down">
+          <div class="d-flex flex-row flex-wrap justify-content-evenly w-100">
+            <div class='flex p-2 align-items-center' data-aos="fade-down">
               <div class="flex flex-col">
-                <img class="rounded-full" src="assets/images/unused-images/ieee-cis/piysh-dashpute.webp" width="250px" alt="Mr. Piysh Dashpute" style="height: 250px;" />
+                <img class="rounded-full h-250" src="assets/images/unused-images/ieee-cis/piysh-dashpute.webp" width="250px" alt="Mr. Piysh Dashpute" />
                 <div class="text-center text-md font-semibold mt-2">
                   <p>Mr. Piysh Dashpute</p>
                   <p>Secretary,  IEEE CIS </p>
                 </div>
               </div>
             </div>
-            <div class='flex' style='padding:10px align-items:centre' data-aos="fade-down">
+            <div class='flex p-2 align-items-center' data-aos="fade-down">
               <div class="flex flex-col">
-                <img class="rounded-full" src="assets/images/unused-images/ieee-cis/abhishek-nikam.webp" width="250px" alt="Mr. Abhishek Nikam" style="height: 250px;" />
+                <img class="rounded-full h-250" src="assets/images/unused-images/ieee-cis/abhishek-nikam.webp" width="250px" alt="Mr. Abhishek Nikam" />
                 <div class="text-center text-md font-semibold mt-2">
                   <p>Mr. Abhishek Nikam</p>
                   <p>Treasurer,  IEEE CIS </p>
@@ -192,32 +192,42 @@ $pageKeywords = 'IEEE CIS PCCOE, computational intelligence Pune, AI research so
           </div>
           -->
 
-          <div class="aiml-gallery-grid">
-            <figure class="aiml-gallery-card">
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+            <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
               <img src="assets/images/ieee-cis/ieee-cis-insightx-2026-01.webp" alt="INSIGHTX 2026 Photo 1"
                 data-lightbox-src="assets/images/ieee-cis/ieee-cis-insightx-2026-01.webp"
                 data-lightbox-caption="IEEE CIS INSIGHTX - 24th &amp; 25th Feb 2026">
             </figure>
-            <figure class="aiml-gallery-card">
+            </div>
+            <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
               <img src="assets/images/ieee-cis/ieee-cis-insightx-2026-02.webp" alt="INSIGHTX 2026 Photo 2"
                 data-lightbox-src="assets/images/ieee-cis/ieee-cis-insightx-2026-02.webp"
                 data-lightbox-caption="IEEE CIS INSIGHTX - 24th &amp; 25th Feb 2026">
             </figure>
-            <figure class="aiml-gallery-card">
+            </div>
+            <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
               <img src="assets/images/ieee-cis/ieee-cis-insightx-2026-03.webp" alt="INSIGHTX 2026 Photo 3"
                 data-lightbox-src="assets/images/ieee-cis/ieee-cis-insightx-2026-03.webp"
                 data-lightbox-caption="IEEE CIS INSIGHTX - 24th &amp; 25th Feb 2026">
             </figure>
-            <figure class="aiml-gallery-card">
+            </div>
+            <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
               <img src="assets/images/ieee-cis/ieee-cis-insightx-2026-04.webp" alt="INSIGHTX 2026 Photo 4"
                 data-lightbox-src="assets/images/ieee-cis/ieee-cis-insightx-2026-04.webp"
                 data-lightbox-caption="IEEE CIS INSIGHTX - 24th &amp; 25th Feb 2026">
             </figure>
-            <figure class="aiml-gallery-card">
+            </div>
+            <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
               <img src="assets/images/ieee-cis/ieee-cis-insightx-2026-05.webp" alt="INSIGHTX 2026 Photo 5"
                 data-lightbox-src="assets/images/ieee-cis/ieee-cis-insightx-2026-05.webp"
                 data-lightbox-caption="IEEE CIS INSIGHTX - 24th &amp; 25th Feb 2026">
             </figure>
+            </div>
           </div>
         </section>
 
@@ -238,34 +248,44 @@ $pageKeywords = 'IEEE CIS PCCOE, computational intelligence Pune, AI research so
           </div>
           -->
 
-          <div class="aiml-gallery-grid mb-3">
-            <figure class="aiml-gallery-card">
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3 mb-3">
+            <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
               <img src="assets/images/ieee-cis/ieee-cis-techx-pune-2025-01.webp" alt="SYP TECHXPUNE 25 Photo 1"
                 data-lightbox-src="assets/images/ieee-cis/ieee-cis-techx-pune-2025-01.webp"
                 data-lightbox-caption="IEEE Computer Society SYP TECHXPUNE'25 - 7th October 2025">
             </figure>
-            <figure class="aiml-gallery-card">
+            </div>
+            <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
               <img src="assets/images/ieee-cis/ieee-cis-techx-pune-2025-02.webp" alt="SYP TECHXPUNE 25 Photo 2"
                 data-lightbox-src="assets/images/ieee-cis/ieee-cis-techx-pune-2025-02.webp"
                 data-lightbox-caption="IEEE Computer Society SYP TECHXPUNE'25 - 7th October 2025">
             </figure>
-            <figure class="aiml-gallery-card">
+            </div>
+            <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
               <img src="assets/images/ieee-cis/ieee-cis-techx-pune-2025-03.webp" alt="SYP TECHXPUNE 25 Photo 3"
                 data-lightbox-src="assets/images/ieee-cis/ieee-cis-techx-pune-2025-03.webp"
                 data-lightbox-caption="IEEE Computer Society SYP TECHXPUNE'25 - 7th October 2025">
             </figure>
-            <figure class="aiml-gallery-card">
+            </div>
+            <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
               <img src="assets/images/ieee-cis/ieee-cis-techx-pune-2025-04.webp" alt="SYP TECHXPUNE 25 Photo 4"
                 data-lightbox-src="assets/images/ieee-cis/ieee-cis-techx-pune-2025-04.webp"
                 data-lightbox-caption="IEEE Computer Society SYP TECHXPUNE'25 - 7th October 2025">
             </figure>
-            <figure class="aiml-gallery-card">
+            </div>
+            <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
               <img src="assets/images/ieee-cis/ieee-cis-techx-pune-2025-05.webp" alt="SYP TECHXPUNE 25 Photo 5"
                 data-lightbox-src="assets/images/ieee-cis/ieee-cis-techx-pune-2025-05.webp"
                 data-lightbox-caption="IEEE Computer Society SYP TECHXPUNE'25 - 7th October 2025">
             </figure>
+            </div>
           </div>
-          <p class="mb-0" style="text-align: justify;">
+          <p class="mb-0 text-justify">
             <b>The IEEE Computer Society Student Chapter PCCOE, with IEEE Computer Society Pune and the IEEE Pune Section, successfully organized IEEE Computer Society SYP TECHXPUNE’25 on 7th October 2025 i.e IEEE Day</b>
           </p>
         </section>
@@ -287,29 +307,37 @@ $pageKeywords = 'IEEE CIS PCCOE, computational intelligence Pune, AI research so
           </div>
           -->
 
-          <div class="aiml-gallery-grid mb-3">
-            <figure class="aiml-gallery-card">
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3 mb-3">
+            <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
               <img src="assets/images/ieee-cs/ieee-cis-induction-2025-26-01.webp" alt="IEEE Induction Program Photo 1"
                 data-lightbox-src="assets/images/ieee-cs/ieee-cis-induction-2025-26-01.webp"
                 data-lightbox-caption="IEEE Induction Program 2025-26">
             </figure>
-            <figure class="aiml-gallery-card">
+            </div>
+            <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
               <img src="assets/images/ieee-cs/ieee-cis-induction-2025-26-02.webp" alt="IEEE Induction Program Photo 2"
                 data-lightbox-src="assets/images/ieee-cs/ieee-cis-induction-2025-26-02.webp"
                 data-lightbox-caption="IEEE Induction Program 2025-26">
             </figure>
-            <figure class="aiml-gallery-card">
+            </div>
+            <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
               <img src="assets/images/ieee-cs/ieee-cis-induction-2025-26-03.webp" alt="IEEE Induction Program Photo 3"
                 data-lightbox-src="assets/images/ieee-cs/ieee-cis-induction-2025-26-03.webp"
                 data-lightbox-caption="IEEE Induction Program 2025-26">
             </figure>
-            <figure class="aiml-gallery-card">
+            </div>
+            <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
               <img src="assets/images/ieee-cs/ieee-cis-induction-2025-26-04.webp" alt="IEEE Induction Program Photo 4"
                 data-lightbox-src="assets/images/ieee-cs/ieee-cis-induction-2025-26-04.webp"
                 data-lightbox-caption="IEEE Induction Program 2025-26">
             </figure>
+            </div>
           </div>
-          <p class="mb-0" style="text-align: justify;">
+          <p class="mb-0 text-justify">
             <b>IEEE Computational Intelligence (CIS) &amp; IEEE Computer Society (CS) Chapter Induction for year 2025-26.</b>
           </p>
         </section>

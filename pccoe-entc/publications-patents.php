@@ -39,7 +39,7 @@ $sidebarSection  = 'research';
 </tbody>
 </table>
 </div>
-<h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">Quartile-Wise Journal Distribution (Q1 - Q4)</h3>
+<h3 class="h5 fw-bold mb-2 text-primary">Quartile-Wise Journal Distribution (Q1 - Q4)</h3>
 <div class="bos-table-wrap mb-4 table-responsive">
 <table class="bos-table pub-table"><caption class="visually-hidden">Quartile-Wise Journal Distribution (Q1 - Q4) (Year, Q1, Q2, Q3)</caption>
 <thead><tr><th>Year</th><th>Q1</th><th>Q2</th><th>Q3</th><th>Q4</th></tr></thead>
@@ -55,13 +55,13 @@ $sidebarSection  = 'research';
 <div class="row g-3">
 <div class="col-md-6">
 <div class="p-3 rounded-3 border bg-light d-flex align-items-center justify-content-between">
-<div><h4 class="h6 fw-bold mb-1" style="color: var(--pccoe-navy);">Complete Publication Details</h4><small class="text-muted">Full list of E&amp;TC department publications</small></div>
+<div><h4 class="h6 fw-bold mb-1 text-primary">Complete Publication Details</h4><small class="text-muted">Full list of E&amp;TC department publications</small></div>
 <a class="glance-btn" href="assets/pdf/List-Publications-ENTC.pdf" rel="noopener" target="_blank"><i class="fa-solid fa-file-pdf"></i> View PDF</a>
 </div>
 </div>
 <div class="col-md-6">
 <div class="p-3 rounded-3 border bg-light d-flex align-items-center justify-content-between">
-<div><h4 class="h6 fw-bold mb-1" style="color: var(--pccoe-navy);">Patents &amp; IPR Cell</h4><small class="text-muted">Detailed patent filings, grants &amp; awards</small></div>
+<div><h4 class="h6 fw-bold mb-1 text-primary">Patents &amp; IPR Cell</h4><small class="text-muted">Detailed patent filings, grants &amp; awards</small></div>
 <a class="glance-btn" href="ipr.php"><i class="fa-solid fa-shield-halved"></i> View Patents</a>
 </div>
 </div>

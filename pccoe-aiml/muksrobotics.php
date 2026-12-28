@@ -64,16 +64,10 @@ $pageKeywords = 'Muks Robotics AI, AI Robotics Lab PCCOE, robotics internships, 
                 aria-label="Muks Robotics Collaboration Photos">
                 <div class="carousel-inner">
                   <div class="carousel-item active">
-                    <img src="assets/images/Industry%20Interaction/muksrobotics/1.webp" class="d-block w-100"
-                      alt="Muks Robotics Collaboration 1" style="height: 300px; object-fit: cover;"
-                      data-lightbox-src="assets/images/Industry%20Interaction/muksrobotics/1.webp"
-                      data-lightbox-caption="Muks Robotics AI Pvt Ltd Collaboration (1/2)">
+                    <img src="assets/images/Industry%20Interaction/muksrobotics/1.webp" class="d-block w-100 h-300 object-fit-cover" alt="Muks Robotics Collaboration 1" data-lightbox-src="assets/images/Industry%20Interaction/muksrobotics/1.webp" data-lightbox-caption="Muks Robotics AI Pvt Ltd Collaboration (1/2)">
                   </div>
                   <div class="carousel-item">
-                    <img src="assets/images/Industry%20Interaction/muksrobotics/2.webp" class="d-block w-100"
-                      alt="Muks Robotics Collaboration 2" style="height: 300px; object-fit: cover;"
-                      data-lightbox-src="assets/images/Industry%20Interaction/muksrobotics/2.webp"
-                      data-lightbox-caption="Muks Robotics AI Pvt Ltd Collaboration (2/2)">
+                    <img src="assets/images/Industry%20Interaction/muksrobotics/2.webp" class="d-block w-100 h-300 object-fit-cover" alt="Muks Robotics Collaboration 2" data-lightbox-src="assets/images/Industry%20Interaction/muksrobotics/2.webp" data-lightbox-caption="Muks Robotics AI Pvt Ltd Collaboration (2/2)">
                   </div>
                 </div>
                 <button class="carousel-control-prev" type="button" data-bs-target="#muksCarousel" data-bs-slide="prev">

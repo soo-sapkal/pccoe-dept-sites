@@ -63,9 +63,9 @@ $pageKeywords = 'HOD AI & ML, Dr. Anuradha Thakare, PCCOE CSE AI ML, AI ML cours
               -->
             </article>
 
-            <div class="profile-message" style="text-align: justify;">
+            <div class="profile-message text-justify">
               <p>
-                The CSE (AI&amp;ML) program at PCCOE follows: <strong style="color: var(--pccoe-navy-darkest);">&ldquo; Less Teaching, More Learning! &rdquo;</strong>
+                The CSE (AI&amp;ML) program at PCCOE follows: <strong class="text-navy-dark">&ldquo; Less Teaching, More Learning! &rdquo;</strong>
                 Department aims to produce the graduates who will demonstrate world-class expertise in AI and ML
                 and emerging technologies which help them to stands in crowd and grow careers in the technological era.
               </p>

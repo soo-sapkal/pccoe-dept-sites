@@ -48,7 +48,7 @@ $pageKeywords = 'AI ML internships, industry training, placement statistics, PCC
           Dr. Sonal Gore | Academic Coordinator | Internship Co-Ordinator | Email: sonal.gore@pccoepune.org | Contact: 83800 95194 | Image: https://aiml.pccoepune.com/assets/images/sonal-gore.jpg
           -->
 
-          <p style="text-align: justify;">
+          <p class="text-justify">
             An internship provides students with valuable work experience, networking opportunities, and exposure to their
             chosen field. It allows individuals to apply classroom knowledge in a real-world environment and determine if
             they are on the right career path. Internships serve as a stepping stone to potential full-time employment and
@@ -56,7 +56,7 @@ $pageKeywords = 'AI ML internships, industry training, placement statistics, PCC
           </p>
 
           <div class="fdp-meta-box d-flex flex-wrap align-items-center justify-content-between gap-3 mb-4">
-            <div class="fw-bold text-uppercase" style="color: var(--pccoe-navy-darkest);">
+            <div class="fw-bold text-uppercase text-navy-dark">
               <i class="fa-solid fa-file-pdf text-danger me-2"></i> INTERNSHIP GUIDELINES :
             </div>
             <a target="_blank" rel="noopener"
@@ -84,7 +84,7 @@ $pageKeywords = 'AI ML internships, industry training, placement statistics, PCC
                         <div class="mb-3">
                           <div class="d-flex align-items-center gap-2 mb-2">
                             <i class="fa-solid fa-file-pdf text-danger fs-4"></i>
-                            <h5 class="h6 fw-bold mb-0" style="color: var(--pccoe-navy-darkest);">
+                            <h5 class="h6 fw-bold mb-0 text-navy-dark">
                               <a target="_blank" rel="noopener"
                                 href="assets/docs/Internships/Int_1_Permission%20Letter%20for%20Internship.pdf"
                                 class="text-reset text-decoration-none">Permission Letter for Internship</a>
@@ -103,7 +103,7 @@ $pageKeywords = 'AI ML internships, industry training, placement statistics, PCC
                         <div class="mb-3">
                           <div class="d-flex align-items-center gap-2 mb-2">
                             <i class="fa-solid fa-file-pdf text-danger fs-4"></i>
-                            <h5 class="h6 fw-bold mb-0" style="color: var(--pccoe-navy-darkest);">
+                            <h5 class="h6 fw-bold mb-0 text-navy-dark">
                               <a target="_blank" rel="noopener"
                                 href="assets/docs/Internships/Int_2_Parent%20Consent%20Form%20for%20%20Internship.pdf"
                                 class="text-reset text-decoration-none">Parent Consent Form for Internship</a>
@@ -151,7 +151,7 @@ $pageKeywords = 'AI ML internships, industry training, placement statistics, PCC
 
             <!-- Batch 2027 -->
             <div class="tab-pane fade show active" id="panel-int-2027" role="tabpanel" aria-labelledby="tab-int-2027">
-              <h3 class="h6 fw-bold text-uppercase mb-3" style="color: var(--pccoe-navy-darkest);">Internship Offers - Batch 2027</h3>
+              <h3 class="h6 fw-bold text-uppercase mb-3 text-navy-dark">Internship Offers - Batch 2027</h3>
               <div class="table-responsive syllabus-batch-table-wrap">
                 <table class="table align-middle syllabus-batch-table ipr-sr-table" id="internshipTable2027">
                   <thead>
@@ -181,7 +181,7 @@ $pageKeywords = 'AI ML internships, industry training, placement statistics, PCC
 
             <!-- Batch 2026 -->
             <div class="tab-pane fade" id="panel-int-2026" role="tabpanel" aria-labelledby="tab-int-2026">
-              <h3 class="h6 fw-bold text-uppercase mb-3" style="color: var(--pccoe-navy-darkest);">Internship Offers - Batch 2026</h3>
+              <h3 class="h6 fw-bold text-uppercase mb-3 text-navy-dark">Internship Offers - Batch 2026</h3>
               <div class="table-responsive syllabus-batch-table-wrap">
                 <table class="table align-middle syllabus-batch-table ipr-sr-table" id="internshipTable2026">
                   <thead>
@@ -213,7 +213,7 @@ $pageKeywords = 'AI ML internships, industry training, placement statistics, PCC
 
             <!-- Batch 2025 -->
             <div class="tab-pane fade" id="panel-int-2025" role="tabpanel" aria-labelledby="tab-int-2025">
-              <h3 class="h6 fw-bold text-uppercase mb-3" style="color: var(--pccoe-navy-darkest);">Internship Offers - Batch 2025</h3>
+              <h3 class="h6 fw-bold text-uppercase mb-3 text-navy-dark">Internship Offers - Batch 2025</h3>
               <div class="table-responsive syllabus-batch-table-wrap">
                 <table class="table align-middle syllabus-batch-table ipr-sr-table" id="internshipTable2025">
                   <thead>

@@ -171,12 +171,14 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
 
       function renderGallery(imgs, caption) {
         if (!imgs || !imgs.length) return "";
-        return `<div class="aiml-gallery-grid mb-3">` + imgs.map((p, i) => `
-          <figure class="aiml-gallery-card">
+        return `<div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3 mb-3">` + imgs.map((p, i) => `
+          <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
             <img src="${BASE}${p}" alt="${caption} photo ${i + 1}"
               data-lightbox-src="${BASE}${p}"
               data-lightbox-caption="${caption}">
           </figure>
+            </div>
         `).join("") + `</div>`;
       }
 
@@ -186,14 +188,16 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
         https://aiml.pccoepune.com/assets/images/Student%20Achievements/quiz2.jpg
         https://aiml.pccoepune.com/assets/images/Students%20Activities/Photography-Cell-Workshop/photography-cell-workshop-02.jpg
         -->
-        <h4 class="h5 fw-bold text-center mb-3" style="color: var(--pccoe-navy-darkest);">Second Year Students</h4>
+        <h4 class="h5 fw-bold text-center mb-3 text-navy-dark">Second Year Students</h4>
         <div class="text-center mb-3">
-          <figure class="aiml-gallery-card mx-auto" style="max-width: 520px;">
+          <div class="col">
+              <figure class="aiml-gallery-card mx-auto mw-520 h-100 mb-0">
             <img src="${BASE}assets/images/Student%20Achievements/team-automatons-2024.webp" alt="Team Automatons"
               data-lightbox-src="${BASE}assets/images/Student%20Achievements/team-automatons-2024.webp"
               data-lightbox-caption="Team Automatons - DD Robocon 2024">
             <figcaption>Team Automatons</figcaption>
           </figure>
+            </div>
         </div>
         <div class="fdp-meta-box mb-3">
           <h5 class="h6 fw-bold">Samiksha Suresh Dhurve - Team Automatons</h5>
@@ -208,12 +212,14 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
           </ul>
         </div>
         <div class="text-center mb-3">
-          <figure class="aiml-gallery-card mx-auto" style="max-width: 520px;">
+          <div class="col">
+              <figure class="aiml-gallery-card mx-auto mw-520 h-100 mb-0">
             <img src="${BASE}assets/images/Student%20Achievements/team-maverick-2024.webp" alt="Team Maverick"
               data-lightbox-src="${BASE}assets/images/Student%20Achievements/team-maverick-2024.webp"
               data-lightbox-caption="Team Maverick - SAE International AeroDesign Challenge West 2024">
             <figcaption>Team Maverick</figcaption>
           </figure>
+            </div>
         </div>
         <div class="fdp-meta-box mb-3">
           <h5 class="h6 fw-bold">Aniruddha Patil - Team Maverick</h5>
@@ -244,14 +250,16 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
         </div>
 
         <hr class="my-4">
-        <h4 class="h5 fw-bold text-center mb-3" style="color: var(--pccoe-navy-darkest);">Third Year Students</h4>
+        <h4 class="h5 fw-bold text-center mb-3 text-navy-dark">Third Year Students</h4>
         <div class="text-center mb-3">
-          <figure class="aiml-gallery-card mx-auto" style="max-width: 520px;">
+          <div class="col">
+              <figure class="aiml-gallery-card mx-auto mw-520 h-100 mb-0">
             <img src="${BASE}assets/images/Student%20Achievements/team-red-baron-2023.webp" alt="Team Red Baron"
               data-lightbox-src="${BASE}assets/images/Student%20Achievements/team-red-baron-2023.webp"
               data-lightbox-caption="Team Red Baron - E-BAJA SAE INDIA 2023">
             <figcaption>Team Red Baron</figcaption>
           </figure>
+            </div>
         </div>
         <div class="fdp-meta-box mb-3">
           <h5 class="h6 fw-bold">Parth Singhal - Team Red Baron</h5>
@@ -296,12 +304,14 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
         </div>
 
         <div class="text-center mb-3">
-          <figure class="aiml-gallery-card mx-auto" style="max-width: 520px;">
+          <div class="col">
+              <figure class="aiml-gallery-card mx-auto mw-520 h-100 mb-0">
             <img src="${BASE}assets/images/Student%20Achievements/team-automatons-2023.webp" alt="Team Automatons 2023"
               data-lightbox-src="${BASE}assets/images/Student%20Achievements/team-automatons-2023.webp"
               data-lightbox-caption="Team Automatons - National ABU Robocon 2023">
             <figcaption>Team Automatons</figcaption>
           </figure>
+            </div>
         </div>
         <div class="fdp-meta-box mb-3">
           <!-- Preserved commented photo placeholder: path_to_sayali_image.jpg -->
@@ -357,12 +367,14 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
         </div>
 
         <div class="text-center mb-3">
-          <figure class="aiml-gallery-card mx-auto" style="max-width: 520px;">
+          <div class="col">
+              <figure class="aiml-gallery-card mx-auto mw-520 h-100 mb-0">
             <img src="${BASE}assets/images/Student%20Achievements/team-maverick-2022.webp" alt="Team Maverick 2022"
               data-lightbox-src="${BASE}assets/images/Student%20Achievements/team-maverick-2022.webp"
               data-lightbox-caption="Team Maverick - SAEISS Aero Design Challenge 2022">
             <figcaption>Team Maverick</figcaption>
           </figure>
+            </div>
         </div>
         <div class="fdp-meta-box mb-0">
           <h5 class="h6 fw-bold">Shreeraj Patil - Team Maverick</h5>
@@ -383,7 +395,7 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
           imgs: ["assets/images/Student%20Achievements/team-matru-seva-koita-health-a-thon-2026.webp"],
           html: `
             <p class="fw-bold mb-2">Student Achievement: Team MatruSeva Wins 1st Runner-Up at IIT Bombay Koita Health-a-thon 2026</p>
-            <p style="text-align: justify;">
+            <p class="text-justify">
               The Department of Computer Science &amp; Engineering (AI&amp;ML) at PCET’s Pimpri Chinchwad College of Engineering (PCCOE), Pune, proudly congratulates <b>Team Matru Seva</b> on securing the <b>1st Runner-Up</b> position and a <b>cash prize of ₹2.5 Lakhs</b> at the <b>Health-a-thon 2026</b>, organized by the <b>Koita Foundation</b> and the <b>Koita Centre for Digital Health (KCDH), IIT Bombay,</b> with the Grand Finale held on <b>November 28, 2026, at IIT Bombay, Powai</b>.
             </p>
             <p class="fw-bold mb-2">Winning Team Members:</p>
@@ -416,11 +428,11 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
         {
           title: "Students Awards and Recognitions",
           html: `
-            <p style="text-align: justify;">Abhishek Nikam (Team Lead), Trupti Sukale, Kosada Bhat, Harshil Biyani, Ansh Dudhe PCCOE - CSE (AI&amp;ML) are Winners, secured 1st Prize in PS3 with a cash award of ₹5,00,000* competing against talented participants and startups from across the country. The team has achieved an outstanding milestone at the NHCX Hackathon 2026 – Accelerating Health Claims Journey, organized by the National Health Authority (NHA) in collaboration with IIT Hyderabad, NRCeS, General Insurance Council (GIC), Google, India Insurtech Association (IIA), and NATHealth.</p>
+            <p class="text-justify">Abhishek Nikam (Team Lead), Trupti Sukale, Kosada Bhat, Harshil Biyani, Ansh Dudhe PCCOE - CSE (AI&amp;ML) are Winners, secured 1st Prize in PS3 with a cash award of ₹5,00,000* competing against talented participants and startups from across the country. The team has achieved an outstanding milestone at the NHCX Hackathon 2026 – Accelerating Health Claims Journey, organized by the National Health Authority (NHA) in collaboration with IIT Hyderabad, NRCeS, General Insurance Council (GIC), Google, India Insurtech Association (IIA), and NATHealth.</p>
             ${renderGallery(["assets/images/Student%20Achievements/nhcx-hackathon-ps3-first-prize-2026.webp"], "NHCX Hackathon 2026 - 1st Prize in PS3")}
-            <p style="text-align: justify;">Soham Devidas Mhatre from CSE (AI &amp; ML) Department secure 2nd RunnerUp position at National Level Hackathon -AMD AI Sprint with 50000 Rs Cash Prize.</p>
+            <p class="text-justify">Soham Devidas Mhatre from CSE (AI &amp; ML) Department secure 2nd RunnerUp position at National Level Hackathon -AMD AI Sprint with 50000 Rs Cash Prize.</p>
             ${renderGallery(["assets/images/Student%20Achievements/amd-ai-sprint-second-runner-up.webp"], "AMD AI Sprint - 2nd Runner-Up")}
-            <p style="text-align: justify;">Anish Patade from Department of CSE (AI &amp; ML) secured 3rd Rank in International Level Techfiesta Hackathon 2025 with Cash prize of Rs. 10,000, trophy and certificates.</p>
+            <p class="text-justify">Anish Patade from Department of CSE (AI &amp; ML) secured 3rd Rank in International Level Techfiesta Hackathon 2025 with Cash prize of Rs. 10,000, trophy and certificates.</p>
             ${renderGallery(["assets/images/Student%20Achievements/techfiesta-hackathon-third-place-2025.webp"], "International Level Techfiesta Hackathon 2025 - 3rd Rank")}
           `
         },
@@ -450,7 +462,7 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
         {
           title: "German Language Certification",
           imgs: ["assets/images/Student%20Achievements/harsh-vahal-german-certification.webp"],
-          html: `<p class="mb-0" style="text-align: justify;"><b>Harsh Vahal, student from T.Y B- tech CSE(AI &amp; ML)</b> completed the <b>Goethe-Zertifikat A1 Start Deutsch 1</b> (German language certification) with a score of <b>93/100</b>.</p>`
+          html: `<p class="mb-0 text-justify"><b>Harsh Vahal, student from T.Y B- tech CSE(AI &amp; ML)</b> completed the <b>Goethe-Zertifikat A1 Start Deutsch 1</b> (German language certification) with a score of <b>93/100</b>.</p>`
         },
         {
           title: "Winners Mindshot",
@@ -467,11 +479,11 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
         {
           title: "Winners - FixFrenzy",
           imgs: ["assets/images/Student%20Achievements/fixfrenzy-winners-2024.webp"],
-          html: `<p class="mb-0" style="text-align: justify;"><b>Mr. Abhishek Gangurde , Anish Patade and Pranav Ukhade</b> achieved <b>Second Rank in “FixFrenzy event”</b> organized by Department of CSE (AI &amp; ML) on <b>Engineer’s Day celebration 19th September 2024</b></p>`
+          html: `<p class="mb-0 text-justify"><b>Mr. Abhishek Gangurde , Anish Patade and Pranav Ukhade</b> achieved <b>Second Rank in “FixFrenzy event”</b> organized by Department of CSE (AI &amp; ML) on <b>Engineer’s Day celebration 19th September 2024</b></p>`
         },
         {
           title: "Cloud head and ML Head for the Institute Level Google Developer Groups (GDG)",
-          html: `<p class="mb-0" style="text-align: justify;"><b>Mr. Atharva Kamtalwar and Ganesh Gaikwad from T.Y.Btech of Department of CSE (AI &amp; ML)</b> selected as a <b>Cloud head and ML Head</b> for the Institute Level <b>Google Developer Groups (GDG)</b></p>`
+          html: `<p class="mb-0 text-justify"><b>Mr. Atharva Kamtalwar and Ganesh Gaikwad from T.Y.Btech of Department of CSE (AI &amp; ML)</b> selected as a <b>Cloud head and ML Head</b> for the Institute Level <b>Google Developer Groups (GDG)</b></p>`
         },
         {
           title: "Recognition in Acting at Prestigious State-Level Competitions",
@@ -492,7 +504,7 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
         {
           title: "GATE 2024 Qualifiers",
           imgs: ["assets/images/Student%20Achievements/gate-qualifiers-2024.webp"],
-          html: `<p class="mb-0" style="text-align: justify;"><b>Students of T.Y. B. Tech CSE (AI &amp; ML) department</b>, have Qualified GATE-2024 Exam for <b>DA (Data Science And Artificial Intellience) Paper and CS (Computer Science and Information Technology) Paper</b> with good Scores.</p>`
+          html: `<p class="mb-0 text-justify"><b>Students of T.Y. B. Tech CSE (AI &amp; ML) department</b>, have Qualified GATE-2024 Exam for <b>DA (Data Science And Artificial Intellience) Paper and CS (Computer Science and Information Technology) Paper</b> with good Scores.</p>`
         },
         {
           title: "Best Speaker Prose and Code | Josh Software - MASTERING THE ART OF LEADERSHIP",
@@ -507,7 +519,7 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy" style="border: 0;"></iframe>
             </div>
-            <p class="mb-0" style="text-align: justify;">
+            <p class="mb-0 text-justify">
               <b>Atharva Joshi</b> from <b>T.Y.B.Tech of CSE (AI &amp; ML) department</b> secured <b>1st Prize and a Cash Prize of Rs 5000/- in the Best Speaker competition</b> held by <b>Josh Software via Prose and Code</b> at <b>PCET/PCU/University level</b> for the topic <b>"MASTERING THE ART OF LEADERSHIP"</b>.
             </p>`
         },
@@ -517,19 +529,19 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
             "assets/images/Student%20Achievements/pccoe-quiz-winners-2024-01.webp",
             "assets/images/Student%20Achievements/pccoe-quiz-winners-2024-02.webp"
           ],
-          html: `<p class="mb-0" style="text-align: justify;"><b>Pranav Ukhade and Khelesh Patil, from the S.Y. B. Tech CSE (AI &amp; ML) department</b>, clinched the Winner's title in the <b>Quiz Competition at the PCCOE Champions event</b> organized by the <b>Art Circle on January 23, 2024</b>. Their exceptional performance during this prestigious college bash, Swartarang, deserves commendation for navigating both a fun and professional setting.</p>`
+          html: `<p class="mb-0 text-justify"><b>Pranav Ukhade and Khelesh Patil, from the S.Y. B. Tech CSE (AI &amp; ML) department</b>, clinched the Winner's title in the <b>Quiz Competition at the PCCOE Champions event</b> organized by the <b>Art Circle on January 23, 2024</b>. Their exceptional performance during this prestigious college bash, Swartarang, deserves commendation for navigating both a fun and professional setting.</p>`
         },
         {
           title: "SIH Finalists - Runner up",
           imgs: ["assets/images/Student%20Achievements/smart-india-hackathon-finalists-2023.webp"],
-          html: `<p class="mb-0" style="text-align: justify;"><b>Gautam Bhagat, Pranav Kale and team from CSE (AI &amp; ML) department</b> qualified as <b>Finalist of Smart India Hackathon 2023</b> to represent their solution for problem statement <b>“AI-ML based intelligent de-smoking/de-hazing algorithm”</b> and participated in a 36-hour offline Hackathon Finale at Kolhapur Institute of Technology, Kolhapur securing the spot of <b>runner up in the Finale</b>. The team interacted with industry professionals from around the globe and got insights about their solution.</p>`
+          html: `<p class="mb-0 text-justify"><b>Gautam Bhagat, Pranav Kale and team from CSE (AI &amp; ML) department</b> qualified as <b>Finalist of Smart India Hackathon 2023</b> to represent their solution for problem statement <b>“AI-ML based intelligent de-smoking/de-hazing algorithm”</b> and participated in a 36-hour offline Hackathon Finale at Kolhapur Institute of Technology, Kolhapur securing the spot of <b>runner up in the Finale</b>. The team interacted with industry professionals from around the globe and got insights about their solution.</p>`
         },
         {
           title: "Winners - AI tools used in the industry and Chandrayan - 3",
           imgs: ["assets/images/Student%20Achievements/ai-tools-chandrayaan-winners-2023.webp"],
           html: `
-            <p class="mb-2" style="text-align: justify;"><b>Pranav Ukhade and team</b> from CSE (AI &amp; ML ) department secured <b>Winner’s</b> place in the activity <b>“AI tools used in the industry and Chandrayan - 3”</b> conducted by Team AIMSA (Artificial Intelligence and Machine learning Student’s Association) of Department of CSE (AI &amp; ML) on the occasion of <b>Engineer’s day</b> 15th Sept 2023.</p>
-            <p class="mb-0" style="text-align: justify;"><b>Shravani Deshpande and team</b> from CSE (AI &amp; ML ) department secured <b>Runners's</b> place in the activity <b>“AI tools used in the industry and Chandrayan - 3”</b> conducted by Team AIMSA (Artificial Intelligence and Machine learning Student’s Association) of Department of CSE (AI &amp; ML) on the occasion of <b>Engineer’s day</b> 15th Sept 2023.</p>`
+            <p class="mb-2 text-justify"><b>Pranav Ukhade and team</b> from CSE (AI &amp; ML ) department secured <b>Winner’s</b> place in the activity <b>“AI tools used in the industry and Chandrayan - 3”</b> conducted by Team AIMSA (Artificial Intelligence and Machine learning Student’s Association) of Department of CSE (AI &amp; ML) on the occasion of <b>Engineer’s day</b> 15th Sept 2023.</p>
+            <p class="mb-0 text-justify"><b>Shravani Deshpande and team</b> from CSE (AI &amp; ML ) department secured <b>Runners's</b> place in the activity <b>“AI tools used in the industry and Chandrayan - 3”</b> conducted by Team AIMSA (Artificial Intelligence and Machine learning Student’s Association) of Department of CSE (AI &amp; ML) on the occasion of <b>Engineer’s day</b> 15th Sept 2023.</p>`
         }
       ];
 

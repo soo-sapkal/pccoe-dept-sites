@@ -5,6 +5,22 @@
    ========================================================================== */
 
 :root {
+  /* Bootstrap 5.3.3 Semantic Harmonization */
+  --bs-primary: #035a91;
+  --bs-primary-rgb: 3, 90, 145;
+  --bs-secondary: #073860;
+  --bs-secondary-rgb: 7, 56, 96;
+  --bs-info: #0284c7;
+  --bs-info-rgb: 2, 132, 199;
+  --bs-warning: #f59e0b;
+  --bs-warning-rgb: 245, 158, 11;
+  --bs-body-bg: #f8fafc;
+  --bs-body-color: #0f172a;
+  --bs-body-font-family: var(--font-sans);
+  --bs-link-color: #035a91;
+  --bs-link-hover-color: #f59e0b;
+  --bs-border-color: #e2e8f0;
+
   /* PCCOE Authentic Emblem Palette - Cerulean Sky & Ocean Blue */
   --pccoe-navy-darkest: #073860;
   /* Rich Deep Ocean Blue (Outer Ring Depth) */
@@ -460,7 +476,7 @@ button {
   height: 100%;
 }
 
-.nav-item {
+.site-navigation .nav-item {
   position: relative;
   height: 100%;
   display: flex;
@@ -1988,71 +2004,7 @@ button {
   text-decoration: underline;
 }
 
-/* Modal Styling */
-.modal-overlay {
-  position: fixed;
-  inset: 0;
-  background: rgba(4, 15, 29, 0.75);
-  backdrop-filter: blur(4px);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  z-index: 1100;
-  opacity: 0;
-  visibility: hidden;
-  transition: all var(--transition-normal);
-  padding: 20px;
-}
-
-.modal-overlay.active {
-  opacity: 1;
-  visibility: visible;
-}
-
-.modal-dialog {
-  background: #ffffff;
-  border-radius: var(--radius-md);
-  box-shadow: var(--shadow-lg);
-  border: 1px solid var(--pccoe-gold-primary);
-  max-width: 580px;
-  width: 100%;
-  overflow: hidden;
-}
-
-.modal-header {
-  padding: 14px 20px;
-  background: linear-gradient(90deg, var(--pccoe-navy-darkest) 0%, var(--pccoe-navy) 100%);
-  border-bottom: 2px solid var(--pccoe-gold-primary);
-  color: #ffffff;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-
-.modal-header h4 {
-  font-size: 1.05rem;
-  font-weight: 700;
-  margin: 0;
-  color: var(--pccoe-gold-bright);
-}
-
-.modal-close-btn {
-  color: #ffffff;
-  font-size: 1.25rem;
-  line-height: 1;
-  opacity: 0.8;
-}
-
-.modal-close-btn:hover {
-  opacity: 1;
-  color: var(--pccoe-gold-bright);
-}
-
-.modal-body {
-  padding: 20px;
-  max-height: 75vh;
-  overflow-y: auto;
-}
+/* Unused legacy .modal-overlay rules removed; use Bootstrap 5 .modal */
 
 /* Back to Top */
 .back-to-top-btn {
@@ -2615,21 +2567,7 @@ button {
   background: #f8fafc;
 }
 
-/* Minutes of Meeting (MoM) Grid */
-.pdf-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
-  gap: 14px;
-  margin-top: 14px;
-}
-
-.pdf-download-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
-  gap: 14px;
-  margin-top: 14px;
-  max-width: 100%;
-}
+/* Minutes of Meeting (MoM) Grid — layout handled by Bootstrap .row.row-cols-* */
 
 .pdf-card {
   background: #ffffff;
@@ -3237,7 +3175,7 @@ button {
     gap: 4px;
   }
 
-  .nav-item {
+  .site-navigation .nav-item {
     height: auto;
     flex-direction: column;
     align-items: stretch;
@@ -4700,22 +4638,6 @@ main.homepage-content-wrapper {
 /* ==========================================================================
    Bootstrap 5.3.3 Design System Bridge & Theme Harmony
    ========================================================================== */
-:root {
-  --bs-primary: #035a91;
-  --bs-primary-rgb: 3, 90, 145;
-  --bs-secondary: #073860;
-  --bs-secondary-rgb: 7, 56, 96;
-  --bs-info: #0284c7;
-  --bs-info-rgb: 2, 132, 199;
-  --bs-warning: #f59e0b;
-  --bs-warning-rgb: 245, 158, 11;
-  --bs-body-bg: #f8fafc;
-  --bs-body-color: #0f172a;
-  --bs-body-font-family: var(--font-sans);
-  --bs-link-color: #035a91;
-  --bs-link-hover-color: #f59e0b;
-  --bs-border-color: #e2e8f0;
-}
 
 /* Link reset & transitions */
 a {
@@ -8217,12 +8139,7 @@ th .aiml-year-badge {
   white-space: nowrap;
 }
 
-/* NEW COMPONENT 3: Photo Gallery Grid & Interactive Lightbox */
-.aiml-gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr));
-  gap: 16px;
-}
+/* NEW COMPONENT 3: Photo Gallery Grid & Interactive Lightbox (grid handled by Bootstrap .row.row-cols-*) */
 
 .aiml-gallery-card {
   background: #ffffff;
@@ -8542,3 +8459,28 @@ html.monochrome {
 }
 html.monochrome :focus-visible { outline: 3px solid white; box-shadow: 0 0 0 5px black; }
 .access-tools .access-btn:disabled { opacity: .55; cursor: default; }
+
+
+/* ==========================================================================
+   Standardized Bootstrap 5.3.3 Companion Utilities
+   ========================================================================== */
+.text-navy-dark { color: var(--pccoe-navy-darkest) !important; }
+.text-gold-dark { color: var(--pccoe-gold-dark) !important; }
+.text-justify { text-align: justify; }
+.img-zoomable { cursor: zoom-in; }
+.mh-170 { max-height: 170px; }
+.mh-240 { max-height: 240px; }
+.mh-360 { max-height: 360px; }
+.mh-420 { max-height: 420px; }
+.h-200 { height: 200px; }
+.h-250 { height: 250px; }
+.h-300 { height: 300px; }
+.h-360 { height: 360px; }
+.mw-520 { max-width: 520px; }
+.mw-680 { max-width: 680px; }
+.mw-720 { max-width: 720px; }
+.bg-gold-soft { background: var(--pccoe-gold-soft); color: var(--pccoe-gold-dark); }
+.bg-navy-wash { background: var(--pccoe-navy-wash); border-color: var(--pccoe-navy-subtle); }
+.bg-navy-gradient { background: linear-gradient(135deg, var(--pccoe-navy-darkest), var(--pccoe-navy)); color: #fff; }
+.lh-relaxed { line-height: 1.65; }
+.lh-loose { line-height: 1.75; }

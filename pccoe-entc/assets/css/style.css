@@ -564,7 +564,7 @@ body.high-contrast h6 {
   height: 100%;
 }
 
-.nav-item {
+.site-navigation .nav-item {
   position: relative;
   height: 100%;
   display: flex;
@@ -3366,7 +3366,7 @@ body.high-contrast h6 {
     margin: 0;
     padding: 0;
   }
-  .nav-item {
+  .site-navigation .nav-item {
     height: auto;
     flex-direction: column;
     align-items: stretch;
@@ -4322,14 +4322,7 @@ body.high-contrast .filter-pill {
 }
 
 /* 3. Comp Dept Documents, PDF Cards, Magazine Publications & Faculty Search Bar */
-.pdf-grid,
-.pdf-download-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
-  gap: 14px;
-  margin-top: 12px;
-  max-width: 100%;
-}
+/* Grid layout handled by Bootstrap .row.row-cols-* */
 
 .pdf-card {
   background: #ffffff;
@@ -4983,3 +4976,28 @@ html.monochrome {
 }
 html.monochrome :focus-visible { outline: 3px solid white; box-shadow: 0 0 0 5px black; }
 .access-tools .access-btn:disabled { opacity: .55; cursor: default; }
+
+
+/* ==========================================================================
+   Standardized Bootstrap 5.3.3 Companion Utilities
+   ========================================================================== */
+.text-navy-dark { color: var(--pccoe-navy-darkest) !important; }
+.text-gold-dark { color: var(--pccoe-gold-dark) !important; }
+.text-justify { text-align: justify; }
+.img-zoomable { cursor: zoom-in; }
+.mh-170 { max-height: 170px; }
+.mh-240 { max-height: 240px; }
+.mh-360 { max-height: 360px; }
+.mh-420 { max-height: 420px; }
+.h-200 { height: 200px; }
+.h-250 { height: 250px; }
+.h-300 { height: 300px; }
+.h-360 { height: 360px; }
+.mw-520 { max-width: 520px; }
+.mw-680 { max-width: 680px; }
+.mw-720 { max-width: 720px; }
+.bg-gold-soft { background: var(--pccoe-gold-soft); color: var(--pccoe-gold-dark); }
+.bg-navy-wash { background: var(--pccoe-navy-wash); border-color: var(--pccoe-navy-subtle); }
+.bg-navy-gradient { background: linear-gradient(135deg, var(--pccoe-navy-darkest), var(--pccoe-navy)); color: #fff; }
+.lh-relaxed { line-height: 1.65; }
+.lh-loose { line-height: 1.75; }

@@ -41,12 +41,12 @@ $toppers = [
 <div class="content-card-header">
 <h2 class="content-card-title"><i class="fa-solid fa-graduation-cap"></i> Academic Structure &amp; Curriculum</h2>
 </div>
-<p class="text-secondary" style="text-align: justify;">The M.Tech in VLSI and Embedded Systems at Pimpri Chinchwad College of Engineering (PCCOE) offers a comprehensive and rigorous academic curriculum designed to produce highly skilled professionals who can excel in the fast-growing fields of semiconductor design, embedded systems, and electronics innovation. The program’s academic structure is aimed at providing both theoretical foundations and practical experience, making students industry-ready and research-oriented.</p>
+<p class="text-secondary text-justify">The M.Tech in VLSI and Embedded Systems at Pimpri Chinchwad College of Engineering (PCCOE) offers a comprehensive and rigorous academic curriculum designed to produce highly skilled professionals who can excel in the fast-growing fields of semiconductor design, embedded systems, and electronics innovation. The program’s academic structure is aimed at providing both theoretical foundations and practical experience, making students industry-ready and research-oriented.</p>
 
 <div class="row g-4 mt-1">
   <div class="col-md-5">
     <div class="p-3 rounded-3 border bg-light h-100">
-      <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">Program Structure</h3>
+      <h3 class="h5 fw-bold mb-2 text-primary">Program Structure</h3>
       <ul class="small text-secondary mb-0 ps-3">
         <li class="mb-2"><strong>Duration:</strong> 2 years (4 semesters)</li>
         <li><strong>Credits:</strong> The program follows a credit-based system, with a balanced mix of core subjects, electives, laboratory work, and research projects.</li>
@@ -55,7 +55,7 @@ $toppers = [
   </div>
   <div class="col-md-7">
     <div class="p-3 rounded-3 border bg-light h-100">
-      <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">Key Features of the M.Tech Curriculum</h3>
+      <h3 class="h5 fw-bold mb-2 text-primary">Key Features of the M.Tech Curriculum</h3>
       <ul class="small text-secondary mb-0 ps-3">
         <li class="mb-1"><strong>Flexible Learning:</strong> Students can choose MOOCs, audit courses, and electives based on their interests and career goals.</li>
         <li class="mb-1"><strong>Specialization Options:</strong> A variety of electives allow students to gain depth in their domain and explore interdisciplinary areas.</li>

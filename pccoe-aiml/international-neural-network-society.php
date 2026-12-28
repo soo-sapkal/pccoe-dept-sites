@@ -54,10 +54,10 @@ $pageKeywords = 'International Neural Network Society, INNS PCCOE, neural networ
 
           <div class="fdp-meta-box">
             <p class="fw-bold mb-2">Key Features of INNS:</p>
-            <p class="mb-2" style="text-align: justify;">
+            <p class="mb-2 text-justify">
               1. Global Collaboration: INNS promotes international networking, partnerships, and knowledge sharing among researchers, practitioners, and enthusiasts in the neural network community.
             </p>
-            <p class="mb-0" style="text-align: justify;">
+            <p class="mb-0 text-justify">
               2. Global Conferences and Publications: INNS organizes high-impact conferences and supports leading journals to disseminate the latest research findings.
             </p>
           </div>
@@ -111,7 +111,7 @@ $pageKeywords = 'International Neural Network Society, INNS PCCOE, neural networ
           </div>
 
           <div class="fdp-meta-box mb-3">
-            <p class="mb-2" style="text-align: justify;">
+            <p class="mb-2 text-justify">
               This event will mark the inauguration of INNS at PCCOE, offering an exceptional opportunity for students and faculty to connect with experts in neural networks and AI.
             </p>
             <ul class="program-features mb-2">
@@ -125,22 +125,28 @@ $pageKeywords = 'International Neural Network Society, INNS PCCOE, neural networ
             </ul>
           </div>
 
-          <div class="aiml-gallery-grid">
-            <figure class="aiml-gallery-card">
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+            <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
               <img src="assets/images/inns/inns-inauguration-2024-01.webp" alt="INNS Inauguration Event Photo 1"
                 data-lightbox-src="assets/images/inns/inns-inauguration-2024-01.webp"
                 data-lightbox-caption="INNS Inauguration Event - 24th October 2024">
             </figure>
-            <figure class="aiml-gallery-card">
+            </div>
+            <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
               <img src="assets/images/inns/inns-inauguration-2024-02.webp" alt="INNS Inauguration Event Photo 2"
                 data-lightbox-src="assets/images/inns/inns-inauguration-2024-02.webp"
                 data-lightbox-caption="INNS Inauguration Event - 24th October 2024">
             </figure>
-            <figure class="aiml-gallery-card">
+            </div>
+            <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
               <img src="assets/images/inns/inns-inauguration-2024-03.webp" alt="INNS Inauguration Event Photo 3"
                 data-lightbox-src="assets/images/inns/inns-inauguration-2024-03.webp"
                 data-lightbox-caption="INNS Inauguration Event - 24th October 2024">
             </figure>
+            </div>
           </div>
 
           <!-- Preserved commented photo from source inns:
@@ -208,33 +214,33 @@ $pageKeywords = 'International Neural Network Society, INNS PCCOE, neural networ
             <h6 class="card-header text-light bg-info"><b>INNS Student Members :</b></h6>
             <div class="flex m-3 p-3 items-center" style="justify-content: space-around; flex-wrap:wrap;">
               <div class="flex flex-col">
-                <img class="rounded-full" src="assets/images/unused-images/inns/vaishnavi-chormale.webp" width="250px" alt="Vaishnavi Chormale" style="height: 250px;">
+                <img class="rounded-full h-250" src="assets/images/unused-images/inns/vaishnavi-chormale.webp" width="250px" alt="Vaishnavi Chormale">
                 <div class="text-center text-md font-semibold mt-2"><p>Vaishnavi Chormale</p></div>
               </div>
               <div class="flex flex-col">
-                <img class="rounded-full" src="assets/images/unused-images/inns/ishita-dhindsa.webp" width="250px" alt="Ishita Dhindsa" style="height: 250px;">
+                <img class="rounded-full h-250" src="assets/images/unused-images/inns/ishita-dhindsa.webp" width="250px" alt="Ishita Dhindsa">
                 <div class="text-center text-md font-semibold mt-2"><p>Ishita Dhindsa</p></div>
               </div>
               <div class="flex flex-col">
-                <img class="rounded-full" src="assets/images/unused-images/inns/pankaj-more.webp" width="250px" alt="Pankaj More" style="height: 250px;">
+                <img class="rounded-full h-250" src="assets/images/unused-images/inns/pankaj-more.webp" width="250px" alt="Pankaj More">
                 <div class="text-center text-md font-semibold mt-2"><p>Pankaj More</p></div>
               </div>
               <div class="flex flex-col">
-                <img class="rounded-full" src="assets/images/unused-images/inns/arpita-nair.webp" width="250px" alt="Arpita Nair" style="height: 250px;">
+                <img class="rounded-full h-250" src="assets/images/unused-images/inns/arpita-nair.webp" width="250px" alt="Arpita Nair">
                 <div class="text-center text-md font-semibold mt-2"><p>Arpita Nair</p></div>
               </div>
             </div>
             <div class="flex m-3 p-3 items-center" style="justify-content: space-around; flex-wrap:wrap;">
               <div class="flex flex-col">
-                <img class="rounded-full" src="assets/images/unused-images/inns/ganesh-gaikwad.webp" width="250px" alt="Ganesh Gaikwad" style="height: 250px;">
+                <img class="rounded-full h-250" src="assets/images/unused-images/inns/ganesh-gaikwad.webp" width="250px" alt="Ganesh Gaikwad">
                 <div class="text-center text-md font-semibold mt-2"><p>Ganesh Gaikwad</p></div>
               </div>
               <div class="flex flex-col">
-                <img class="rounded-full" src="assets/images/unused-images/inns/gaurav-tarate.webp" width="250px" alt="Gaurav Tarate" style="height: 250px;">
+                <img class="rounded-full h-250" src="assets/images/unused-images/inns/gaurav-tarate.webp" width="250px" alt="Gaurav Tarate">
                 <div class="text-center text-md font-semibold mt-2"><p>Gaurav Tarate</p></div>
               </div>
               <div class="flex flex-col">
-                <img class="rounded-full" src="assets/images/unused-images/inns/varun-bhilare.webp" width="250px" alt="Varun Bhilare" style="height: 250px;">
+                <img class="rounded-full h-250" src="assets/images/unused-images/inns/varun-bhilare.webp" width="250px" alt="Varun Bhilare">
                 <div class="text-center text-md font-semibold mt-2"><p>Varun Bhilare</p></div>
               </div>
             </div>

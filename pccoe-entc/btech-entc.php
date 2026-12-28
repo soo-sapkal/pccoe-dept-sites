@@ -26,7 +26,7 @@ $sidebarSection  = 'academics';
 <div class="content-card-header">
 <h2 class="content-card-title"><i class="fa-solid fa-graduation-cap"></i> Welcome to B.Tech E&amp;TC Engineering</h2>
 </div>
-<div class="d-flex flex-column gap-3 text-secondary" style="text-align: justify;">
+<div class="d-flex flex-column gap-3 text-secondary text-justify">
 <p>It gives us great pleasure to welcome you to the Department of Electronics and Telecommunication Engineering at Pimpri Chinchwad College of Engineering. At our department, we believe in providing an education that goes beyond textbooks. Our curriculum, designed on Outcome Based Education principles, emphasizes effective teaching-learning practices that make students active learners and problem solvers. We offer a wide spectrum of courses—from core subjects to electives in VLSI, Embedded Systems, Signal Processing, Communication, and Automation—that encourage exploration across multiple domains.</p>
 <p>In line with NEP 2020 guidelines, the curriculum also integrates courses on Indian Knowledge System (IKS), Value-Based &amp; Skill Enhancement Courses (VSEC), Ability Enhancement Courses (AEC), and Multidisciplinary (MDM) courses, fostering holistic development and well-rounded learning. Students are also encouraged to pursue special degree programs with Honors and Minors, which provide them with an additional edge in specialized or interdisciplinary domains.</p>
 <p class="mb-0">Through industry collaborations, value-added programs, and hands-on training, the department continuously strives to bridge the gap between academics and industry requirements. Our focus is on nurturing industry-ready professionals who are also innovative problem solvers, lifelong learners, and responsible technocrats. Together, we aspire to shape graduates who will contribute meaningfully to technology, society, and the nation.</p>
@@ -122,7 +122,7 @@ $sidebarSection  = 'academics';
 </div>
 <div class="row g-4 mb-4">
 <div class="col-12 col-md-6 col-xl-4">
-<h3 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy);">Second Year</h3>
+<h3 class="h6 fw-bold mb-2 text-primary">Second Year</h3>
 <div class="bos-table-wrap table-responsive"><table class="bos-table">
 <thead>
 <tr>
@@ -161,7 +161,7 @@ $sidebarSection  = 'academics';
 </table></div>
 </div>
 <div class="col-12 col-md-6 col-xl-4">
-<h3 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy);">Third Year</h3>
+<h3 class="h6 fw-bold mb-2 text-primary">Third Year</h3>
 <div class="bos-table-wrap table-responsive"><table class="bos-table">
 <thead>
 <tr>
@@ -200,7 +200,7 @@ $sidebarSection  = 'academics';
 </table></div>
 </div>
 <div class="col-12 col-md-6 col-xl-4">
-<h3 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy);">Final Year</h3>
+<h3 class="h6 fw-bold mb-2 text-primary">Final Year</h3>
 <div class="bos-table-wrap table-responsive"><table class="bos-table">
 <thead>
 <tr>
@@ -240,7 +240,7 @@ $sidebarSection  = 'academics';
 </div>
 </div>
 <div class="text-center">
-<img alt="Result Analysis Autonomy" class="img-fluid rounded-3 border shadow-sm" data-lightbox-caption="Result Analysis (Autonomy)" data-lightbox-src="assets/images/btech-autonomous-result-analysis.webp" decoding="async" loading="lazy" src="assets/images/btech-autonomous-result-analysis.webp" style="cursor: zoom-in;"/>
+<img alt="Result Analysis Autonomy" class="img-fluid rounded-3 border shadow-sm img-zoomable" data-lightbox-caption="Result Analysis (Autonomy)" data-lightbox-src="assets/images/btech-autonomous-result-analysis.webp" decoding="async" loading="lazy" src="assets/images/btech-autonomous-result-analysis.webp"/>
 </div>
 </section>
 <section class="content-card">

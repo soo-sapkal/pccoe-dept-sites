@@ -46,7 +46,7 @@ $extraHead = '<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/d
           </div>
           <div class="row g-4 align-items-center">
             <div class="col-lg-8">
-              <p class="lead-paragraph mb-0" style="text-align: justify;">
+              <p class="lead-paragraph mb-0 text-justify">
                 The Department of <strong>Computer Science &amp; Engineering(Artificial Intelligence and Machine Learning)</strong> at PCCOE aim to be one of the leading program to provide value-added quality education in Computer Science and Engineering with specialization in Artificial Intelligence and Machine Learning. The department plans efforts to develop technically proficient CSE graduates by disseminating in-depth knowledge of various domains. Moreover, the department cater holistic development of our students by providing conducive environment for academics and research, state-of-the-art curriculum, modern infrastruture, activities for co-curricular/extra-curricular development. Involvement of various stakeholders from Education, Industry, other sectors help us to build skilled and ethically responsible engineers in order to serve the society at large.
               </p>
             </div>
@@ -127,16 +127,16 @@ $extraHead = '<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/d
               <div class="row g-3">
                 <div class="col-md-5">
                   <div class="p-4 rounded h-100" style="background: linear-gradient(135deg, var(--pccoe-navy-wash) 0%, #ffffff 100%); border: 1px solid var(--pccoe-navy-subtle); border-left: 4px solid var(--pccoe-navy);">
-                    <h4 class="fw-bold mb-2" style="color: var(--pccoe-navy-darkest);"><i class="fa-solid fa-eye me-2 text-primary"></i> Vision</h4>
-                    <p class="mb-0" style="color: var(--text-secondary); line-height: 1.7;">
+                    <h4 class="fw-bold mb-2 text-navy-dark"><i class="fa-solid fa-eye me-2 text-primary"></i> Vision</h4>
+                    <p class="mb-0 text-secondary lh-loose">
                       To be a leading hub for AI &amp; ML education and research, producing technically competent CSE professionals with ethical and social responsibility.
                     </p>
                   </div>
                 </div>
                 <div class="col-md-7">
                   <div class="p-4 rounded h-100" style="background: linear-gradient(135deg, #fffbeb 0%, #ffffff 100%); border: 1px solid var(--pccoe-gold-wash); border-left: 4px solid var(--pccoe-gold-primary);">
-                    <h4 class="fw-bold mb-2" style="color: var(--pccoe-navy-darkest);"><i class="fa-solid fa-compass me-2 text-warning"></i> Mission</h4>
-                    <ul class="mb-0 ps-3" style="color: var(--text-secondary); line-height: 1.7;">
+                    <h4 class="fw-bold mb-2 text-navy-dark"><i class="fa-solid fa-compass me-2 text-warning"></i> Mission</h4>
+                    <ul class="mb-0 ps-3 text-secondary lh-loose">
                       <li class="mb-2">To develop technically competent and innovative computer science engineers with in-depth knowledge of Artificial Intelligence and Machine Learning.</li>
                       <li class="mb-2">To build ethically responsible, knowledgeable and skilled engineers to serve the needs of industry and society at large.</li>
                       <li>To provide conducive environment and opportunities for holistic development of students.</li>

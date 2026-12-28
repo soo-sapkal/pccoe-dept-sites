@@ -38,14 +38,14 @@ $ogUrl = 'https://mca.pccoepune.com/faculty.php';
           <div class="col">
             <div class="card shadow-sm border-0 h-100 p-3 text-center" style="background: linear-gradient(135deg, #f0f8ff 0%, #ffffff 100%); border-left: 4px solid var(--pccoe-navy) !important;">
               <i class="fa-solid fa-chalkboard-user fs-3 text-primary mb-2"></i>
-              <div class="h3 fw-bold mb-0" style="color: var(--pccoe-navy);">7</div>
+              <div class="h3 fw-bold mb-0 text-primary">7</div>
               <span class="text-muted small text-uppercase fw-semibold">Teaching Staff</span>
             </div>
           </div>
           <div class="col">
             <div class="card shadow-sm border-0 h-100 p-3 text-center" style="background: linear-gradient(135deg, #fef3c7 0%, #ffffff 100%); border-left: 4px solid var(--pccoe-gold-primary) !important;">
-              <i class="fa-solid fa-users-gear fs-3 mb-2" style="color: var(--pccoe-gold-dark);"></i>
-              <div class="h3 fw-bold mb-0" style="color: var(--pccoe-gold-dark);">3</div>
+              <i class="fa-solid fa-users-gear fs-3 mb-2 text-gold-dark"></i>
+              <div class="h3 fw-bold mb-0 text-gold-dark">3</div>
               <span class="text-muted small text-uppercase fw-semibold">Admin Staff</span>
             </div>
           </div>

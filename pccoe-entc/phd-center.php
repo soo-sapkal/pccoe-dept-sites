@@ -33,7 +33,7 @@ $sidebarSection  = 'phd';
   <div class="outcome-row"><span class="outcome-code-tag">07</span><div class="outcome-desc-text">Ph.D. Guides and Scholars at Research Centre: <strong>07</strong></div></div>
 </div>
 
-<h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">Current Status of PhD E&amp;TC Center</h3>
+<h3 class="h5 fw-bold mb-2 text-primary">Current Status of PhD E&amp;TC Center</h3>
 <div class="bos-table-wrap mb-4 table-responsive">
 <table class="bos-table"><caption class="visually-hidden">Current Status of PhD E&amp;TC Center (Particulars, Count)</caption>
 <thead><tr><th>Particulars</th><th style="width: 140px;">Count</th></tr></thead>
@@ -47,10 +47,10 @@ $sidebarSection  = 'phd';
 </table>
 </div>
 
-<h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">PCCOE PhD Thesis Link</h3>
+<h3 class="h5 fw-bold mb-2 text-primary">PCCOE PhD Thesis Link</h3>
 <div class="p-3 rounded-3 border bg-light d-flex flex-wrap align-items-center justify-content-between gap-3">
   <div>
-    <div class="fw-bold small" style="color: var(--pccoe-navy);">Shodhganga@INFLIBNET — Savitribai Phule Pune University</div>
+    <div class="fw-bold small text-primary">Shodhganga@INFLIBNET — Savitribai Phule Pune University</div>
     <small class="text-muted">Institutional doctoral thesis repository for PCCOE Ph.D. scholars</small>
   </div>
   <a class="glance-btn" href="https://shodhganga.inflibnet.ac.in/handle/10603/408855" rel="noopener noreferrer" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Thesis Repository</a>

@@ -39,7 +39,7 @@ $ogUrl = 'https://mca.pccoepune.com/governance.php';
             <a href="#governance" class="metric-card h-100 text-decoration-none">
               <div class="metric-icon-box"><i class="fa-solid fa-landmark"></i></div>
               <div>
-                <div class="fw-bold" style="color: var(--pccoe-navy-darkest);">Governance</div>
+                <div class="fw-bold text-navy-dark">Governance</div>
                 <div class="small text-muted">15 BOS Members</div>
               </div>
             </a>
@@ -48,7 +48,7 @@ $ogUrl = 'https://mca.pccoepune.com/governance.php';
             <a href="#functions" class="metric-card accent-gold h-100 text-decoration-none">
               <div class="metric-icon-box"><i class="fa-solid fa-gears"></i></div>
               <div>
-                <div class="fw-bold" style="color: var(--pccoe-navy-darkest);">Functions of BOS</div>
+                <div class="fw-bold text-navy-dark">Functions of BOS</div>
                 <div class="small text-muted">Academic Mandate</div>
               </div>
             </a>
@@ -57,7 +57,7 @@ $ogUrl = 'https://mca.pccoepune.com/governance.php';
             <a href="#meetings" class="metric-card accent-cyan h-100 text-decoration-none">
               <div class="metric-icon-box"><i class="fa-solid fa-file-pdf"></i></div>
               <div>
-                <div class="fw-bold" style="color: var(--pccoe-navy-darkest);">Minutes of Meetings</div>
+                <div class="fw-bold text-navy-dark">Minutes of Meetings</div>
                 <div class="small text-muted">5 BOS MoM PDFs</div>
               </div>
             </a>
@@ -233,28 +233,28 @@ $ogUrl = 'https://mca.pccoepune.com/governance.php';
             
             <div class="col-md-6">
               <div class="pillar-mini-card h-100 text-start d-flex gap-3 align-items-start">
-                <i class="fas fa-bullseye fs-4 flex-shrink-0 mt-1" style="color: var(--pccoe-navy-mid);"></i>
+                <i class="fas fa-bullseye fs-4 flex-shrink-0 mt-1 text-info"></i>
                 <p class="mb-0" style="font-size: 0.88rem; color: var(--text-secondary);">To assist in preparing syllabi for various courses keeping in view the objectives of the college, interest of the stakeholders and national requirement for consideration and approval of the Academic Council.</p>
               </div>
             </div>
 
             <div class="col-md-6">
               <div class="pillar-mini-card h-100 text-start d-flex gap-3 align-items-start">
-                <i class="fas fa-pencil-alt fs-4 flex-shrink-0 mt-1" style="color: var(--pccoe-navy-mid);"></i>
+                <i class="fas fa-pencil-alt fs-4 flex-shrink-0 mt-1 text-info"></i>
                 <p class="mb-0" style="font-size: 0.88rem; color: var(--text-secondary);">Suggest methodologies for innovative teaching and evaluation techniques.</p>
               </div>
             </div>
 
             <div class="col-md-6">
               <div class="pillar-mini-card h-100 text-start d-flex gap-3 align-items-start">
-                <i class="fas fa-users fs-4 flex-shrink-0 mt-1" style="color: var(--pccoe-navy-mid);"></i>
+                <i class="fas fa-users fs-4 flex-shrink-0 mt-1 text-info"></i>
                 <p class="mb-0" style="font-size: 0.88rem; color: var(--text-secondary);">Suggest panel of names to the Academic Council for appointment of examiners.</p>
               </div>
             </div>
 
             <div class="col-md-6">
               <div class="pillar-mini-card h-100 text-start d-flex gap-3 align-items-start">
-                <i class="fas fa-cogs fs-4 flex-shrink-0 mt-1" style="color: var(--pccoe-navy-mid);"></i>
+                <i class="fas fa-cogs fs-4 flex-shrink-0 mt-1 text-info"></i>
                 <p class="mb-0" style="font-size: 0.88rem; color: var(--text-secondary);">Co-ordinate research, teaching, extension and other academic activities in the department/college.</p>
               </div>
             </div>
@@ -267,10 +267,11 @@ $ogUrl = 'https://mca.pccoepune.com/governance.php';
             <h2 class="content-card-title"><i class="fa-solid fa-file-pdf text-danger"></i> Minutes Of Meetings</h2>
             <span class="content-card-badge">5 Official Documents</span>
           </div>
-          <div class="pdf-grid">
+          <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1">
             
-            <a class="pdf-card" href="assets/pdf/MoM%207th%20Meeting%20of%20BoS.docx.pdf" target="_blank" rel="noopener noreferrer">
-              <div class="pdf-card-left">
+            <div class="col">
+              <a class="pdf-card h-100" href="assets/pdf/MoM%207th%20Meeting%20of%20BoS.docx.pdf" target="_blank" rel="noopener noreferrer">
+              <div class="pdf-card h-100-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">7th Meeting of Board of Studies</span>
@@ -279,9 +280,11 @@ $ogUrl = 'https://mca.pccoepune.com/governance.php';
               </div>
               <div class="pdf-download-btn" title="Open PDF"><i class="fa-solid fa-arrow-down"></i></div>
             </a>
+            </div>
 
-            <a class="pdf-card" href="assets/pdf/MoM%206th%20Meeting%20of%20BoS.pdf" target="_blank" rel="noopener noreferrer">
-              <div class="pdf-card-left">
+            <div class="col">
+              <a class="pdf-card h-100" href="assets/pdf/MoM%206th%20Meeting%20of%20BoS.pdf" target="_blank" rel="noopener noreferrer">
+              <div class="pdf-card h-100-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">6th Meeting of Board of Studies</span>
@@ -290,9 +293,11 @@ $ogUrl = 'https://mca.pccoepune.com/governance.php';
               </div>
               <div class="pdf-download-btn" title="Open PDF"><i class="fa-solid fa-arrow-down"></i></div>
             </a>
+            </div>
 
-            <a class="pdf-card" href="assets/pdf/MoM%205th%20Meeting%20of%20BoS.pdf" target="_blank" rel="noopener noreferrer">
-              <div class="pdf-card-left">
+            <div class="col">
+              <a class="pdf-card h-100" href="assets/pdf/MoM%205th%20Meeting%20of%20BoS.pdf" target="_blank" rel="noopener noreferrer">
+              <div class="pdf-card h-100-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">5th Meeting of Board of Studies</span>
@@ -301,9 +306,11 @@ $ogUrl = 'https://mca.pccoepune.com/governance.php';
               </div>
               <div class="pdf-download-btn" title="Open PDF"><i class="fa-solid fa-arrow-down"></i></div>
             </a>
+            </div>
 
-            <a class="pdf-card" href="assets/pdf/MCA-MoM-Second_BoS-23.06.2021.pdf" target="_blank" rel="noopener noreferrer">
-              <div class="pdf-card-left">
+            <div class="col">
+              <a class="pdf-card h-100" href="assets/pdf/MCA-MoM-Second_BoS-23.06.2021.pdf" target="_blank" rel="noopener noreferrer">
+              <div class="pdf-card h-100-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">2nd Meeting of Board of Studies</span>
@@ -312,9 +319,11 @@ $ogUrl = 'https://mca.pccoepune.com/governance.php';
               </div>
               <div class="pdf-download-btn" title="Open PDF"><i class="fa-solid fa-arrow-down"></i></div>
             </a>
+            </div>
 
-            <a class="pdf-card" href="assets/pdf/MOM-MCA.pdf" target="_blank" rel="noopener noreferrer">
-              <div class="pdf-card-left">
+            <div class="col">
+              <a class="pdf-card h-100" href="assets/pdf/MOM-MCA.pdf" target="_blank" rel="noopener noreferrer">
+              <div class="pdf-card h-100-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">1st Meeting of Board of Studies</span>
@@ -323,6 +332,7 @@ $ogUrl = 'https://mca.pccoepune.com/governance.php';
               </div>
               <div class="pdf-download-btn" title="Open PDF"><i class="fa-solid fa-arrow-down"></i></div>
             </a>
+            </div>
           </div>
           <!-- Preserved Commented MoM List from source governance:
           assets/pdf/MCA-MoM-Second_BoS-23.06.2021.pdf (Dt. 23 June 2021)

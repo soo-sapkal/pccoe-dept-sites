@@ -46,7 +46,7 @@ $pageKeywords = 'AiMSA, artificial intelligence students association, machine le
 
           <div class="row g-4 align-items-center mb-4">
             <div class="col-lg-8 order-2 order-lg-1">
-              <p class="mb-0" style="text-align: justify;">
+              <p class="mb-0 text-justify">
                 <b><a href="https://www.pccoeaimsa.org/" target="_blank" rel="noopener">AiMSA</a></b>
                 is the Artificial Intelligence and Machine learning Students Association run by students of Department of
                 Computer Science &amp; Engineering (AI &amp; ML) at PCCOE, Pune. Team AiMSA formed in December 2022 with the
@@ -170,7 +170,7 @@ $pageKeywords = 'AiMSA, artificial intelligence students association, machine le
                   <div class="row g-3 justify-content-center" id="aimsa-grid-24"></div>
                   <!-- Preserved commented card from source aimsa 2024-25:
                   <div class="flex flex-col">
-                    <img class="rounded-lg" src="assets/images/AiMSA/harshad-gholve.webp" width="250px" alt="Pallavi Dhade" style="height: 250px;" />
+                    <img class="rounded-lg h-250" src="assets/images/AiMSA/harshad-gholve.webp" width="250px" alt="Pallavi Dhade" />
                     <div class="text-center text-md font-semibold mt-2">
                       <p>Siddesh Pohare</p>
                       <p>Marketing and Publicity Head </p>

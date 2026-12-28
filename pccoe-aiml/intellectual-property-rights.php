@@ -79,10 +79,10 @@ $pageKeywords = 'intellectual property rights, AI ML patents, PCCOE research, fa
 
           <div class="ipr-breakdown-card p-3 rounded border bg-white">
             <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
-              <span class="fw-bold small text-uppercase" style="color: var(--pccoe-navy-darkest);">IPR Portfolio Breakdown</span>
+              <span class="fw-bold small text-uppercase text-navy-dark">IPR Portfolio Breakdown</span>
               <div class="d-flex flex-wrap gap-3 small fw-semibold">
-                <span style="color: var(--pccoe-navy);"><i class="fa-solid fa-square me-1"></i> Patents (10)</span>
-                <span style="color: var(--pccoe-gold-dark);"><i class="fa-solid fa-square me-1"></i> Copyrights (11)</span>
+                <span class="text-primary"><i class="fa-solid fa-square me-1"></i> Patents (10)</span>
+                <span class="text-gold-dark"><i class="fa-solid fa-square me-1"></i> Copyrights (11)</span>
               </div>
             </div>
             <div class="progress" style="height: 12px;" role="img" aria-label="10 Patents and 11 Copyrights">

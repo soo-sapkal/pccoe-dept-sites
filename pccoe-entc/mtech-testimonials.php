@@ -77,11 +77,11 @@ $testimonials = [
     <div class="row g-3 align-items-center">
       <div class="col-md-3 text-center">
         <img alt="<?= e($t['name']) ?>" class="rounded-circle border border-3 border-warning shadow-sm" decoding="async" loading="lazy" src="<?= e($t['img']) ?>" style="width: 112px; height: 112px; object-fit: cover;"/>
-        <h3 class="h6 fw-bold mt-2 mb-1" style="color: var(--pccoe-navy);"><?= e($t['name']) ?></h3>
+        <h3 class="h6 fw-bold mt-2 mb-1 text-primary"><?= e($t['name']) ?></h3>
         <div class="small text-muted"><?= e($t['batch']) ?></div>
       </div>
       <div class="col-md-9">
-        <p class="small text-secondary mb-0" style="text-align: justify;"><i class="fa-solid fa-quote-left text-warning me-2"></i><?= e($t['quote']) ?></p>
+        <p class="small text-secondary mb-0 text-justify"><i class="fa-solid fa-quote-left text-warning me-2"></i><?= e($t['quote']) ?></p>
       </div>
     </div>
   </article>

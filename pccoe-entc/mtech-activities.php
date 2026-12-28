@@ -94,8 +94,8 @@ $archiveEvents = [
 </div>
 <?php foreach ($recentActivities as $idx => $act): ?>
   <div class="<?= $idx < count($recentActivities) - 1 ? 'mb-4 pb-4 border-bottom' : '' ?>">
-    <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);"><?= e($act['title']) ?></h3>
-    <p class="small text-secondary mb-3" style="text-align: justify;"><?= e($act['desc']) ?></p>
+    <h3 class="h5 fw-bold mb-2 text-primary"><?= e($act['title']) ?></h3>
+    <p class="small text-secondary mb-3 text-justify"><?= e($act['desc']) ?></p>
     <div class="row <?= count($act['imgs']) === 1 ? 'row-cols-1' : 'row-cols-1 row-cols-md-2' ?> g-3">
       <?php foreach ($act['imgs'] as $im): ?>
         <div class="col">
@@ -127,7 +127,7 @@ $archiveEvents = [
 </div>
 <?php foreach ($archiveEvents as $idx => [$title, $desc, $imgs]): ?>
   <div class="<?= $idx < count($archiveEvents) - 1 ? 'mb-4 pb-4 border-bottom' : '' ?>">
-    <h3 class="h6 fw-bold mb-1" style="color: var(--pccoe-navy);"><?= e($title) ?></h3>
+    <h3 class="h6 fw-bold mb-1 text-primary"><?= e($title) ?></h3>
     <p class="small text-secondary mb-3"><?= e($desc) ?></p>
     <div class="row row-cols-1 row-cols-sm-2 <?= count($imgs) > 2 ? 'row-cols-md-4' : '' ?> g-3">
       <?php foreach ($imgs as $i => $src): ?>

@@ -161,8 +161,8 @@ $csrfToken = $_SESSION['csrf_token'];
           </div>
           <div class="card-body p-4 p-md-5">
 
-            <h2 class="fw-bold text-center mb-3" style="color: var(--pccoe-navy-darkest);">Contact us</h2>
-            <p class="text-center text-muted mx-auto mb-5" style="max-width: 680px;">
+            <h2 class="fw-bold text-center mb-3 text-navy-dark">Contact us</h2>
+            <p class="text-center text-muted mx-auto mb-5 mw-680">
               Do you have any questions? Please do not hesitate to contact us directly. Our team will come back to you
               within a matter of hours to help you.
             </p>

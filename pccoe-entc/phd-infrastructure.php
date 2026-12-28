@@ -63,7 +63,7 @@ $signalImageProc = [
   <div class="outcome-row"><span class="outcome-code-tag">07</span><div class="outcome-desc-text">Ph.D. Guides and Scholars at Research Centre: <strong>07</strong></div></div>
 </div>
 
-<h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">Communication and Networking</h3>
+<h3 class="h5 fw-bold mb-2 text-primary">Communication and Networking</h3>
 <div class="bos-table-wrap mb-4 table-responsive">
 <table class="bos-table"><caption class="visually-hidden">Communication and Networking Research Instruments (Sr. No., Name of Instrument / Software)</caption>
 <thead><tr><th style="width: 85px;">Sr. No.</th><th>Name of Instrument / Software</th></tr></thead>
@@ -75,7 +75,7 @@ $signalImageProc = [
 </table>
 </div>
 
-<h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">VLSI and Embedded</h3>
+<h3 class="h5 fw-bold mb-2 text-primary">VLSI and Embedded</h3>
 <div class="bos-table-wrap mb-4 table-responsive">
 <table class="bos-table"><caption class="visually-hidden">VLSI and Embedded Research Equipment (Sr. No., Name of Instrument / Software)</caption>
 <thead><tr><th style="width: 85px;">Sr. No.</th><th>Name of Instrument / Software</th></tr></thead>
@@ -87,7 +87,7 @@ $signalImageProc = [
 </table>
 </div>
 
-<h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">Signal and Image Processing</h3>
+<h3 class="h5 fw-bold mb-2 text-primary">Signal and Image Processing</h3>
 <div class="bos-table-wrap table-responsive">
 <table class="bos-table">
 <thead>

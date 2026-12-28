@@ -77,10 +77,10 @@ $ogUrl = 'https://mca.pccoepune.com/student-development.php';
               <div class="row g-4 align-items-start">
                 <div class="col-md-4 text-center">
                   <div class="p-3 rounded-3 border bg-light">
-                    <div class="small fw-bold text-uppercase mb-2" style="color: var(--pccoe-navy);">SDW Coordinator</div>
+                    <div class="small fw-bold text-uppercase mb-2 text-primary">SDW Coordinator</div>
                     <img src="assets/images/student-development-avinash-chormale.webp" alt="Dr. Avinash Chormale"
                       class="img-fluid rounded-3 shadow-sm mx-auto mb-3" style="max-height: 230px; object-fit: cover;">
-                    <h3 class="h5 fw-bold mb-1" style="color: var(--pccoe-navy-darkest);">Dr. Avinash Chormale</h3>
+                    <h3 class="h5 fw-bold mb-1 text-navy-dark">Dr. Avinash Chormale</h3>
                     <div class="small text-muted mb-3"><a href="mailto:avinash.chormale@pccoepune.org">avinash.chormale@pccoepune.org</a></div>
                     <a href="https://dravinashchormale.weebly.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm">
                       <i class="fa-solid fa-globe"></i> Website
@@ -88,13 +88,13 @@ $ogUrl = 'https://mca.pccoepune.com/student-development.php';
                   </div>
                 </div>
                 <div class="col-md-8 profile-message">
-                  <blockquote style="background: #fffbeb; border-left: 4px solid var(--pccoe-gold-primary); padding: 12px 16px; border-radius: 6px;">
+                  <blockquote class="alert alert-warning border-0 border-start border-4 border-warning p-3 rounded-2">
                     &ldquo;Umbrella can’t stop the rain, but can make us stand in rain. Confidence may not bring success, but gives us power to face any challenge in life&rdquo;
                     <footer class="small fw-bold mt-1 text-muted">~ Dr. A. P. J. Abdul Kalam</footer>
                   </blockquote>
                   <p>PCCOE-MCA department believe in a holistic education that addresses intellectual, physical, emotional, spiritual, and social needs and capacities of students that help them to get confidence to face any challenge in life.</p>
                   <p>Student Development and welfare cell at MCA department comprising of different cells and committees is committed to provide programs and opportunities that support students in achieving their overall development. The cells are coordinated by faculty coordinator with active participation of students.</p>
-                  <h4 class="h6 fw-bold mt-3 mb-2" style="color: var(--pccoe-navy-darkest);">SDW cells at MCA Department:</h4>
+                  <h4 class="h6 fw-bold mt-3 mb-2 text-navy-dark">SDW cells at MCA Department:</h4>
                   <ul class="spec-list mb-0">
                     <li class="spec-item"><i class="fa-solid fa-circle-check"></i><span>Professional Development Cell</span></li>
                     <li class="spec-item"><i class="fa-solid fa-circle-check"></i><span>Communication &amp; Personality Development Cell</span></li>
@@ -119,10 +119,12 @@ $ogUrl = 'https://mca.pccoepune.com/student-development.php';
               </div>
               <p class="lead-paragraph">The PCCoE MCA Department and PMA (Pune Management Association) Student Chapter Inauguration for the academic year 2024–25 was held on 16th April 2025 at 11:45 AM in the MCA classroom of Pimpri Chinchwad College of Engineering, under the Department of MCA.</p>
               <p class="lead-paragraph">Pune Management Association (PMA) is a body of Knowledge, a Centre of Excellence in the domain of Management that empowers the individuals and Enterprises. The program started with the signing of the Memorandum of Understanding (MoU). This MoU was an important step towards building a strong collaboration between the college and PMA.</p>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/pma-student-chapter-banner.webp" data-lightbox-caption="Professional Student Chapter Inauguration">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/pma-student-chapter-banner.webp" data-lightbox-caption="Professional Student Chapter Inauguration">
                 <img src="assets/images/pma-student-chapter-banner.webp" alt="Professional Student Chapter" style="max-height:460px; object-fit:contain;">
                 <figcaption>PCCoE MCA &amp; PMA Student Chapter Inauguration — 16th April 2025</figcaption>
               </figure>
+            </div>
             </section>
           </div>
 
@@ -137,17 +139,23 @@ $ogUrl = 'https://mca.pccoepune.com/student-development.php';
                 <img src="assets/images/mcasa-logo.webp" alt="MCASA Logo" class="mx-auto mb-3" style="max-height: 110px;">
               </div>
               <div class="row g-3 mb-4">
-                <div class="col-md-6"><figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/mcasa-faculty.webp" data-lightbox-caption="MCASA Department Team"><div class="mca-gallery-thumb"><img src="assets/images/mcasa-faculty.webp" alt="MCASA" loading="lazy"><span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span></div></figure></div><div class="col-md-6"><figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/mcasa-students.webp" data-lightbox-caption="MCASA Department Team"><div class="mca-gallery-thumb"><img src="assets/images/mcasa-students.webp" alt="MCASA" loading="lazy"><span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span></div></figure></div>
+                <div class="col-md-6"><div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/mcasa-faculty.webp" data-lightbox-caption="MCASA Department Team"><div class="mca-gallery-thumb"><img src="assets/images/mcasa-faculty.webp" alt="MCASA" loading="lazy"><span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span></div></figure>
+            </div></div><div class="col-md-6"><div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/mcasa-students.webp" data-lightbox-caption="MCASA Department Team"><div class="mca-gallery-thumb"><img src="assets/images/mcasa-students.webp" alt="MCASA" loading="lazy"><span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span></div></figure>
+            </div></div>
               </div>
-              <h3 class="h6 fw-bold text-uppercase mb-2 text-center" style="color: var(--pccoe-navy-darkest);">MCASA TEAM</h3>
-              <figure class="mca-gallery-card mb-4" data-lightbox-src="assets/images/mcasa-team-2024-25.webp" data-lightbox-caption="MCASA Team 2024-25">
+              <h3 class="h6 fw-bold text-uppercase mb-2 text-center text-navy-dark">MCASA TEAM</h3>
+              <div class="col">
+              <figure class="mca-gallery-card mb-4 h-100 mb-0" data-lightbox-src="assets/images/mcasa-team-2024-25.webp" data-lightbox-caption="MCASA Team 2024-25">
                 <img src="assets/images/mcasa-team-2024-25.webp" alt="MCASA Team 2024-25" style="max-height:420px; object-fit:contain;">
                 <figcaption>MCASA Team 2024-25</figcaption>
               </figure>
+            </div>
               <p class="lead-paragraph">
                 The MCA Students Association (MCASA) is the platform “For the students by the students” to develop their intellectual skills. MCASA is determined to bring out the students' talent besides the regular curriculum activities. The MCASA organizes various events that inculcate skills like social, cultural, technical, sportsmanship, teamwork, personality development, and ethical values among students.
               </p>
-              <h3 class="h6 fw-bold text-uppercase mb-2" style="color: var(--pccoe-navy-darkest);">MCASA Objectives:</h3>
+              <h3 class="h6 fw-bold text-uppercase mb-2 text-navy-dark">MCASA Objectives:</h3>
               <ul class="spec-list mb-4">
                 <li class="spec-item"><i class="fa-solid fa-circle-check"></i><span>To promote and enrich social, cultural, and ethical values among students.</span></li>
                 <li class="spec-item"><i class="fa-solid fa-circle-check"></i><span>To provide a platform to students for their personal development and growth.</span></li>
@@ -156,7 +164,7 @@ $ogUrl = 'https://mca.pccoepune.com/student-development.php';
               <!-- Preserved Commented Outcomes from source:
               Students will become capable for team work. Students will improve their planning and organizing skill. Students will able to develop the critical thinking and reading habit. Students will improve their presentation skill.
               -->
-              <h3 class="h6 fw-bold text-uppercase mb-2" style="color: var(--pccoe-navy-darkest);">MCASA Reformation (A.Y. 2024-25):</h3>
+              <h3 class="h6 fw-bold text-uppercase mb-2 text-navy-dark">MCASA Reformation (A.Y. 2024-25):</h3>
               <!-- Preserved Commented Image: https://mca.pccoepune.com/assets/img/mcasa/mcasa_reformation_23-24.png -->
               <div class="bos-table-wrap mb-4">
                 <table class="bos-table" id="mcasaMembersTable">
@@ -164,11 +172,11 @@ $ogUrl = 'https://mca.pccoepune.com/student-development.php';
                   <tbody><tr><td class="text-center fw-bold">1.</td><td>Prof. Prakash Ukhalkar</td><td>Faculty In charge</td></tr><tr><td class="text-center fw-bold">2.</td><td>Mr. Moorfad Maruf</td><td>President</td></tr><tr><td class="text-center fw-bold">3.</td><td>Ms. Gitanjali Yadav</td><td>Vice-President</td></tr><tr><td class="text-center fw-bold">4.</td><td>Ms. Dhanshri Shidam</td><td>Secretary</td></tr><tr><td class="text-center fw-bold">5.</td><td>Mr. Jayraj Choudhari</td><td>Joint-Secretary</td></tr><tr><td class="text-center fw-bold">6.</td><td>Mr. Ruturaj Ghogare</td><td>Treasurer</td></tr><tr><td class="text-center fw-bold">7.</td><td>Mr. Shantanu Makode</td><td>Sport Activities</td></tr><tr><td class="text-center fw-bold">8.</td><td>Ms. Saumya Gupta</td><td>Digital Media Platforms</td></tr><tr><td class="text-center fw-bold">9.</td><td>Ms. Latisha Jadhav</td><td>Social Activities</td></tr><tr><td class="text-center fw-bold">10.</td><td>Mr. Arif Jamadar</td><td>National/International Events</td></tr><tr><td class="text-center fw-bold">11.</td><td>Mr. Pawan Talekar</td><td>Art and Cultural</td></tr></tbody>
                 </table>
               </div>
-              <h3 class="h6 fw-bold text-uppercase mb-3" style="color: var(--pccoe-navy-darkest);">Activities of MCA Student Association (MCASA)</h3>
+              <h3 class="h6 fw-bold text-uppercase mb-3 text-navy-dark">Activities of MCA Student Association (MCASA)</h3>
               
               <div class="p-3 border rounded-3 bg-light mb-3">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);">Guest Lecture On "Emerging Trends In Information Technology"</h4>
-                <p class='small text-secondary mb-2' style='text-align:justify;'>The MCA student association organized a guest session
+                <h4 class="h6 fw-bold mb-2 text-navy-dark">Guest Lecture On "Emerging Trends In Information Technology"</h4>
+                <p class='small text-secondary mb-2 text-justify'>The MCA student association organized a guest session
                             on the topic: "Emerging Trends in Information Technology" by Mr. Bhupendra
                             Somwanshi, an Associate Manager and Automation Lead at Accenture Pvt. Ltd. Various points
                             were highlighted during the session, including the volatility and competitiveness of the
@@ -186,8 +194,8 @@ $ogUrl = 'https://mca.pccoepune.com/student-development.php';
                 */ ?>
               </div>
               <div class="p-3 border rounded-3 bg-light mb-3">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);">Be Aware... Connect With Care...</h4>
-                <p class='small text-secondary mb-2' style='text-align:justify;'>MCA Department has organized an Online Hands on Sessions themed "Be
+                <h4 class="h6 fw-bold mb-2 text-navy-dark">Be Aware... Connect With Care...</h4>
+                <p class='small text-secondary mb-2 text-justify'>MCA Department has organized an Online Hands on Sessions themed "Be
                             Aware... Connect With Care..." under MCASA Student Chapter exclusively for
                             BCA/BBA/BCS/B.Sc/MCA/MCS students on “Cyber Security & Ethical Hacking”. This workshop aims
                             to give students basic information about ethical hacking, information security, cyber
@@ -195,15 +203,21 @@ $ogUrl = 'https://mca.pccoepune.com/student-development.php';
                             The resources person Mr. Sahil Gaikwad, Director & Founder, Secure Era Pvt. Ltd. has taken
                             You Tube Live session on 07/06/2020. The event was successfully coordinated by Prof. Dipali
                             Railkar</p>
-                <div class="mca-gallery-grid mt-2"><figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/connect-with-care-2020.webp" data-lightbox-caption="Be Aware... Connect With Care..."><div class="mca-gallery-thumb"><img src="assets/images/connect-with-care-2020.webp" alt="Be Aware... Connect With Care..." loading="lazy"><span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span></div></figure><figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/connect-with-care-2020.webp" data-lightbox-caption="Be Aware... Connect With Care..."><div class="mca-gallery-thumb"><img src="assets/images/connect-with-care-2020.webp" alt="Be Aware... Connect With Care..." loading="lazy"><span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span></div></figure></div>
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3 mt-2"><div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/connect-with-care-2020.webp" data-lightbox-caption="Be Aware... Connect With Care..."><div class="mca-gallery-thumb"><img src="assets/images/connect-with-care-2020.webp" alt="Be Aware... Connect With Care..." loading="lazy"><span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span></div></figure>
+            </div><div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/connect-with-care-2020.webp" data-lightbox-caption="Be Aware... Connect With Care..."><div class="mca-gallery-thumb"><img src="assets/images/connect-with-care-2020.webp" alt="Be Aware... Connect With Care..." loading="lazy"><span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span></div></figure>
+            </div></div>
               </div>
               <div class="p-3 border rounded-3 bg-light mb-3">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);">Flood Relief Donation Drive</h4>
-                <p class='small text-secondary mb-2' style='text-align:justify;'>MCA department has contributed for flood relief donation drive towards flood affected area
+                <h4 class="h6 fw-bold mb-2 text-navy-dark">Flood Relief Donation Drive</h4>
+                <p class='small text-secondary mb-2 text-justify'>MCA department has contributed for flood relief donation drive towards flood affected area
                             of Sangli and Kolhaur.
                             This is a joint activity organized with NSS & ISR. FYMCA and SYMCA students had taken
                             initiative towards this drive. This activity is coordinated by Prof. Dipali Railkar.</p>
-                <div class="mca-gallery-grid mt-2"><figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/flood-relief-donation-2019.webp" data-lightbox-caption="Flood Relief Donation Drive"><div class="mca-gallery-thumb"><img src="assets/images/flood-relief-donation-2019.webp" alt="Flood Relief Donation Drive" loading="lazy"><span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span></div></figure></div>
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3 mt-2"><div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/flood-relief-donation-2019.webp" data-lightbox-caption="Flood Relief Donation Drive"><div class="mca-gallery-thumb"><img src="assets/images/flood-relief-donation-2019.webp" alt="Flood Relief Donation Drive" loading="lazy"><span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span></div></figure>
+            </div></div>
               </div>
             </section>
           </div>
@@ -217,142 +231,174 @@ $ogUrl = 'https://mca.pccoepune.com/student-development.php';
               </div>
 
               <div class="mb-4 pb-4 border-bottom">
-                <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">Insperia 2026</h3>
+                <h3 class="h5 fw-bold mb-2 text-primary">Insperia 2026</h3>
                 <p class="lead-paragraph">The MCA Department successfully organized INSPERIA 2026 on 13th &amp; 14th March 2026 at PCCOE Campus, Nigdi, Pune. The event aimed to promote innovation, technical skills, creativity, and teamwork among students. A total of 337 students from various colleges participated enthusiastically in events such as Code to Decode, Promptathon, and Treasure Hunt.</p>
                 <p class="lead-paragraph">The event was conducted successfully under the guidance of Dr. Avinash Chormale along with the MCASA team and student coordinators. Mr. Akshay Karhile, Entrepreneur in the Frozen Food Sector, graced the event as the Chief Guest. INSPERIA 2026 provided students with an excellent platform to showcase their technical, leadership, and problem-solving skills.</p>
-                <div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2026-01.webp" data-lightbox-caption="Insperia 2026">
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/insperia-2026-01.webp" data-lightbox-caption="Insperia 2026">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/insperia-2026-01.webp" alt="Insperia 2026" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2026-02.webp" data-lightbox-caption="Insperia 2026">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/insperia-2026-02.webp" data-lightbox-caption="Insperia 2026">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/insperia-2026-02.webp" alt="Insperia 2026" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2026-03.webp" data-lightbox-caption="Insperia 2026">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/insperia-2026-03.webp" data-lightbox-caption="Insperia 2026">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/insperia-2026-03.webp" alt="Insperia 2026" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2026-04.webp" data-lightbox-caption="Insperia 2026">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/insperia-2026-04.webp" data-lightbox-caption="Insperia 2026">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/insperia-2026-04.webp" alt="Insperia 2026" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2026-05.webp" data-lightbox-caption="Insperia 2026">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/insperia-2026-05.webp" data-lightbox-caption="Insperia 2026">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/insperia-2026-05.webp" alt="Insperia 2026" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
-              </figure></div>
+              </figure>
+            </div></div>
               </div>
 
               <div class="mb-4 pb-4 border-bottom">
-                <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">Insperia 2025</h3>
+                <h3 class="h5 fw-bold mb-2 text-primary">Insperia 2025</h3>
                 <p class="lead-paragraph">The MCA Department successfully organized INSPERIA 2025 on 7th &amp; 8th March 2025 at PCCOE Campus, Nigdi, Pune. The event witnessed enthusiastic participation from over 250 students across Maharashtra and provided a platform to promote innovation, creativity, teamwork, and technical excellence through events such as Future Forge, Tech Tank, Human Ludo, and Roadies.</p>
                 <p class="lead-paragraph">The event was conducted successfully under the guidance of Mr. Prakash Ukhalkar along with the MCASA team and student coordinators. Mr. Nikhil Pol, DevOps Engineer at Barclays Pvt. Ltd., Pune, delivered the inaugural address, while Mr. Ganesh Chikhalikar, IT Specialist at Volkswagen Group Technology Solutions India, delivered the valedictory speech. INSPERIA 2025 concluded with a vibrant award ceremony and successfully encouraged innovation, collaboration, and industry interaction among students.</p>
-                <div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2025-nikhil-pol-felicitation.webp" data-lightbox-caption="Felicitation of the Chief Guest, Mr. Nikhil Pol by HOD MCA Dr. Ashivini Ladekar">
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/insperia-2025-nikhil-pol-felicitation.webp" data-lightbox-caption="Felicitation of the Chief Guest, Mr. Nikhil Pol by HOD MCA Dr. Ashivini Ladekar">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/insperia-2025-nikhil-pol-felicitation.webp" alt="Felicitation of the Chief Guest, Mr. Nikhil Pol by HOD MCA Dr. Ashivini Ladekar" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <figcaption>Felicitation of the Chief Guest, Mr. Nikhil Pol by HOD MCA Dr. Ashivini Ladekar</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2025-human-ludo-inauguration.webp" data-lightbox-caption="Dean SDW Dr. P. A. Deshmukh and Associate Dean SDW Prof. Santosh Pacharne Inaugurated the Human Ludo Event in INSPERIA 2025">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/insperia-2025-human-ludo-inauguration.webp" data-lightbox-caption="Dean SDW Dr. P. A. Deshmukh and Associate Dean SDW Prof. Santosh Pacharne Inaugurated the Human Ludo Event in INSPERIA 2025">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/insperia-2025-human-ludo-inauguration.webp" alt="Dean SDW Dr. P. A. Deshmukh and Associate Dean SDW Prof. Santosh Pacharne Inaugurated the Human Ludo Event in INSPERIA 2025" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <figcaption>Dean SDW Dr. P. A. Deshmukh and Associate Dean SDW Prof. Santosh Pacharne Inaugurated the Human Ludo Event in INSPERIA 2025</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2025-faculty-team.webp" data-lightbox-caption="Team of MCA Faculty Members during the event">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/insperia-2025-faculty-team.webp" data-lightbox-caption="Team of MCA Faculty Members during the event">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/insperia-2025-faculty-team.webp" alt="Team of MCA Faculty Members during the event" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <figcaption>Team of MCA Faculty Members during the event</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2025-student-team.webp" data-lightbox-caption="Team of MCA Students during the event">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/insperia-2025-student-team.webp" data-lightbox-caption="Team of MCA Students during the event">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/insperia-2025-student-team.webp" alt="Team of MCA Students during the event" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <figcaption>Team of MCA Students during the event</figcaption>
-              </figure></div>
+              </figure>
+            </div></div>
               </div>
 
               <div class="mb-4 pb-4 border-bottom">
-                <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">Insperia 2023</h3>
+                <h3 class="h5 fw-bold mb-2 text-primary">Insperia 2023</h3>
                 <p class="lead-paragraph">The department of MCA has organized an event “Insperia-2023” on 2nd June 2023 with the objective to provide a platform for students to showcase their technical and managerial skills. The event was conducted for the UG and PG students of institutes in Pune. Insperia-2023 received an overwhelming response by students across various colleges in Pune. Around 200 participants have enrolled for the different events such as C programming contest, project competition, PC game competition hosted under the banner of “Insperia-2023”. Prizes of Rs. 20000/- were awarded to winners and runners.</p>
-                <div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2023-01.webp" data-lightbox-caption="Insperia 2023">
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/insperia-2023-01.webp" data-lightbox-caption="Insperia 2023">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/insperia-2023-01.webp" alt="Insperia 2023" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2023-02.webp" data-lightbox-caption="Insperia 2023">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/insperia-2023-02.webp" data-lightbox-caption="Insperia 2023">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/insperia-2023-02.webp" alt="Insperia 2023" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2023-03.webp" data-lightbox-caption="Insperia 2023">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/insperia-2023-03.webp" data-lightbox-caption="Insperia 2023">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/insperia-2023-03.webp" alt="Insperia 2023" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2023-04.webp" data-lightbox-caption="Insperia 2023">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/insperia-2023-04.webp" data-lightbox-caption="Insperia 2023">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/insperia-2023-04.webp" alt="Insperia 2023" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
-              </figure></div>
+              </figure>
+            </div></div>
               </div>
 
               <div>
-                <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">Insperia 2020</h3>
+                <h3 class="h5 fw-bold mb-2 text-primary">Insperia 2020</h3>
                 <p class="lead-paragraph">MCA Department has successfully organized 8th State Level Student Symposium 'INSPERIA-2020' on 12th and 13th February 2020, with the objective to reveal the Managerial and Technical Proficiency of the students and to develop ability in students to work as team with Analytical and Creative mind. The theme for this year's event was 'Skill India'.</p>
                 <p class="mb-3"><a href="insperia.php" class="btn btn-outline-primary btn-sm">Explore Insperia 2017 <i class="fa-solid fa-arrow-right"></i></a></p>
-                <div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2020-01.webp" data-lightbox-caption="Insperia 2020">
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/insperia-2020-01.webp" data-lightbox-caption="Insperia 2020">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/insperia-2020-01.webp" alt="Insperia 2020" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2020-02.webp" data-lightbox-caption="Insperia 2020">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/insperia-2020-02.webp" data-lightbox-caption="Insperia 2020">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/insperia-2020-02.webp" alt="Insperia 2020" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2020-03.webp" data-lightbox-caption="Insperia 2020">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/insperia-2020-03.webp" data-lightbox-caption="Insperia 2020">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/insperia-2020-03.webp" alt="Insperia 2020" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
-              </figure></div>
+              </figure>
+            </div></div>
               </div>
             </section>
           </div>
@@ -364,310 +410,382 @@ $ogUrl = 'https://mca.pccoepune.com/student-development.php';
                 <h2 class="content-card-title"><i class="fa-solid fa-calendar-days"></i> Student, Industry, Entrepreneurship &amp; Social Activities</h2>
                 <span class="content-card-badge">Comprehensive Archive</span>
               </div>
-              <h3 class="h5 fw-bold text-uppercase mt-4 mb-3 pb-2 border-bottom" style="color: var(--pccoe-navy);"><i class="fa-solid fa-layer-group me-2 text-warning"></i>Student Activities</h3>
+              <h3 class="h5 fw-bold text-uppercase mt-4 mb-3 pb-2 border-bottom text-primary"><i class="fa-solid fa-layer-group me-2 text-warning"></i>Student Activities</h3>
 
               <div class="p-3 border rounded-3 bg-white shadow-xs mb-3">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>PCCoE PMA Student Chapter formation</h4>
-                <p class="small text-secondary mb-2" style="text-align:justify; line-height:1.65;">The PMA Student Chapter Inauguration at PCCoE was held on 16th
+                <h4 class="h6 fw-bold mb-2 text-navy-dark"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>PCCoE PMA Student Chapter formation</h4>
+                <p class="small text-secondary mb-2 text-justify lh-relaxed">The PMA Student Chapter Inauguration at PCCoE was held on 16th
                             April 2025, beginning with the signing of a Memorandum of Understanding (MoU) between the
                             college and Project Management Associates (PMA), signifying the start of a collaborative
                             journey. The inauguration ceremony followed in the MCA classroom, where dignitaries were
                             welcomed and the chapter was officially launched by the Vice-President of PMA. The newly
                             appointed student leaders – President Utkarsh Rajput, Convenor Aditya Raje, and Secretary
-                            Lochan Narkhede – were introduced during the Investiture Ceremony.</p><p class="small text-secondary mb-2" style="text-align:justify; line-height:1.65;">Secretary Lochan Narkhede unveiled the Event Calendar, outlining the
+                            Lochan Narkhede – were introduced during the Investiture Ceremony.</p><p class="small text-secondary mb-2 text-justify lh-relaxed">Secretary Lochan Narkhede unveiled the Event Calendar, outlining the
                             activities planned for the academic year 2024–25. A video presentation showcased highlights
                             of past PMA events, followed by inspiring speeches from PMA officials – Mr. Pradeep Tupe,
                             Mr. Rahul Joshi, and Mr. Sunil Harpude. The event concluded with a vote of thanks delivered
                             by Convenor Aditya Raje and the National Anthem, marking a respectful end to a successful
-                            inauguration.</p><div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/pma-student-chapter-launch-2025-01.webp" data-lightbox-caption="PCCoE PMA Student Chapter formation">
+                            inauguration.</p><div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/pma-student-chapter-launch-2025-01.webp" data-lightbox-caption="PCCoE PMA Student Chapter formation">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/pma-student-chapter-launch-2025-01.webp" alt="PCCoE PMA Student Chapter formation" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/pma-student-chapter-launch-2025-02.webp" data-lightbox-caption="PCCoE PMA Student Chapter formation">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/pma-student-chapter-launch-2025-02.webp" data-lightbox-caption="PCCoE PMA Student Chapter formation">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/pma-student-chapter-launch-2025-02.webp" alt="PCCoE PMA Student Chapter formation" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/pma-student-chapter-launch-2025-03.webp" data-lightbox-caption="PCCoE PMA Student Chapter formation">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/pma-student-chapter-launch-2025-03.webp" data-lightbox-caption="PCCoE PMA Student Chapter formation">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/pma-student-chapter-launch-2025-03.webp" alt="PCCoE PMA Student Chapter formation" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/pma-student-chapter-launch-2025-04.webp" data-lightbox-caption="PCCoE PMA Student Chapter formation">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/pma-student-chapter-launch-2025-04.webp" data-lightbox-caption="PCCoE PMA Student Chapter formation">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/pma-student-chapter-launch-2025-04.webp" alt="PCCoE PMA Student Chapter formation" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/pma-student-chapter-launch-2025-05.webp" data-lightbox-caption="PCCoE PMA Student Chapter formation">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/pma-student-chapter-launch-2025-05.webp" data-lightbox-caption="PCCoE PMA Student Chapter formation">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/pma-student-chapter-launch-2025-05.webp" alt="PCCoE PMA Student Chapter formation" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/pma-student-chapter-launch-2025-06.webp" data-lightbox-caption="PCCoE PMA Student Chapter formation">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/pma-student-chapter-launch-2025-06.webp" data-lightbox-caption="PCCoE PMA Student Chapter formation">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/pma-student-chapter-launch-2025-06.webp" alt="PCCoE PMA Student Chapter formation" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/pma-student-chapter-launch-2025-07.webp" data-lightbox-caption="PCCoE PMA Student Chapter formation">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/pma-student-chapter-launch-2025-07.webp" data-lightbox-caption="PCCoE PMA Student Chapter formation">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/pma-student-chapter-launch-2025-07.webp" alt="PCCoE PMA Student Chapter formation" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
-              </figure></div>
+              </figure>
+            </div></div>
               </div>
 
               <div class="p-3 border rounded-3 bg-white shadow-xs mb-3">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Farewell 2K25</h4>
-                <p class="small text-secondary mb-2" style="text-align:justify; line-height:1.65;">Farewell 2K25 was a heartfelt and memorable event organized to
+                <h4 class="h6 fw-bold mb-2 text-navy-dark"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Farewell 2K25</h4>
+                <p class="small text-secondary mb-2 text-justify lh-relaxed">Farewell 2K25 was a heartfelt and memorable event organized to
                             bid adieu to the outgoing batch of 2025. The celebration was filled with emotional speeches,
                             fun games, dance performances, and a walk down memory lane, cherishing the beautiful moments
                             shared during the MCA journey. Juniors expressed their gratitude and best wishes to their
                             seniors, while the seniors shared their experiences, advice, and dreams for the future. The
                             event concluded with laughter, nostalgia, and warm goodbyes, marking the end of one chapter
-                            and the beginning of another.</p><div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/farewell-2025-01.webp" data-lightbox-caption="Farewell 2K25">
+                            and the beginning of another.</p><div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/farewell-2025-01.webp" data-lightbox-caption="Farewell 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/farewell-2025-01.webp" alt="Farewell 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/farewell-2025-02.webp" data-lightbox-caption="Farewell 2K25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/farewell-2025-02.webp" data-lightbox-caption="Farewell 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/farewell-2025-02.webp" alt="Farewell 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/farewell-2025-03.webp" data-lightbox-caption="Farewell 2K25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/farewell-2025-03.webp" data-lightbox-caption="Farewell 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/farewell-2025-03.webp" alt="Farewell 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/farewell-2025-04.webp" data-lightbox-caption="Farewell 2K25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/farewell-2025-04.webp" data-lightbox-caption="Farewell 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/farewell-2025-04.webp" alt="Farewell 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/farewell-2025-05.webp" data-lightbox-caption="Farewell 2K25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/farewell-2025-05.webp" data-lightbox-caption="Farewell 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/farewell-2025-05.webp" alt="Farewell 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/farewell-2025-06.webp" data-lightbox-caption="Farewell 2K25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/farewell-2025-06.webp" data-lightbox-caption="Farewell 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/farewell-2025-06.webp" alt="Farewell 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/farewell-2025-07.webp" data-lightbox-caption="Farewell 2K25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/farewell-2025-07.webp" data-lightbox-caption="Farewell 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/farewell-2025-07.webp" alt="Farewell 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/farewell-2025-09.webp" data-lightbox-caption="Farewell 2K25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/farewell-2025-09.webp" data-lightbox-caption="Farewell 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/farewell-2025-09.webp" alt="Farewell 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/farewell-2025-10.webp" data-lightbox-caption="Farewell 2K25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/farewell-2025-10.webp" data-lightbox-caption="Farewell 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/farewell-2025-10.webp" alt="Farewell 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/farewell-2025-11.webp" data-lightbox-caption="Farewell 2K25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/farewell-2025-11.webp" data-lightbox-caption="Farewell 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/farewell-2025-11.webp" alt="Farewell 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/farewell-2025-12.webp" data-lightbox-caption="Farewell 2K25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/farewell-2025-12.webp" data-lightbox-caption="Farewell 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/farewell-2025-12.webp" alt="Farewell 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/farewell-2025-13.webp" data-lightbox-caption="Farewell 2K25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/farewell-2025-13.webp" data-lightbox-caption="Farewell 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/farewell-2025-13.webp" alt="Farewell 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/farewell-2025-14.webp" data-lightbox-caption="Farewell 2K25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/farewell-2025-14.webp" data-lightbox-caption="Farewell 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/farewell-2025-14.webp" alt="Farewell 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/farewell-2025-15.webp" data-lightbox-caption="Farewell 2K25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/farewell-2025-15.webp" data-lightbox-caption="Farewell 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/farewell-2025-15.webp" alt="Farewell 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/farewell-2025-16.webp" data-lightbox-caption="Farewell 2K25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/farewell-2025-16.webp" data-lightbox-caption="Farewell 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/farewell-2025-16.webp" alt="Farewell 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
-              </figure></div>
+              </figure>
+            </div></div>
               </div>
 
               <div class="p-3 border rounded-3 bg-white shadow-xs mb-3">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Co- Teaching Session with Industry Expert</h4>
-                <p class="small text-secondary mb-2" style="text-align:justify; line-height:1.65;">A Co-Teaching Expert Session was organized by Prof. Anjana Arakerimath
+                <h4 class="h6 fw-bold mb-2 text-navy-dark"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Co- Teaching Session with Industry Expert</h4>
+                <p class="small text-secondary mb-2 text-justify lh-relaxed">A Co-Teaching Expert Session was organized by Prof. Anjana Arakerimath
                             on 29th March 2025, featuring Mr. Prashant Lele, an industry expert, as the guest speaker.
                             The session focused on the topic of Project Management, where Mr. Lele provided valuable
                             insights into cost estimation techniques. This session aimed to bridge the gap between
                             academic learning and industry practices, offering students a practical understanding of
-                            essential project management concepts.</p><div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/industry-co-teaching-2025-01.webp" data-lightbox-caption="Co- Teaching Session with Industry Expert">
+                            essential project management concepts.</p><div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/industry-co-teaching-2025-01.webp" data-lightbox-caption="Co- Teaching Session with Industry Expert">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/industry-co-teaching-2025-01.webp" alt="Co- Teaching Session with Industry Expert" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/industry-co-teaching-2025-02.webp" data-lightbox-caption="Co- Teaching Session with Industry Expert">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/industry-co-teaching-2025-02.webp" data-lightbox-caption="Co- Teaching Session with Industry Expert">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/industry-co-teaching-2025-02.webp" alt="Co- Teaching Session with Industry Expert" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
-              </figure></div>
+              </figure>
+            </div></div>
               </div>
 
               <div class="p-3 border rounded-3 bg-white shadow-xs mb-3">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Gyanotsav 2K25</h4>
-                <p class="small text-secondary mb-2" style="text-align:justify; line-height:1.65;">Gyanotsav is a student-centric baby conference organized by the
+                <h4 class="h6 fw-bold mb-2 text-navy-dark"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Gyanotsav 2K25</h4>
+                <p class="small text-secondary mb-2 text-justify lh-relaxed">Gyanotsav is a student-centric baby conference organized by the
                             MCA department to provide practical exposure and hands-on learning experience. As part of
                             this event, two main competitions are held: a project competition and a poster competition.
                             These competitions are thoughtfully designed to also fulfill the FA (Formative Assessment)
                             activities of certain subjects, thereby helping to reduce the academic burden on students
-                            while promoting creativity, innovation, and practical application of knowledge.</p><div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/gyanotsav-2025-01.webp" data-lightbox-caption="Gyanotsav 2K25">
+                            while promoting creativity, innovation, and practical application of knowledge.</p><div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/gyanotsav-2025-01.webp" data-lightbox-caption="Gyanotsav 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/gyanotsav-2025-01.webp" alt="Gyanotsav 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/gyanotsav-2025-02.webp" data-lightbox-caption="Gyanotsav 2K25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/gyanotsav-2025-02.webp" data-lightbox-caption="Gyanotsav 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/gyanotsav-2025-02.webp" alt="Gyanotsav 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/gyanotsav-2025-03.webp" data-lightbox-caption="Gyanotsav 2K25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/gyanotsav-2025-03.webp" data-lightbox-caption="Gyanotsav 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/gyanotsav-2025-03.webp" alt="Gyanotsav 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/gyanotsav-2025-04.webp" data-lightbox-caption="Gyanotsav 2K25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/gyanotsav-2025-04.webp" data-lightbox-caption="Gyanotsav 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/gyanotsav-2025-04.webp" alt="Gyanotsav 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/gyanotsav-2025-05.webp" data-lightbox-caption="Gyanotsav 2K25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/gyanotsav-2025-05.webp" data-lightbox-caption="Gyanotsav 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/gyanotsav-2025-05.webp" alt="Gyanotsav 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/gyanotsav-2025-06.webp" data-lightbox-caption="Gyanotsav 2K25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/gyanotsav-2025-06.webp" data-lightbox-caption="Gyanotsav 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/gyanotsav-2025-06.webp" alt="Gyanotsav 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/gyanotsav-2025-07.webp" data-lightbox-caption="Gyanotsav 2K25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/gyanotsav-2025-07.webp" data-lightbox-caption="Gyanotsav 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/gyanotsav-2025-07.webp" alt="Gyanotsav 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/gyanotsav-2025-08.webp" data-lightbox-caption="Gyanotsav 2K25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/gyanotsav-2025-08.webp" data-lightbox-caption="Gyanotsav 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/gyanotsav-2025-08.webp" alt="Gyanotsav 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/gyanotsav-2025-09.webp" data-lightbox-caption="Gyanotsav 2K25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/gyanotsav-2025-09.webp" data-lightbox-caption="Gyanotsav 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/gyanotsav-2025-09.webp" alt="Gyanotsav 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/gyanotsav-2025-10.webp" data-lightbox-caption="Gyanotsav 2K25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/gyanotsav-2025-10.webp" data-lightbox-caption="Gyanotsav 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/gyanotsav-2025-10.webp" alt="Gyanotsav 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/gyanotsav-2025-11.webp" data-lightbox-caption="Gyanotsav 2K25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/gyanotsav-2025-11.webp" data-lightbox-caption="Gyanotsav 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/gyanotsav-2025-11.webp" alt="Gyanotsav 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/gyanotsav-2025-12.webp" data-lightbox-caption="Gyanotsav 2K25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/gyanotsav-2025-12.webp" data-lightbox-caption="Gyanotsav 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/gyanotsav-2025-12.webp" alt="Gyanotsav 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
-              </figure></div>
+              </figure>
+            </div></div>
               </div>
 
               <div class="p-3 border rounded-3 bg-white shadow-xs mb-3">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Insperia 2K25</h4>
-                <p class="small text-secondary mb-2" style="text-align:justify; line-height:1.65;">INSPERIA 2025, the flagship technical festival of the MCA
+                <h4 class="h6 fw-bold mb-2 text-navy-dark"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Insperia 2K25</h4>
+                <p class="small text-secondary mb-2 text-justify lh-relaxed">INSPERIA 2025, the flagship technical festival of the MCA
                             Department at PCCOE, Nigdi, Pune, was held on the 7th and 8th of March 2025, bringing
                             together over 250 students from across Maharashtra for a dynamic celebration of innovation,
                             creativity, and technical excellence. The event featured engaging competitions such as
@@ -678,407 +796,491 @@ $ogUrl = 'https://mca.pccoepune.com/student-development.php';
                             Human Ludo, led by Ms. Dhanashri Shidam, a life-sized strategic team game that combined fun
                             with critical thinking. With keynote addresses by Mr. Nikhil Pol from Barclays and Mr.
                             Ganesh Chikhalikar from Volkswagen Group Technology Solutions India, INSPERIA 2025 stood out
-                            as a vibrant platform for learning, collaboration, and showcasing talent.</p><div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2025-01.webp" data-lightbox-caption="Insperia 2K25">
+                            as a vibrant platform for learning, collaboration, and showcasing talent.</p><div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/insperia-2025-01.webp" data-lightbox-caption="Insperia 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/insperia-2025-01.webp" alt="Insperia 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2025-02.webp" data-lightbox-caption="Insperia 2K25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/insperia-2025-02.webp" data-lightbox-caption="Insperia 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/insperia-2025-02.webp" alt="Insperia 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2025-03.webp" data-lightbox-caption="Insperia 2K25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/insperia-2025-03.webp" data-lightbox-caption="Insperia 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/insperia-2025-03.webp" alt="Insperia 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2025-04.webp" data-lightbox-caption="Insperia 2K25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/insperia-2025-04.webp" data-lightbox-caption="Insperia 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/insperia-2025-04.webp" alt="Insperia 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2025-05.webp" data-lightbox-caption="Insperia 2K25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/insperia-2025-05.webp" data-lightbox-caption="Insperia 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/insperia-2025-05.webp" alt="Insperia 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2025-06.webp" data-lightbox-caption="Insperia 2K25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/insperia-2025-06.webp" data-lightbox-caption="Insperia 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/insperia-2025-06.webp" alt="Insperia 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2025-07.webp" data-lightbox-caption="Insperia 2K25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/insperia-2025-07.webp" data-lightbox-caption="Insperia 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/insperia-2025-07.webp" alt="Insperia 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2025-08.webp" data-lightbox-caption="Insperia 2K25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/insperia-2025-08.webp" data-lightbox-caption="Insperia 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/insperia-2025-08.webp" alt="Insperia 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2025-09.webp" data-lightbox-caption="Insperia 2K25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/insperia-2025-09.webp" data-lightbox-caption="Insperia 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/insperia-2025-09.webp" alt="Insperia 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2025-10.webp" data-lightbox-caption="Insperia 2K25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/insperia-2025-10.webp" data-lightbox-caption="Insperia 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/insperia-2025-10.webp" alt="Insperia 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2025-11.webp" data-lightbox-caption="Insperia 2K25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/insperia-2025-11.webp" data-lightbox-caption="Insperia 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/insperia-2025-11.webp" alt="Insperia 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/insperia-2025-12.webp" data-lightbox-caption="Insperia 2K25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/insperia-2025-12.webp" data-lightbox-caption="Insperia 2K25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/insperia-2025-12.webp" alt="Insperia 2K25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
-              </figure></div>
+              </figure>
+            </div></div>
               </div>
 
               <div class="p-3 border rounded-3 bg-white shadow-xs mb-3">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Swartarang</h4>
-                <p class="small text-secondary mb-2" style="text-align:justify; line-height:1.65;">"Swartarang" is the vibrant annual social gathering of Pimpri
+                <h4 class="h6 fw-bold mb-2 text-navy-dark"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Swartarang</h4>
+                <p class="small text-secondary mb-2 text-justify lh-relaxed">"Swartarang" is the vibrant annual social gathering of Pimpri
                                 Chinchwad College of Engineering (PCCOE) , celebrated with great enthusiasm and
                             energy. This grand event serves as a platform for students to showcase their talents in
                             various cultural, artistic, and creative activities. From captivating dance performances,
                             soulful musical acts, and engaging drama to fashion shows, literary events, and fun-filled
                             competitions, Swartarang reflects the diverse talents and dynamic spirit of PCCOE
-                            students.</p><p class="small text-secondary mb-2" style="text-align:justify; line-height:1.65;">The event not only promotes cultural expression and creativity but also
+                            students.</p><p class="small text-secondary mb-2 text-justify lh-relaxed">The event not only promotes cultural expression and creativity but also
                             fosters teamwork, leadership, and a strong sense of community among students. It is a
                             much-awaited celebration that brings together students, faculty, and staff, creating
-                            unforgettable memories and strengthening the vibrant cultural fabric of the institute.</p><div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/swartarang-1.webp" data-lightbox-caption="Swartarang">
+                            unforgettable memories and strengthening the vibrant cultural fabric of the institute.</p><div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/swartarang-1.webp" data-lightbox-caption="Swartarang">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/swartarang-1.webp" alt="Swartarang" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/swartarang-2.webp" data-lightbox-caption="Swartarang">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/swartarang-2.webp" data-lightbox-caption="Swartarang">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/swartarang-2.webp" alt="Swartarang" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/swartarang-3.webp" data-lightbox-caption="Swartarang">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/swartarang-3.webp" data-lightbox-caption="Swartarang">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/swartarang-3.webp" alt="Swartarang" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/swartarang-4.webp" data-lightbox-caption="Swartarang">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/swartarang-4.webp" data-lightbox-caption="Swartarang">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/swartarang-4.webp" alt="Swartarang" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/swartarang-5.webp" data-lightbox-caption="Swartarang">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/swartarang-5.webp" data-lightbox-caption="Swartarang">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/swartarang-5.webp" alt="Swartarang" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/swartarang-6.webp" data-lightbox-caption="Swartarang">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/swartarang-6.webp" data-lightbox-caption="Swartarang">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/swartarang-6.webp" alt="Swartarang" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
-              </figure></div>
+              </figure>
+            </div></div>
               </div>
 
               <div class="p-3 border rounded-3 bg-white shadow-xs mb-3">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Ghoradeshwar Trek</h4>
-                <p class="small text-secondary mb-2" style="text-align:justify; line-height:1.65;">The "Ghoradeshwar Trek” was organized on December 7th,
+                <h4 class="h6 fw-bold mb-2 text-navy-dark"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Ghoradeshwar Trek</h4>
+                <p class="small text-secondary mb-2 text-justify lh-relaxed">The "Ghoradeshwar Trek” was organized on December 7th,
                                 2024 , offering students an adventurous and refreshing experience amidst nature. The
                             trek aimed to promote physical fitness, teamwork, and environmental awareness while
                             providing an opportunity for students to bond and rejuvenate. Participants explored the
                             scenic trails of Ghoradeshwar, immersing themselves in the beauty of the outdoors and
-                            strengthening their connection with nature.</p><div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/ghoradeshwar-trek-2024.webp" data-lightbox-caption="Ghoradeshwar Trek">
+                            strengthening their connection with nature.</p><div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/ghoradeshwar-trek-2024.webp" data-lightbox-caption="Ghoradeshwar Trek">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/ghoradeshwar-trek-2024.webp" alt="Ghoradeshwar Trek" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
-              </figure></div>
+              </figure>
+            </div></div>
               </div>
 
               <div class="p-3 border rounded-3 bg-white shadow-xs mb-3">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Online Expert Session</h4>
-                <p class="small text-secondary mb-2" style="text-align:justify; line-height:1.65;">The MCA Department of Pimpri Chinchwad College of Engineering, in
+                <h4 class="h6 fw-bold mb-2 text-navy-dark"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Online Expert Session</h4>
+                <p class="small text-secondary mb-2 text-justify lh-relaxed">The MCA Department of Pimpri Chinchwad College of Engineering, in
                             collaboration with the MCA Student Association (MCASA), successfully organized expert
                                 sessions on "Research Methodology" and "Probability Distribution" on November
                                 23rd, 2024 . The sessions were conducted online via Google Meet, with coordination by
                             Prof. Prakash Ukhalkar and Prof. Suchita Borkar. These sessions aimed to equip participants
                             with fundamental knowledge of research methodologies and statistical concepts. The event
                             witnessed active participation, with around 65 students and faculty members attending the
-                            insightful sessions.</p><div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/mcasa-online-expert-session-2024.webp" data-lightbox-caption="Online Expert Session">
+                            insightful sessions.</p><div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/mcasa-online-expert-session-2024.webp" data-lightbox-caption="Online Expert Session">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/mcasa-online-expert-session-2024.webp" alt="Online Expert Session" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
-              </figure></div>
+              </figure>
+            </div></div>
               </div>
 
               <div class="p-3 border rounded-3 bg-white shadow-xs mb-3">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>MCASA Reformation Ceremony</h4>
-                <p class="small text-secondary mb-2" style="text-align:justify; line-height:1.65;">The "MCASA Reformation Ceremony" was successfully organized by
+                <h4 class="h6 fw-bold mb-2 text-navy-dark"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>MCASA Reformation Ceremony</h4>
+                <p class="small text-secondary mb-2 text-justify lh-relaxed">The "MCASA Reformation Ceremony" was successfully organized by
                             the MCA Department of Pimpri Chinchwad College of Engineering to officially
                             restructure and introduce the new committee members of the MCA Student Association
                                 (MCASA) . The event aimed to acknowledge the contributions of the outgoing committee
                             while welcoming the newly appointed members, who will lead various student-driven
                             initiatives and activities. The ceremony highlighted the vision and objectives of MCASA,
-                            fostering leadership, teamwork, and student engagement for the academic year</p><div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/mcasa-reformation-ceremony.webp" data-lightbox-caption="MCASA Reformation Ceremony">
+                            fostering leadership, teamwork, and student engagement for the academic year</p><div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/mcasa-reformation-ceremony.webp" data-lightbox-caption="MCASA Reformation Ceremony">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/mcasa-reformation-ceremony.webp" alt="MCASA Reformation Ceremony" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
-              </figure></div>
+              </figure>
+            </div></div>
               </div>
 
               <div class="p-3 border rounded-3 bg-white shadow-xs mb-3">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Co- Teaching Session with Industry Expert</h4>
-                <p class="small text-secondary mb-2" style="text-align:justify; line-height:1.65;">The "Co-Teaching Session with Industry Expert" was conducted on October 17th and 18th, 2024 , by Mrs. Vidya Vishwanth on the topic "UML
-                                Diagrams" .</p><p class="small text-secondary mb-2" style="text-align:justify; line-height:1.65;">The session provided a comprehensive understanding of UML
+                <h4 class="h6 fw-bold mb-2 text-navy-dark"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Co- Teaching Session with Industry Expert</h4>
+                <p class="small text-secondary mb-2 text-justify lh-relaxed">The "Co-Teaching Session with Industry Expert" was conducted on October 17th and 18th, 2024 , by Mrs. Vidya Vishwanth on the topic "UML
+                                Diagrams" .</p><p class="small text-secondary mb-2 text-justify lh-relaxed">The session provided a comprehensive understanding of UML
                                 Diagrams , bridging the gap between theoretical knowledge and practical industry
                             applications.</p><ul class="small text-secondary mb-2"><li>Day 1: Theory Session – Students gained insights into UML concepts through
                                 various case studies , understanding their real-world applications and
-                                significance in software design.</li><li>Day 2: Practical Session – Students explored industry-relevant UML tools available in the market and practiced using one of them to implement their learning.</li></ul><div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/industry-co-teaching-2024-day1.webp" data-lightbox-caption="Co- Teaching Session with Industry Expert">
+                                significance in software design.</li><li>Day 2: Practical Session – Students explored industry-relevant UML tools available in the market and practiced using one of them to implement their learning.</li></ul><div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/industry-co-teaching-2024-day1.webp" data-lightbox-caption="Co- Teaching Session with Industry Expert">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/industry-co-teaching-2024-day1.webp" alt="Co- Teaching Session with Industry Expert" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/industry-co-teaching-2024-day2.webp" data-lightbox-caption="Co- Teaching Session with Industry Expert">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/industry-co-teaching-2024-day2.webp" data-lightbox-caption="Co- Teaching Session with Industry Expert">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/industry-co-teaching-2024-day2.webp" alt="Co- Teaching Session with Industry Expert" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
-              </figure></div>
+              </figure>
+            </div></div>
               </div>
 
               <div class="p-3 border rounded-3 bg-white shadow-xs mb-3">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Induction Program 2024-25</h4>
-                <p class="small text-secondary mb-2" style="text-align:justify; line-height:1.65;">The "Student Induction Program – 2024" was organized by the MCA
+                <h4 class="h6 fw-bold mb-2 text-navy-dark"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Induction Program 2024-25</h4>
+                <p class="small text-secondary mb-2 text-justify lh-relaxed">The "Student Induction Program – 2024" was organized by the MCA
                             Department on September 9th, 2024 . The program aimed to familiarize new students with
                             their academic environment, instill the institution's philosophy and culture, foster a
                             strong connection with the department and institute, and encourage self-exploration while
-                            guiding them toward a broader sense of purpose.</p><div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/induction-program-2024-25-1.webp" data-lightbox-caption="Induction Program 2024-25">
+                            guiding them toward a broader sense of purpose.</p><div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/induction-program-2024-25-1.webp" data-lightbox-caption="Induction Program 2024-25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/induction-program-2024-25-1.webp" alt="Induction Program 2024-25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/induction-program-2024-25-2.webp" data-lightbox-caption="Induction Program 2024-25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/induction-program-2024-25-2.webp" data-lightbox-caption="Induction Program 2024-25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/induction-program-2024-25-2.webp" alt="Induction Program 2024-25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/induction-program-2024-25-3.webp" data-lightbox-caption="Induction Program 2024-25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/induction-program-2024-25-3.webp" data-lightbox-caption="Induction Program 2024-25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/induction-program-2024-25-3.webp" alt="Induction Program 2024-25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/induction-program-2024-25-4.webp" data-lightbox-caption="Induction Program 2024-25">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/induction-program-2024-25-4.webp" data-lightbox-caption="Induction Program 2024-25">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/induction-program-2024-25-4.webp" alt="Induction Program 2024-25" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
-              </figure></div>
+              </figure>
+            </div></div>
               </div>
 
               <div class="p-3 border rounded-3 bg-white shadow-xs mb-3">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Induction Program 2023-24</h4>
-                <p class="small text-secondary mb-2" style="text-align:justify; line-height:1.65;">“Student Induction Program – 2023” was organized by MCA
+                <h4 class="h6 fw-bold mb-2 text-navy-dark"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Induction Program 2023-24</h4>
+                <p class="small text-secondary mb-2 text-justify lh-relaxed">“Student Induction Program – 2023” was organized by MCA
                                 Department on August 16th, 2023. The Purpose of the Student Induction Program was to
                                 help new students to give insight about the new environment, inculcate in them the
                                 philosophy and culture of the institution, help them build bonds with department and
-                                institute and expose them to a sense of larger purpose and self-exploration</p><div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/induction-program-2023-24-01.webp" data-lightbox-caption="Induction Program 2023-24">
+                                institute and expose them to a sense of larger purpose and self-exploration</p><div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/induction-program-2023-24-01.webp" data-lightbox-caption="Induction Program 2023-24">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/induction-program-2023-24-01.webp" alt="Induction Program 2023-24" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/induction-program-2023-24-02.webp" data-lightbox-caption="Induction Program 2023-24">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/induction-program-2023-24-02.webp" data-lightbox-caption="Induction Program 2023-24">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/induction-program-2023-24-02.webp" alt="Induction Program 2023-24" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/induction-program-2023-24-03.webp" data-lightbox-caption="Induction Program 2023-24">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/induction-program-2023-24-03.webp" data-lightbox-caption="Induction Program 2023-24">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/induction-program-2023-24-03.webp" alt="Induction Program 2023-24" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/induction-program-2023-24-04.webp" data-lightbox-caption="Induction Program 2023-24">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/induction-program-2023-24-04.webp" data-lightbox-caption="Induction Program 2023-24">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/induction-program-2023-24-04.webp" alt="Induction Program 2023-24" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/induction-program-2023-24-05.webp" data-lightbox-caption="Induction Program 2023-24">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/induction-program-2023-24-05.webp" data-lightbox-caption="Induction Program 2023-24">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/induction-program-2023-24-05.webp" alt="Induction Program 2023-24" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
-              </figure></div>
+              </figure>
+            </div></div>
               </div>
 
               <div class="p-3 border rounded-3 bg-white shadow-xs mb-3">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Guest Lecture Organised</h4>
-                <p class="small text-secondary mb-2" style="text-align:justify; line-height:1.65;">1) A highly informative session titled "Exploring the Potential of Business
+                <h4 class="h6 fw-bold mb-2 text-navy-dark"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Guest Lecture Organised</h4>
+                <p class="small text-secondary mb-2 text-justify lh-relaxed">1) A highly informative session titled "Exploring the Potential of Business
                                     Analytics" was conducted by Dr. Jatinderkumar Saini , a distinguished
                                 Professor and Director at the Symbiosis Institute of Computer Studies and Research in
-                                Pune on 19th Aug, 2023</p><p class="small text-secondary mb-2" style="text-align:justify; line-height:1.65;">2) Session on “Lean Start-up & Minimum Viable Product/Business” by Mr. Sopan Aghav</p><div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/business-guest-lecture-saini-2023-1.webp" data-lightbox-caption="Guest Lecture Organised">
+                                Pune on 19th Aug, 2023</p><p class="small text-secondary mb-2 text-justify lh-relaxed">2) Session on “Lean Start-up & Minimum Viable Product/Business” by Mr. Sopan Aghav</p><div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/business-guest-lecture-saini-2023-1.webp" data-lightbox-caption="Guest Lecture Organised">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/business-guest-lecture-saini-2023-1.webp" alt="Guest Lecture Organised" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/business-guest-lecture-saini-2023-2.webp" data-lightbox-caption="Guest Lecture Organised">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/business-guest-lecture-saini-2023-2.webp" data-lightbox-caption="Guest Lecture Organised">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/business-guest-lecture-saini-2023-2.webp" alt="Guest Lecture Organised" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/lean-startup-lecture-sopan-aghav-1.webp" data-lightbox-caption="Guest Lecture Organised">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/lean-startup-lecture-sopan-aghav-1.webp" data-lightbox-caption="Guest Lecture Organised">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/lean-startup-lecture-sopan-aghav-1.webp" alt="Guest Lecture Organised" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/lean-startup-lecture-sopan-aghav-2.webp" data-lightbox-caption="Guest Lecture Organised">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/lean-startup-lecture-sopan-aghav-2.webp" data-lightbox-caption="Guest Lecture Organised">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/lean-startup-lecture-sopan-aghav-2.webp" alt="Guest Lecture Organised" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
-              </figure></div>
+              </figure>
+            </div></div>
               </div>
 
               <div class="p-3 border rounded-3 bg-white shadow-xs mb-3">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Department Activities:</h4>
+                <h4 class="h6 fw-bold mb-2 text-navy-dark"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Department Activities:</h4>
                 
               </div>
 
               <div class="p-3 border rounded-3 bg-white shadow-xs mb-3">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Parent Meet</h4>
-                <p class="small text-secondary mb-2" style="text-align:justify; line-height:1.65;">MCA Department has organized Parents' Meet on Wednesday, 21st
+                <h4 class="h6 fw-bold mb-2 text-navy-dark"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Parent Meet</h4>
+                <p class="small text-secondary mb-2 text-justify lh-relaxed">MCA Department has organized Parents' Meet on Wednesday, 21st
                                 August 2019. The purpose of meeting was to make Parents aware
                                 about the Institute and Department’s progress. The main
                                 objective was to create a common platform, where teachers and
                                 parents can come together to enrich the students educational
                                 experiences and discuss variety of issues, regarding all round
                                 development of students. The meeting was coordinated by Prof.
-                                Prakash Ukhalkar.</p><p class="small text-secondary mb-2" style="text-align:justify; line-height:1.65;">Welcome address by Prof. Prakash Ukhalkar.</p><p class="small text-secondary mb-2" style="text-align:justify; line-height:1.65;">Parents and Students during the Meet.</p><p class="small text-secondary mb-2" style="text-align:justify; line-height:1.65;">Felicitaion of Parents Representatives by HoD, Prof.
-                                                Anjana Arakerimath.</p><p class="small text-secondary mb-2" style="text-align:justify; line-height:1.65;">FY Student, Sayali Devrankar expressed her opinions.</p><p class="small text-secondary mb-2" style="text-align:justify; line-height:1.65;">SY Student, Akshay Majan shared his experience.</p><div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/parent-meet-2019-01.webp" data-lightbox-caption="Parent Meet">
+                                Prakash Ukhalkar.</p><p class="small text-secondary mb-2 text-justify lh-relaxed">Welcome address by Prof. Prakash Ukhalkar.</p><p class="small text-secondary mb-2 text-justify lh-relaxed">Parents and Students during the Meet.</p><p class="small text-secondary mb-2 text-justify lh-relaxed">Felicitaion of Parents Representatives by HoD, Prof.
+                                                Anjana Arakerimath.</p><p class="small text-secondary mb-2 text-justify lh-relaxed">FY Student, Sayali Devrankar expressed her opinions.</p><p class="small text-secondary mb-2 text-justify lh-relaxed">SY Student, Akshay Majan shared his experience.</p><div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/parent-meet-2019-01.webp" data-lightbox-caption="Parent Meet">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/parent-meet-2019-01.webp" alt="Parent Meet" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/parent-meet-2019-02.webp" data-lightbox-caption="Parent Meet">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/parent-meet-2019-02.webp" data-lightbox-caption="Parent Meet">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/parent-meet-2019-02.webp" alt="Parent Meet" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/parent-meet-2019-03.webp" data-lightbox-caption="Parent Meet">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/parent-meet-2019-03.webp" data-lightbox-caption="Parent Meet">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/parent-meet-2019-03.webp" alt="Parent Meet" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/parent-meet-2019-04.webp" data-lightbox-caption="Parent Meet">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/parent-meet-2019-04.webp" data-lightbox-caption="Parent Meet">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/parent-meet-2019-04.webp" alt="Parent Meet" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/parent-meet-2019-05.webp" data-lightbox-caption="Parent Meet">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/parent-meet-2019-05.webp" data-lightbox-caption="Parent Meet">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/parent-meet-2019-05.webp" alt="Parent Meet" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/parent-meet-2019-06.webp" data-lightbox-caption="Parent Meet">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/parent-meet-2019-06.webp" data-lightbox-caption="Parent Meet">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/parent-meet-2019-06.webp" alt="Parent Meet" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
-              </figure></div>
+              </figure>
+            </div></div>
               </div>
 
               <div class="p-3 border rounded-3 bg-white shadow-xs mb-3">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Industry Institute Interaction</h4>
-                <p class="small text-secondary mb-2" style="text-align:justify; line-height:1.65;">With the emergence of globalization and opening up of Indian
+                <h4 class="h6 fw-bold mb-2 text-navy-dark"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Industry Institute Interaction</h4>
+                <p class="small text-secondary mb-2 text-justify lh-relaxed">With the emergence of globalization and opening up of Indian
                             economy to outside world, competition among industries has
                             become rigid. To solve their problems they find different
                             institutions students. Similarly, there is an urgent need to
@@ -1101,7 +1303,7 @@ $ogUrl = 'https://mca.pccoepune.com/student-development.php';
               </div>
 
               <div class="p-3 border rounded-3 bg-white shadow-xs mb-3">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Facilities made available to the students:</h4>
+                <h4 class="h6 fw-bold mb-2 text-navy-dark"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Facilities made available to the students:</h4>
                 <ul class="small text-secondary mb-2"><li>Arranging Campus
                                 Interviews of various organizations for final year students
                                 for their recruitments.</li><li>Co-ordination for
@@ -1111,358 +1313,428 @@ $ogUrl = 'https://mca.pccoepune.com/student-development.php';
               </div>
 
               <div class="p-3 border rounded-3 bg-white shadow-xs mb-3">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Industry Visit</h4>
-                <p class="small text-secondary mb-2" style="text-align:justify; line-height:1.65;">Department of MCA organized industrial visit at Success
+                <h4 class="h6 fw-bold mb-2 text-navy-dark"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Industry Visit</h4>
+                <p class="small text-secondary mb-2 text-justify lh-relaxed">Department of MCA organized industrial visit at Success
                                 Industries and Engineering Cluster (MIDC, Chinchwad, Pune) on
                                 Friday, 10th January 2020. Objective of Industrial visit was
                                 to gain first hand information regarding functioning of
                                 industry, to inculcate mindset of Entrepreneurship and to gain
                                 insights into the working environment, various business
                                 processes and IT requirements in the industry Prof. Sopan
-                                Aghav was coordinator of this industrial visit.</p><p class="small text-secondary mb-2" style="text-align:justify; line-height:1.65;">Industrial Visit to Adlabs Imagica, Khopoli was organized by
+                                Aghav was coordinator of this industrial visit.</p><p class="small text-secondary mb-2 text-justify lh-relaxed">Industrial Visit to Adlabs Imagica, Khopoli was organized by
                             MCA Department for SYMCA & TYMCA students. Prof. Rajkamal
                             Sangole, Prof. Anand Jain and Prof. Suchita Borkar along with
                             47 MCA Students visited the IT Department of Adlabs Imagica,
-                            Theme Park and Snow Park.</p><div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/industry-visit-2020-01.webp" data-lightbox-caption="Industry Visit">
+                            Theme Park and Snow Park.</p><div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/industry-visit-2020-01.webp" data-lightbox-caption="Industry Visit">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/industry-visit-2020-01.webp" alt="Industry Visit" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/industry-visit-2020-02.webp" data-lightbox-caption="Industry Visit">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/industry-visit-2020-02.webp" data-lightbox-caption="Industry Visit">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/industry-visit-2020-02.webp" alt="Industry Visit" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/industry-visit-2020-03.webp" data-lightbox-caption="Industry Visit">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/industry-visit-2020-03.webp" data-lightbox-caption="Industry Visit">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/industry-visit-2020-03.webp" alt="Industry Visit" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/industry-visit-2020-04.webp" data-lightbox-caption="Industry Visit">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/industry-visit-2020-04.webp" data-lightbox-caption="Industry Visit">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/industry-visit-2020-04.webp" alt="Industry Visit" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/industry-visit-adlabs-imagica-01.webp" data-lightbox-caption="Industry Visit">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/industry-visit-adlabs-imagica-01.webp" data-lightbox-caption="Industry Visit">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/industry-visit-adlabs-imagica-01.webp" alt="Industry Visit" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/industry-visit-adlabs-imagica-02.webp" data-lightbox-caption="Industry Visit">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/industry-visit-adlabs-imagica-02.webp" data-lightbox-caption="Industry Visit">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/industry-visit-adlabs-imagica-02.webp" alt="Industry Visit" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
-              </figure></div>
+              </figure>
+            </div></div>
               </div>
 
               <div class="p-3 border rounded-3 bg-white shadow-xs mb-3">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Mock Recruitment Drive</h4>
-                <p class="small text-secondary mb-2" style="text-align:justify; line-height:1.65;">MCA department organized “Mock Campus Recruitment Drive” for
+                <h4 class="h6 fw-bold mb-2 text-navy-dark"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Mock Recruitment Drive</h4>
+                <p class="small text-secondary mb-2 text-justify lh-relaxed">MCA department organized “Mock Campus Recruitment Drive” for
                 SYMCA students. More than 45 students participated in this.
                 Prof. Suchita Borkar, Prof. Rajkamal Sangole and Prof. Sopan
-                Aghav conducted this drive.</p><div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/mock-recruitment-drive-01.webp" data-lightbox-caption="Mock Recruitment Drive">
+                Aghav conducted this drive.</p><div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/mock-recruitment-drive-01.webp" data-lightbox-caption="Mock Recruitment Drive">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/mock-recruitment-drive-01.webp" alt="Mock Recruitment Drive" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/mock-recruitment-drive-02.webp" data-lightbox-caption="Mock Recruitment Drive">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/mock-recruitment-drive-02.webp" data-lightbox-caption="Mock Recruitment Drive">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/mock-recruitment-drive-02.webp" alt="Mock Recruitment Drive" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/mock-recruitment-drive-03.webp" data-lightbox-caption="Mock Recruitment Drive">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/mock-recruitment-drive-03.webp" data-lightbox-caption="Mock Recruitment Drive">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/mock-recruitment-drive-03.webp" alt="Mock Recruitment Drive" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
-              </figure></div>
+              </figure>
+            </div></div>
               </div>
 
               <div class="p-3 border rounded-3 bg-white shadow-xs mb-3">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Campus Recruitment Training</h4>
-                <p class="small text-secondary mb-2" style="text-align:justify; line-height:1.65;">Campus Recruitment Training program was arranged by MCA
+                <h4 class="h6 fw-bold mb-2 text-navy-dark"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Campus Recruitment Training</h4>
+                <p class="small text-secondary mb-2 text-justify lh-relaxed">Campus Recruitment Training program was arranged by MCA
             Department for making TYMCA Students placement ready. Students
             were trained on various skills such as Soft Skill, Personality
             Development, Aptitude etc. The Training was coordinated by Prof.
-            Rajkamal Sangole and Prof. Poonam Katyare.</p><div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/campus-recruitment-training-01.webp" data-lightbox-caption="Campus Recruitment Training">
+            Rajkamal Sangole and Prof. Poonam Katyare.</p><div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/campus-recruitment-training-01.webp" data-lightbox-caption="Campus Recruitment Training">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/campus-recruitment-training-01.webp" alt="Campus Recruitment Training" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/campus-recruitment-training-02.webp" data-lightbox-caption="Campus Recruitment Training">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/campus-recruitment-training-02.webp" data-lightbox-caption="Campus Recruitment Training">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/campus-recruitment-training-02.webp" alt="Campus Recruitment Training" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
-              </figure></div>
+              </figure>
+            </div></div>
               </div>
 
               <div class="p-3 border rounded-3 bg-white shadow-xs mb-3">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Two Days Workshop on Internet Of Things</h4>
-                <p class="small text-secondary mb-2" style="text-align:justify; line-height:1.65;">MCA Department has organized workshop on Internet Of Things for
+                <h4 class="h6 fw-bold mb-2 text-navy-dark"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Two Days Workshop on Internet Of Things</h4>
+                <p class="small text-secondary mb-2 text-justify lh-relaxed">MCA Department has organized workshop on Internet Of Things for
             SYMCA and TYMCA students. Students were able to develop basic
             programs using IoT. The Session was delivered by experts from
             MiTU Skillogies. The workshop was coordinated by Prof. Suchita
-            Borkar.</p><div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/internet-of-things-workshop-01.webp" data-lightbox-caption="Two Days Workshop on Internet Of Things">
+            Borkar.</p><div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/internet-of-things-workshop-01.webp" data-lightbox-caption="Two Days Workshop on Internet Of Things">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/internet-of-things-workshop-01.webp" alt="Two Days Workshop on Internet Of Things" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/internet-of-things-workshop-02.webp" data-lightbox-caption="Two Days Workshop on Internet Of Things">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/internet-of-things-workshop-02.webp" data-lightbox-caption="Two Days Workshop on Internet Of Things">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/internet-of-things-workshop-02.webp" alt="Two Days Workshop on Internet Of Things" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
-              </figure></div>
+              </figure>
+            </div></div>
               </div>
 
               <div class="p-3 border rounded-3 bg-white shadow-xs mb-3">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Alumni Interaction on Angular JS 4+</h4>
-                <p class="small text-secondary mb-2" style="text-align:justify; line-height:1.65;">The Alumni interaction was conducted for MCA students to train
+                <h4 class="h6 fw-bold mb-2 text-navy-dark"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Alumni Interaction on Angular JS 4+</h4>
+                <p class="small text-secondary mb-2 text-justify lh-relaxed">The Alumni interaction was conducted for MCA students to train
             the students on AngularJS 4+ Technology. The resource person Mr.
             Dinesh Bugaliya from Cybage conducted 6hrs workshop for the
             students. More than 40 students were benefited by this workshop.
             This activity was coordinated by Prof. Rajkamal Sangole (T&P
-            Coordinator of MCA department).</p><div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-interaction-angular-js-01.webp" data-lightbox-caption="Alumni Interaction on Angular JS 4+">
+            Coordinator of MCA department).</p><div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/alumni-interaction-angular-js-01.webp" data-lightbox-caption="Alumni Interaction on Angular JS 4+">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/alumni-interaction-angular-js-01.webp" alt="Alumni Interaction on Angular JS 4+" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-interaction-angular-js-02.webp" data-lightbox-caption="Alumni Interaction on Angular JS 4+">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/alumni-interaction-angular-js-02.webp" data-lightbox-caption="Alumni Interaction on Angular JS 4+">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/alumni-interaction-angular-js-02.webp" alt="Alumni Interaction on Angular JS 4+" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
-              </figure></div>
+              </figure>
+            </div></div>
               </div>
 
               <div class="p-3 border rounded-3 bg-white shadow-xs mb-3">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Industrial Talk</h4>
-                <p class="small text-secondary mb-2" style="text-align:justify; line-height:1.65;">MCA Department had arranged Industrial Talk by Mr. Sudhir
+                <h4 class="h6 fw-bold mb-2 text-navy-dark"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Industrial Talk</h4>
+                <p class="small text-secondary mb-2 text-justify lh-relaxed">MCA Department had arranged Industrial Talk by Mr. Sudhir
             Jadhav, Global DC Migration Program Lead, Atos Origin Pvt. Ltd.
             Expert talked about current scenarios in the IT Industry and how
-            an individual should prepare for it.</p><div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/industrial-talk-sudhir-jadhav-01.webp" data-lightbox-caption="Industrial Talk">
+            an individual should prepare for it.</p><div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/industrial-talk-sudhir-jadhav-01.webp" data-lightbox-caption="Industrial Talk">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/industrial-talk-sudhir-jadhav-01.webp" alt="Industrial Talk" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/industrial-talk-sudhir-jadhav-02.webp" data-lightbox-caption="Industrial Talk">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/industrial-talk-sudhir-jadhav-02.webp" data-lightbox-caption="Industrial Talk">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/industrial-talk-sudhir-jadhav-02.webp" alt="Industrial Talk" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
-              </figure></div>
+              </figure>
+            </div></div>
               </div>
-<h3 class="h5 fw-bold text-uppercase mt-4 mb-3 pb-2 border-bottom" style="color: var(--pccoe-navy);"><i class="fa-solid fa-layer-group me-2 text-warning"></i>Entrepreneurship Development</h3>
+<h3 class="h5 fw-bold text-uppercase mt-4 mb-3 pb-2 border-bottom text-primary"><i class="fa-solid fa-layer-group me-2 text-warning"></i>Entrepreneurship Development</h3>
 
               <div class="p-3 border rounded-3 bg-white shadow-xs mb-3">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Session on Personality Development:</h4>
-                <p class="small text-secondary mb-2" style="text-align:justify; line-height:1.65;">Prof. Sopan Aghav delivered Session on "Personality Development"
+                <h4 class="h6 fw-bold mb-2 text-navy-dark"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Session on Personality Development:</h4>
+                <p class="small text-secondary mb-2 text-justify lh-relaxed">Prof. Sopan Aghav delivered Session on "Personality Development"
                 as a Resource Person during Two Weeks EDP organized by Pimpri
-                Chinchwad College of Engineering on 02/03/2020.</p><div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/personality-development-sopan-aghav-2020.webp" data-lightbox-caption="Session on Personality Development:">
+                Chinchwad College of Engineering on 02/03/2020.</p><div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/personality-development-sopan-aghav-2020.webp" data-lightbox-caption="Session on Personality Development:">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/personality-development-sopan-aghav-2020.webp" alt="Session on Personality Development:" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
-              </figure></div>
+              </figure>
+            </div></div>
               </div>
 
               <div class="p-3 border rounded-3 bg-white shadow-xs mb-3">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Workshop on Entrepreneurship Development and Soft Skill:</h4>
-                <div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/entrepreneurship-soft-skills-workshop-01.webp" data-lightbox-caption="Workshop on Entrepreneurship Development and Soft Skill:">
+                <h4 class="h6 fw-bold mb-2 text-navy-dark"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Workshop on Entrepreneurship Development and Soft Skill:</h4>
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/entrepreneurship-soft-skills-workshop-01.webp" data-lightbox-caption="Workshop on Entrepreneurship Development and Soft Skill:">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/entrepreneurship-soft-skills-workshop-01.webp" alt="Workshop on Entrepreneurship Development and Soft Skill:" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/entrepreneurship-soft-skills-workshop-02.webp" data-lightbox-caption="Workshop on Entrepreneurship Development and Soft Skill:">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/entrepreneurship-soft-skills-workshop-02.webp" data-lightbox-caption="Workshop on Entrepreneurship Development and Soft Skill:">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/entrepreneurship-soft-skills-workshop-02.webp" alt="Workshop on Entrepreneurship Development and Soft Skill:" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/entrepreneurship-soft-skills-workshop-03.webp" data-lightbox-caption="Workshop on Entrepreneurship Development and Soft Skill:">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/entrepreneurship-soft-skills-workshop-03.webp" data-lightbox-caption="Workshop on Entrepreneurship Development and Soft Skill:">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/entrepreneurship-soft-skills-workshop-03.webp" alt="Workshop on Entrepreneurship Development and Soft Skill:" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/entrepreneurship-soft-skills-workshop-04.webp" data-lightbox-caption="Workshop on Entrepreneurship Development and Soft Skill:">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/entrepreneurship-soft-skills-workshop-04.webp" data-lightbox-caption="Workshop on Entrepreneurship Development and Soft Skill:">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/entrepreneurship-soft-skills-workshop-04.webp" alt="Workshop on Entrepreneurship Development and Soft Skill:" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/entrepreneurship-soft-skills-workshop-05.webp" data-lightbox-caption="Workshop on Entrepreneurship Development and Soft Skill:">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/entrepreneurship-soft-skills-workshop-05.webp" data-lightbox-caption="Workshop on Entrepreneurship Development and Soft Skill:">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/entrepreneurship-soft-skills-workshop-05.webp" alt="Workshop on Entrepreneurship Development and Soft Skill:" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/entrepreneurship-soft-skills-workshop-06.webp" data-lightbox-caption="Workshop on Entrepreneurship Development and Soft Skill:">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/entrepreneurship-soft-skills-workshop-06.webp" data-lightbox-caption="Workshop on Entrepreneurship Development and Soft Skill:">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/entrepreneurship-soft-skills-workshop-06.webp" alt="Workshop on Entrepreneurship Development and Soft Skill:" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
-              </figure></div>
+              </figure>
+            </div></div>
               </div>
 
               <div class="p-3 border rounded-3 bg-white shadow-xs mb-3">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Achievement Motivation Training:</h4>
-                <p class="small text-secondary mb-2" style="text-align:justify; line-height:1.65;">Prof. Sopan Aghav delivered Session on "Achievement Motivation
+                <h4 class="h6 fw-bold mb-2 text-navy-dark"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Achievement Motivation Training:</h4>
+                <p class="small text-secondary mb-2 text-justify lh-relaxed">Prof. Sopan Aghav delivered Session on "Achievement Motivation
                 Training" as a Resource Person during Two Weeks EDP organized by
-                Pimpri Chinchwad College of Engineering on 25/02/2020.</p><div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/achievement-motivation-training-2020-01.webp" data-lightbox-caption="Achievement Motivation Training:">
+                Pimpri Chinchwad College of Engineering on 25/02/2020.</p><div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/achievement-motivation-training-2020-01.webp" data-lightbox-caption="Achievement Motivation Training:">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/achievement-motivation-training-2020-01.webp" alt="Achievement Motivation Training:" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/achievement-motivation-training-2020-02.webp" data-lightbox-caption="Achievement Motivation Training:">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/achievement-motivation-training-2020-02.webp" data-lightbox-caption="Achievement Motivation Training:">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/achievement-motivation-training-2020-02.webp" alt="Achievement Motivation Training:" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
-              </figure></div>
+              </figure>
+            </div></div>
               </div>
-<h3 class="h5 fw-bold text-uppercase mt-4 mb-3 pb-2 border-bottom" style="color: var(--pccoe-navy);"><i class="fa-solid fa-layer-group me-2 text-warning"></i>Social Cognizance</h3>
+<h3 class="h5 fw-bold text-uppercase mt-4 mb-3 pb-2 border-bottom text-primary"><i class="fa-solid fa-layer-group me-2 text-warning"></i>Social Cognizance</h3>
 
               <div class="p-3 border rounded-3 bg-white shadow-xs mb-3">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Notebook Donation Activity</h4>
-                <p class="small text-secondary mb-2" style="text-align:justify; line-height:1.65;">Students of MCA department have taken initiative in “Notebook
+                <h4 class="h6 fw-bold mb-2 text-navy-dark"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Notebook Donation Activity</h4>
+                <p class="small text-secondary mb-2 text-justify lh-relaxed">Students of MCA department have taken initiative in “Notebook
                     Donation Activity” under Institutional Social Responsibility
                     (ISR). The objective of this activity was to Inculcate Social
                     awareness, values and environmentally responsible behavior
                     amongst students. Students have actively participated in this
                     event. Students donated the collected notebooks to needy
-                    students of Mahatma Gandhi School of Dehuroad.</p><div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/notebook-donation-2020-01.webp" data-lightbox-caption="Notebook Donation Activity">
+                    students of Mahatma Gandhi School of Dehuroad.</p><div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/notebook-donation-2020-01.webp" data-lightbox-caption="Notebook Donation Activity">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/notebook-donation-2020-01.webp" alt="Notebook Donation Activity" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/notebook-donation-2020-02.webp" data-lightbox-caption="Notebook Donation Activity">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/notebook-donation-2020-02.webp" data-lightbox-caption="Notebook Donation Activity">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/notebook-donation-2020-02.webp" alt="Notebook Donation Activity" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/notebook-donation-2020-03.webp" data-lightbox-caption="Notebook Donation Activity">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/notebook-donation-2020-03.webp" data-lightbox-caption="Notebook Donation Activity">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/notebook-donation-2020-03.webp" alt="Notebook Donation Activity" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
-              </figure></div>
+              </figure>
+            </div></div>
               </div>
 
               <div class="p-3 border rounded-3 bg-white shadow-xs mb-3">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Blood Donation Activity</h4>
-                <p class="small text-secondary mb-2" style="text-align:justify; line-height:1.65;">Students of MCA department have taken initiative in "Blood
+                <h4 class="h6 fw-bold mb-2 text-navy-dark"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Blood Donation Activity</h4>
+                <p class="small text-secondary mb-2 text-justify lh-relaxed">Students of MCA department have taken initiative in "Blood
                     Donation Activity" under Institutional Social Responsibility
                     (ISR). The objective of this activity was to Inculcate values
                     behavior amongst students. Students have actively participated
-                    in this event.</p><div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/blood-donation-01.webp" data-lightbox-caption="Blood Donation Activity">
+                    in this event.</p><div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/blood-donation-01.webp" data-lightbox-caption="Blood Donation Activity">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/blood-donation-01.webp" alt="Blood Donation Activity" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/blood-donation-02.webp" data-lightbox-caption="Blood Donation Activity">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/blood-donation-02.webp" data-lightbox-caption="Blood Donation Activity">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/blood-donation-02.webp" alt="Blood Donation Activity" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/blood-donation-03.webp" data-lightbox-caption="Blood Donation Activity">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/blood-donation-03.webp" data-lightbox-caption="Blood Donation Activity">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/blood-donation-03.webp" alt="Blood Donation Activity" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
-              </figure></div>
+              </figure>
+            </div></div>
               </div>
 
               <div class="p-3 border rounded-3 bg-white shadow-xs mb-3">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Flood Donation Activity</h4>
-                <p class="small text-secondary mb-2" style="text-align:justify; line-height:1.65;">Students of MCA department have taken initiative in "Flood
+                <h4 class="h6 fw-bold mb-2 text-navy-dark"><i class="fa-solid fa-calendar-check me-2 text-primary"></i>Flood Donation Activity</h4>
+                <p class="small text-secondary mb-2 text-justify lh-relaxed">Students of MCA department have taken initiative in "Flood
                     Donation Activity" under Institutional Social Responsibility
                     (ISR). The objective of this activity was to Inculcate
                     charitable behavior amongst students. Students have actively
-                    participated in this event.</p><div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/flood-relief-donation-01.webp" data-lightbox-caption="Flood Donation Activity">
+                    participated in this event.</p><div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/flood-relief-donation-01.webp" data-lightbox-caption="Flood Donation Activity">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/flood-relief-donation-01.webp" alt="Flood Donation Activity" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/flood-relief-donation-02.webp" data-lightbox-caption="Flood Donation Activity">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/flood-relief-donation-02.webp" data-lightbox-caption="Flood Donation Activity">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/flood-relief-donation-02.webp" alt="Flood Donation Activity" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/flood-relief-donation-03.webp" data-lightbox-caption="Flood Donation Activity">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/flood-relief-donation-03.webp" data-lightbox-caption="Flood Donation Activity">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/flood-relief-donation-03.webp" alt="Flood Donation Activity" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 
-              </figure></div>
+              </figure>
+            </div></div>
               </div>
             </section>
           </div>
@@ -1475,53 +1747,65 @@ $ogUrl = 'https://mca.pccoepune.com/student-development.php';
                 <span class="content-card-badge">Gallery &amp; Records</span>
               </div>
               <div class="mb-4">
-                <div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/book-review-winners-poster.webp" data-lightbox-caption="Book Review Competition Winners">
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/book-review-winners-poster.webp" data-lightbox-caption="Book Review Competition Winners">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/book-review-winners-poster.webp" alt="Book Review Competition Winners" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <figcaption>Book Review Competition Winners</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/national-level-student-conference.webp" data-lightbox-caption="National Level Student Conference">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/national-level-student-conference.webp" data-lightbox-caption="National Level Student Conference">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/national-level-student-conference.webp" alt="National Level Student Conference" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <figcaption>National Level Student Conference</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/earn-and-learn-1.webp" data-lightbox-caption="Earn & Learn Scheme Achievers">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/earn-and-learn-1.webp" data-lightbox-caption="Earn & Learn Scheme Achievers">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/earn-and-learn-1.webp" alt="Earn & Learn Scheme Achievers" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <figcaption>Earn & Learn Scheme Achievers</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/cybage-khushboo-2.webp" data-lightbox-caption="Cybage Khushboo Scholarship Recipients">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/cybage-khushboo-2.webp" data-lightbox-caption="Cybage Khushboo Scholarship Recipients">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/cybage-khushboo-2.webp" alt="Cybage Khushboo Scholarship Recipients" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <figcaption>Cybage Khushboo Scholarship Recipients</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/abishek-mood-indigo-iit-bombay-3.webp" data-lightbox-caption="IIT Bombay Mood Indigo Participation">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/abishek-mood-indigo-iit-bombay-3.webp" data-lightbox-caption="IIT Bombay Mood Indigo Participation">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/abishek-mood-indigo-iit-bombay-3.webp" alt="IIT Bombay Mood Indigo Participation" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <figcaption>IIT Bombay Mood Indigo Participation</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/student-achievements-4.webp" data-lightbox-caption="MCA Student Achievements Highlight">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/student-achievements-4.webp" data-lightbox-caption="MCA Student Achievements Highlight">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/student-achievements-4.webp" alt="MCA Student Achievements Highlight" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <figcaption>MCA Student Achievements Highlight</figcaption>
-              </figure></div>
+              </figure>
+            </div></div>
               </div>
               
           <div class="mb-4">
-            <h3 class="h6 fw-bold text-uppercase mb-2" style="color: var(--pccoe-navy-darkest);">Students Achievements 2023-24</h3>
+            <h3 class="h6 fw-bold text-uppercase mb-2 text-navy-dark">Students Achievements 2023-24</h3>
             <div class="mca-table-toolbar">
               <div class="input-group mca-table-search">
                 <span class="input-group-text bg-white"><i class="fa-solid fa-magnifying-glass text-muted"></i></span>
@@ -1542,7 +1826,7 @@ $ogUrl = 'https://mca.pccoepune.com/student-development.php';
             <div id="ach2324Empty" class="alert alert-warning mt-2 mb-0 small" style="display:none;">No matching records found.</div>
           </div>
           <div class="mb-4">
-            <h3 class="h6 fw-bold text-uppercase mb-2" style="color: var(--pccoe-navy-darkest);">Students Achievements 2022-23</h3>
+            <h3 class="h6 fw-bold text-uppercase mb-2 text-navy-dark">Students Achievements 2022-23</h3>
             <div class="mca-table-toolbar">
               <div class="input-group mca-table-search">
                 <span class="input-group-text bg-white"><i class="fa-solid fa-magnifying-glass text-muted"></i></span>
@@ -1567,7 +1851,7 @@ $ogUrl = 'https://mca.pccoepune.com/student-development.php';
             <div id="ach2223Empty" class="alert alert-warning mt-2 mb-0 small" style="display:none;">No matching records found.</div>
           </div>
           <div class="mb-4">
-            <h3 class="h6 fw-bold text-uppercase mb-2" style="color: var(--pccoe-navy-darkest);">Student Participations 2023-24</h3>
+            <h3 class="h6 fw-bold text-uppercase mb-2 text-navy-dark">Student Participations 2023-24</h3>
             <div class="mca-table-toolbar">
               <div class="input-group mca-table-search">
                 <span class="input-group-text bg-white"><i class="fa-solid fa-magnifying-glass text-muted"></i></span>
@@ -1607,7 +1891,7 @@ $ogUrl = 'https://mca.pccoepune.com/student-development.php';
             <div id="part2324Empty" class="alert alert-warning mt-2 mb-0 small" style="display:none;">No matching records found.</div>
           </div>
           <div class="mb-4">
-            <h3 class="h6 fw-bold text-uppercase mb-2" style="color: var(--pccoe-navy-darkest);">Student Participation 2022-23</h3>
+            <h3 class="h6 fw-bold text-uppercase mb-2 text-navy-dark">Student Participation 2022-23</h3>
             <div class="mca-table-toolbar">
               <div class="input-group mca-table-search">
                 <span class="input-group-text bg-white"><i class="fa-solid fa-magnifying-glass text-muted"></i></span>
@@ -1666,7 +1950,7 @@ $ogUrl = 'https://mca.pccoepune.com/student-development.php';
             <div id="part2223Empty" class="alert alert-warning mt-2 mb-0 small" style="display:none;">No matching records found.</div>
           </div>
           <div class="mb-4">
-            <h3 class="h6 fw-bold text-uppercase mb-2" style="color: var(--pccoe-navy-darkest);">Other Noteworthy Achievements (111+ Records)</h3>
+            <h3 class="h6 fw-bold text-uppercase mb-2 text-navy-dark">Other Noteworthy Achievements (111+ Records)</h3>
             <div class="mca-table-toolbar">
               <div class="input-group mca-table-search">
                 <span class="input-group-text bg-white"><i class="fa-solid fa-magnifying-glass text-muted"></i></span>
@@ -1718,175 +2002,223 @@ $ogUrl = 'https://mca.pccoepune.com/student-development.php';
                 <h2 class="content-card-title"><i class="fa-solid fa-chart-pie"></i> Student Satisfaction Index (SSI)</h2>
                 <span class="content-card-badge">2021-22 to 2024-25</span>
               </div>
-              <h3 class="h6 fw-bold text-uppercase mt-3 mb-3" style="color: var(--pccoe-navy-darkest);">2024-25 - Student Satisfaction Index</h3><div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/student-satisfaction-overall-2024-25-semester-2.webp" data-lightbox-caption="Overall Student Satisfaction Index (2024-25)">
+              <h3 class="h6 fw-bold text-uppercase mt-3 mb-3 text-navy-dark">2024-25 - Student Satisfaction Index</h3><div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/student-satisfaction-overall-2024-25-semester-2.webp" data-lightbox-caption="Overall Student Satisfaction Index (2024-25)">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/student-satisfaction-overall-2024-25-semester-2.webp" alt="Overall Student Satisfaction Index (2024-25)" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <figcaption>Overall Student Satisfaction Index (2024-25)</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/student-satisfaction-academics-2024-25-semester-2.webp" data-lightbox-caption="Academics at MCA (2024-25)">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/student-satisfaction-academics-2024-25-semester-2.webp" data-lightbox-caption="Academics at MCA (2024-25)">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/student-satisfaction-academics-2024-25-semester-2.webp" alt="Academics at MCA (2024-25)" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <figcaption>Academics at MCA (2024-25)</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/student-satisfaction-skill-development-2024-25-semester-2.webp" data-lightbox-caption="Skill Development at MCA (2024-25)">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/student-satisfaction-skill-development-2024-25-semester-2.webp" data-lightbox-caption="Skill Development at MCA (2024-25)">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/student-satisfaction-skill-development-2024-25-semester-2.webp" alt="Skill Development at MCA (2024-25)" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <figcaption>Skill Development at MCA (2024-25)</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/student-satisfaction-infrastructure-2024-25-semester-2.webp" data-lightbox-caption="Infrastructural Facilities (2024-25)">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/student-satisfaction-infrastructure-2024-25-semester-2.webp" data-lightbox-caption="Infrastructural Facilities (2024-25)">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/student-satisfaction-infrastructure-2024-25-semester-2.webp" alt="Infrastructural Facilities (2024-25)" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <figcaption>Infrastructural Facilities (2024-25)</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/student-satisfaction-innovation-research-2024-25-semester-2.webp" data-lightbox-caption="Innovation & R&D Scope (2024-25)">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/student-satisfaction-innovation-research-2024-25-semester-2.webp" data-lightbox-caption="Innovation & R&D Scope (2024-25)">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/student-satisfaction-innovation-research-2024-25-semester-2.webp" alt="Innovation & R&D Scope (2024-25)" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <figcaption>Innovation & R&D Scope (2024-25)</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/student-satisfaction-placement-higher-studies-2024-25-semester-2.webp" data-lightbox-caption="Placement & Higher Studies (2024-25)">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/student-satisfaction-placement-higher-studies-2024-25-semester-2.webp" data-lightbox-caption="Placement & Higher Studies (2024-25)">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/student-satisfaction-placement-higher-studies-2024-25-semester-2.webp" alt="Placement & Higher Studies (2024-25)" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <figcaption>Placement & Higher Studies (2024-25)</figcaption>
-              </figure></div><h3 class="h6 fw-bold text-uppercase mt-3 mb-3" style="color: var(--pccoe-navy-darkest);">2023-24 - Student Satisfaction Index</h3><div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/student-satisfaction-overall-2023-24.webp" data-lightbox-caption="Overall Student Satisfaction Index (2023-24)">
+              </figure>
+            </div></div><h3 class="h6 fw-bold text-uppercase mt-3 mb-3 text-navy-dark">2023-24 - Student Satisfaction Index</h3><div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/student-satisfaction-overall-2023-24.webp" data-lightbox-caption="Overall Student Satisfaction Index (2023-24)">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/student-satisfaction-overall-2023-24.webp" alt="Overall Student Satisfaction Index (2023-24)" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <figcaption>Overall Student Satisfaction Index (2023-24)</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/student-satisfaction-academics-2023-24.webp" data-lightbox-caption="Academics at MCA (2023-24)">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/student-satisfaction-academics-2023-24.webp" data-lightbox-caption="Academics at MCA (2023-24)">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/student-satisfaction-academics-2023-24.webp" alt="Academics at MCA (2023-24)" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <figcaption>Academics at MCA (2023-24)</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/student-satisfaction-skill-development-2023-24.webp" data-lightbox-caption="Skill Development & Personality (2023-24)">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/student-satisfaction-skill-development-2023-24.webp" data-lightbox-caption="Skill Development & Personality (2023-24)">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/student-satisfaction-skill-development-2023-24.webp" alt="Skill Development & Personality (2023-24)" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <figcaption>Skill Development & Personality (2023-24)</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/student-satisfaction-infrastructure-2023-24.webp" data-lightbox-caption="Infrastructural Facilities (2023-24)">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/student-satisfaction-infrastructure-2023-24.webp" data-lightbox-caption="Infrastructural Facilities (2023-24)">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/student-satisfaction-infrastructure-2023-24.webp" alt="Infrastructural Facilities (2023-24)" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <figcaption>Infrastructural Facilities (2023-24)</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/student-satisfaction-innovation-research-2023-24.webp" data-lightbox-caption="Innovation & R&D Scope (2023-24)">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/student-satisfaction-innovation-research-2023-24.webp" data-lightbox-caption="Innovation & R&D Scope (2023-24)">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/student-satisfaction-innovation-research-2023-24.webp" alt="Innovation & R&D Scope (2023-24)" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <figcaption>Innovation & R&D Scope (2023-24)</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/student-satisfaction-placement-higher-studies-2023-24.webp" data-lightbox-caption="Placement & Higher Studies (2023-24)">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/student-satisfaction-placement-higher-studies-2023-24.webp" data-lightbox-caption="Placement & Higher Studies (2023-24)">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/student-satisfaction-placement-higher-studies-2023-24.webp" alt="Placement & Higher Studies (2023-24)" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <figcaption>Placement & Higher Studies (2023-24)</figcaption>
-              </figure></div><h3 class="h6 fw-bold text-uppercase mt-3 mb-3" style="color: var(--pccoe-navy-darkest);">2022-23 - Student Satisfaction Index</h3><div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/student-satisfaction-overall-2022-23.webp" data-lightbox-caption="Overall Student Satisfaction Index (2022-23)">
+              </figure>
+            </div></div><h3 class="h6 fw-bold text-uppercase mt-3 mb-3 text-navy-dark">2022-23 - Student Satisfaction Index</h3><div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/student-satisfaction-overall-2022-23.webp" data-lightbox-caption="Overall Student Satisfaction Index (2022-23)">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/student-satisfaction-overall-2022-23.webp" alt="Overall Student Satisfaction Index (2022-23)" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <figcaption>Overall Student Satisfaction Index (2022-23)</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/student-satisfaction-academics-2022-23.webp" data-lightbox-caption="Academics at MCA (2022-23)">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/student-satisfaction-academics-2022-23.webp" data-lightbox-caption="Academics at MCA (2022-23)">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/student-satisfaction-academics-2022-23.webp" alt="Academics at MCA (2022-23)" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <figcaption>Academics at MCA (2022-23)</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/student-satisfaction-skill-development-2022-23.webp" data-lightbox-caption="Skill Development & Personality (2022-23)">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/student-satisfaction-skill-development-2022-23.webp" data-lightbox-caption="Skill Development & Personality (2022-23)">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/student-satisfaction-skill-development-2022-23.webp" alt="Skill Development & Personality (2022-23)" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <figcaption>Skill Development & Personality (2022-23)</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/student-satisfaction-infrastructure-2022-23.webp" data-lightbox-caption="Infrastructural Facilities (2022-23)">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/student-satisfaction-infrastructure-2022-23.webp" data-lightbox-caption="Infrastructural Facilities (2022-23)">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/student-satisfaction-infrastructure-2022-23.webp" alt="Infrastructural Facilities (2022-23)" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <figcaption>Infrastructural Facilities (2022-23)</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/student-satisfaction-innovation-research-2022-23.webp" data-lightbox-caption="Innovation & R&D Scope (2022-23)">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/student-satisfaction-innovation-research-2022-23.webp" data-lightbox-caption="Innovation & R&D Scope (2022-23)">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/student-satisfaction-innovation-research-2022-23.webp" alt="Innovation & R&D Scope (2022-23)" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <figcaption>Innovation & R&D Scope (2022-23)</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/student-satisfaction-placement-higher-studies-2022-23.webp" data-lightbox-caption="Placement & Higher Studies (2022-23)">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/student-satisfaction-placement-higher-studies-2022-23.webp" data-lightbox-caption="Placement & Higher Studies (2022-23)">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/student-satisfaction-placement-higher-studies-2022-23.webp" alt="Placement & Higher Studies (2022-23)" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <figcaption>Placement & Higher Studies (2022-23)</figcaption>
-              </figure></div><h3 class="h6 fw-bold text-uppercase mt-3 mb-3" style="color: var(--pccoe-navy-darkest);">2021-22 - Student Satisfaction Index</h3><div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/student-satisfaction-overall-2021-22.webp" data-lightbox-caption="Overall Student Satisfaction Index (2021-22)">
+              </figure>
+            </div></div><h3 class="h6 fw-bold text-uppercase mt-3 mb-3 text-navy-dark">2021-22 - Student Satisfaction Index</h3><div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/student-satisfaction-overall-2021-22.webp" data-lightbox-caption="Overall Student Satisfaction Index (2021-22)">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/student-satisfaction-overall-2021-22.webp" alt="Overall Student Satisfaction Index (2021-22)" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <figcaption>Overall Student Satisfaction Index (2021-22)</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/student-satisfaction-academics-2021-22.webp" data-lightbox-caption="Academics at MCA (2021-22)">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/student-satisfaction-academics-2021-22.webp" data-lightbox-caption="Academics at MCA (2021-22)">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/student-satisfaction-academics-2021-22.webp" alt="Academics at MCA (2021-22)" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <figcaption>Academics at MCA (2021-22)</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/student-satisfaction-skill-development-2021-22.webp" data-lightbox-caption="Skill Development & Personality (2021-22)">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/student-satisfaction-skill-development-2021-22.webp" data-lightbox-caption="Skill Development & Personality (2021-22)">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/student-satisfaction-skill-development-2021-22.webp" alt="Skill Development & Personality (2021-22)" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <figcaption>Skill Development & Personality (2021-22)</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/student-satisfaction-infrastructure-2021-22.webp" data-lightbox-caption="Infrastructural Facilities (2021-22)">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/student-satisfaction-infrastructure-2021-22.webp" data-lightbox-caption="Infrastructural Facilities (2021-22)">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/student-satisfaction-infrastructure-2021-22.webp" alt="Infrastructural Facilities (2021-22)" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <figcaption>Infrastructural Facilities (2021-22)</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/student-satisfaction-innovation-research-2021-22.webp" data-lightbox-caption="Innovation & R&D Scope (2021-22)">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/student-satisfaction-innovation-research-2021-22.webp" data-lightbox-caption="Innovation & R&D Scope (2021-22)">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/student-satisfaction-innovation-research-2021-22.webp" alt="Innovation & R&D Scope (2021-22)" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <figcaption>Innovation & R&D Scope (2021-22)</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/student-satisfaction-placement-higher-studies-2021-22.webp" data-lightbox-caption="Placement & Higher Studies (2021-22)">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/student-satisfaction-placement-higher-studies-2021-22.webp" data-lightbox-caption="Placement & Higher Studies (2021-22)">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/student-satisfaction-placement-higher-studies-2021-22.webp" alt="Placement & Higher Studies (2021-22)" loading="lazy">
                   <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <figcaption>Placement & Higher Studies (2021-22)</figcaption>
-              </figure></div>
+              </figure>
+            </div></div>
             </section>
           </div>
 

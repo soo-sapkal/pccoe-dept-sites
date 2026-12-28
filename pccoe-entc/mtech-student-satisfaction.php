@@ -27,7 +27,7 @@ $sidebarSection  = 'mtech';
 <h2 class="content-card-title"><i class="fa-solid fa-chart-column"></i> Student Satisfaction Index — A.Y. 2024-25 (Sem I)</h2>
 </div>
 <div class="text-center">
-  <img alt="M.Tech PG Student Satisfaction Index 2024-25 Sem I" class="img-fluid w-100 rounded border shadow-sm" data-lightbox-caption="PG Student Satisfaction Index 2024-25 (Sem I)" data-lightbox-src="assets/images/SSI-PG-24-25-SEM1.webp" decoding="async" loading="lazy" src="assets/images/SSI-PG-24-25-SEM1.webp" style="cursor: zoom-in;"/>
+  <img alt="M.Tech PG Student Satisfaction Index 2024-25 Sem I" class="img-fluid w-100 rounded border shadow-sm img-zoomable" data-lightbox-caption="PG Student Satisfaction Index 2024-25 (Sem I)" data-lightbox-src="assets/images/SSI-PG-24-25-SEM1.webp" decoding="async" loading="lazy" src="assets/images/SSI-PG-24-25-SEM1.webp"/>
 </div>
 </section>
 </main>

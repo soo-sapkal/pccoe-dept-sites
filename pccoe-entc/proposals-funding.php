@@ -52,7 +52,7 @@ $sidebarSection  = 'research';
 </tbody>
 </table>
 </div>
-<h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">Proposal Grants: Research Funding Received Through External Agencies</h3>
+<h3 class="h5 fw-bold mb-2 text-primary">Proposal Grants: Research Funding Received Through External Agencies</h3>
 <div class="alert alert-info py-2 small fw-bold">Total Proposal Sanctioned (AICTE / BCUD): 52.57 Lakhs</div>
 <div class="bos-table-wrap mb-4 table-responsive">
 <table class="bos-table"><caption class="visually-hidden">Proposal Grants: Research Funding Received Through External Agencies</caption>
@@ -65,7 +65,7 @@ $sidebarSection  = 'research';
 </tbody>
 </table>
 </div>
-<h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">Research and Consultancy</h3>
+<h3 class="h5 fw-bold mb-2 text-primary">Research and Consultancy</h3>
 <ul class="small text-secondary mb-3 ps-3">
   <li><strong>Consultancy:</strong> Mahindra &amp; Mahindra Truck division &amp; KWatt Solutions Private Limited</li>
   <li><strong>Revenue generated through consultancy = Rs. 1,27,680/-</strong></li>

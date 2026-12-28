@@ -26,16 +26,16 @@ $sidebarSection  = 'student';
 <div class="content-card-header">
 <h2 class="content-card-title"><i class="fa-solid fa-hands-holding-child"></i> E&amp;TC – Student Development &amp; Welfare</h2>
 </div>
-<p class="text-secondary" style="text-align: justify;">The Student Development and Welfare (SDW) Cell of the Electronics &amp; Telecommunication Department focuses on the holistic development and well-being of students. The cell supports academic growth, professional skill development, career guidance, and mental well-being through structured activities and expert interactions. It also promotes ethical values, leadership qualities, inclusivity, and social responsibility among students.</p>
+<p class="text-secondary text-justify">The Student Development and Welfare (SDW) Cell of the Electronics &amp; Telecommunication Department focuses on the holistic development and well-being of students. The cell supports academic growth, professional skill development, career guidance, and mental well-being through structured activities and expert interactions. It also promotes ethical values, leadership qualities, inclusivity, and social responsibility among students.</p>
 <div class="p-4 rounded-3 border bg-light mt-3">
 <div class="row g-4 align-items-center">
 <div class="col-md-3 text-center">
 <div class="faculty-avatar-wrap mx-auto"><img alt="Dr. Ashwini S. Shinde" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/ashwini-s-shinde.webp"/></div>
 <h3 class="faculty-name mt-2 mb-0">Dr. Ashwini S. Shinde</h3>
-<small class="fw-bold" style="color: var(--pccoe-gold-dark);">SDW Coordinator</small>
+<small class="fw-bold text-gold-dark">SDW Coordinator</small>
 </div>
 <div class="col-md-9">
-<h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">SDW Coordinator's Desk</h3>
+<h3 class="h5 fw-bold mb-2 text-primary">SDW Coordinator's Desk</h3>
 <p class="fst-italic text-secondary mb-0">"The Student Development and Welfare Cell is committed to the holistic development and overall well-being of students. The cell focuses on enhancing technical competence, professional skills, and employability through expert talks, training programs, career guidance, and internship facilitation. Equal importance is given to student welfare by promoting mental well-being, inclusive practices, grievance redressal, and ethical values. Through co-curricular, extracurricular, innovation, leadership, and social responsibility initiatives, the SDW Cell strives to nurture confident, responsible, and industry-ready graduates."</p>
 </div>
 </div>

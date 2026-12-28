@@ -39,7 +39,7 @@ $ogUrl = 'https://mca.pccoepune.com/learning-resources.php';
             <a href="#artificial-intelligence" class="metric-card h-100 text-decoration-none">
               <div class="metric-icon-box"><i class="fa-solid fa-robot"></i></div>
               <div>
-                <div class="fw-bold" style="color: var(--pccoe-navy-darkest);">Artificial Intelligence</div>
+                <div class="fw-bold text-navy-dark">Artificial Intelligence</div>
                 <div class="small text-muted">3 Video Lectures</div>
               </div>
             </a>
@@ -48,7 +48,7 @@ $ogUrl = 'https://mca.pccoepune.com/learning-resources.php';
             <a href="#cloud-computing" class="metric-card accent-gold h-100 text-decoration-none">
               <div class="metric-icon-box"><i class="fa-solid fa-cloud"></i></div>
               <div>
-                <div class="fw-bold" style="color: var(--pccoe-navy-darkest);">Cloud Computing</div>
+                <div class="fw-bold text-navy-dark">Cloud Computing</div>
                 <div class="small text-muted">12 Video Lectures</div>
               </div>
             </a>
@@ -57,7 +57,7 @@ $ogUrl = 'https://mca.pccoepune.com/learning-resources.php';
             <a href="#android" class="metric-card accent-cyan h-100 text-decoration-none">
               <div class="metric-icon-box"><i class="fa-brands fa-android"></i></div>
               <div>
-                <div class="fw-bold" style="color: var(--pccoe-navy-darkest);">Android</div>
+                <div class="fw-bold text-navy-dark">Android</div>
                 <div class="small text-muted">3 Video Lectures</div>
               </div>
             </a>

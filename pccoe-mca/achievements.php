@@ -25,7 +25,7 @@ $ogUrl = 'https://mca.pccoepune.com/achievements.php';
   <main class="container py-4" id="main-content">
     <div class="row g-4">
       <article id="article-start" tabindex="-1" class="col-12 page-article">
-<section class="content-card" style="overflow-wrap: anywhere">
+<section class="content-card text-break">
 <section id="hero">
 <div>
 <h3 class="content-card-title mb-3 mt-3">Welcome to <span>PCCOE-MCA</span> <span>|</span> Achievements
@@ -38,17 +38,17 @@ $ogUrl = 'https://mca.pccoepune.com/achievements.php';
 <div id="carouselExampleIndicators-19">
 <div class="row g-3 mb-3">
 <div class="col-md-6">
-<img alt="" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="" data-lightbox-src="assets/images/achievements/achievement-1.webp" decoding="async" loading="lazy" src="assets/images/achievements/achievement-1.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="" class="img-fluid rounded-3 my-2 d-block mx-auto img-zoomable mh-420 object-fit-contain" data-lightbox-caption="" data-lightbox-src="assets/images/achievements/achievement-1.webp" decoding="async" loading="lazy" src="assets/images/achievements/achievement-1.webp"/>
 <p>Skills and Achievements</p>
 </div>
 <div class="col-md-6">
-<img alt="" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="" data-lightbox-src="assets/images/achievements/achievement-2.webp" decoding="async" loading="lazy" src="assets/images/achievements/achievement-2.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="" class="img-fluid rounded-3 my-2 d-block mx-auto img-zoomable mh-420 object-fit-contain" data-lightbox-caption="" data-lightbox-src="assets/images/achievements/achievement-2.webp" decoding="async" loading="lazy" src="assets/images/achievements/achievement-2.webp"/>
 <p>Movie Making Competition
 At RSCOE, Tathawade
 </p>
 </div>
 <div class="col-md-6">
-<img alt="" class="img-fluid rounded-3 my-2 d-block mx-auto" data-lightbox-caption="" data-lightbox-src="assets/images/achievements/achievement-3.webp" decoding="async" loading="lazy" src="assets/images/achievements/achievement-3.webp" style="cursor: zoom-in; max-height: 420px; object-fit: contain"/>
+<img alt="" class="img-fluid rounded-3 my-2 d-block mx-auto img-zoomable mh-420 object-fit-contain" data-lightbox-caption="" data-lightbox-src="assets/images/achievements/achievement-3.webp" decoding="async" loading="lazy" src="assets/images/achievements/achievement-3.webp"/>
 <p>Techno-Case Winner
 At IICMR, Nigdi
 </p>

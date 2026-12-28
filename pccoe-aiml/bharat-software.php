@@ -47,13 +47,13 @@ $pageKeywords = 'Bharat Software Solution, PCCOE AI ML MoU, student internships,
             <strong>MoU Tenure:</strong> Set up for five years from <strong>March 2025 to March 2030</strong>.
           </div>
 
-          <h3 class="h5 fw-bold mb-3" style="color: var(--pccoe-navy-darkest);">Scope of Collaboration</h3>
+          <h3 class="h5 fw-bold mb-3 text-navy-dark">Scope of Collaboration</h3>
           <p class="mb-3">Both parties agree to explore and engage in collaboration in the following specific areas:</p>
 
           <div class="row g-3 mb-4">
             <div class="col-md-6">
-              <div class="p-3 rounded border h-100" style="background: var(--pccoe-navy-wash); border-color: var(--pccoe-navy-subtle);">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);">
+              <div class="p-3 rounded border h-100 bg-navy-wash">
+                <h4 class="h6 fw-bold mb-2 text-navy-dark">
                   <i class="fa-solid fa-briefcase text-primary me-1" aria-hidden="true"></i> Internship by Bharat Software Solutions to PCCOE Students
                 </h4>
                 <ol class="small mb-0 ps-3">
@@ -64,8 +64,8 @@ $pageKeywords = 'Bharat Software Solution, PCCOE AI ML MoU, student internships,
             </div>
 
             <div class="col-md-6">
-              <div class="p-3 rounded border h-100" style="background: var(--pccoe-navy-wash); border-color: var(--pccoe-navy-subtle);">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);">
+              <div class="p-3 rounded border h-100 bg-navy-wash">
+                <h4 class="h6 fw-bold mb-2 text-navy-dark">
                   <i class="fa-solid fa-diagram-project text-primary me-1" aria-hidden="true"></i> Consultancy and Collaborative Projects
                 </h4>
                 <ol class="small mb-0 ps-3">
@@ -77,7 +77,7 @@ $pageKeywords = 'Bharat Software Solution, PCCOE AI ML MoU, student internships,
 
             <div class="col-md-6">
               <div class="p-3 rounded border bg-light h-100">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);">
+                <h4 class="h6 fw-bold mb-2 text-navy-dark">
                   <i class="fa-solid fa-laptop-code text-primary me-1" aria-hidden="true"></i> Course Delivery &amp; Assessment
                 </h4>
                 <p class="small mb-0">
@@ -90,7 +90,7 @@ $pageKeywords = 'Bharat Software Solution, PCCOE AI ML MoU, student internships,
 
             <div class="col-md-6">
               <div class="p-3 rounded border bg-light h-100">
-                <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);">
+                <h4 class="h6 fw-bold mb-2 text-navy-dark">
                   <i class="fa-solid fa-chalkboard-user text-primary me-1" aria-hidden="true"></i> Industry Training &amp; Intern Development
                 </h4>
                 <p class="small mb-1 fw-semibold">Industry training for faculty &amp; Softbyte India Private Limited website development by our interns:</p>
@@ -102,8 +102,8 @@ $pageKeywords = 'Bharat Software Solution, PCCOE AI ML MoU, student internships,
             </div>
           </div>
 
-          <h3 class="h5 fw-bold mb-3" style="color: var(--pccoe-navy-darkest);">Glimpses of MoU Signing</h3>
-          <figure class="aiml-gallery-card mx-auto mb-4" style="max-width: 680px;">
+          <h3 class="h5 fw-bold mb-3 text-navy-dark">Glimpses of MoU Signing</h3>
+          <figure class="aiml-gallery-card mx-auto mb-4 mw-680">
             <img src="assets/images/Industry%20Interaction/bharat-soft/mou-signing.webp"
               alt="Glimpses of MoU signing with Bharat Software Solution"
               data-lightbox-src="assets/images/Industry%20Interaction/bharat-soft/mou-signing.webp"

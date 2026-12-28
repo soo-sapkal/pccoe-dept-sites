@@ -52,9 +52,9 @@ $sidebarSection  = 'about';
 <p>Our Department has student-centric approach and aims at establishing in our students a foundation for continuing learning that is required for maintaining competency to solve new problems as they arise and groom our students as solution providers and not answer providers. The department is also taking care for the student’s professional behavior that requires adherence to the highest principles of ethical conduct.</p>
 </div>
 <div class="row g-3 mt-3">
-<div class="col-sm-4"><div class="facility-chip-card"><div class="facility-chip-icon"><i class="fa-solid fa-calendar-check"></i></div><div><div class="fw-bold small" style="color: var(--pccoe-navy);">UG Since 1999</div><small class="text-muted">Intake: 120 + 60</small></div></div></div>
-<div class="col-sm-4"><div class="facility-chip-card"><div class="facility-chip-icon"><i class="fa-solid fa-microchip"></i></div><div><div class="fw-bold small" style="color: var(--pccoe-navy);">PG Since 2012</div><small class="text-muted">VLSI &amp; ES (18)</small></div></div></div>
-<div class="col-sm-4"><div class="facility-chip-card"><div class="facility-chip-icon"><i class="fa-solid fa-microscope"></i></div><div><div class="fw-bold small" style="color: var(--pccoe-navy);">Ph.D Center</div><small class="text-muted">Est. 2017-18</small></div></div></div>
+<div class="col-sm-4"><div class="facility-chip-card"><div class="facility-chip-icon"><i class="fa-solid fa-calendar-check"></i></div><div><div class="fw-bold small text-primary">UG Since 1999</div><small class="text-muted">Intake: 120 + 60</small></div></div></div>
+<div class="col-sm-4"><div class="facility-chip-card"><div class="facility-chip-icon"><i class="fa-solid fa-microchip"></i></div><div><div class="fw-bold small text-primary">PG Since 2012</div><small class="text-muted">VLSI &amp; ES (18)</small></div></div></div>
+<div class="col-sm-4"><div class="facility-chip-card"><div class="facility-chip-icon"><i class="fa-solid fa-microscope"></i></div><div><div class="fw-bold small text-primary">Ph.D Center</div><small class="text-muted">Est. 2017-18</small></div></div></div>
 </div>
 </div>
 </div>

@@ -50,20 +50,20 @@ $pageKeywords = 'Adyra ESG Technologies, PCCOE AI ML MoU, sustainability educati
             <figcaption>Academic-Industry Partnership for Sustainable and Climate-Ready Education</figcaption>
           </figure>
 
-          <h3 class="h5 fw-bold mb-3" style="color: var(--pccoe-navy-darkest);">
+          <h3 class="h5 fw-bold mb-3 text-navy-dark">
             Academic-Industry Partnership for Sustainable and Climate-Ready Education
           </h3>
-          <p style="text-align: justify;">
+          <p class="text-justify">
             The CSE (AI &amp; ML) department is pleased to announce the signing of Memorandum of Understanding (MoU)
             under Department SDG Cell, between PCCOE CSE (AI &amp; ML) and Adyra ESG Technologies LLP.
             This collaboration aims to promote academic excellence, research, innovation, and industry interaction for
             the benefit of students and faculty.
           </p>
-          <p style="text-align: justify;">
+          <p class="text-justify">
             Together we intend to cooperate and focus our efforts within areas of Sustainability Education, Climate
             Action, ESG Strategy &amp; Assurance, and Carbon Accounting.
           </p>
-          <p style="text-align: justify;" class="mb-4">
+          <p class="mb-4 text-justify">
             This cooperation will support meaningful curriculum integration and strengthen student and faculty
             capabilities in sustainability-focused technologies and practices.
           </p>

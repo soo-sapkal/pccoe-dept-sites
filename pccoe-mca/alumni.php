@@ -51,91 +51,115 @@ $ogUrl = 'https://mca.pccoepune.com/alumni.php';
               <h2 class="content-card-title"><i class="fa-solid fa-images"></i> Alumni Meet 2024 Glimpses</h2>
               <span class="content-card-badge">12 Photos</span>
             </div>
-            <div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2024-01.webp" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 1">
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/alumni-meet-2024-01.webp" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 1">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/alumni-meet-2024-01.webp" alt="MCA Alumni Meet 2024 — Photo 1" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2024 — Photo 1</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2024-02.webp" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 2">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/alumni-meet-2024-02.webp" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 2">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/alumni-meet-2024-02.webp" alt="MCA Alumni Meet 2024 — Photo 2" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2024 — Photo 2</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2024-03.webp" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 3">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/alumni-meet-2024-03.webp" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 3">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/alumni-meet-2024-03.webp" alt="MCA Alumni Meet 2024 — Photo 3" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2024 — Photo 3</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2024-04.webp" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 4">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/alumni-meet-2024-04.webp" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 4">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/alumni-meet-2024-04.webp" alt="MCA Alumni Meet 2024 — Photo 4" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2024 — Photo 4</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2024-05.webp" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 5">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/alumni-meet-2024-05.webp" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 5">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/alumni-meet-2024-05.webp" alt="MCA Alumni Meet 2024 — Photo 5" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2024 — Photo 5</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2024-06.webp" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 6">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/alumni-meet-2024-06.webp" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 6">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/alumni-meet-2024-06.webp" alt="MCA Alumni Meet 2024 — Photo 6" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2024 — Photo 6</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2024-07.webp" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 7">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/alumni-meet-2024-07.webp" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 7">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/alumni-meet-2024-07.webp" alt="MCA Alumni Meet 2024 — Photo 7" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2024 — Photo 7</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2024-08.webp" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 8">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/alumni-meet-2024-08.webp" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 8">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/alumni-meet-2024-08.webp" alt="MCA Alumni Meet 2024 — Photo 8" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2024 — Photo 8</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2024-09.webp" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 9">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/alumni-meet-2024-09.webp" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 9">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/alumni-meet-2024-09.webp" alt="MCA Alumni Meet 2024 — Photo 9" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2024 — Photo 9</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2024-10.webp" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 10">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/alumni-meet-2024-10.webp" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 10">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/alumni-meet-2024-10.webp" alt="MCA Alumni Meet 2024 — Photo 10" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2024 — Photo 10</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2024-11.webp" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 11">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/alumni-meet-2024-11.webp" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 11">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/alumni-meet-2024-11.webp" alt="MCA Alumni Meet 2024 — Photo 11" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2024 — Photo 11</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2024-03.webp" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 12">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/alumni-meet-2024-03.webp" data-lightbox-caption="MCA Alumni Meet 2024 — Photo 12">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/alumni-meet-2024-03.webp" alt="MCA Alumni Meet 2024 — Photo 12" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2024 — Photo 12</figcaption>
               </figure>
+            </div>
             </div>
           </section>
 
@@ -145,119 +169,151 @@ $ogUrl = 'https://mca.pccoepune.com/alumni.php';
               <h2 class="content-card-title"><i class="fa-solid fa-images"></i> Alumni Meet 2023 Glimpses</h2>
               <span class="content-card-badge">16 Photos</span>
             </div>
-            <div class="mca-gallery-grid">
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2023-01.webp" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 1">
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/alumni-meet-2023-01.webp" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 1">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/alumni-meet-2023-01.webp" alt="MCA Alumni Meet 2023 — Photo 1" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2023 — Photo 1</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2023-02.webp" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 2">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/alumni-meet-2023-02.webp" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 2">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/alumni-meet-2023-02.webp" alt="MCA Alumni Meet 2023 — Photo 2" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2023 — Photo 2</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2023-03.webp" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 3">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/alumni-meet-2023-03.webp" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 3">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/alumni-meet-2023-03.webp" alt="MCA Alumni Meet 2023 — Photo 3" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2023 — Photo 3</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2023-04.webp" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 4">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/alumni-meet-2023-04.webp" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 4">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/alumni-meet-2023-04.webp" alt="MCA Alumni Meet 2023 — Photo 4" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2023 — Photo 4</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2023-05.webp" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 5">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/alumni-meet-2023-05.webp" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 5">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/alumni-meet-2023-05.webp" alt="MCA Alumni Meet 2023 — Photo 5" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2023 — Photo 5</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2023-06.webp" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 6">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/alumni-meet-2023-06.webp" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 6">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/alumni-meet-2023-06.webp" alt="MCA Alumni Meet 2023 — Photo 6" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2023 — Photo 6</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2023-07.webp" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 7">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/alumni-meet-2023-07.webp" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 7">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/alumni-meet-2023-07.webp" alt="MCA Alumni Meet 2023 — Photo 7" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2023 — Photo 7</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2023-08.webp" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 8">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/alumni-meet-2023-08.webp" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 8">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/alumni-meet-2023-08.webp" alt="MCA Alumni Meet 2023 — Photo 8" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2023 — Photo 8</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2023-01.webp" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 9">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/alumni-meet-2023-01.webp" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 9">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/alumni-meet-2023-01.webp" alt="MCA Alumni Meet 2023 — Photo 9" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2023 — Photo 9</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2023-02.webp" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 10">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/alumni-meet-2023-02.webp" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 10">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/alumni-meet-2023-02.webp" alt="MCA Alumni Meet 2023 — Photo 10" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2023 — Photo 10</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2023-03.webp" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 11">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/alumni-meet-2023-03.webp" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 11">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/alumni-meet-2023-03.webp" alt="MCA Alumni Meet 2023 — Photo 11" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2023 — Photo 11</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2023-04.webp" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 12">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/alumni-meet-2023-04.webp" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 12">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/alumni-meet-2023-04.webp" alt="MCA Alumni Meet 2023 — Photo 12" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2023 — Photo 12</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2023-05.webp" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 13">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/alumni-meet-2023-05.webp" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 13">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/alumni-meet-2023-05.webp" alt="MCA Alumni Meet 2023 — Photo 13" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2023 — Photo 13</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2023-06.webp" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 14">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/alumni-meet-2023-06.webp" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 14">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/alumni-meet-2023-06.webp" alt="MCA Alumni Meet 2023 — Photo 14" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2023 — Photo 14</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2023-07.webp" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 15">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/alumni-meet-2023-07.webp" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 15">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/alumni-meet-2023-07.webp" alt="MCA Alumni Meet 2023 — Photo 15" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2023 — Photo 15</figcaption>
               </figure>
-              <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/alumni-meet-2023-08.webp" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 16">
+            </div>
+              <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/alumni-meet-2023-08.webp" data-lightbox-caption="MCA Alumni Meet 2023 — Photo 16">
                 <div class="mca-gallery-thumb">
                   <img src="assets/images/alumni-meet-2023-08.webp" alt="MCA Alumni Meet 2023 — Photo 16" loading="lazy">
                   <span class="mca-gallery-zoom" aria-hidden="true"><i class="fa-solid fa-expand"></i></span>
                 </div>
                 <figcaption class="mca-gallery-caption">MCA Alumni Meet 2023 — Photo 16</figcaption>
               </figure>
+            </div>
             </div>
           </section>
 

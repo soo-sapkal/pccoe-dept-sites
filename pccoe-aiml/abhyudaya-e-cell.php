@@ -141,7 +141,7 @@ $pageKeywords = 'Abhyudaya E-Cell, PCCOE entrepreneurship, startup incubator, st
 
           <div class="row g-4 align-items-center">
             <div class="col-lg-8">
-              <p class="mb-0" style="text-align: justify;">
+              <p class="mb-0 text-justify">
                 <b>AiMSA's "Abhyudaya" E-cell</b> aims to foster a <b>culture of entrepreneurship</b> among
                 students by providing a <b>platform for ideation, mentorship, and execution of startup
                 projects</b>. Through a structured process, the E-cell encourages students to develop
@@ -188,7 +188,7 @@ $pageKeywords = 'Abhyudaya E-Cell, PCCOE entrepreneurship, startup incubator, st
               </article>
             </div>
             <div class="col-lg-8">
-              <p class="mb-0" style="text-align: justify;">
+              <p class="mb-0 text-justify">
                 <b>Abhyudaya E-Cell</b> serves as a dynamic platform for fostering entrepreneurial
                 spirit among students. Our mission is to instill values like discipline, ethics, and
                 resilience while providing students with the tools and resources to realize their

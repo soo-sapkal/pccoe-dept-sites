@@ -57,7 +57,7 @@ $pageKeywords = 'AI ML placements, PCCOE placement statistics, computer science 
             </table>
           </div>
 
-          <h3 class="h5 fw-bold mb-3" style="color: var(--pccoe-navy-darkest);">
+          <h3 class="h5 fw-bold mb-3 text-navy-dark">
             <i class="fa-solid fa-trophy text-warning me-2"></i> Our top performer of Batch-2026 with 10+ LPA placements
           </h3>
           <div class="row g-3 mb-4">
@@ -83,7 +83,7 @@ $pageKeywords = 'AI ML placements, PCCOE placement statistics, computer science 
             </div>
           </div>
 
-          <h3 class="h5 fw-bold mb-3" style="color: var(--pccoe-navy-darkest);">
+          <h3 class="h5 fw-bold mb-3 text-navy-dark">
             <i class="fa-solid fa-building me-2"></i> Major Recruiters for Batch-2025 Placements
           </h3>
           <div class="table-responsive syllabus-batch-table-wrap">
@@ -146,7 +146,7 @@ $pageKeywords = 'AI ML placements, PCCOE placement statistics, computer science 
             </div>
           </div>
 
-          <h3 class="h5 fw-bold mb-3" style="color: var(--pccoe-navy-darkest);">
+          <h3 class="h5 fw-bold mb-3 text-navy-dark">
             <i class="fa-solid fa-briefcase me-2"></i> Major Recruiters for Batch-2025 Placements
           </h3>
           <div class="table-responsive syllabus-batch-table-wrap">

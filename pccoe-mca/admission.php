@@ -78,7 +78,7 @@ Many graduates begin their career at a junior level but are not in a position to
               <a href="#EligibilityCriteria" class="metric-card h-100 text-decoration-none">
                 <div class="metric-icon-box"><i class="fa-solid fa-circle-check"></i></div>
                 <div>
-                  <div class="fw-bold" style="color: var(--pccoe-navy-darkest);">Eligibility Criteria</div>
+                  <div class="fw-bold text-navy-dark">Eligibility Criteria</div>
                   <div class="small text-muted">DTE Maharashtra norms</div>
                 </div>
               </a>
@@ -87,7 +87,7 @@ Many graduates begin their career at a junior level but are not in a position to
               <a href="#DocumentsRequired" class="metric-card accent-gold h-100 text-decoration-none">
                 <div class="metric-icon-box"><i class="fa-solid fa-file-lines"></i></div>
                 <div>
-                  <div class="fw-bold" style="color: var(--pccoe-navy-darkest);">Documents (AY 2026-27)</div>
+                  <div class="fw-bold text-navy-dark">Documents (AY 2026-27)</div>
                   <div class="small text-muted">17 required documents</div>
                 </div>
               </a>
@@ -96,7 +96,7 @@ Many graduates begin their career at a junior level but are not in a position to
               <a href="assets/pdf/MCA-Cut-Off-2025-26.pdf" target="_blank" rel="noopener noreferrer" class="metric-card accent-cyan h-100 text-decoration-none">
                 <div class="metric-icon-box"><i class="fa-solid fa-award"></i></div>
                 <div>
-                  <div class="fw-bold" style="color: var(--pccoe-navy-darkest);">CAP - 1 Cut Off PDF</div>
+                  <div class="fw-bold text-navy-dark">CAP - 1 Cut Off PDF</div>
                   <div class="small text-muted">MH &amp; All India AY 2025-26</div>
                 </div>
               </a>
@@ -438,49 +438,49 @@ div class="col-md-6 col-lg-3 d-flex align-items-stretch mb-md-2 mb-lg-0">
 <table border="0" cellspacing="0" cellpadding="0" class="table table-bordered table-responsive">
         <tbody>
           <tr class="table-row bg-primary text-white" align="center">
-            <td width="64" style="vertical-align: middle; font-weight: bold">
+            <td class="align-middle fw-bold" width="64">
               CLASS
             </td>
-            <td width="64" style="vertical-align: middle; font-weight: bold">
+            <td class="align-middle fw-bold" width="64">
               YEAR
             </td>
-            <td width="64" style="vertical-align: middle; font-weight: bold">
+            <td class="align-middle fw-bold" width="64">
               CATEGORY
             </td>
-            <td width="90" style="vertical-align: middle; font-weight: bold">
+            <td class="align-middle fw-bold" width="90">
               TUITION FEE
             </td>
-            <td width="64" style="vertical-align: middle; font-weight: bold">
+            <td class="align-middle fw-bold" width="64">
               DEV.FEE
             </td>
-            <td width="64" style="vertical-align: middle; font-weight: bold">
+            <td class="align-middle fw-bold" width="64">
               UNIV.FEE
             </td>
-            <td width="64" style="vertical-align: middle; font-weight: bold">
+            <td class="align-middle fw-bold" width="64">
               STUDENTS ACTIVITY FEE
             </td>
-            <td width="64" style="vertical-align: middle; font-weight: bold">
+            <td class="align-middle fw-bold" width="64">
               EXAM FEE
             </td>
-            <td width="95" style="vertical-align: middle; font-weight: bold">
+            <td class="align-middle fw-bold" width="95">
               ELIGI. EXAM FEE (MAH.STATE)
             </td>
-            <td width="64" style="vertical-align: middle; font-weight: bold">
+            <td class="align-middle fw-bold" width="64">
               ELIGI. EXAM FEE (OUTSIDE.STATE)
             </td>
-            <td width="64" style="vertical-align: middle; font-weight: bold">
+            <td class="align-middle fw-bold" width="64">
               AMARTYA SHIKSHA YOJANA INSURANCE
             </td>
-            <td width="87" style="vertical-align: middle; font-weight: bold">
+            <td class="align-middle fw-bold" width="87">
               TOTAL FEES FOR MAH.STATE STUDENTS
             </td>
-            <td width="64" style="vertical-align: middle; font-weight: bold">
+            <td class="align-middle fw-bold" width="64">
               TOTAL FEES FOR OUTSIDE STATE STUDENTS
             </td>
           </tr>
 
           <tr height="20">
-            <td rowspan="4" width="64" height="125" style="vertical-align: middle" align="center">
+            <td class="align-middle" rowspan="4" width="64" height="125" align="center">
               MCA First Year
             </td>
             <td width="64">2020-21</td>
@@ -540,24 +540,24 @@ div class="col-md-6 col-lg-3 d-flex align-items-stretch mb-md-2 mb-lg-0">
           </tr>
 
           <tr height="34">
-            <td rowspan="3" width="64" height="74" style="vertical-align: middle" align="center">
+            <td class="align-middle" rowspan="3" width="64" height="74" align="center">
               OLD BOYS HOSTEL
             </td>
-            <td rowspan="3" style="vertical-align: middle" align="center">
+            <td class="align-middle" rowspan="3" align="center">
               2020-2021
             </td>
             <td width="64">HOSTEL FEE</td>
             <td>37,000.00</td>
-            <td rowspan="3" width="64" style="vertical-align: middle" align="center">
+            <td class="align-middle" rowspan="3" width="64" align="center">
               NEW BOYS HOSTEL
             </td>
-            <td rowspan="3" style="vertical-align: middle" align="center">
+            <td class="align-middle" rowspan="3" align="center">
               2020-2021
             </td>
             <td width="64">HOSTEL FEE</td>
             <td></td>
             <td>42,000.00</td>
-            <td rowspan="3" width="64" style="vertical-align: middle" align="center">
+            <td class="align-middle" rowspan="3" width="64" align="center">
               GIRLS HOSTEL 2020-21
             </td>
             <td width="64">HOSTEL FEE</td>

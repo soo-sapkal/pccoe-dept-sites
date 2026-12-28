@@ -28,7 +28,7 @@ $sidebarSection  = 'about';
 </div>
 <div class="row g-4 align-items-center">
 <div class="col-lg-7">
-<p class="text-secondary" style="text-align: justify;">
+<p class="text-secondary text-justify">
               The Department of Electronics and Telecommunication Engineering has sufficient number of classrooms equipped with teaching aids like blackboard, LCD projector with screen, PC with internet connection, speakers, dais and podium.
             </p>
 </div>
@@ -202,7 +202,7 @@ $sidebarSection  = 'about';
 </div>
 <div class="row g-4 mb-3">
 <div class="col-12 col-xl-6">
-<h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">Books Collection</h3>
+<h3 class="h5 fw-bold mb-2 text-primary">Books Collection</h3>
 <div class="bos-table-wrap table-responsive">
 <table class="infra-table"><caption class="visually-hidden">Books Collection (Sr. No., Branch, Titles, Volumes)</caption>
 <thead><tr><th>Sr. No.</th><th>Branch</th><th>Titles</th><th>Volumes</th></tr></thead>
@@ -216,7 +216,7 @@ $sidebarSection  = 'about';
 </div>
 </div>
 <div class="col-12 col-xl-6">
-<h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy);">Print Journals &amp; E-Journals</h3>
+<h3 class="h5 fw-bold mb-2 text-primary">Print Journals &amp; E-Journals</h3>
 <div class="bos-table-wrap table-responsive">
 <table class="infra-table"><caption class="visually-hidden">Print Journals &amp; E-Journals (Sr. No., Branch, No. of Journals)</caption>
 <thead><tr><th>Sr. No.</th><th>Branch</th><th>No. of Journals</th></tr></thead>
@@ -231,13 +231,13 @@ $sidebarSection  = 'about';
 </div>
 </div>
 <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-4 g-2 mb-4">
-<div class="col"><div class="ejournal-card"><i class="fa-solid fa-database"></i><div><div class="fw-bold small" style="color: var(--pccoe-navy);">IEL / IEEE</div><small class="text-muted ejournal-sublabel">Subscribed E-Journal</small></div></div></div>
-<div class="col"><div class="ejournal-card"><i class="fa-solid fa-book-journal-whills"></i><div><div class="fw-bold small" style="color: var(--pccoe-navy);">ASME</div><small class="text-muted ejournal-sublabel">Subscribed E-Journal</small></div></div></div>
-<div class="col"><div class="ejournal-card"><i class="fa-solid fa-flask"></i><div><div class="fw-bold small" style="color: var(--pccoe-navy);">ELSEVIER (Science Direct)</div><small class="text-muted ejournal-sublabel">Subscribed E-Journal</small></div></div></div>
-<div class="col"><div class="ejournal-card"><i class="fa-solid fa-building-columns"></i><div><div class="fw-bold small" style="color: var(--pccoe-navy);">ASCE</div><small class="text-muted ejournal-sublabel">Subscribed E-Journal</small></div></div></div>
+<div class="col"><div class="ejournal-card"><i class="fa-solid fa-database"></i><div><div class="fw-bold small text-primary">IEL / IEEE</div><small class="text-muted ejournal-sublabel">Subscribed E-Journal</small></div></div></div>
+<div class="col"><div class="ejournal-card"><i class="fa-solid fa-book-journal-whills"></i><div><div class="fw-bold small text-primary">ASME</div><small class="text-muted ejournal-sublabel">Subscribed E-Journal</small></div></div></div>
+<div class="col"><div class="ejournal-card"><i class="fa-solid fa-flask"></i><div><div class="fw-bold small text-primary">ELSEVIER (Science Direct)</div><small class="text-muted ejournal-sublabel">Subscribed E-Journal</small></div></div></div>
+<div class="col"><div class="ejournal-card"><i class="fa-solid fa-building-columns"></i><div><div class="fw-bold small text-primary">ASCE</div><small class="text-muted ejournal-sublabel">Subscribed E-Journal</small></div></div></div>
 </div>
 <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
-<h3 class="h5 fw-bold mb-0" style="color: var(--pccoe-navy);">List of Journals (Indian &amp; International)</h3>
+<h3 class="h5 fw-bold mb-0 text-primary">List of Journals (Indian &amp; International)</h3>
 </div>
 <div class="faculty-search-bar">
 <div class="faculty-search-box"><i aria-hidden="true" class="fa-solid fa-magnifying-glass"></i><input class="faculty-search-input" data-filter-input="#journalsTable tbody tr" placeholder="Filter journals..." type="text"/><button aria-label="Clear search" class="faculty-search-clear" type="button"><i class="fa-solid fa-xmark"></i></button></div>

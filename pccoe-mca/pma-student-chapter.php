@@ -64,61 +64,79 @@ $ogUrl = 'https://mca.pccoepune.com/pma-student-chapter.php';
             <h2 class="content-card-title"><i class="fa-solid fa-camera"></i> MoU Signing Glimpses</h2>
             <span class="content-card-badge">8 Photos</span>
           </div>
-          <div class="mca-gallery-grid mb-4">
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3 mb-4">
             
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/pma-mou-signing-2025-01.webp" data-lightbox-caption="MoU Signing Glimpses">
+            <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/pma-mou-signing-2025-01.webp" data-lightbox-caption="MoU Signing Glimpses">
               <div class="mca-gallery-thumb">
                 <img src="assets/images/pma-mou-signing-2025-01.webp" alt="MOU Signing Glimpses" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/pma-mou-signing-2025-02.webp" data-lightbox-caption="MoU Signing Glimpses">
+            </div>
+            <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/pma-mou-signing-2025-02.webp" data-lightbox-caption="MoU Signing Glimpses">
               <div class="mca-gallery-thumb">
                 <img src="assets/images/pma-mou-signing-2025-02.webp" alt="MOU Signing Glimpses" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/pma-mou-signing-2025-03.webp" data-lightbox-caption="MoU Signing Glimpses">
+            </div>
+            <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/pma-mou-signing-2025-03.webp" data-lightbox-caption="MoU Signing Glimpses">
               <div class="mca-gallery-thumb">
                 <img src="assets/images/pma-mou-signing-2025-03.webp" alt="MOU Signing Glimpses" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/pma-mou-signing-2025-04.webp" data-lightbox-caption="MoU Signing Glimpses">
+            </div>
+            <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/pma-mou-signing-2025-04.webp" data-lightbox-caption="MoU Signing Glimpses">
               <div class="mca-gallery-thumb">
                 <img src="assets/images/pma-mou-signing-2025-04.webp" alt="MOU Signing Glimpses" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/pma-mou-signing-2025-05.webp" data-lightbox-caption="MoU Signing Glimpses">
+            </div>
+            <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/pma-mou-signing-2025-05.webp" data-lightbox-caption="MoU Signing Glimpses">
               <div class="mca-gallery-thumb">
                 <img src="assets/images/pma-mou-signing-2025-05.webp" alt="MOU Signing Glimpses" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/pma-mou-signing-2025-06.webp" data-lightbox-caption="MoU Signing Glimpses">
+            </div>
+            <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/pma-mou-signing-2025-06.webp" data-lightbox-caption="MoU Signing Glimpses">
               <div class="mca-gallery-thumb">
                 <img src="assets/images/pma-mou-signing-2025-06.webp" alt="MOU Signing Glimpses" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/pma-mou-signing-2025-07.webp" data-lightbox-caption="MoU Signing Glimpses">
+            </div>
+            <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/pma-mou-signing-2025-07.webp" data-lightbox-caption="MoU Signing Glimpses">
               <div class="mca-gallery-thumb">
                 <img src="assets/images/pma-mou-signing-2025-07.webp" alt="MOU Signing Glimpses" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/pma-mou-signing-2025-08.webp" data-lightbox-caption="MoU Signing Glimpses">
+            </div>
+            <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/pma-mou-signing-2025-08.webp" data-lightbox-caption="MoU Signing Glimpses">
               <div class="mca-gallery-thumb">
                 <img src="assets/images/pma-mou-signing-2025-08.webp" alt="MOU Signing Glimpses" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
+            </div>
           </div>
-          <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/pma-mou-signing-2025-poster.webp" data-lightbox-caption="PMA MoU Signing Day Poster">
+          <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/pma-mou-signing-2025-poster.webp" data-lightbox-caption="PMA MoU Signing Day Poster">
             <img src="assets/images/pma-mou-signing-2025-poster.webp" alt="PMA MoU Signing Day Poster" style="max-height:460px; object-fit:contain;">
             <figcaption>PMA Student Chapter MoU Signing Day Poster</figcaption>
           </figure>
+            </div>
         </section>
 
         <!-- Launch Details & Upcoming Activities -->
@@ -130,7 +148,7 @@ $ogUrl = 'https://mca.pccoepune.com/pma-student-chapter.php';
           <div class="row g-4">
             <div class="col-lg-7">
               <p class="lead-paragraph">On April 16, 2025, PCCOE’s MCA Department launched its PMA Student Chapter for 2024-25, formalizing a partnership with the Pune Management Association through an MoU. The event introduced the student core team and outlined plans to enhance project management skills via upcoming activities.</p>
-              <h3 class="h6 fw-bold text-uppercase mb-2" style="color: var(--pccoe-navy-darkest);">The ceremony was attended by key dignitaries, including:</h3>
+              <h3 class="h6 fw-bold text-uppercase mb-2 text-navy-dark">The ceremony was attended by key dignitaries, including:</h3>
               <ul class="spec-list mb-3">
                 <li class="spec-item"><i class="fa-solid fa-user-tie"></i><span>Mr. Govind Kulkarni– Director, PCCOE</span></li>
                 <li class="spec-item"><i class="fa-solid fa-user-tie"></i><span>Dr. Ashwini Ladekar– Head of Department (MCA)</span></li>
@@ -148,17 +166,19 @@ $ogUrl = 'https://mca.pccoepune.com/pma-student-chapter.php';
             </div>
             <div class="col-lg-5">
               <div class="p-3 border rounded-3 bg-light h-100">
-                <h3 class="h6 fw-bold text-uppercase mb-3" style="color: var(--pccoe-navy-darkest);">Upcoming Activities</h3>
+                <h3 class="h6 fw-bold text-uppercase mb-3 text-navy-dark">Upcoming Activities</h3>
                 <ul class="spec-list mb-3">
                   <li class="spec-item"><i class="fa-solid fa-circle-check"></i><span>Industrial Visits</span></li>
                   <li class="spec-item"><i class="fa-solid fa-circle-check"></i><span>ISR initiatives</span></li>
                   <li class="spec-item"><i class="fa-solid fa-circle-check"></i><span>Expert sessionson AI</span></li>
                   <li class="spec-item"><i class="fa-solid fa-circle-check"></i><span>Expert session on on Building Confidence &amp; Personal Branding</span></li>
                 </ul>
-                <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/scm-pma-poster.webp" data-lightbox-caption="SCM-PMA Poster">
+                <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/scm-pma-poster.webp" data-lightbox-caption="SCM-PMA Poster">
                   <img src="assets/images/scm-pma-poster.webp" alt="PMA Poster" style="max-height:240px; object-fit:contain;">
                   <figcaption>SCM &amp; PMA Event Poster</figcaption>
                 </figure>
+            </div>
               </div>
             </div>
           </div>
@@ -170,44 +190,56 @@ $ogUrl = 'https://mca.pccoepune.com/pma-student-chapter.php';
             <h2 class="content-card-title"><i class="fa-solid fa-images"></i> Past glimpses of PMA student chapter</h2>
             <span class="content-card-badge">6 Photos</span>
           </div>
-          <div class="mca-gallery-grid">
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
             
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/pma-past-student-chapter-06.webp" data-lightbox-caption="Past glimpses of PMA student chapter">
+            <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/pma-past-student-chapter-06.webp" data-lightbox-caption="Past glimpses of PMA student chapter">
               <div class="mca-gallery-thumb">
                 <img src="assets/images/pma-past-student-chapter-06.webp" alt="Past glimpses of PMA student chapter" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/pma-past-student-chapter-05.webp" data-lightbox-caption="Past glimpses of PMA student chapter">
+            </div>
+            <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/pma-past-student-chapter-05.webp" data-lightbox-caption="Past glimpses of PMA student chapter">
               <div class="mca-gallery-thumb">
                 <img src="assets/images/pma-past-student-chapter-05.webp" alt="Past glimpses of PMA student chapter" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/pma-past-student-chapter-04.webp" data-lightbox-caption="Past glimpses of PMA student chapter">
+            </div>
+            <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/pma-past-student-chapter-04.webp" data-lightbox-caption="Past glimpses of PMA student chapter">
               <div class="mca-gallery-thumb">
                 <img src="assets/images/pma-past-student-chapter-04.webp" alt="Past glimpses of PMA student chapter" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/pma-past-student-chapter-03.webp" data-lightbox-caption="Past glimpses of PMA student chapter">
+            </div>
+            <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/pma-past-student-chapter-03.webp" data-lightbox-caption="Past glimpses of PMA student chapter">
               <div class="mca-gallery-thumb">
                 <img src="assets/images/pma-past-student-chapter-03.webp" alt="Past glimpses of PMA student chapter" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/pma-past-student-chapter-02.webp" data-lightbox-caption="Past glimpses of PMA student chapter">
+            </div>
+            <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/pma-past-student-chapter-02.webp" data-lightbox-caption="Past glimpses of PMA student chapter">
               <div class="mca-gallery-thumb">
                 <img src="assets/images/pma-past-student-chapter-02.webp" alt="Past glimpses of PMA student chapter" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
-            <figure class="mca-gallery-card mb-0" data-lightbox-src="assets/images/pma-past-student-chapter-01.webp" data-lightbox-caption="Past glimpses of PMA student chapter">
+            </div>
+            <div class="col">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/pma-past-student-chapter-01.webp" data-lightbox-caption="Past glimpses of PMA student chapter">
               <div class="mca-gallery-thumb">
                 <img src="assets/images/pma-past-student-chapter-01.webp" alt="Past glimpses of PMA student chapter" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
+            </div>
           </div>
         </section>
 

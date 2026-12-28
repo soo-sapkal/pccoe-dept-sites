@@ -44,7 +44,7 @@ $pageKeywords = 'AAAI student chapter, AI ML PCCOE Pune, artificial intelligence
             </h2>
           </div>
 
-          <p class="mb-4" style="text-align: justify;">
+          <p class="mb-4 text-justify">
             The <b>Association for the Advancement of Artificial Intelligence (AAAI) Student Chapter</b> at PCCoE is established to promote learning, research, and innovation in the field of Artificial Intelligence. The chapter focuses on key areas such as Machine Learning, Deep Learning, Natural Language Processing, Computer Vision, and Intelligent Systems. As a part of the global professional organization AAAI, the chapter provides students with opportunities to engage in technical workshops, seminars, research discussions, hackathons, and collaborations with industry professionals and researchers.
             The primary objective of the chapter is to strengthen students’ understanding of Artificial Intelligence beyond the academic curriculum, encourage research-oriented thinking, and foster innovation in emerging AI technologies. It also aims to develop leadership, teamwork, and problem-solving skills among students by organizing technical events, AI competitions, and knowledge-sharing sessions. Through the AAAI Student Chapter, students gain exposure to global AI research trends, access valuable learning resources, and build connections with experts in the AI community, preparing them for impactful careers in artificial intelligence and advanced technologies.
           </p>
@@ -80,10 +80,10 @@ $pageKeywords = 'AAAI student chapter, AI ML PCCOE Pune, artificial intelligence
           </div>
 
           <!-- Preserved commented secretary block from source aaai-student-chapter:
-          <div style='display:flex;flex-direction:row;flex-wrap:wrap;justify-content:space-evenly;width:100%'>
-            <div class='flex' style='padding:10px align-items:centre' data-aos="fade-down">
+          <div class="d-flex flex-row flex-wrap justify-content-evenly w-100">
+            <div class='flex p-2 align-items-center' data-aos="fade-down">
               <div class="flex flex-col">
-                <img class="rounded-full" src="assets/images/unused-images/aaa/harshal-raut.webp" width="250px" alt="Harshal Raut" style="height: 250px;" />
+                <img class="rounded-full h-250" src="assets/images/unused-images/aaa/harshal-raut.webp" width="250px" alt="Harshal Raut" />
                 <div class="text-center text-md font-semibold mt-2">
                   <p>Mr. Harshal Raut</p>
                   <p>Secretary,  AAAI Student Chapter</p>
@@ -165,34 +165,44 @@ $pageKeywords = 'AAAI student chapter, AI ML PCCOE Pune, artificial intelligence
           </div>
           -->
 
-          <div class="aiml-gallery-grid mb-3">
-            <figure class="aiml-gallery-card">
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3 mb-3">
+            <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
               <img src="assets/images/aaa/artimas-prompt-relay-2026-01.webp" alt="AAAI Artimas Prompt Relay Photo 1"
                 data-lightbox-src="assets/images/aaa/artimas-prompt-relay-2026-01.webp"
                 data-lightbox-caption="AAAI Artimas Prompt Relay - 23th and 24th January 2026">
             </figure>
-            <figure class="aiml-gallery-card">
+            </div>
+            <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
               <img src="assets/images/aaa/artimas-prompt-relay-2026-02.webp" alt="AAAI Artimas Prompt Relay Photo 2"
                 data-lightbox-src="assets/images/aaa/artimas-prompt-relay-2026-02.webp"
                 data-lightbox-caption="AAAI Artimas Prompt Relay - 23th and 24th January 2026">
             </figure>
-            <figure class="aiml-gallery-card">
+            </div>
+            <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
               <img src="assets/images/aaa/artimas-prompt-relay-2026-03.webp" alt="AAAI Artimas Prompt Relay Photo 3"
                 data-lightbox-src="assets/images/aaa/artimas-prompt-relay-2026-03.webp"
                 data-lightbox-caption="AAAI Artimas Prompt Relay - 23th and 24th January 2026">
             </figure>
-            <figure class="aiml-gallery-card">
+            </div>
+            <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
               <img src="assets/images/aaa/artimas-prompt-relay-2026-04.webp" alt="AAAI Artimas Prompt Relay Photo 4"
                 data-lightbox-src="assets/images/aaa/artimas-prompt-relay-2026-04.webp"
                 data-lightbox-caption="AAAI Artimas Prompt Relay - 23th and 24th January 2026">
             </figure>
-            <figure class="aiml-gallery-card">
+            </div>
+            <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
               <img src="assets/images/aaa/artimas-prompt-relay-2026-05.webp" alt="AAAI Artimas Prompt Relay Photo 5"
                 data-lightbox-src="assets/images/aaa/artimas-prompt-relay-2026-05.webp"
                 data-lightbox-caption="AAAI Artimas Prompt Relay - 23th and 24th January 2026">
             </figure>
+            </div>
           </div>
-          <p class="mb-0" style="text-align: justify;">
+          <p class="mb-0 text-justify">
             <b>AAAI Student Chapter PCCOE conducted Artimas Prompt Relay on 23th and 24th January 2026.</b>
           </p>
         </section>
@@ -214,29 +224,37 @@ $pageKeywords = 'AAAI student chapter, AI ML PCCOE Pune, artificial intelligence
           </div>
           -->
 
-          <div class="aiml-gallery-grid mb-3">
-            <figure class="aiml-gallery-card">
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3 mb-3">
+            <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
               <img src="assets/images/aaa/young-researchers-conference-2025-01.webp" alt="Young Researchers Conference Photo 1"
                 data-lightbox-src="assets/images/aaa/young-researchers-conference-2025-01.webp"
                 data-lightbox-caption="Young Researchers' Conference - 29th and 30th September 2025">
             </figure>
-            <figure class="aiml-gallery-card">
+            </div>
+            <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
               <img src="assets/images/aaa/young-researchers-conference-2025-02.webp" alt="Young Researchers Conference Photo 2"
                 data-lightbox-src="assets/images/aaa/young-researchers-conference-2025-02.webp"
                 data-lightbox-caption="Young Researchers' Conference - 29th and 30th September 2025">
             </figure>
-            <figure class="aiml-gallery-card">
+            </div>
+            <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
               <img src="assets/images/aaa/young-researchers-conference-2025-03.webp" alt="Young Researchers Conference Photo 3"
                 data-lightbox-src="assets/images/aaa/young-researchers-conference-2025-03.webp"
                 data-lightbox-caption="Young Researchers' Conference - 29th and 30th September 2025">
             </figure>
-            <figure class="aiml-gallery-card">
+            </div>
+            <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
               <img src="assets/images/aaa/young-researchers-conference-2025-04.webp" alt="Young Researchers Conference Photo 4"
                 data-lightbox-src="assets/images/aaa/young-researchers-conference-2025-04.webp"
                 data-lightbox-caption="Young Researchers' Conference - 29th and 30th September 2025">
             </figure>
+            </div>
           </div>
-          <p class="mb-0" style="text-align: justify;">
+          <p class="mb-0 text-justify">
             <b>The AAAI Student Chapter successfully organized the Young Researchers’ Conference on 29th and 30th September 2025.</b>
           </p>
         </section>
@@ -258,19 +276,23 @@ $pageKeywords = 'AAAI student chapter, AI ML PCCOE Pune, artificial intelligence
           </div>
           -->
 
-          <div class="aiml-gallery-grid mb-3">
-            <figure class="aiml-gallery-card">
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3 mb-3">
+            <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
               <img src="assets/images/aaa/aaai-induction-2025.webp" alt="AAAI Student Chapter Induction Photo 1"
                 data-lightbox-src="assets/images/aaa/aaai-induction-2025.webp"
                 data-lightbox-caption="AAAI Student Chapter Induction - 29th July 2025">
             </figure>
-            <figure class="aiml-gallery-card">
+            </div>
+            <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
               <img src="assets/images/aaa/aaai-induction-2025.webp" alt="AAAI Student Chapter Induction Photo 2"
                 data-lightbox-src="assets/images/aaa/aaai-induction-2025.webp"
                 data-lightbox-caption="AAAI Student Chapter Induction - 29th July 2025">
             </figure>
+            </div>
           </div>
-          <p class="mb-0" style="text-align: justify;">
+          <p class="mb-0 text-justify">
             <b>The induction of the AAAI Student Chapter, was successfully conducted at PCCoE on 29th July 2025.</b>
           </p>
         </section>
@@ -292,14 +314,16 @@ $pageKeywords = 'AAAI student chapter, AI ML PCCOE Pune, artificial intelligence
           </div>
           -->
 
-          <div class="aiml-gallery-grid mb-3">
-            <figure class="aiml-gallery-card">
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3 mb-3">
+            <div class="col">
+              <figure class="aiml-gallery-card h-100 mb-0">
               <img src="assets/images/aaa/aaai-tech-talk-2025.webp" alt="AAAI Tech Talk Series 1"
                 data-lightbox-src="assets/images/aaa/aaai-tech-talk-2025.webp"
                 data-lightbox-caption="AAAI Tech Talk Series 1 - 28th February 2025">
             </figure>
+            </div>
           </div>
-          <p class="mb-0" style="text-align: justify;">
+          <p class="mb-0 text-justify">
             <b>The AAAI Student Chapter successfully organized the AI Tech Talk Series on 28th February 2025.</b>
           </p>
         </section>

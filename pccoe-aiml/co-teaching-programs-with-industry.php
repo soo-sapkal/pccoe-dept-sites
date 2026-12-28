@@ -49,8 +49,8 @@ $pageKeywords = 'Industry Co-Teaching, Quantiphi Analytics, Cognizant Credit Pro
             <!-- AY 2025-26 Sem-I -->
             <div class="fdp-meta-box mb-0">
               <span class="aiml-year-badge mb-2">AY 2025-26 Semester-I</span>
-              <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);">&ldquo;Co-Teaching Program by Quantiphi Analytics Solutions Pvt. Ltd. (AY 2025-26 Semester-I)&rdquo;</h3>
-              <p class="fw-semibold mb-2" style="color: var(--pccoe-navy);">&ldquo;Co-Teaching for Natural Language Processing Course by SME Team of Quantiphi&rdquo;</p>
+              <h3 class="h5 fw-bold mb-2 text-navy-dark">&ldquo;Co-Teaching Program by Quantiphi Analytics Solutions Pvt. Ltd. (AY 2025-26 Semester-I)&rdquo;</h3>
+              <p class="fw-semibold mb-2 text-primary">&ldquo;Co-Teaching for Natural Language Processing Course by SME Team of Quantiphi&rdquo;</p>
               <ul class="list-unstyled mb-3 small">
                 <li><strong>Expert SME:</strong> Dr Sarin C R (Lead - Learning and Development), Mr Pradip Vetal (Data Scientist), Mr Sneha Kandregula (Senior Machine Learning Engineer)</li>
                 <li><strong>Year &amp; Semester:</strong> TY BTech Semester-I</li>
@@ -66,8 +66,8 @@ $pageKeywords = 'Industry Co-Teaching, Quantiphi Analytics, Cognizant Credit Pro
             <!-- AY 2024-25 Sem-II -->
             <div class="fdp-meta-box mb-0">
               <span class="aiml-year-badge mb-2">AY 2024-25 Semester-II</span>
-              <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);">&ldquo;Co-Teaching Program by Quantiphi Analytics Solutions Pvt. Ltd. (AY 2024-25 Semester-II)&rdquo;</h3>
-              <p class="fw-semibold mb-2" style="color: var(--pccoe-navy);">&ldquo;Co-Teaching for Cloud Computing Course by SME Team of Quantiphi&rdquo;</p>
+              <h3 class="h5 fw-bold mb-2 text-navy-dark">&ldquo;Co-Teaching Program by Quantiphi Analytics Solutions Pvt. Ltd. (AY 2024-25 Semester-II)&rdquo;</h3>
+              <p class="fw-semibold mb-2 text-primary">&ldquo;Co-Teaching for Cloud Computing Course by SME Team of Quantiphi&rdquo;</p>
               <ul class="list-unstyled mb-3 small">
                 <li><strong>Expert SME:</strong> Dr Sarin C R, Lead - Learning and Development</li>
                 <li><strong>Year &amp; Semester:</strong> TY BTech - AY 2024-25 Semester-II</li>
@@ -83,8 +83,8 @@ $pageKeywords = 'Industry Co-Teaching, Quantiphi Analytics, Cognizant Credit Pro
             <!-- AY 2024-25 Sem-I -->
             <div class="fdp-meta-box mb-0">
               <span class="aiml-year-badge mb-2">AY 2024-25 Semester-I</span>
-              <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);">&ldquo;Co-Teaching Program by Quantiphi Analytics Solutions Pvt. Ltd. (AY 2024-25 Semester-I)&rdquo;</h3>
-              <p class="fw-semibold mb-2" style="color: var(--pccoe-navy);">&ldquo;Co-Teaching for Generative AI Course by SME Team of Quantiphi&rdquo;</p>
+              <h3 class="h5 fw-bold mb-2 text-navy-dark">&ldquo;Co-Teaching Program by Quantiphi Analytics Solutions Pvt. Ltd. (AY 2024-25 Semester-I)&rdquo;</h3>
+              <p class="fw-semibold mb-2 text-primary">&ldquo;Co-Teaching for Generative AI Course by SME Team of Quantiphi&rdquo;</p>
               <ul class="list-unstyled mb-3 small">
                 <li><strong>Expert SME:</strong> Dr Sarin C R (Lead - Learning and Development), Mr S.T. Mohammed (Senior Machine Learning Engineer)</li>
                 <li><strong>Year &amp; Semester:</strong> TY BTech - AY 2024-25 Semester-I</li>
@@ -100,8 +100,8 @@ $pageKeywords = 'Industry Co-Teaching, Quantiphi Analytics, Cognizant Credit Pro
             <!-- AY 2023-24 Sem-II Combined -->
             <div class="fdp-meta-box mb-0">
               <span class="aiml-year-badge mb-2">AY 2023-24 Semester-II</span>
-              <h3 class="h5 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);">&ldquo;Co-Teaching Program by Quantiphi Analytics Solutions Pvt. Ltd. (AY 2023-24 Semester-II)&rdquo;</h3>
-              <p class="fw-semibold mb-2" style="color: var(--pccoe-navy);">&ldquo;Co-Teaching for two courses - Natural Language Processing and Cloud Computing Course by SME Team of Quantiphi&rdquo;</p>
+              <h3 class="h5 fw-bold mb-2 text-navy-dark">&ldquo;Co-Teaching Program by Quantiphi Analytics Solutions Pvt. Ltd. (AY 2023-24 Semester-II)&rdquo;</h3>
+              <p class="fw-semibold mb-2 text-primary">&ldquo;Co-Teaching for two courses - Natural Language Processing and Cloud Computing Course by SME Team of Quantiphi&rdquo;</p>
               <ul class="list-unstyled mb-3 small">
                 <li><strong>Expert SME:</strong> Dr Sarin C R, Lead - Learning and Development</li>
                 <li><strong>Year &amp; Semester:</strong> TY BTech - AY 2023-24 Semester-II</li>
@@ -118,7 +118,7 @@ $pageKeywords = 'Industry Co-Teaching, Quantiphi Analytics, Cognizant Credit Pro
             <div class="row g-3">
               <div class="col-md-6">
                 <div class="p-3 rounded border bg-white h-100">
-                  <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);">&ldquo;Co-Teaching for Natural Language Processing by Team Quantiphi Analytics Solutions Pvt Ltd&rdquo;</h4>
+                  <h4 class="h6 fw-bold mb-2 text-navy-dark">&ldquo;Co-Teaching for Natural Language Processing by Team Quantiphi Analytics Solutions Pvt Ltd&rdquo;</h4>
                   <ul class="list-unstyled small mb-2">
                     <li><strong>Expert SME:</strong> Dr. Sarin CR, Corporate Trainer, Quantiphi Analytics Solution Pvt Ltd.</li>
                     <li><strong>Year &amp; Semester:</strong> TY BTech Sem II</li>
@@ -133,7 +133,7 @@ $pageKeywords = 'Industry Co-Teaching, Quantiphi Analytics, Cognizant Credit Pro
               </div>
               <div class="col-md-6">
                 <div class="p-3 rounded border bg-white h-100">
-                  <h4 class="h6 fw-bold mb-2" style="color: var(--pccoe-navy-darkest);">&ldquo;Co-Teaching for Cloud Computing by Team Quantiphi Analytics Solutions Pvt Ltd&rdquo;</h4>
+                  <h4 class="h6 fw-bold mb-2 text-navy-dark">&ldquo;Co-Teaching for Cloud Computing by Team Quantiphi Analytics Solutions Pvt Ltd&rdquo;</h4>
                   <ul class="list-unstyled small mb-2">
                     <li><strong>Expert SME:</strong> Dr. Sarin CR, Corporate Trainer, Quantiphi Analytics Solution Pvt Ltd.</li>
                     <li><strong>Year &amp; Semester:</strong> TY BTech Sem II</li>
@@ -158,7 +158,7 @@ $pageKeywords = 'Industry Co-Teaching, Quantiphi Analytics, Cognizant Credit Pro
               <i class="fa-solid fa-images" aria-hidden="true"></i> Glimpses of Event
             </h2>
           </div>
-          <div class="aiml-gallery-grid">
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
             <div class="aiml-gallery-card" data-lightbox-src="assets/images/Industry%20Interaction/Quantiphi/quantiphi-co-teaching-students.webp"
               data-lightbox-caption="Co-Teaching Program Event Photo 1">
               <div class="aiml-gallery-thumb">

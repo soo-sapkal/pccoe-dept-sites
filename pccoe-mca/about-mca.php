@@ -39,7 +39,7 @@ $ogUrl = 'https://mca.pccoepune.com/about-mca.php';
             <a href="#introduction" class="metric-card h-100 text-decoration-none">
               <div class="metric-icon-box"><i class="fa-solid fa-align-justify"></i></div>
               <div>
-                <div class="fw-bold" style="color: var(--pccoe-navy-darkest);">About Us</div>
+                <div class="fw-bold text-navy-dark">About Us</div>
                 <div class="small text-muted">Department History &amp; Purpose</div>
               </div>
             </a>
@@ -48,7 +48,7 @@ $ogUrl = 'https://mca.pccoepune.com/about-mca.php';
             <a href="#overview" class="metric-card accent-gold h-100 text-decoration-none">
               <div class="metric-icon-box"><i class="fa-solid fa-magnifying-glass"></i></div>
               <div>
-                <div class="fw-bold" style="color: var(--pccoe-navy-darkest);">Overview</div>
+                <div class="fw-bold text-navy-dark">Overview</div>
                 <div class="small text-muted">Intake, DTE Code &amp; Affiliation</div>
               </div>
             </a>
@@ -57,7 +57,7 @@ $ogUrl = 'https://mca.pccoepune.com/about-mca.php';
             <a href="#hodDesk" class="metric-card accent-cyan h-100 text-decoration-none">
               <div class="metric-icon-box"><i class="fa-solid fa-user-shield"></i></div>
               <div>
-                <div class="fw-bold" style="color: var(--pccoe-navy-darkest);">HOD Desk</div>
+                <div class="fw-bold text-navy-dark">HOD Desk</div>
                 <div class="small text-muted">Dr. Anjana Arakerimath</div>
               </div>
             </a>
@@ -128,7 +128,7 @@ $ogUrl = 'https://mca.pccoepune.com/about-mca.php';
               <div class="p-3 rounded-3 border bg-light">
                 <img src="assets/images/faculty-anjana-arakerimath.webp" alt="Dr. Anjana Arakerimath"
                   class="img-fluid rounded-3 shadow-sm mx-auto mb-3" style="max-height: 260px; object-fit: cover;">
-                <h3 class="h5 fw-bold mb-1" style="color: var(--pccoe-navy-darkest);">Dr. Anjana Arakerimath</h3>
+                <h3 class="h5 fw-bold mb-1 text-navy-dark">Dr. Anjana Arakerimath</h3>
                 <p class="small fw-semibold text-muted mb-0">(Head of Department)</p>
               </div>
             </div>
