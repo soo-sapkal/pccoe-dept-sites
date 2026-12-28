@@ -14,34 +14,17 @@ $sidebarSection  = 'home';
 <section aria-label="Department Hero Slideshow" class="broad-hero-section">
 <div class="broad-slider-container">
 <div aria-label="E&amp;TC Department Hero Slideshow" class="hero-slider">
-<div class="slide-item active">
-<img alt="PCCOE Campus" class="broad-slide-img" decoding="async" loading="lazy" src="assets/images/pccoe-campus-home-banner.webp">
-<div class="slide-caption-overlay">
-<span class="slide-caption-tag"><i class="fa-solid fa-award"></i> NBA &amp; NAAC 'A' Accredited Autonomous Dept</span>
-<h1 class="slide-caption-title">Welcome to Department of Electronics &amp; Telecommunication Engineering</h1>
-<p class="slide-caption-desc">Transforming students into competent technocrats through ethical, sustainable, and value-added quality engineering education since 1999.</p>
-<div class="slide-cta-row">
-<button class="btn-hero-gold" data-bs-target="#collegeTourModal" data-bs-toggle="modal" type="button">
-<i class="fa-solid fa-circle-play"></i> College Tour
-              </button>
-<a class="btn-hero-outline" href="about.php"><i class="fa-solid fa-circle-info"></i> Explore Department</a>
+<div class="slide-item active" data-caption="Welcome to Department of Electronics &amp; Telecommunication Engineering">
+<img alt="PCCOE Campus" class="broad-slide-img" decoding="async" loading="lazy" src="assets/images/pccoe-campus-home-banner.webp"/>
 </div>
+<div class="slide-item" data-caption="The Excellence at its Best!">
+<img alt="Excellence at its Best" class="broad-slide-img" decoding="async" loading="lazy" src="assets/images/home-banner-excellence.webp"/>
 </div>
-</img></div>
-<div class="slide-item">
-<img alt="Excellence at its Best" class="broad-slide-img" decoding="async" loading="lazy" src="assets/images/home-banner-excellence.webp">
-<div class="slide-caption-overlay">
-<span class="slide-caption-tag"><i class="fa-solid fa-microchip"></i> VLSI, Signal Processing &amp; Embedded Excellence</span>
-<h2 class="slide-caption-title">The Excellence at its Best!</h2>
-<p class="slide-caption-desc">The Department of Electronics and Telecommunication Engineering plays a vital role in producing engineers of the highest skills and caliber.</p>
-<div class="slide-cta-row">
-<a class="btn-hero-gold" href="about.php"><i class="fa-solid fa-arrow-right"></i> About Us</a>
-<a class="btn-hero-outline" href="btech-entc.php"><i class="fa-solid fa-graduation-cap"></i> Academic Programs</a>
-</div>
-</div>
-</img></div>
 <button aria-label="Previous slide" class="slider-arrow-btn prev" type="button"><i class="fa-solid fa-chevron-left"></i></button>
 <button aria-label="Next slide" class="slider-arrow-btn next" type="button"><i class="fa-solid fa-chevron-right"></i></button>
+</div>
+<div class="hero-caption-overlay">
+<span id="slideCaptionText" class="hero-caption-text">Welcome to Department of Electronics &amp; Telecommunication Engineering</span>
 </div>
 </div>
 </section>
@@ -244,62 +227,6 @@ $sidebarSection  = 'home';
 </div>
 </div>
 </section>
-<!-- Element 03 Variant 2: Academic Programs -->
-<section class="content-block-card">
-<div class="block-header">
-<h2 class="block-header-title"><i class="fa-solid fa-graduation-cap"></i> Academic Programs Offered</h2>
-</div>
-<div class="row row-cols-1 row-cols-md-3 g-4">
-<div class="col">
-<article class="program-card h-100">
-<span class="program-badge">UG Program</span>
-<h3 class="program-title">B.Tech E&amp;TC Engineering</h3>
-<div class="program-meta">
-<span><i class="fa-solid fa-clock"></i> 4 Years</span>
-<span><i class="fa-solid fa-users"></i> Intake: 120 + 60</span>
-</div>
-<ul class="program-features">
-<li><i class="fa-solid fa-circle-check"></i> Established 1999-2000; Autonomous NEP Curriculum</li>
-<li><i class="fa-solid fa-circle-check"></i> Focus on VLSI, Embedded, Signal Processing &amp; Comms</li>
-<li><i class="fa-solid fa-circle-check"></i> Project-based learning &amp; Honors/Minor tracks</li>
-</ul>
-<a class="program-footer-link mt-auto" href="btech-entc.php">Explore B.Tech <i class="fa-solid fa-arrow-right"></i></a>
-</article>
-</div>
-<div class="col">
-<article class="program-card h-100">
-<span class="program-badge">PG Program</span>
-<h3 class="program-title">M.Tech VLSI &amp; Embedded Systems</h3>
-<div class="program-meta">
-<span><i class="fa-solid fa-clock"></i> 2 Years</span>
-<span><i class="fa-solid fa-users"></i> Intake: 18</span>
-</div>
-<ul class="program-features">
-<li><i class="fa-solid fa-circle-check"></i> Established 2012-2013 with dedicated PG labs</li>
-<li><i class="fa-solid fa-circle-check"></i> Specialization in VLSI Design &amp; Embedded Systems</li>
-<li><i class="fa-solid fa-circle-check"></i> Industry-sponsored projects &amp; research publications</li>
-</ul>
-<a class="program-footer-link mt-auto" href="mtech-entc.php">Explore M.Tech <i class="fa-solid fa-arrow-right"></i></a>
-</article>
-</div>
-<div class="col">
-<article class="program-card h-100">
-<span class="program-badge">Doctoral Research</span>
-<h3 class="program-title">Ph.D. in E&amp;TC Engineering</h3>
-<div class="program-meta">
-<span><i class="fa-solid fa-flask"></i> SPPU Research Center</span>
-<span><i class="fa-solid fa-calendar"></i> Since 2017</span>
-</div>
-<ul class="program-features">
-<li><i class="fa-solid fa-circle-check"></i> Recognized Ph.D. Research Center under SPPU, Pune</li>
-<li><i class="fa-solid fa-circle-check"></i> 10+ Approved Research Guides &amp; State-of-Art Kits</li>
-<li><i class="fa-solid fa-circle-check"></i> IEEE, Scopus publications &amp; international patents</li>
-</ul>
-<a class="program-footer-link mt-auto" href="phd-entc.php">Explore Ph.D. <i class="fa-solid fa-arrow-right"></i></a>
-</article>
-</div>
-</div>
-</section>
 <!-- Element 04: Testimonials Carousel -->
 <section class="content-block-card">
 <div class="block-header">
@@ -335,44 +262,6 @@ $sidebarSection  = 'home';
 </div>
 </div>
 </section>
-<!-- Element 04: Recruiters Infinite Marquee -->
-<section class="marquee-slider-section">
-<div class="marquee-header">
-<h2 class="marquee-title"><i class="fa-solid fa-briefcase text-warning"></i> Our Major Recruiters</h2>
-</div>
-<div class="marquee-track-container">
-<div class="marquee-track">
-<div class="recruiter-logo-box"><img alt="Adobe" decoding="async" src="assets/images/adobe.webp"/></div>
-<div class="recruiter-logo-box"><img alt="KPIT" decoding="async" src="assets/images/kpit.webp"/></div>
-<div class="recruiter-logo-box"><img alt="Capgemini" decoding="async" src="assets/images/capgemini.webp"/></div>
-<div class="recruiter-logo-box"><img alt="L&amp;T" decoding="async" src="assets/images/lnt.webp"/></div>
-<div class="recruiter-logo-box"><img alt="Flextronics" decoding="async" src="assets/images/flextronics.webp"/></div>
-<div class="recruiter-logo-box"><img alt="TCS" decoding="async" src="assets/images/tcs.webp"/></div>
-<!-- Duplicate for infinite loop -->
-<div class="recruiter-logo-box"><img alt="Adobe" decoding="async" src="assets/images/adobe.webp"/></div>
-<div class="recruiter-logo-box"><img alt="KPIT" decoding="async" src="assets/images/kpit.webp"/></div>
-<div class="recruiter-logo-box"><img alt="Capgemini" decoding="async" src="assets/images/capgemini.webp"/></div>
-<div class="recruiter-logo-box"><img alt="L&amp;T" decoding="async" src="assets/images/lnt.webp"/></div>
-<div class="recruiter-logo-box"><img alt="Flextronics" decoding="async" src="assets/images/flextronics.webp"/></div>
-<div class="recruiter-logo-box"><img alt="TCS" decoding="async" src="assets/images/tcs.webp"/></div>
-</div>
-</div>
-</section>
-<!-- College Tour Video Modal -->
-<div aria-hidden="true" class="modal fade" id="collegeTourModal" tabindex="-1">
-<div class="modal-dialog modal-dialog-centered modal-lg">
-<div class="modal-content border-0 shadow-lg overflow-hidden">
-<div class="modal-header" style="background: var(--pccoe-navy-darkest); color: #fff;">
-<h5 class="modal-title fw-bold"><i class="fa-solid fa-video text-warning me-2"></i> PCCOE Campus Virtual Tour</h5>
-<a class="btn btn-sm btn-outline-light ms-auto me-2" href="https://youtu.be/MI1fzta6abA?si=3Nrk9HSpllkuDKzz" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-youtube me-1"></i> Watch on YouTube</a>
-<button aria-label="Close" class="btn-close btn-close-white ms-0" data-bs-dismiss="modal" type="button"></button>
-</div>
-<div class="modal-body p-0 ratio ratio-16x9">
-<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" data-video-src="https://www.youtube.com/embed/MI1fzta6abA?si=3Nrk9HSpllkuDKzz" referrerpolicy="strict-origin-when-cross-origin" src="about:blank" title="YouTube video player"></iframe>
-</div>
-</div>
-</div>
-</div>
 </main>
 </div>
 </div>

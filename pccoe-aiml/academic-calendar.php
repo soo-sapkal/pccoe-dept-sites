@@ -46,7 +46,7 @@ $pageKeywords = 'Academic Calendar PCCOE, CSE AI ML academic calendar, 2025-26 c
             <div class="col">
               <a class="pdf-card h-100" target="_blank" rel="noopener noreferrer"
               href="assets/docs/Academic%20calendar/Academic_Calendar_2025-26.pdf">
-              <div class="pdf-card h-100-left">
+              <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">Academic Calendar 2025-26</span>
@@ -59,7 +59,7 @@ $pageKeywords = 'Academic Calendar PCCOE, CSE AI ML academic calendar, 2025-26 c
             <div class="col">
               <a class="pdf-card h-100" target="_blank" rel="noopener noreferrer"
               href="assets/docs/Academic%20calendar/Academic%20Calendar%20for%20SY%2CTY%2CFinal%20Year%20B.tech%2Cand%20SY%2CTY%2CB.Voc%20Programs%20%28Academic%20Year%202024-25%29%20Semester%20-I.pdf">
-              <div class="pdf-card h-100-left">
+              <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">Academic Calendar 2024-25</span>
@@ -72,7 +72,7 @@ $pageKeywords = 'Academic Calendar PCCOE, CSE AI ML academic calendar, 2025-26 c
             <div class="col">
               <a class="pdf-card h-100" target="_blank" rel="noopener noreferrer"
               href="assets/docs/Academic%20calendar/Academic-Calendar-2023-24.pdf">
-              <div class="pdf-card h-100-left">
+              <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">Academic Calendar 2023-24</span>
@@ -85,7 +85,7 @@ $pageKeywords = 'Academic Calendar PCCOE, CSE AI ML academic calendar, 2025-26 c
             <div class="col">
               <a class="pdf-card h-100" target="_blank" rel="noopener noreferrer"
               href="assets/docs/Academic%20calendar/Event%20calender%20of%20the%20department%202023-24.pdf">
-              <div class="pdf-card h-100-left">
+              <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">Event Calender for the Department 2023-24</span>

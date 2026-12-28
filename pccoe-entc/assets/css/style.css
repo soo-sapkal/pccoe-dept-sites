@@ -984,7 +984,7 @@ body.high-contrast h6 {
 }
 
 .slider-arrow-btn.prev { left: 16px; }
-.slider-arrow-btn.next { right: 16px; }
+.slider-arrow-btn.next { right: 48px; }
 
 .broad-slider-dots {
   position: absolute;
@@ -3457,7 +3457,7 @@ body.high-contrast h6 {
     height: 38px;
   }
   .slider-arrow-btn.prev { left: 12px; }
-  .slider-arrow-btn.next { right: 12px; }
+  .slider-arrow-btn.next { right: 48px; }
   .slide-caption-overlay {
     padding: 24px 62px 54px;
   }
@@ -3496,7 +3496,7 @@ body.high-contrast h6 {
   .hero-slider { height: 400px; }
   .slider-arrow-btn { width: 38px; height: 38px; }
   .slider-arrow-btn.prev { left: 10px; }
-  .slider-arrow-btn.next { right: 10px; }
+  .slider-arrow-btn.next { right: 42px; }
   .slide-caption-overlay { padding: 22px 58px 54px; }
   .slide-caption-title { font-size: 1.15rem; }
   .slide-caption-desc { font-size: 0.82rem; }
@@ -3566,7 +3566,7 @@ body.high-contrast h6 {
   .hero-slider { height: 410px; }
   .slider-arrow-btn { width: 36px; height: 36px; font-size: 0.85rem; }
   .slider-arrow-btn.prev { left: 8px; }
-  .slider-arrow-btn.next { right: 8px; }
+  .slider-arrow-btn.next { right: 42px; }
   .slide-caption-overlay { padding: 18px 48px 52px; }
   .slide-caption-tag { font-size: var(--fs-label-xs); padding: 3px 8px; }
   .slide-caption-title { font-size: 1.04rem; }

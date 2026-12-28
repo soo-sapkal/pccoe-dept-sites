@@ -55,14 +55,14 @@ $sidebarSection  = 'research';
 <div class="row g-3">
 <div class="col-md-6">
 <div class="p-3 rounded-3 border bg-light d-flex align-items-center justify-content-between">
-<div><h4 class="h6 fw-bold mb-1 text-primary">Complete Publication Details</h4><small class="text-muted">Full list of E&amp;TC department publications</small></div>
-<a class="glance-btn" href="assets/pdf/List-Publications-ENTC.pdf" rel="noopener" target="_blank"><i class="fa-solid fa-file-pdf"></i> View PDF</a>
+<div><h4 class="h6 fw-bold mb-0 text-primary">Publication Summary</h4></div>
+<a class="glance-btn" href="assets/pdf/List-Publications-ENTC.pdf" rel="noopener" target="_blank"><i class="fa-solid fa-file-pdf"></i> Click here to see details</a>
 </div>
 </div>
 <div class="col-md-6">
 <div class="p-3 rounded-3 border bg-light d-flex align-items-center justify-content-between">
-<div><h4 class="h6 fw-bold mb-1 text-primary">Patents &amp; IPR Cell</h4><small class="text-muted">Detailed patent filings, grants &amp; awards</small></div>
-<a class="glance-btn" href="ipr.php"><i class="fa-solid fa-shield-halved"></i> View Patents</a>
+<div><h4 class="h6 fw-bold mb-0 text-primary">Patents</h4></div>
+<a class="glance-btn" href="ipr.php"><i class="fa-solid fa-shield-halved"></i> Click here to see details</a>
 </div>
 </div>
 </div>

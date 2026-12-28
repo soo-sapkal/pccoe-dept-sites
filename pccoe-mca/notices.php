@@ -37,10 +37,22 @@ $ogUrl = 'https://mca.pccoepune.com/notices.php';
             <h2 class="content-card-title"><i class="fa-solid fa-bell"></i> Department Notices &amp; Circulars</h2>
           </div>
           <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1" id="noticesGrid">
+
+            <div class="col">
+              <a class="pdf-card h-100" href="assets/pdf/List-of-MCA-Toppers-24-25.PDF" target="_blank" rel="noopener noreferrer" data-notice-item>
+              <div class="pdf-card-left">
+                <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                <div class="pdf-info">
+                  <span class="pdf-title">List of MCA Toppers (2024-25)</span>
+                </div>
+              </div>
+              <div class="pdf-download-btn" title="Open Notice PDF"><i class="fa-solid fa-arrow-down"></i></div>
+            </a>
+            </div>
             
             <div class="col">
               <a class="pdf-card h-100" href="assets/pdf/notices/vjnt-sbc-obc-scholarship.pdf" target="_blank" rel="noopener noreferrer" data-notice-item>
-              <div class="pdf-card h-100-left">
+              <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">सूचना -कास्टच्या विद्यार्थ्यांना (VJNT,SBC &OBC) प्रथम ते अंतिम वर्ष सर्वांसाठी</span>
@@ -52,7 +64,7 @@ $ogUrl = 'https://mca.pccoepune.com/notices.php';
 
             <div class="col">
               <a class="pdf-card h-100" href="assets/pdf/notices/OPAC%20%28Online%20Public%20Access%20Catalogue%29.pdf" target="_blank" rel="noopener noreferrer" data-notice-item>
-              <div class="pdf-card h-100-left">
+              <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">OPAC-Online Public Access Catalogue</span>
@@ -64,7 +76,7 @@ $ogUrl = 'https://mca.pccoepune.com/notices.php';
 
             <div class="col">
               <a class="pdf-card h-100" href="assets/pdf/notices/Dr.Panjabrao%20Deshmukh%20Vastigruh%20Nirvah%20Bhatta%20Yojna%20-Notice.pdf" target="_blank" rel="noopener noreferrer" data-notice-item>
-              <div class="pdf-card h-100-left">
+              <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">Dr.Panjabrao Deshmukh Vastigruh Nirvah Bhatta Yojna -Notice</span>
@@ -76,7 +88,7 @@ $ogUrl = 'https://mca.pccoepune.com/notices.php';
 
             <div class="col">
               <a class="pdf-card h-100" href="assets/pdf/notices/minority-scholarship.pdf" target="_blank" rel="noopener noreferrer" data-notice-item>
-              <div class="pdf-card h-100-left">
+              <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">अल्पसंख्यांक शिष्यवृत्तीसाठी -सूचना</span>
@@ -88,7 +100,7 @@ $ogUrl = 'https://mca.pccoepune.com/notices.php';
 
             <div class="col">
               <a class="pdf-card h-100" href="assets/pdf/notices/caste-validity.pdf" target="_blank" rel="noopener noreferrer" data-notice-item>
-              <div class="pdf-card h-100-left">
+              <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">कास्टच्या विद्यार्थ्यांना अतिमहत्वाची सूचना</span>
@@ -100,7 +112,7 @@ $ogUrl = 'https://mca.pccoepune.com/notices.php';
 
             <div class="col">
               <a class="pdf-card h-100" href="assets/pdf/notices/ews-ebc-open-scholarship.pdf" target="_blank" rel="noopener noreferrer" data-notice-item>
-              <div class="pdf-card h-100-left">
+              <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">सूचना-(EWS,EBC,Open) राजर्षी छत्रपती शाहू महाराज शिक्षण शुल्क प्रतिपूर्ती योजना (EBC)</span>
@@ -112,7 +124,7 @@ $ogUrl = 'https://mca.pccoepune.com/notices.php';
 
             <div class="col">
               <a class="pdf-card h-100" href="assets/pdf/notices/Notice%20-%20Commencement%20of%20Academic%20Session%20%28A.Y.%202024-25%20Sem%20-%20II%29.PDF" target="_blank" rel="noopener noreferrer" data-notice-item>
-              <div class="pdf-card h-100-left">
+              <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">Commencement of Academic Session (A.Y. 2024-25 Sem - II)</span>
@@ -122,7 +134,6 @@ $ogUrl = 'https://mca.pccoepune.com/notices.php';
             </a>
             </div>
           </div>
-          <div id="noticeEmpty" class="alert alert-warning mt-3 mb-0 small" style="display:none;">No matching notices found.</div>
         </section>
       </article>
     </div>
@@ -130,19 +141,6 @@ $ogUrl = 'https://mca.pccoepune.com/notices.php';
 
 
 <?php include __DIR__ . '/partials/footer.php'; ?>
-<script>
-    document.addEventListener('DOMContentLoaded', function () {
-      if (window.PCCOE_UI) {
-        window.PCCOE_UI.bindSearchFilter({
-          inputSelector: '#noticeSearch',
-          itemSelector: '[data-notice-item]',
-          emptySelector: '#noticeEmpty',
-          countSelector: '#noticeCount',
-          totalLabel: 'Notices'
-        });
-      }
-    });
-  </script>
 </body>
 
 </html>

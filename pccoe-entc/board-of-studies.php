@@ -265,7 +265,7 @@ $sidebarSection = 'about';
                 <div class="col">
                   <a class="pdf-card h-100" href="assets/images/pdf/E%26TC_SYB.Tech_2nd_BoS_MoM.pdf" rel="noopener"
                     target="_blank">
-                    <div class="pdf-card h-100-left">
+                    <div class="pdf-card-left">
                       <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div>
                       <div class="pdf-info"><span class="pdf-title">Minutes of Meeting (Dt. 19 &amp; 26 June
                           2021)</span>                      </div>
@@ -276,7 +276,7 @@ $sidebarSection = 'about';
                 <div class="col">
                   <a class="pdf-card h-100" href="assets/images/pdf/E%26TC_BoS_meeting_MoM-1-5.pdf" rel="noopener"
                     target="_blank">
-                    <div class="pdf-card h-100-left">
+                    <div class="pdf-card-left">
                       <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div>
                       <div class="pdf-info"><span class="pdf-title">Minutes of Meeting (Dt. 5 Jan 2021)</span></div>
                     </div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true"

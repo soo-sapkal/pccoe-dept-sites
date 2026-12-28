@@ -345,9 +345,14 @@ function initHeroSlider() {
 
   const dots = dotsContainer ? dotsContainer.querySelectorAll('.indicator-dot') : [];
 
+  const slideCaptionText = document.getElementById('slideCaptionText');
+
   function updateSlideUI() {
     slides.forEach((s, i) => s.classList.toggle('active', i === currentSlide));
     dots.forEach((d, i) => d.classList.toggle('active', i === currentSlide));
+    if (slideCaptionText && slides[currentSlide]?.dataset.caption) {
+      slideCaptionText.textContent = slides[currentSlide].dataset.caption;
+    }
   }
 
   function goToSlide(index) {

@@ -30,7 +30,7 @@ $sidebarSection  = 'phd';
 <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1">
   <div class="col">
               <a aria-label="Open PDF: Academic Calendar of Course Work" class="pdf-card h-100 pdf-download-card pdf-compact-card" href="assets/pdf/Academic_calendar_coursework.pdf" rel="noopener noreferrer" target="_blank">
-    <div class="pdf-card h-100-left">
+    <div class="pdf-card-left">
       <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div>
       <div class="pdf-info">
         <span class="pdf-title">Academic Calendar of Course Work</span>
@@ -41,7 +41,7 @@ $sidebarSection  = 'phd';
             </div>
   <div class="col">
               <a aria-label="Open PDF: Lecture Plan for Research Course work" class="pdf-card h-100 pdf-download-card pdf-compact-card" href="assets/pdf/Lecture%20plan%20RM.pdf" rel="noopener noreferrer" target="_blank">
-    <div class="pdf-card h-100-left">
+    <div class="pdf-card-left">
       <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div>
       <div class="pdf-info">
         <span class="pdf-title">Lecture Plan for Research Course work</span>

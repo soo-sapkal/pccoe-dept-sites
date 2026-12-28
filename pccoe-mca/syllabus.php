@@ -44,7 +44,7 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
             <div class="tab-pane fade show active" id="syl-2026-2028" role="tabpanel"><div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1">
             <div class="col">
               <a class="pdf-card h-100" href="assets/pdf/syllabus/FYMCA_Syllabus_2026-2027-%28Regulations-2026%29.pdf" target="_blank" rel="noopener noreferrer">
-              <div class="pdf-card h-100-left">
+              <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">FYMCA Syllabus 2026-2027 (Regulations 2026)</span>
@@ -55,7 +55,7 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
             </div></div></div><div class="tab-pane fade" id="syl-2025-2027" role="tabpanel"><div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1">
             <div class="col">
               <a class="pdf-card h-100" href="assets/pdf/syllabus/FYMCA%20Syllabus%20%28V1.0%29%20for%202024-2025%20%28Cycle-3%202024-2025%20Pattern%29.pdf" target="_blank" rel="noopener noreferrer">
-              <div class="pdf-card h-100-left">
+              <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">FYMCA Syllabus 2025-2026 (Regulations 2024, Version 1.0)</span>
@@ -67,7 +67,7 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
 
             <div class="col">
               <a class="pdf-card h-100" href="assets/pdf/syllabus/SYMCA_Syllabus_2026-2027_%28Regulations-2024%29.pdf" target="_blank" rel="noopener noreferrer">
-              <div class="pdf-card h-100-left">
+              <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">SYMCA Syllabus 2026-2027 (Regulations 2024)</span>
@@ -78,7 +78,7 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
             </div></div></div><div class="tab-pane fade" id="syl-2024-2026" role="tabpanel"><div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1">
             <div class="col">
               <a class="pdf-card h-100" href="assets/pdf/syllabus/FYMCA%20Syllabus%202024-2025%20%28Cycle-3%202024-2025%20Pattern%29.pdf" target="_blank" rel="noopener noreferrer">
-              <div class="pdf-card h-100-left">
+              <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">FYMCA Syllabus 2024-2025 (Regulations 2024)</span>
@@ -90,7 +90,7 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
 
             <div class="col">
               <a class="pdf-card h-100" href="assets/pdf/syllabus/SYMCA%20Syllabus%20for%202025-2026%20%28Cycle-3%20Regulation%202024%20Batch24-26%29.pdf" target="_blank" rel="noopener noreferrer">
-              <div class="pdf-card h-100-left">
+              <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">SYMCA Syllabus 2025-2026 (Regulations 2024)</span>
@@ -101,7 +101,7 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
             </div></div></div><div class="tab-pane fade" id="syl-2023-2025" role="tabpanel"><div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1">
             <div class="col">
               <a class="pdf-card h-100" href="assets/pdf/syllabus/FYMCA%20Syllabus%202023-2024%20%28Cycle-2%202023-2024%20Pattern%29.pdf" target="_blank" rel="noopener noreferrer">
-              <div class="pdf-card h-100-left">
+              <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">FYMCA Syllabus 2023-2024</span>
@@ -113,7 +113,7 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
 
             <div class="col">
               <a class="pdf-card h-100" href="assets/pdf/syllabus/SYMCA%20Syllabus%202024-2025%20%28Cycle-2%202023-2024%20Pattern%29.pdf" target="_blank" rel="noopener noreferrer">
-              <div class="pdf-card h-100-left">
+              <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">SYMCA Syllabus 2024-2025</span>
@@ -124,7 +124,7 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
             </div></div></div><div class="tab-pane fade" id="syl-2022-2024" role="tabpanel"><div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1">
             <div class="col">
               <a class="pdf-card h-100" href="assets/pdf/syllabus/FYMCA%20Syllabus%202022-2023.pdf" target="_blank" rel="noopener noreferrer">
-              <div class="pdf-card h-100-left">
+              <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">FYMCA Syllabus 2022-2023</span>
@@ -136,7 +136,7 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
 
             <div class="col">
               <a class="pdf-card h-100" href="assets/pdf/syllabus/SYMCA%20Syllabus%202023-2024.pdf" target="_blank" rel="noopener noreferrer">
-              <div class="pdf-card h-100-left">
+              <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">SYMCA Syllabus 2023-2024</span>
@@ -147,7 +147,7 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
             </div></div></div><div class="tab-pane fade" id="syl-2021-2023" role="tabpanel"><div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1">
             <div class="col">
               <a class="pdf-card h-100" href="assets/pdf/syllabus/FYMCA%20Syllabus%202021-2022.pdf" target="_blank" rel="noopener noreferrer">
-              <div class="pdf-card h-100-left">
+              <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">FYMCA Syllabus 2021-2022</span>
@@ -159,7 +159,7 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
 
             <div class="col">
               <a class="pdf-card h-100" href="assets/pdf/syllabus/SYMCA%20Syllabus%202022-2023.pdf" target="_blank" rel="noopener noreferrer">
-              <div class="pdf-card h-100-left">
+              <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">SYMCA Syllabus 2022-2023</span>
@@ -170,7 +170,7 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
             </div></div></div><div class="tab-pane fade" id="syl-2020-2022" role="tabpanel"><div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1">
             <div class="col">
               <a class="pdf-card h-100" href="assets/pdf/syllabus/FYMCA%20Syllabus%202020-2021.pdf" target="_blank" rel="noopener noreferrer">
-              <div class="pdf-card h-100-left">
+              <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">FYMCA Syllabus 2020-2021</span>
@@ -181,13 +181,6 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
             </div></div></div>
           </div>
 
-          <h3 class="h6 fw-bold text-uppercase mt-4 mb-3 text-navy-dark">All Batches Quick Index</h3>
-          <div class="bos-table-wrap">
-            <table class="bos-table">
-              <thead><tr><th>Batch</th><th>Document Title</th><th class="text-end">Download</th></tr></thead>
-              <tbody><tr><td><span class="mca-year-badge">Batch 2026-2028</span></td><td>FYMCA Syllabus 2026-2027 (Regulations 2026)</td><td class="text-end"><a href="assets/pdf/syllabus/FYMCA_Syllabus_2026-2027-%28Regulations-2026%29.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-danger"><i class="fa-solid fa-file-pdf"></i> View PDF</a></td></tr><tr><td><span class="mca-year-badge">Batch 2025-2027</span></td><td>FYMCA Syllabus 2025-2026 (Regulations 2024, Version 1.0)</td><td class="text-end"><a href="assets/pdf/syllabus/FYMCA%20Syllabus%20%28V1.0%29%20for%202024-2025%20%28Cycle-3%202024-2025%20Pattern%29.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-danger"><i class="fa-solid fa-file-pdf"></i> View PDF</a></td></tr><tr><td><span class="mca-year-badge">Batch 2025-2027</span></td><td>SYMCA Syllabus 2026-2027 (Regulations 2024)</td><td class="text-end"><a href="assets/pdf/syllabus/SYMCA_Syllabus_2026-2027_%28Regulations-2024%29.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-danger"><i class="fa-solid fa-file-pdf"></i> View PDF</a></td></tr><tr><td><span class="mca-year-badge">Batch 2024-2026</span></td><td>FYMCA Syllabus 2024-2025 (Regulations 2024)</td><td class="text-end"><a href="assets/pdf/syllabus/FYMCA%20Syllabus%202024-2025%20%28Cycle-3%202024-2025%20Pattern%29.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-danger"><i class="fa-solid fa-file-pdf"></i> View PDF</a></td></tr><tr><td><span class="mca-year-badge">Batch 2024-2026</span></td><td>SYMCA Syllabus 2025-2026 (Regulations 2024)</td><td class="text-end"><a href="assets/pdf/syllabus/SYMCA%20Syllabus%20for%202025-2026%20%28Cycle-3%20Regulation%202024%20Batch24-26%29.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-danger"><i class="fa-solid fa-file-pdf"></i> View PDF</a></td></tr><tr><td><span class="mca-year-badge">Batch 2023-2025</span></td><td>FYMCA Syllabus 2023-2024</td><td class="text-end"><a href="assets/pdf/syllabus/FYMCA%20Syllabus%202023-2024%20%28Cycle-2%202023-2024%20Pattern%29.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-danger"><i class="fa-solid fa-file-pdf"></i> View PDF</a></td></tr><tr><td><span class="mca-year-badge">Batch 2023-2025</span></td><td>SYMCA Syllabus 2024-2025</td><td class="text-end"><a href="assets/pdf/syllabus/SYMCA%20Syllabus%202024-2025%20%28Cycle-2%202023-2024%20Pattern%29.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-danger"><i class="fa-solid fa-file-pdf"></i> View PDF</a></td></tr><tr><td><span class="mca-year-badge">Batch 2022-2024</span></td><td>FYMCA Syllabus 2022-2023</td><td class="text-end"><a href="assets/pdf/syllabus/FYMCA%20Syllabus%202022-2023.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-danger"><i class="fa-solid fa-file-pdf"></i> View PDF</a></td></tr><tr><td><span class="mca-year-badge">Batch 2022-2024</span></td><td>SYMCA Syllabus 2023-2024</td><td class="text-end"><a href="assets/pdf/syllabus/SYMCA%20Syllabus%202023-2024.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-danger"><i class="fa-solid fa-file-pdf"></i> View PDF</a></td></tr><tr><td><span class="mca-year-badge">Batch 2021-2023</span></td><td>FYMCA Syllabus 2021-2022</td><td class="text-end"><a href="assets/pdf/syllabus/FYMCA%20Syllabus%202021-2022.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-danger"><i class="fa-solid fa-file-pdf"></i> View PDF</a></td></tr><tr><td><span class="mca-year-badge">Batch 2021-2023</span></td><td>SYMCA Syllabus 2022-2023</td><td class="text-end"><a href="assets/pdf/syllabus/SYMCA%20Syllabus%202022-2023.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-danger"><i class="fa-solid fa-file-pdf"></i> View PDF</a></td></tr><tr><td><span class="mca-year-badge">Batch 2020-2022</span></td><td>FYMCA Syllabus 2020-2021</td><td class="text-end"><a href="assets/pdf/syllabus/FYMCA%20Syllabus%202020-2021.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-danger"><i class="fa-solid fa-file-pdf"></i> View PDF</a></td></tr></tbody>
-            </table>
-          </div>
           <!-- Preserved Commented Syllabus Links from source syllabus:
           - https://mca.pccoepune.com/assets/pdf/academics-download/FYMCA-Autonomy%20Structure%202022-2023.pdf
           - https://mca.pccoepune.com/assets/pdf/academics-download/FYMCA-Autonomy%20Structure%202023-2024.pdf

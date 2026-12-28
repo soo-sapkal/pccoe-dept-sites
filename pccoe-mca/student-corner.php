@@ -43,7 +43,7 @@ $ogUrl = 'https://mca.pccoepune.com/student-corner.php';
           <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1">
             <div class="col">
               <a class="pdf-card h-100" href="assets/pdf/timetables/TIME%20TABLE_2021-2022%28Term-I%29Final.pdf" target="_blank" rel="noopener noreferrer">
-              <div class="pdf-card h-100-left">
+              <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-regular fa-clock"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">Master Time Table</span>
@@ -56,7 +56,7 @@ $ogUrl = 'https://mca.pccoepune.com/student-corner.php';
 
             <div class="col">
               <a class="pdf-card h-100" href="assets/pdf/timetables/ACAD-R-13%28CLASS%20TIME%20TABLE%20MCA-II%29.pdf" target="_blank" rel="noopener noreferrer">
-              <div class="pdf-card h-100-left">
+              <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-regular fa-clock"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">Class Time Table MCA-II</span>
@@ -69,7 +69,7 @@ $ogUrl = 'https://mca.pccoepune.com/student-corner.php';
 
             <div class="col">
               <a class="pdf-card h-100" href="assets/pdf/timetables/ACAD-R-13%28CLASS%20TIME%20TABLE%20MCA-III%29.pdf" target="_blank" rel="noopener noreferrer">
-              <div class="pdf-card h-100-left">
+              <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-regular fa-clock"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">Class Time Table MCA-III</span>
@@ -91,7 +91,7 @@ $ogUrl = 'https://mca.pccoepune.com/student-corner.php';
           <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1">
             <div class="col">
               <a class="pdf-card h-100" href="assets/pdf/academics-download/Academic%20calendar%20F.Y.B.Tech%2CF.Y.M.Tech%20and%20FY%20MCA%20%28Academic%20Year%202023-24%29.pdf" target="_blank" rel="noopener noreferrer">
-              <div class="pdf-card h-100-left">
+              <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-regular fa-calendar-check"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">Calendar Year 2023-24</span>
@@ -117,7 +117,7 @@ $ogUrl = 'https://mca.pccoepune.com/student-corner.php';
           <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1">
             <div class="col">
               <a class="pdf-card h-100" href="assets/pdf/mini-project/2021-2022%20Sem%20I%20SYMCA%20Mini%20Project%20Guide%20Allocation.pdf" target="_blank" rel="noopener noreferrer">
-              <div class="pdf-card h-100-left">
+              <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-diagram-project"></i></div>
                 <div class="pdf-info">
                   <span class="pdf-title">Second Year Project Guide Allocation</span>
