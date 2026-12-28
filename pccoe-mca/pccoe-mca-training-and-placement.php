@@ -33,194 +33,6 @@ $ogUrl = 'https://mca.pccoepune.com/pccoe-mca-training-and-placement.php';
     <div class="row g-4">
       <article id="article-start" tabindex="-1" class="col-12 page-article">
 
-          <!-- Industry Institute Interaction & TPO Profile -->
-          <section class="content-card" id="iii-tpo">
-            <div class="content-card-header">
-              <h2 class="content-card-title"><i class="fa-solid fa-handshake"></i> Industry Institute Interaction</h2>
-            </div>
-            <div class="row g-4 align-items-start">
-              <div class="col-md-4 text-center">
-                <div class="p-3 rounded-3 border bg-light h-100">
-                  <div class="small fw-bold text-uppercase mb-2 text-primary">Training And Placement Officer</div>
-                  <div class="img-zoomable" data-lightbox-src="assets/images/faculty-rajkamal-c-sangole.webp" data-lightbox-caption="Prof. Rajkamal Sangole — Training &amp; Placement Officer, PCCOE MCA">
-                    <img src="assets/images/faculty-rajkamal-c-sangole.webp" alt="Prof. Rajkamal Sangole" class="img-fluid rounded-3 shadow-sm mx-auto mb-3" style="max-height: 230px; object-fit: cover; object-position: center top;">
-                  </div>
-                  <h3 class="h5 fw-bold mb-1 text-navy-dark">Prof. Rajkamal Sangole</h3>
-                  <p class="small text-muted mb-3"><i class="fa-solid fa-envelope me-1"></i> <a href="mailto:rajkamal.sangole@pccoepune.org">rajkamal.sangole@pccoepune.org</a></p>
-                  <a href="https://rajkamalsangole.weebly.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm rounded-pill px-3">
-                    <i class="fa-solid fa-globe me-1"></i> Faculty Website
-                  </a>
-                </div>
-              </div>
-              <div class="col-md-8 profile-message">
-                <p class="mb-0 text-justify">The Training and Placement Cell plays a vital role and is committed to provide all possible assistance to its post-graduates students in their efforts to find employment. The benefits of this assistance would be reflected in the preparation of PCCOE students to secure lucrative and esteemed positions in all fields. Facilities made available to the students: Arranging Campus Interviews of various organizations for final year students for their recruitments. Co-ordination for Industrial visits arranged by departments. Co-ordinations for arranging Technical Seminars, Arranging Mock Interviews, Written Test &amp; Group Discussion for the final year students.</p>
-              </div>
-            </div>
-          </section>
-
-          <!-- Placement Statistics KPIs + Chart -->
-          <section class="content-card" id="placement-stats">
-            <div class="content-card-header">
-              <h2 class="content-card-title"><i class="fa-solid fa-chart-column"></i> Placement Statistics &amp; Outcomes</h2>
-            </div>
-            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3 mb-4">
-              <div class="col">
-                <div class="mca-overview-card">
-                  <div class="mca-overview-icon"><i class="fa-solid fa-chart-line"></i></div>
-                  <div>
-                    <div class="mca-overview-label">5-Year Average Placement</div>
-                    <div class="mca-overview-value fs-4">90.57%</div>
-                    <div class="small text-muted">Average Placement in Last Five Years (%)</div>
-                  </div>
-                </div>
-              </div>
-              <div class="col">
-                <div class="mca-overview-card overview-gold">
-                  <div class="mca-overview-icon"><i class="fa-solid fa-building"></i></div>
-                  <div>
-                    <div class="mca-overview-label">Annual Recruiter Visits</div>
-                    <div class="mca-overview-value fs-4">50+</div>
-                    <div class="small text-muted">Minimum no. of Companies Visit the Campus Every Year for Placement (50)</div>
-                  </div>
-                </div>
-              </div>
-              <div class="col">
-                <div class="mca-overview-card overview-cyan">
-                  <div class="mca-overview-icon"><i class="fa-solid fa-calendar-check"></i></div>
-                  <div>
-                    <div class="mca-overview-label">Placement Activities</div>
-                    <div class="mca-overview-value fs-4">20+</div>
-                    <div class="small text-muted">No. of Placement Activities</div>
-                  </div>
-                </div>
-              </div>
-              <div class="col">
-                <div class="mca-overview-card overview-gold">
-                  <div class="mca-overview-icon"><i class="fa-solid fa-indian-rupee-sign"></i></div>
-                  <div>
-                    <div class="mca-overview-label">Average Compensation</div>
-                    <div class="mca-overview-value fs-4">5.5 - 6.5 LPA</div>
-                    <div class="small text-muted">Average Salary In LPA</div>
-                  </div>
-                </div>
-              </div>
-              <div class="col">
-                <div class="mca-overview-card">
-                  <div class="mca-overview-icon"><i class="fa-solid fa-briefcase"></i></div>
-                  <div>
-                    <div class="mca-overview-label">Off-Campus Drives</div>
-                    <div class="mca-overview-value fs-4">20</div>
-                    <div class="small text-muted">No. of Off-Campus Drives</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="text-center p-3 bg-light rounded border img-zoomable" data-lightbox-src="assets/images/placement-statistics.webp" data-lightbox-caption="PCCOE MCA Five-Year Placement Statistics Summary">
-              <img src="assets/images/placement-statistics.webp" alt="PCCOE MCA Placement Statistics Chart" class="img-fluid rounded shadow-sm" style="max-height: 460px;">
-              <p class="small text-muted mt-2 mb-0"><i class="fa-solid fa-magnifying-glass-plus me-1"></i> Click infographic to enlarge placement statistics chart.</p>
-            </div>
-          </section>
-
-          <!-- Placement Selection Highlights (Important Notices) -->
-          <section class="content-card" id="placement-notices">
-            <div class="content-card-header">
-              <h2 class="content-card-title"><i class="fa-solid fa-bullhorn"></i> Important Notices &amp; Recent Selections</h2>
-            </div>
-            <p class="small text-muted mb-3">Verified student placement selections across Workday, Seclore, Evaao, Integrichain, Firstcry, TCS, Capgemini &amp; more.</p>
-            <div class="important-links-feed" id="placementNoticesFeed" style="max-height: 420px; overflow-y: auto;">
-              
-                  <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
-                    <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch students Mohit Maurya , Latisha Jadhav , Nikita Lokhande for their selection with 20 LPA package at Workday.</span>
-                  </div>
-                  <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
-                    <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch student Utkarsh Rajput for their selection with 10 LPA package at Evaao..</span>
-                  </div>
-                  <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
-                    <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch student Nikhil Jha for their selection with 9 LPA package at Firstcry..</span>
-                  </div>
-                  <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
-                    <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch students Vishal Patole , Lochan Narkhede , Aditya Bhosale , Moorfad Maruf for their selection with 7.2 LPA package at Owens & Minor..</span>
-                  </div>
-                  <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
-                    <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch students Dhanashri Godge , Abhishek Dadhel , Jayraj Choudhari for their selection with 7.5 LPA package at Quorum..</span>
-                  </div>
-                  <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
-                    <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch student Aditya Bhosale for their selection with 5.75 LPA package at Capgemini..</span>
-                  </div>
-                  <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
-                    <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch students Sairaj Yadav, Gitanjali Yadav, Tanya Sharma, Vaibhav Mahale, Arif Jamadar for their selection with 5.5 LPA package at Value DX..</span>
-                  </div>
-                  <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
-                    <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch students Disha Mishra, Lalit Chaudhari, Jagan Sakharkar for their selection with 5 LPA package at Agnotic..</span>
-                  </div>
-                  <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
-                    <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch student Aditya Raje for their selection with 5 LPA package at Spaulding Ridge..</span>
-                  </div>
-                  <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
-                    <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch student Sakshi Mishra for their selection with 4.3 LPA package at WebTech Developers..</span>
-                  </div>
-                  <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
-                    <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch students Gitanjali Yadav, Sayammi Doshi, Bhavesh Narkhede for their selection with 4.2 LPA package at WNS..</span>
-                  </div>
-                  <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
-                    <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch students Lochan Narkhede, Rahul Gupta, Om Ghare, Vishal Patole for their selection with 4.25 LPA package at Capgemini..</span>
-                  </div>
-                  <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
-                    <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch students Gitanjali Yadav, Palak Thakare, Tanya Sharma, for their selection with 3.6 LPA package at Infosys..</span>
-                  </div>
-                  <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
-                    <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch student Saurav Patil for their selection with 2.18 LPA package at Aloha Technology..</span>
-                  </div>
-                  <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
-                    <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch student, Rohit Kumar and Aniket Wakte for their selection in Bluepineapple</span>
-                  </div>
-                  <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
-                    <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch student, Deepak More, Pawan Talekar and Santanu Deshpande for their selection in Synoptek</span>
-                  </div>
-                  <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-primary-subtle text-primary rounded-pill flex-shrink-0 mt-1">2025 Batch</span>
-                    <span class="small text-dark">Heartiest Congratulations to 3 PCET MCA 2025 batch students for their selection with 11 LPA package at Workday.</span>
-                  </div>
-                  <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-primary-subtle text-primary rounded-pill flex-shrink-0 mt-1">2025 Batch</span>
-                    <span class="small text-dark">Heartiest Congratulations to 13 PCET MCA 2025 batch students for their selection with 7.5 LPA package.</span>
-                  </div>
-                  <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-info-subtle text-info rounded-pill flex-shrink-0 mt-1">2024 Batch</span>
-                    <span class="small text-dark">Heartiest Congratulations to 2 PCET MCA 2024 batch students for their selection in TCS [7 LPA].</span>
-                  </div>
-                  <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-info-subtle text-info rounded-pill flex-shrink-0 mt-1">2024 Batch</span>
-                    <span class="small text-dark">Heartiest Congratulations to 6 PCET MCA 2024 batch students for their selection in TCS [3.36 LPA].</span>
-                  </div>
-                  <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-info-subtle text-info rounded-pill flex-shrink-0 mt-1">2024 Batch</span>
-                    <span class="small text-dark">Heartiest Congratulations to PCET MCA 2024 batch student, Atharva Gharbude for his selection in Seclore [12 LPA].</span>
-                  </div>
-                  <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-secondary-subtle text-secondary rounded-pill flex-shrink-0 mt-1">2023 Batch</span>
-                    <span class="small text-dark">Heartiest Congratulations to PCET MCA 2023 batch student, Harsh Upreti for his selection in Integrichain [9.75 LPA].</span>
-                  </div>
-            </div>
-            <div id="placementNoticesEmpty" class="alert alert-warning small mt-2 mb-0" style="display: none;">No placement notices match your filter.</div>
-          </section>
-
           <!-- T&P Activities Gallery Carousel -->
           <section class="content-card" id="tnp-activities">
             <div class="content-card-header">
@@ -342,6 +154,130 @@ $ogUrl = 'https://mca.pccoepune.com/pccoe-mca-training-and-placement.php';
             <p class="small text-muted mt-2 mb-0"><i class="fa-solid fa-images me-1"></i> Showing 20 T&amp;P Cell training &amp; drive glimpses. Click any photo to enlarge.</p>
           </section>
 
+          <!-- Industry Institute Interaction & TPO Profile -->
+          <section class="content-card" id="iii-tpo">
+            <div class="content-card-header">
+              <h2 class="content-card-title"><i class="fa-solid fa-handshake"></i> Industry Institute Interaction</h2>
+            </div>
+            <div class="row g-4 align-items-start">
+              <div class="col-md-4 text-center">
+                <div class="p-3 rounded-3 border bg-light h-100">
+                  <div class="small fw-bold text-uppercase mb-2 text-primary">Training And Placement Officer</div>
+                  <div class="img-zoomable" data-lightbox-src="assets/images/faculty-rajkamal-c-sangole.webp" data-lightbox-caption="Prof. Rajkamal Sangole — Training &amp; Placement Officer, PCCOE MCA">
+                    <img src="assets/images/faculty-rajkamal-c-sangole.webp" alt="Prof. Rajkamal Sangole" class="img-fluid rounded-3 shadow-sm mx-auto mb-3" style="max-height: 230px; object-fit: cover; object-position: center top;">
+                  </div>
+                  <h3 class="h5 fw-bold mb-1 text-navy-dark">Prof. Rajkamal Sangole</h3>
+                  <p class="small text-muted mb-3"><i class="fa-solid fa-envelope me-1"></i> <a href="mailto:rajkamal.sangole@pccoepune.org">rajkamal.sangole@pccoepune.org</a></p>
+                  <a href="https://rajkamalsangole.weebly.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm rounded-pill px-3">
+                    <i class="fa-solid fa-globe me-1"></i> Faculty Website
+                  </a>
+                </div>
+              </div>
+              <div class="col-md-8 profile-message">
+                <p class="mb-0 text-justify">The Training and Placement Cell plays a vital role and is committed to provide all possible assistance to its post-graduates students in their efforts to find employment. The benefits of this assistance would be reflected in the preparation of PCCOE students to secure lucrative and esteemed positions in all fields. Facilities made available to the students: Arranging Campus Interviews of various organizations for final year students for their recruitments. Co-ordination for Industrial visits arranged by departments. Co-ordinations for arranging Technical Seminars, Arranging Mock Interviews, Written Test &amp; Group Discussion for the final year students.</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Placement Selection Highlights (Important Notices) -->
+          <section class="content-card" id="placement-notices">
+            <div class="content-card-header">
+              <h2 class="content-card-title"><i class="fa-solid fa-bullhorn"></i> Important Notices &amp; Recent Selections</h2>
+            </div>
+            <p class="small text-muted mb-3">Verified student placement selections across Workday, Seclore, Evaao, Integrichain, Firstcry, TCS, Capgemini &amp; more.</p>
+            <div class="important-links-feed" id="placementNoticesFeed" style="max-height: 420px; overflow-y: auto;">
+              
+                  <div class="important-link-item justify-content-start align-items-start gap-2">
+                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
+                    <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch students Mohit Maurya , Latisha Jadhav , Nikita Lokhande for their selection with 20 LPA package at Workday.</span>
+                  </div>
+                  <div class="important-link-item justify-content-start align-items-start gap-2">
+                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
+                    <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch student Utkarsh Rajput for their selection with 10 LPA package at Evaao..</span>
+                  </div>
+                  <div class="important-link-item justify-content-start align-items-start gap-2">
+                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
+                    <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch student Nikhil Jha for their selection with 9 LPA package at Firstcry..</span>
+                  </div>
+                  <div class="important-link-item justify-content-start align-items-start gap-2">
+                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
+                    <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch students Vishal Patole , Lochan Narkhede , Aditya Bhosale , Moorfad Maruf for their selection with 7.2 LPA package at Owens & Minor..</span>
+                  </div>
+                  <div class="important-link-item justify-content-start align-items-start gap-2">
+                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
+                    <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch students Dhanashri Godge , Abhishek Dadhel , Jayraj Choudhari for their selection with 7.5 LPA package at Quorum..</span>
+                  </div>
+                  <div class="important-link-item justify-content-start align-items-start gap-2">
+                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
+                    <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch student Aditya Bhosale for their selection with 5.75 LPA package at Capgemini..</span>
+                  </div>
+                  <div class="important-link-item justify-content-start align-items-start gap-2">
+                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
+                    <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch students Sairaj Yadav, Gitanjali Yadav, Tanya Sharma, Vaibhav Mahale, Arif Jamadar for their selection with 5.5 LPA package at Value DX..</span>
+                  </div>
+                  <div class="important-link-item justify-content-start align-items-start gap-2">
+                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
+                    <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch students Disha Mishra, Lalit Chaudhari, Jagan Sakharkar for their selection with 5 LPA package at Agnotic..</span>
+                  </div>
+                  <div class="important-link-item justify-content-start align-items-start gap-2">
+                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
+                    <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch student Aditya Raje for their selection with 5 LPA package at Spaulding Ridge..</span>
+                  </div>
+                  <div class="important-link-item justify-content-start align-items-start gap-2">
+                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
+                    <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch student Sakshi Mishra for their selection with 4.3 LPA package at WebTech Developers..</span>
+                  </div>
+                  <div class="important-link-item justify-content-start align-items-start gap-2">
+                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
+                    <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch students Gitanjali Yadav, Sayammi Doshi, Bhavesh Narkhede for their selection with 4.2 LPA package at WNS..</span>
+                  </div>
+                  <div class="important-link-item justify-content-start align-items-start gap-2">
+                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
+                    <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch students Lochan Narkhede, Rahul Gupta, Om Ghare, Vishal Patole for their selection with 4.25 LPA package at Capgemini..</span>
+                  </div>
+                  <div class="important-link-item justify-content-start align-items-start gap-2">
+                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
+                    <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch students Gitanjali Yadav, Palak Thakare, Tanya Sharma, for their selection with 3.6 LPA package at Infosys..</span>
+                  </div>
+                  <div class="important-link-item justify-content-start align-items-start gap-2">
+                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
+                    <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch student Saurav Patil for their selection with 2.18 LPA package at Aloha Technology..</span>
+                  </div>
+                  <div class="important-link-item justify-content-start align-items-start gap-2">
+                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
+                    <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch student, Rohit Kumar and Aniket Wakte for their selection in Bluepineapple</span>
+                  </div>
+                  <div class="important-link-item justify-content-start align-items-start gap-2">
+                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
+                    <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch student, Deepak More, Pawan Talekar and Santanu Deshpande for their selection in Synoptek</span>
+                  </div>
+                  <div class="important-link-item justify-content-start align-items-start gap-2">
+                    <span class="badge bg-primary-subtle text-primary rounded-pill flex-shrink-0 mt-1">2025 Batch</span>
+                    <span class="small text-dark">Heartiest Congratulations to 3 PCET MCA 2025 batch students for their selection with 11 LPA package at Workday.</span>
+                  </div>
+                  <div class="important-link-item justify-content-start align-items-start gap-2">
+                    <span class="badge bg-primary-subtle text-primary rounded-pill flex-shrink-0 mt-1">2025 Batch</span>
+                    <span class="small text-dark">Heartiest Congratulations to 13 PCET MCA 2025 batch students for their selection with 7.5 LPA package.</span>
+                  </div>
+                  <div class="important-link-item justify-content-start align-items-start gap-2">
+                    <span class="badge bg-info-subtle text-info rounded-pill flex-shrink-0 mt-1">2024 Batch</span>
+                    <span class="small text-dark">Heartiest Congratulations to 2 PCET MCA 2024 batch students for their selection in TCS [7 LPA].</span>
+                  </div>
+                  <div class="important-link-item justify-content-start align-items-start gap-2">
+                    <span class="badge bg-info-subtle text-info rounded-pill flex-shrink-0 mt-1">2024 Batch</span>
+                    <span class="small text-dark">Heartiest Congratulations to 6 PCET MCA 2024 batch students for their selection in TCS [3.36 LPA].</span>
+                  </div>
+                  <div class="important-link-item justify-content-start align-items-start gap-2">
+                    <span class="badge bg-info-subtle text-info rounded-pill flex-shrink-0 mt-1">2024 Batch</span>
+                    <span class="small text-dark">Heartiest Congratulations to PCET MCA 2024 batch student, Atharva Gharbude for his selection in Seclore [12 LPA].</span>
+                  </div>
+                  <div class="important-link-item justify-content-start align-items-start gap-2">
+                    <span class="badge bg-secondary-subtle text-secondary rounded-pill flex-shrink-0 mt-1">2023 Batch</span>
+                    <span class="small text-dark">Heartiest Congratulations to PCET MCA 2023 batch student, Harsh Upreti for his selection in Integrichain [9.75 LPA].</span>
+                  </div>
+            </div>
+          </section>
+
           <!-- Meet Our Student Placement Team -->
           <section class="content-card" id="tnp-team">
             <div class="content-card-header">
@@ -453,6 +389,69 @@ $ogUrl = 'https://mca.pccoepune.com/pccoe-mca-training-and-placement.php';
                       </div>
                     </div>
                   </div>
+            </div>
+          </section>
+
+          <!-- Placement Statistics KPIs + Chart -->
+          <section class="content-card" id="placement-stats">
+            <div class="content-card-header">
+              <h2 class="content-card-title"><i class="fa-solid fa-chart-column"></i> Placement Statistics &amp; Outcomes</h2>
+            </div>
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3 mb-4">
+              <div class="col">
+                <div class="mca-overview-card">
+                  <div class="mca-overview-icon"><i class="fa-solid fa-chart-line"></i></div>
+                  <div>
+                    <div class="mca-overview-label">5-Year Average Placement</div>
+                    <div class="mca-overview-value fs-4">90.57%</div>
+                    <div class="small text-muted">Average Placement in Last Five Years (%)</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="mca-overview-card overview-gold">
+                  <div class="mca-overview-icon"><i class="fa-solid fa-building"></i></div>
+                  <div>
+                    <div class="mca-overview-label">Annual Recruiter Visits</div>
+                    <div class="mca-overview-value fs-4">50+</div>
+                    <div class="small text-muted">Minimum no. of Companies Visit the Campus Every Year for Placement (50)</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="mca-overview-card overview-cyan">
+                  <div class="mca-overview-icon"><i class="fa-solid fa-calendar-check"></i></div>
+                  <div>
+                    <div class="mca-overview-label">Placement Activities</div>
+                    <div class="mca-overview-value fs-4">20+</div>
+                    <div class="small text-muted">No. of Placement Activities</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="mca-overview-card overview-gold">
+                  <div class="mca-overview-icon"><i class="fa-solid fa-indian-rupee-sign"></i></div>
+                  <div>
+                    <div class="mca-overview-label">Average Compensation</div>
+                    <div class="mca-overview-value fs-4">5.5 - 6.5 LPA</div>
+                    <div class="small text-muted">Average Salary In LPA</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="mca-overview-card">
+                  <div class="mca-overview-icon"><i class="fa-solid fa-briefcase"></i></div>
+                  <div>
+                    <div class="mca-overview-label">Off-Campus Drives</div>
+                    <div class="mca-overview-value fs-4">20</div>
+                    <div class="small text-muted">No. of Off-Campus Drives</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="text-center p-3 bg-light rounded border img-zoomable" data-lightbox-src="assets/images/placement-statistics.webp" data-lightbox-caption="PCCOE MCA Five-Year Placement Statistics Summary">
+              <img src="assets/images/placement-statistics.webp" alt="PCCOE MCA Placement Statistics Chart" class="img-fluid rounded shadow-sm" style="max-height: 460px;">
+              <p class="small text-muted mt-2 mb-0"><i class="fa-solid fa-magnifying-glass-plus me-1"></i> Click infographic to enlarge placement statistics chart.</p>
             </div>
           </section>
 

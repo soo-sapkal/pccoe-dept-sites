@@ -260,7 +260,7 @@ $ogUrl = 'https://mca.pccoepune.com/governance.php';
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
-                  <span class="pdf-title">7th Meeting of Board of Studies</span>
+                  <span class="pdf-title">7th Meeting of Board of Studies (11 May 2024)</span>
                 </div>
               </div>
               <div class="pdf-download-btn" title="Open PDF"><i class="fa-solid fa-arrow-down"></i></div>
@@ -272,7 +272,7 @@ $ogUrl = 'https://mca.pccoepune.com/governance.php';
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
-                  <span class="pdf-title">6th Meeting of Board of Studies</span>
+                  <span class="pdf-title">6th Meeting of Board of Studies (27 May 2023)</span>
                 </div>
               </div>
               <div class="pdf-download-btn" title="Open PDF"><i class="fa-solid fa-arrow-down"></i></div>
@@ -284,7 +284,7 @@ $ogUrl = 'https://mca.pccoepune.com/governance.php';
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
-                  <span class="pdf-title">5th Meeting of Board of Studies</span>
+                  <span class="pdf-title">5th Meeting of Board of Studies (18 Jan 2023)</span>
                 </div>
               </div>
               <div class="pdf-download-btn" title="Open PDF"><i class="fa-solid fa-arrow-down"></i></div>
@@ -296,7 +296,7 @@ $ogUrl = 'https://mca.pccoepune.com/governance.php';
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
-                  <span class="pdf-title">2nd Meeting of Board of Studies</span>
+                  <span class="pdf-title">2nd Meeting of Board of Studies (23 June 2021)</span>
                 </div>
               </div>
               <div class="pdf-download-btn" title="Open PDF"><i class="fa-solid fa-arrow-down"></i></div>
@@ -308,7 +308,7 @@ $ogUrl = 'https://mca.pccoepune.com/governance.php';
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
-                  <span class="pdf-title">1st Meeting of Board of Studies</span>
+                  <span class="pdf-title">1st Meeting of Board of Studies (6 Jan 2021)</span>
                 </div>
               </div>
               <div class="pdf-download-btn" title="Open PDF"><i class="fa-solid fa-arrow-down"></i></div>

@@ -215,9 +215,9 @@ $sidebarSection  = 'about';
 </div>
 </div>
 <div class="col-12 col-xl-6">
-<h3 class="h5 fw-bold mb-2 text-primary">Print Journals &amp; E-Journals</h3>
+<h3 class="h5 fw-bold mb-2 text-primary">Print Journals</h3>
 <div class="bos-table-wrap table-responsive">
-<table class="infra-table"><caption class="visually-hidden">Print Journals &amp; E-Journals (Sr. No., Branch, No. of Journals)</caption>
+<table class="infra-table"><caption class="visually-hidden">Print Journals (Sr. No., Branch, No. of Journals)</caption>
 <thead><tr><th>Sr. No.</th><th>Branch</th><th>No. of Journals</th></tr></thead>
 <tbody>
 <tr><td>1</td><td>E &amp; TC (I Shift)</td><td>13</td></tr>
@@ -229,19 +229,10 @@ $sidebarSection  = 'about';
 </div>
 </div>
 </div>
-<div class="row row-cols-1 row-cols-sm-2 row-cols-xl-4 g-2 mb-4">
-<div class="col"><div class="ejournal-card"><i class="fa-solid fa-database"></i><div><div class="fw-bold small text-primary">IEL / IEEE</div><small class="text-muted ejournal-sublabel">Subscribed E-Journal</small></div></div></div>
-<div class="col"><div class="ejournal-card"><i class="fa-solid fa-book-journal-whills"></i><div><div class="fw-bold small text-primary">ASME</div><small class="text-muted ejournal-sublabel">Subscribed E-Journal</small></div></div></div>
-<div class="col"><div class="ejournal-card"><i class="fa-solid fa-flask"></i><div><div class="fw-bold small text-primary">ELSEVIER (Science Direct)</div><small class="text-muted ejournal-sublabel">Subscribed E-Journal</small></div></div></div>
-<div class="col"><div class="ejournal-card"><i class="fa-solid fa-building-columns"></i><div><div class="fw-bold small text-primary">ASCE</div><small class="text-muted ejournal-sublabel">Subscribed E-Journal</small></div></div></div>
-</div>
 <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
 <h3 class="h5 fw-bold mb-0 text-primary">List of Journals (Indian &amp; International)</h3>
 </div>
-<div class="faculty-search-bar">
-<div class="faculty-search-box"><i aria-hidden="true" class="fa-solid fa-magnifying-glass"></i><input class="faculty-search-input" data-filter-input="#journalsTable tbody tr" placeholder="Filter journals..." type="text"/><button aria-label="Clear search" class="faculty-search-clear" type="button"><i class="fa-solid fa-xmark"></i></button></div>
-</div>
-<div aria-label="Subscribed Print Journals" class="bos-table-wrap journals-scroll-wrap table-responsive" data-expanded="false" id="journalsScrollWrap" role="region" tabindex="0">
+<div aria-label="Subscribed Print Journals" class="bos-table-wrap journals-scroll-wrap table-responsive mb-4" data-expanded="false" id="journalsScrollWrap" role="region" tabindex="0">
 <table class="infra-table" id="journalsTable">
 <thead>
 <tr>
@@ -338,6 +329,13 @@ $sidebarSection  = 'about';
 </tr>
 </tbody>
 </table>
+</div>
+<h3 class="h5 fw-bold mb-2 text-primary">E-Journals</h3>
+<div class="row row-cols-1 row-cols-sm-2 row-cols-xl-4 g-2">
+<div class="col"><div class="ejournal-card"><i class="fa-solid fa-database"></i><div><div class="fw-bold small text-primary">IEL / IEEE</div><small class="text-muted ejournal-sublabel">Subscribed E-Journal</small></div></div></div>
+<div class="col"><div class="ejournal-card"><i class="fa-solid fa-book-journal-whills"></i><div><div class="fw-bold small text-primary">ASME</div><small class="text-muted ejournal-sublabel">Subscribed E-Journal</small></div></div></div>
+<div class="col"><div class="ejournal-card"><i class="fa-solid fa-flask"></i><div><div class="fw-bold small text-primary">ELSEVIER (Science Direct)</div><small class="text-muted ejournal-sublabel">Subscribed E-Journal</small></div></div></div>
+<div class="col"><div class="ejournal-card"><i class="fa-solid fa-building-columns"></i><div><div class="fw-bold small text-primary">ASCE</div><small class="text-muted ejournal-sublabel">Subscribed E-Journal</small></div></div></div>
 </div>
 </section>
 </main>

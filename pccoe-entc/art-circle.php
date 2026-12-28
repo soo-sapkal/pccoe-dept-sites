@@ -23,15 +23,8 @@ $sidebarSection  = 'student';
 <?php include __DIR__ . '/partials/sidebar.php'; ?>
 <main class="page-article" id="main-content" tabindex="-1">
 <section class="content-card">
-<div class="content-card-header"><h2 class="content-card-title"><i class="fa-solid fa-palette"></i> Objective &amp; Functions</h2></div>
-<p class="text-secondary"><strong>Objective:</strong> To promote cultural activities among students and to provide platform to students to showcase their various arts / skills / talents.</p>
-<div class="outcome-items-list">
-<div class="outcome-row"><span class="outcome-code-tag">1</span><div class="outcome-desc-text">To plan, coordinate and control cultural activities of the students.</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">2</span><div class="outcome-desc-text">To guide students to participate in various competitions.</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">3</span><div class="outcome-desc-text">To provide proper guidance to students through experts.</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">4</span><div class="outcome-desc-text">To arrange essential facilities for preparation and practice.</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">5</span><div class="outcome-desc-text">Monitor and maintain discipline during events.</div></div>
-</div>
+<div class="content-card-header"><h2 class="content-card-title"><i class="fa-solid fa-palette"></i> Student's Art Circle: Objective</h2></div>
+<p class="text-secondary mb-0">To promote cultural activities among students and to provide platform to students to showcase their various arts / skills / talents.</p>
 </section>
 <section class="content-card">
 <div class="content-card-header"><h2 class="content-card-title"><i class="fa-solid fa-users"></i> Art Circle Coordinators</h2></div>
@@ -113,6 +106,16 @@ $sidebarSection  = 'student';
 <div class="faculty-designation">S.Y. Student Coordinator</div>
 </article>
 </div></div>
+</section>
+<section class="content-card">
+<div class="content-card-header"><h2 class="content-card-title"><i class="fa-solid fa-list-check"></i> Functions</h2></div>
+<div class="outcome-items-list">
+<div class="outcome-row"><span class="outcome-code-tag">1</span><div class="outcome-desc-text">To plan, coordinate and control cultural activities of the students.</div></div>
+<div class="outcome-row"><span class="outcome-code-tag">2</span><div class="outcome-desc-text">To guide students to participate in various competitions.</div></div>
+<div class="outcome-row"><span class="outcome-code-tag">3</span><div class="outcome-desc-text">To provide proper guidance to students through experts.</div></div>
+<div class="outcome-row"><span class="outcome-code-tag">4</span><div class="outcome-desc-text">To arrange essential facilities for preparation and practice.</div></div>
+<div class="outcome-row"><span class="outcome-code-tag">5</span><div class="outcome-desc-text">Monitor and maintain discipline during events.</div></div>
+</div>
 </section>
 <section class="content-card">
 <div class="content-card-header"><h2 class="content-card-title"><i class="fa-solid fa-masks-theater"></i> Art Circle Events</h2></div>

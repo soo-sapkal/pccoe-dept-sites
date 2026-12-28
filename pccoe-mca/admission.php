@@ -150,7 +150,6 @@ Many graduates begin their career at a junior level but are not in a position to
                 </tbody>
               </table>
             </div>
-            <div id="admissionDocsEmpty" class="alert alert-warning small mb-2" style="display: none;">No documents match your filter.</div>
             <p class="small text-muted mb-0">
               <i class="fa-solid fa-circle-info me-1 text-primary"></i>
               <strong>Note:</strong> Original Certificates other than Leaving / Transfer / Migration Certificates shall be returned after declaration of Results (University Examination) of First Semester exams.
