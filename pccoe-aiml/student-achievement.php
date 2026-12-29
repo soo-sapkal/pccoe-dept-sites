@@ -199,7 +199,7 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
           </figure>
             </div>
         </div>
-        <div class="fdp-meta-box mb-3">
+        <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg mb-3">
           <h5 class="h6 fw-bold">Samiksha Suresh Dhurve - Team Automatons</h5>
           <p class="mb-1"><strong>Competition:</strong> DD Robocon 2024</p>
           <p class="mb-2"><strong>Achievement:</strong> National Runner-Up (All India Rank 2)</p>
@@ -221,7 +221,7 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
           </figure>
             </div>
         </div>
-        <div class="fdp-meta-box mb-3">
+        <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg mb-3">
           <h5 class="h6 fw-bold">Aniruddha Patil - Team Maverick</h5>
           <p class="mb-1"><strong>Competition:</strong> SAE International AeroDesign Challenge West 2024</p>
           <p class="fw-bold mb-1">Achievement:</p>
@@ -235,7 +235,7 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
             <li>Manufacturing three UAVs and carried multiple testings for assembly and payload lifting capacity. Approached various electronic motors and UAV marketplaces for sponsorship and marketing</li>
           </ul>
         </div>
-        <div class="fdp-meta-box mb-4">
+        <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg mb-4">
           <h5 class="h6 fw-bold">Aayush Bodhke - Team Maverick</h5>
           <p class="mb-1"><strong>Competition:</strong> SAE International AeroDesign Challenge West 2024</p>
           <p class="fw-bold mb-1">Achievement:</p>
@@ -261,7 +261,7 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
           </figure>
             </div>
         </div>
-        <div class="fdp-meta-box mb-3">
+        <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg mb-3">
           <h5 class="h6 fw-bold">Parth Singhal - Team Red Baron</h5>
           <p class="mb-1"><strong>Competition:</strong> E-BAJA SAE INDIA 2023</p>
           <p class="fw-bold mb-1">Achievements:</p>
@@ -281,7 +281,7 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
             <li>Secured significant manufacturing sponsorships for the team.</li>
           </ul>
         </div>
-        <div class="fdp-meta-box mb-3">
+        <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg mb-3">
           <h5 class="h6 fw-bold">Sakshi Jambhulkar - Team Red Baron</h5>
           <p class="mb-1"><strong>Competition:</strong> E-BAJA SAE INDIA 2023</p>
           <p class="fw-bold mb-1">Achievements:</p>
@@ -313,7 +313,7 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
           </figure>
             </div>
         </div>
-        <div class="fdp-meta-box mb-3">
+        <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg mb-3">
           <!-- Preserved commented photo placeholder: path_to_sayali_image.jpg -->
           <h5 class="h6 fw-bold">Aparna Hatte - Team Automatons</h5>
           <p class="mb-1"><strong>Competition:</strong> National ABU Robocon 2023 (DD Robocon India 2023)</p>
@@ -326,7 +326,7 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
             <li>Trained a deep learning model for pole detection, aligning with the 2023 Robocon theme.</li>
           </ul>
         </div>
-        <div class="fdp-meta-box mb-3">
+        <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg mb-3">
           <!-- Preserved commented photo placeholder: path_to_sayali_image.jpg -->
           <h5 class="h6 fw-bold">Sayali Jadhav - Team Automatons</h5>
           <p class="mb-1"><strong>Competition:</strong> National ABU Robocon 2023 (DD Robocon India 2023)</p>
@@ -339,7 +339,7 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
             <li>Trained a deep learning model for pole detection, aligning with the 2023 Robocon theme.</li>
           </ul>
         </div>
-        <div class="fdp-meta-box mb-3">
+        <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg mb-3">
           <!-- Preserved commented photo placeholder: path_to_aditya_image.jpg -->
           <h5 class="h6 fw-bold">Aditya Pokharna - Team Automatons</h5>
           <p class="mb-1"><strong>Competition:</strong> National ABU Robocon 2023 (DD Robocon India 2023)</p>
@@ -352,7 +352,7 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
             <li>Building team image: Creating a strong visual identity for Team Automatons through logos, t-shirts, or managing the team's online presence.</li>
           </ul>
         </div>
-        <div class="fdp-meta-box mb-3">
+        <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg mb-3">
           <!-- Preserved commented photo placeholder: path_to_ashirwad_image.jpg -->
           <h5 class="h6 fw-bold">Ashirwad Kankaria - Team Automatons</h5>
           <p class="mb-1"><strong>Competition:</strong> National ABU Robocon 2023 (DD Robocon India 2023)</p>
@@ -376,7 +376,7 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
           </figure>
             </div>
         </div>
-        <div class="fdp-meta-box mb-0">
+        <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg mb-0">
           <h5 class="h6 fw-bold">Shreeraj Patil - Team Maverick</h5>
           <p class="mb-1"><strong>Competition:</strong> SAEISS Aero Design Challenge (ADC) 2022</p>
           <p class="mb-2"><strong>Achievement:</strong> AIR 16, Max Payload Lifted: 7.5 kg</p>

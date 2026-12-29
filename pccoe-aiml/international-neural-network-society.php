@@ -44,7 +44,7 @@ $pageKeywords = 'International Neural Network Society, INNS PCCOE, neural networ
             </h2>
           </div>
 
-          <div class="fdp-meta-box mb-3">
+          <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg mb-3">
             <p class="fw-bold mb-2">Mission and Objective of INNS:</p>
             <ul class="program-features mb-0">
               <li><i class="fa-solid fa-circle-check"></i> Mission: To foster the advancement and application of neural network science and engineering for the benefit of humanity.</li>
@@ -52,7 +52,7 @@ $pageKeywords = 'International Neural Network Society, INNS PCCOE, neural networ
             </ul>
           </div>
 
-          <div class="fdp-meta-box">
+          <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg">
             <p class="fw-bold mb-2">Key Features of INNS:</p>
             <p class="mb-2 text-justify">
               1. Global Collaboration: INNS promotes international networking, partnerships, and knowledge sharing among researchers, practitioners, and enthusiasts in the neural network community.
@@ -110,7 +110,7 @@ $pageKeywords = 'International Neural Network Society, INNS PCCOE, neural networ
             </h2>
           </div>
 
-          <div class="fdp-meta-box mb-3">
+          <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg mb-3">
             <p class="mb-2 text-justify">
               This event will mark the inauguration of INNS at PCCOE, offering an exceptional opportunity for students and faculty to connect with experts in neural networks and AI.
             </p>

@@ -47,7 +47,7 @@ $pageKeywords = 'Industry Co-Teaching, Quantiphi Analytics, Cognizant Credit Pro
           <div class="d-flex flex-column gap-4">
 
             <!-- AY 2025-26 Sem-I -->
-            <div class="fdp-meta-box mb-0">
+            <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg mb-0">
               <span class="aiml-year-badge mb-2">AY 2025-26 Semester-I</span>
               <h3 class="h5 fw-bold mb-2 text-navy-dark">&ldquo;Co-Teaching Program by Quantiphi Analytics Solutions Pvt. Ltd. (AY 2025-26 Semester-I)&rdquo;</h3>
               <p class="fw-semibold mb-2 text-primary">&ldquo;Co-Teaching for Natural Language Processing Course by SME Team of Quantiphi&rdquo;</p>
@@ -64,7 +64,7 @@ $pageKeywords = 'Industry Co-Teaching, Quantiphi Analytics, Cognizant Credit Pro
             </div>
 
             <!-- AY 2024-25 Sem-II -->
-            <div class="fdp-meta-box mb-0">
+            <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg mb-0">
               <span class="aiml-year-badge mb-2">AY 2024-25 Semester-II</span>
               <h3 class="h5 fw-bold mb-2 text-navy-dark">&ldquo;Co-Teaching Program by Quantiphi Analytics Solutions Pvt. Ltd. (AY 2024-25 Semester-II)&rdquo;</h3>
               <p class="fw-semibold mb-2 text-primary">&ldquo;Co-Teaching for Cloud Computing Course by SME Team of Quantiphi&rdquo;</p>
@@ -81,7 +81,7 @@ $pageKeywords = 'Industry Co-Teaching, Quantiphi Analytics, Cognizant Credit Pro
             </div>
 
             <!-- AY 2024-25 Sem-I -->
-            <div class="fdp-meta-box mb-0">
+            <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg mb-0">
               <span class="aiml-year-badge mb-2">AY 2024-25 Semester-I</span>
               <h3 class="h5 fw-bold mb-2 text-navy-dark">&ldquo;Co-Teaching Program by Quantiphi Analytics Solutions Pvt. Ltd. (AY 2024-25 Semester-I)&rdquo;</h3>
               <p class="fw-semibold mb-2 text-primary">&ldquo;Co-Teaching for Generative AI Course by SME Team of Quantiphi&rdquo;</p>
@@ -98,7 +98,7 @@ $pageKeywords = 'Industry Co-Teaching, Quantiphi Analytics, Cognizant Credit Pro
             </div>
 
             <!-- AY 2023-24 Sem-II Combined -->
-            <div class="fdp-meta-box mb-0">
+            <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg mb-0">
               <span class="aiml-year-badge mb-2">AY 2023-24 Semester-II</span>
               <h3 class="h5 fw-bold mb-2 text-navy-dark">&ldquo;Co-Teaching Program by Quantiphi Analytics Solutions Pvt. Ltd. (AY 2023-24 Semester-II)&rdquo;</h3>
               <p class="fw-semibold mb-2 text-primary">&ldquo;Co-Teaching for two courses - Natural Language Processing and Cloud Computing Course by SME Team of Quantiphi&rdquo;</p>

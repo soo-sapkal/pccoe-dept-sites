@@ -43,7 +43,7 @@ $pageKeywords = 'research funding, AICTE grants, BCUD grants, research projects,
           </div>
 
           <div class="d-flex flex-column gap-3">
-            <div class="fdp-meta-box mb-0">
+            <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg mb-0">
               <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
                 <span class="aiml-year-badge">2019-20 &bull; MSCW Grant</span>
                 <span class="badge bg-success-subtle text-success border border-success-subtle px-3 py-1 rounded-pill fw-bold">Rs. 55,000/-</span>
@@ -54,7 +54,7 @@ $pageKeywords = 'research funding, AICTE grants, BCUD grants, research projects,
               </p>
             </div>
 
-            <div class="fdp-meta-box mb-0">
+            <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg mb-0">
               <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
                 <span class="aiml-year-badge">2018-19 &bull; AICTE AQIS Grant</span>
                 <span class="badge bg-success-subtle text-success border border-success-subtle px-3 py-1 rounded-pill fw-bold">Rs. 3,32,000/-</span>
@@ -65,7 +65,7 @@ $pageKeywords = 'research funding, AICTE grants, BCUD grants, research projects,
               </p>
             </div>
 
-            <div class="fdp-meta-box mb-0">
+            <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg mb-0">
               <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
                 <span class="aiml-year-badge">2017-18 &bull; SPPU QIP Grant</span>
                 <span class="badge bg-success-subtle text-success border border-success-subtle px-3 py-1 rounded-pill fw-bold">Rs. 1,00,000/-</span>
@@ -77,7 +77,7 @@ $pageKeywords = 'research funding, AICTE grants, BCUD grants, research projects,
               </p>
             </div>
 
-            <div class="fdp-meta-box mb-0">
+            <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg mb-0">
               <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
                 <span class="aiml-year-badge">2011 to 2013 &bull; BCUD, Pune University</span>
                 <span class="badge bg-success-subtle text-success border border-success-subtle px-3 py-1 rounded-pill fw-bold">Rs. 1,20,000 /-</span>
@@ -88,7 +88,7 @@ $pageKeywords = 'research funding, AICTE grants, BCUD grants, research projects,
               </p>
             </div>
 
-            <div class="fdp-meta-box mb-0">
+            <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg mb-0">
               <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
                 <span class="aiml-year-badge">2018 &bull; ASPIRE, BCUD Pune</span>
                 <span class="badge bg-primary-subtle text-primary border border-primary-subtle px-3 py-1 rounded-pill fw-bold">Rs. 5,00,000/-</span>
@@ -99,7 +99,7 @@ $pageKeywords = 'research funding, AICTE grants, BCUD grants, research projects,
               </p>
             </div>
 
-            <div class="fdp-meta-box mb-0">
+            <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg mb-0">
               <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
                 <span class="aiml-year-badge">2011-2013 &bull; BCUD, Pune University</span>
                 <span class="badge bg-success-subtle text-success border border-success-subtle px-3 py-1 rounded-pill fw-bold">Rs. 80,000/-</span>
@@ -110,7 +110,7 @@ $pageKeywords = 'research funding, AICTE grants, BCUD grants, research projects,
               </p>
             </div>
 
-            <div class="fdp-meta-box mb-0">
+            <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg mb-0">
               <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
                 <span class="aiml-year-badge">2018-19 &bull; AICTE MODROB Scheme</span>
                 <span class="badge bg-success-subtle text-success border border-success-subtle px-3 py-1 rounded-pill fw-bold">Rs. 9,56,000/-</span>

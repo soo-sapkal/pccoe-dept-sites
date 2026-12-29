@@ -62,7 +62,7 @@ $pageKeywords = 'industry training, full stack development, salesforce cloud tra
             </div>
           </div>
 
-          <div class="fdp-meta-box mb-4">
+          <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg mb-4">
             <h4 class="h6 fw-bold text-uppercase mb-3 text-navy-dark">
               <i class="fa-solid fa-users-gear me-1"></i> Subject Matter Experts
             </h4>
@@ -146,7 +146,7 @@ $pageKeywords = 'industry training, full stack development, salesforce cloud tra
             </div>
           </div>
 
-          <div class="fdp-meta-box mb-4">
+          <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg mb-4">
             <h4 class="h6 fw-bold text-uppercase mb-2 text-navy-dark">Faculty Expert</h4>
             <p class="mb-0 small">
               <strong>Mr. Rajesh Lomte</strong> <span class="text-muted">| Assistant Professor CSE(AI&amp;ML) , PCCOE Pune</span>

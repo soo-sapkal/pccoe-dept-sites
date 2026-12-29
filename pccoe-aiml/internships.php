@@ -55,7 +55,7 @@ $pageKeywords = 'AI ML internships, industry training, placement statistics, PCC
             help students build crucial professional connections before graduation.
           </p>
 
-          <div class="fdp-meta-box d-flex flex-wrap align-items-center justify-content-between gap-3 mb-4">
+          <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg d-flex flex-wrap align-items-center justify-content-between gap-3 mb-4">
             <div class="fw-bold text-uppercase text-navy-dark">
               <i class="fa-solid fa-file-pdf text-danger me-2"></i> INTERNSHIP GUIDELINES :
             </div>

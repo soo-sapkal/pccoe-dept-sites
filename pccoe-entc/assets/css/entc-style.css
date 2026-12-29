@@ -98,13 +98,6 @@
   box-shadow: var(--shadow-xs);
 }
 
-.highlight-meta-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-}
-
 .highlight-tag {
   font-size: var(--fs-label-sm);
   font-weight: 800;
@@ -195,12 +188,12 @@
 
 @media (max-width: 991.98px) {
   .highlights-feed-wrap {
-          min-height: 0;
-        }
+            min-height: 0;
+          }
   .highlights-feed {
-          position: static;
-          max-height: 360px;
-        }
+            position: static;
+            max-height: 360px;
+          }
 }
 
 .highlights-heading { font-size: 1.02rem; }

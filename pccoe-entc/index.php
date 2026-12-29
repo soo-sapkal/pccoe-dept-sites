@@ -44,7 +44,7 @@ $sidebarSection  = 'home';
               </p>
 <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-3 g-3 mt-auto">
 <div class="col">
-<a class="about-action-card primary-cta" href="about.php">
+<a class="about-action-card d-flex align-items-center justify-content-between gap-2 p-3 h-100 rounded-3 border text-decoration-none primary-cta" href="about.php">
 <span class="about-action-main">
 <span class="about-action-icon"><i class="fa-solid fa-building-columns"></i></span>
 <span class="about-action-title">Read More</span>
@@ -53,7 +53,7 @@ $sidebarSection  = 'home';
 </a>
 </div>
 <div class="col">
-<a class="about-action-card" href="hod-desk.php">
+<a class="about-action-card d-flex align-items-center justify-content-between gap-2 p-3 h-100 rounded-3 border text-decoration-none" href="hod-desk.php">
 <span class="about-action-main">
 <span class="about-action-icon"><i class="fa-solid fa-user-tie"></i></span>
 <span class="about-action-title">HOD Desk</span>
@@ -62,7 +62,7 @@ $sidebarSection  = 'home';
 </a>
 </div>
 <div class="col">
-<a class="about-action-card" href="infrastructure.php">
+<a class="about-action-card d-flex align-items-center justify-content-between gap-2 p-3 h-100 rounded-3 border text-decoration-none" href="infrastructure.php">
 <span class="about-action-main">
 <span class="about-action-icon"><i class="fa-solid fa-flask"></i></span>
 <span class="about-action-title">Explore Labs</span>
@@ -73,7 +73,7 @@ $sidebarSection  = 'home';
 </div>
 </div>
 <div class="col-lg-5 d-flex flex-column">
-<div class="highlights-panel">
+<div class="highlights-panel p-3 h-100 d-flex flex-column rounded-3 border">
 <h3 class="h4 fw-bold mb-3 d-flex align-items-center justify-content-between flex-shrink-0 highlights-heading" style="color: var(--pccoe-navy); font-family: var(--font-display);">
 <span><i class="fa-solid fa-bullhorn text-warning me-2"></i>Department Highlights</span>
 <span class="badge rounded-pill highlights-count-badge bg-gold-soft">7 Updates</span>
@@ -81,31 +81,31 @@ $sidebarSection  = 'home';
 <div class="highlights-feed-wrap">
 <div class="highlights-feed">
 <a class="highlight-item" href="assets/images/abhiyantrix-2026.webp" rel="noopener" target="_blank">
-<div class="highlight-meta-row"><span class="highlight-tag urgent">Conference 2026</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
+<div class="d-flex align-items-center justify-content-between gap-2"><span class="badge rounded-pill text-uppercase highlight-tag urgent">Conference 2026</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
 <div class="highlight-title">Fourth Student-Led Conference - Abhiyantrix 2026 - For the students, by the students.</div>
 </a>
 <a class="highlight-item" href="assets/images/ieee-young-professionals-tinyml-funding-2026.webp" rel="noopener" target="_blank">
-<div class="highlight-meta-row"><span class="highlight-tag">IEEE YP Grant • $250</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
+<div class="d-flex align-items-center justify-content-between gap-2"><span class="badge rounded-pill text-uppercase highlight-tag">IEEE YP Grant • $250</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
 <div class="highlight-title">PCCOE IEEE SPS Student Branch Chapter got funding of 250$ from IEEE YP for Young Professionals in the Making.</div>
 </a>
 <a class="highlight-item" href="assets/images/adas-sttp-announcement-2025.webp" rel="noopener" target="_blank">
-<div class="highlight-meta-row"><span class="highlight-tag">STTP • Jun-Jul 2025</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
+<div class="d-flex align-items-center justify-content-between gap-2"><span class="badge rounded-pill text-uppercase highlight-tag">STTP • Jun-Jul 2025</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
 <div class="highlight-title">Online STTP on Advancing Autonomous Mobility through ADAS (June 30 - July 04, 2025).</div>
 </a>
 <a class="highlight-item" href="assets/pdf/Abhiyantrix25%20Invitation.pdf" rel="noopener" target="_blank">
-<div class="highlight-meta-row"><span class="highlight-tag urgent">TechFest 2025</span><i class="fa-solid fa-file-pdf fa-xs text-danger"></i></div>
+<div class="d-flex align-items-center justify-content-between gap-2"><span class="badge rounded-pill text-uppercase highlight-tag urgent">TechFest 2025</span><i class="fa-solid fa-file-pdf fa-xs text-danger"></i></div>
 <div class="highlight-title">E&amp;TC Department TechFest - Nexus 2025.</div>
 </a>
 <a class="highlight-item" href="https://etsaiete.github.io/FestX3.0/" rel="noopener" target="_blank">
-<div class="highlight-meta-row"><span class="highlight-tag">Event • Jan 2024</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
+<div class="d-flex align-items-center justify-content-between gap-2"><span class="badge rounded-pill text-uppercase highlight-tag">Event • Jan 2024</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
 <div class="highlight-title">Event Announcement - FESTX 3.0 - 18, 19 January 2024. Reserve Your Spots Now.</div>
 </a>
 <a class="highlight-item" href="assets/images/nptel-elite-medals-2023.webp" rel="noopener" target="_blank">
-<div class="highlight-meta-row"><span class="highlight-tag">NPTEL • 7 Medals</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
+<div class="d-flex align-items-center justify-content-between gap-2"><span class="badge rounded-pill text-uppercase highlight-tag">NPTEL • 7 Medals</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
 <div class="highlight-title">7 Students Scored Elite, Elite + Silver Medal in NPTEL MOOC Courses (July - Oct 2023).</div>
 </a>
 <a class="highlight-item" href="assets/pdf/Letter%20of%20Appreciation-for%20Australian%20Innovation%20patents%20Grant%20certificate.pdf" rel="noopener" target="_blank">
-<div class="highlight-meta-row"><span class="highlight-tag urgent">3 Australian Patents</span><i class="fa-solid fa-file-pdf fa-xs text-danger"></i></div>
+<div class="d-flex align-items-center justify-content-between gap-2"><span class="badge rounded-pill text-uppercase highlight-tag urgent">3 Australian Patents</span><i class="fa-solid fa-file-pdf fa-xs text-danger"></i></div>
 <div class="highlight-title">Congratulations to E&amp;TC department for getting 3 Australian international patents granted.</div>
 </a>
 </div>
@@ -155,7 +155,7 @@ $sidebarSection  = 'home';
 <!-- FESTX & Institute Website Callout Cards -->
 <section class="row g-3">
 <div class="col-md-6">
-<div class="portal-callout-card festx h-100">
+<div class="portal-callout-card rounded-3 p-4 text-white d-flex flex-column justify-content-between gap-3 shadow-sm festx h-100">
 <div class="portal-callout-top">
 <div class="portal-callout-icon"><i class="fa-solid fa-microchip"></i></div>
 <div>
@@ -171,7 +171,7 @@ $sidebarSection  = 'home';
 </div>
 </div>
 <div class="col-md-6">
-<div class="portal-callout-card institute h-100">
+<div class="portal-callout-card rounded-3 p-4 text-white d-flex flex-column justify-content-between gap-3 shadow-sm institute h-100">
 <div class="portal-callout-top">
 <div class="portal-callout-icon"><i class="fa-solid fa-landmark"></i></div>
 <div>

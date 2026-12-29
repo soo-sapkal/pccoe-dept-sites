@@ -299,117 +299,117 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-book-open"></i> Book Publication</h2>
           </div>
-          <div class="mca-book-grid">
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
             
-          <div class="mca-book-card">
+          <div class="col"><div class="mca-book-card h-100">
             <div class="mca-book-cover" data-lightbox-src="assets/images/book-advanced-dbms-prof-bali-s-khurana.webp" data-lightbox-caption="Data warehouse and data mining(Prof. Bali S. Khurana)">
               <img src="assets/images/book-advanced-dbms-prof-bali-s-khurana.webp" alt="Data warehouse and data mining(Prof. Bali S. Khurana)" loading="lazy">
             </div>
-            <div class="mca-book-body">
+            <div class="card-body p-3 small d-flex flex-column gap-1">
               <div class="mb-1"><p><b>Name of Faculty </b>:<br/> Prof. Bali S. Khurana</p>
 <p><b>Title of Book </b>:<br/><small> Advanced DBMS </small></p>
 <p><b>ISBN No. </b>:<br/> 978-93-90646-59-3</p></div><div class="mb-1"><b>Name of Faculty </b>:<br/> Prof. Bali S. Khurana</div><div class="mb-1"><b>Title of Book </b>:<br/><small> Advanced DBMS </small></div><div class="mb-1"><b>ISBN No. </b>:<br/> 978-93-90646-59-3</div>
-            </div>
+            </div></div>
           </div>
-          <div class="mca-book-card">
+          <div class="col"><div class="mca-book-card h-100">
             <div class="mca-book-cover" data-lightbox-src="assets/images/book-data-warehouse-and-data-mining-prof-bali-s-khurana.webp" data-lightbox-caption="Data warehouse and data mining(Prof. Bali S. Khurana)">
               <img src="assets/images/book-data-warehouse-and-data-mining-prof-bali-s-khurana.webp" alt="Data warehouse and data mining(Prof. Bali S. Khurana)" loading="lazy">
             </div>
-            <div class="mca-book-body">
+            <div class="card-body p-3 small d-flex flex-column gap-1">
               <div class="mb-1"><p><b>Name of Faculty </b>:<br/> Prof. Bali S. Khurana</p>
 <p><b>Title of Book </b>:<br/><small> Data Warehouse and Data Mining
                                                         </small></p>
 <p><b>ISBN No. </b>:<br/> 978-81-947753-6-2</p></div><div class="mb-1"><b>Name of Faculty </b>:<br/> Prof. Bali S. Khurana</div><div class="mb-1"><b>Title of Book </b>:<br/><small> Data Warehouse and Data Mining
                                                         </small></div><div class="mb-1"><b>ISBN No. </b>:<br/> 978-81-947753-6-2</div>
-            </div>
+            </div></div>
           </div>
-          <div class="mca-book-card">
+          <div class="col"><div class="mca-book-card h-100">
             <div class="mca-book-cover" data-lightbox-src="assets/images/book-mobile-technologies-prof-rajkamal-sangole.webp" data-lightbox-caption="Mobile Technologies(Prof. Rajkamal Sangole)">
               <img src="assets/images/book-mobile-technologies-prof-rajkamal-sangole.webp" alt="Mobile Technologies(Prof. Rajkamal Sangole)" loading="lazy">
             </div>
-            <div class="mca-book-body">
+            <div class="card-body p-3 small d-flex flex-column gap-1">
               <div class="mb-1"><p><b>Name of Faculty </b>:<br/> Prof. Rajkamal Sangole</p>
 <p><b>Title of Book </b>:<br/><small> Mobile Technologies</small></p>
 <p><b>ISBN No. </b>:<br/> 978-81--944620-8-8</p></div><div class="mb-1"><b>Name of Faculty </b>:<br/> Prof. Rajkamal Sangole</div><div class="mb-1"><b>Title of Book </b>:<br/><small> Mobile Technologies</small></div><div class="mb-1"><b>ISBN No. </b>:<br/> 978-81--944620-8-8</div>
-            </div>
+            </div></div>
           </div>
-          <div class="mca-book-card">
+          <div class="col"><div class="mca-book-card h-100">
             <div class="mca-book-cover" data-lightbox-src="assets/images/book-recent-trends-in-it-prof-bali-s-khurana.webp" data-lightbox-caption="Recent Trends in IT(Prof. Bali S. Khurana)">
               <img src="assets/images/book-recent-trends-in-it-prof-bali-s-khurana.webp" alt="Recent Trends in IT(Prof. Bali S. Khurana)" loading="lazy">
             </div>
-            <div class="mca-book-body">
+            <div class="card-body p-3 small d-flex flex-column gap-1">
               <div class="mb-1"><p><b>Name of Faculty </b>:<br/> Prof. Bali S. Khurana</p>
 <p><b>Title of Book </b>:<br/><small> Recent Trends in IT</small></p>
 <p><b>ISBN No. </b>:<br/> 978-93-906463-2-6</p></div><div class="mb-1"><b>Name of Faculty </b>:<br/> Prof. Bali S. Khurana</div><div class="mb-1"><b>Title of Book </b>:<br/><small> Recent Trends in IT</small></div><div class="mb-1"><b>ISBN No. </b>:<br/> 978-93-906463-2-6</div>
-            </div>
+            </div></div>
           </div>
-          <div class="mca-book-card">
+          <div class="col"><div class="mca-book-card h-100">
             <div class="mca-book-cover" data-lightbox-src="assets/images/book-fundamentals-of-computer-prof-anand-jain.webp" data-lightbox-caption="fundamentals-of-computer(Prof. Anand Jain)">
               <img src="assets/images/book-fundamentals-of-computer-prof-anand-jain.webp" alt="fundamentals-of-computer(Prof. Anand Jain)" loading="lazy">
             </div>
-            <div class="mca-book-body">
+            <div class="card-body p-3 small d-flex flex-column gap-1">
               <div class="mb-1"><p><b>Name of Faculty </b>:<br/> Prof. Anand Jain</p>
 <p><b>Title of Book </b>:<br/><small> Fundamentals of
                                                             Computer</small></p>
 <p><b>ISBN No. </b>:<br/> 978-93-5016-457-0</p></div><div class="mb-1"><b>Name of Faculty </b>:<br/> Prof. Anand Jain</div><div class="mb-1"><b>Title of Book </b>:<br/><small> Fundamentals of
                                                             Computer</small></div><div class="mb-1"><b>ISBN No. </b>:<br/> 978-93-5016-457-0</div>
-            </div>
+            </div></div>
           </div>
-          <div class="mca-book-card">
+          <div class="col"><div class="mca-book-card h-100">
             <div class="mca-book-cover" data-lightbox-src="assets/images/book-business-communication-skills-prof-anand-jain.webp" data-lightbox-caption="business-communication-skills(Prof. Anand Jain)">
               <img src="assets/images/book-business-communication-skills-prof-anand-jain.webp" alt="business-communication-skills(Prof. Anand Jain)" loading="lazy">
             </div>
-            <div class="mca-book-body">
+            <div class="card-body p-3 small d-flex flex-column gap-1">
               <div class="mb-1"><p><b>Name of Faculty </b>:<br/> Prof. Anand Jain</p>
 <p><b>Title of Book </b>:<br/><small> Business Communication
                                                             Skills</small></p>
 <p><b>ISBN No. </b>:<br/> 978-93-5016-463-1</p></div><div class="mb-1"><b>Name of Faculty </b>:<br/> Prof. Anand Jain</div><div class="mb-1"><b>Title of Book </b>:<br/><small> Business Communication
                                                             Skills</small></div><div class="mb-1"><b>ISBN No. </b>:<br/> 978-93-5016-463-1</div>
-            </div>
+            </div></div>
           </div>
-          <div class="mca-book-card">
+          <div class="col"><div class="mca-book-card h-100">
             <div class="mca-book-cover" data-lightbox-src="assets/images/book-software-engineering-with-uml-prof-anand-jain.webp" data-lightbox-caption="software-engineering-with-uml(Prof. Anand Jain)">
               <img src="assets/images/book-software-engineering-with-uml-prof-anand-jain.webp" alt="software-engineering-with-uml(Prof. Anand Jain)" loading="lazy">
             </div>
-            <div class="mca-book-body">
+            <div class="card-body p-3 small d-flex flex-column gap-1">
               <div class="mb-1"><p><b>Name of Faculty </b>:<br/> Prof. Anand Jain</p>
 <p><b>Title of Book </b>:<br/><small> Software Engineering using
                                                             UML</small></p>
 <p><b>ISBN No. </b>:<br/> 978-93-5016-451-8</p></div><div class="mb-1"><b>Name of Faculty </b>:<br/> Prof. Anand Jain</div><div class="mb-1"><b>Title of Book </b>:<br/><small> Software Engineering using
                                                             UML</small></div><div class="mb-1"><b>ISBN No. </b>:<br/> 978-93-5016-451-8</div>
-            </div>
+            </div></div>
           </div>
-          <div class="mca-book-card">
+          <div class="col"><div class="mca-book-card h-100">
             <div class="mca-book-cover" data-lightbox-src="assets/images/book-mobile-computing-prof-rajkamal-sangole.webp" data-lightbox-caption="mobile-computing(Prof. Rajkamal Sangole)">
               <img src="assets/images/book-mobile-computing-prof-rajkamal-sangole.webp" alt="mobile-computing(Prof. Rajkamal Sangole)" loading="lazy">
             </div>
-            <div class="mca-book-body">
+            <div class="card-body p-3 small d-flex flex-column gap-1">
               <div class="mb-1"><p><b>Name of Faculty </b>:<br/> Prof. Rajkamal Sangole</p>
 <p><b>Title of Book </b>:<br/><small> Mobile Computing</small></p>
 <p><b>ISBN No. </b>:<br/> 978-81-944620-8-8</p></div><div class="mb-1"><b>Name of Faculty </b>:<br/> Prof. Rajkamal Sangole</div><div class="mb-1"><b>Title of Book </b>:<br/><small> Mobile Computing</small></div><div class="mb-1"><b>ISBN No. </b>:<br/> 978-81-944620-8-8</div>
-            </div>
+            </div></div>
           </div>
-          <div class="mca-book-card">
+          <div class="col"><div class="mca-book-card h-100">
             <div class="mca-book-cover" data-lightbox-src="assets/images/book-web-technology-prof-rajkamal-sangole.webp" data-lightbox-caption="web-technology(Prof. Rajkaml Sangole)">
               <img src="assets/images/book-web-technology-prof-rajkamal-sangole.webp" alt="web-technology(Prof. Rajkaml Sangole)" loading="lazy">
             </div>
-            <div class="mca-book-body">
+            <div class="card-body p-3 small d-flex flex-column gap-1">
               <div class="mb-1"><p><b>Name of Faculty </b>:<br/> Prof. Rajkamal Sangole</p>
 <p><b>Title of Book </b>:<br/><small> Web Technology</small></p>
 <p><b>ISBN No. </b>:<br/> 978-81-945104-2-0</p></div><div class="mb-1"><b>Name of Faculty </b>:<br/> Prof. Rajkamal Sangole</div><div class="mb-1"><b>Title of Book </b>:<br/><small> Web Technology</small></div><div class="mb-1"><b>ISBN No. </b>:<br/> 978-81-945104-2-0</div>
-            </div>
+            </div></div>
           </div>
-          <div class="mca-book-card">
+          <div class="col"><div class="mca-book-card h-100">
             <div class="mca-book-cover" data-lightbox-src="assets/images/book-programming-with-dot-net-prof-anand-jain.webp" data-lightbox-caption="programming-with-dot-net(Prof. Anand Jain)">
               <img src="assets/images/book-programming-with-dot-net-prof-anand-jain.webp" alt="programming-with-dot-net(Prof. Anand Jain)" loading="lazy">
             </div>
-            <div class="mca-book-body">
+            <div class="card-body p-3 small d-flex flex-column gap-1">
               <div class="mb-1"><p><b>Name of Faculty </b>:<br/> Prof. Anand Jain</p>
 <p><b>Title of Book </b>:<br/><small> Programming with Dot
                                                             Net</small></p>
 <p><b>ISBN No. </b>:<br/> 978-93-5016-370-2</p></div><div class="mb-1"><b>Name of Faculty </b>:<br/> Prof. Anand Jain</div><div class="mb-1"><b>Title of Book </b>:<br/><small> Programming with Dot
                                                             Net</small></div><div class="mb-1"><b>ISBN No. </b>:<br/> 978-93-5016-370-2</div>
-            </div>
+            </div></div>
           </div>
           </div>
           <!-- Preserved Commented Book Card from source Research:

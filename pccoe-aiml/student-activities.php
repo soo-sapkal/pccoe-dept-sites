@@ -110,7 +110,7 @@ $pageKeywords = 'student activities, ARTIMAS, AiMSA, GeeksforGeeks chapter, tech
           <!-- AY 2025-26 -->
           <div class="mb-4">
             <h3 class="h5 fw-bold text-center mb-3 text-navy-dark">Academic Year 2025 - 26</h3>
-            <div class="fdp-meta-box d-flex flex-wrap align-items-center justify-content-between gap-2">
+            <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg d-flex flex-wrap align-items-center justify-content-between gap-2">
               <span class="fw-bold">SDW Activities 2025-26 :</span>
               <a class="pccoe-pill-pdf pdf-pill-btn" href="assets/pdf/sdw-activities-2025-26.pdf" target="_blank" rel="noopener">
                 <i class="fa-solid fa-file-pdf"></i> Click Here
@@ -192,7 +192,7 @@ $pageKeywords = 'student activities, ARTIMAS, AiMSA, GeeksforGeeks chapter, tech
 
       function renderSubEvents(subEvents) {
         return subEvents.map(ev => `
-          <div class="fdp-meta-box mb-3">
+          <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg mb-3">
             <div class="row g-3 align-items-center">
               <div class="col-md-4 text-center">
                 <div class="col">

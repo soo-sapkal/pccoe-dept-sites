@@ -63,18 +63,18 @@ $sidePage = basename($_SERVER['SCRIPT_NAME']);
     <div class="sidebar-header">
       <i class="fa-solid fa-bell" aria-hidden="true"></i> Announcements &amp; News
     </div>
-    <div class="notice-feed">
-      <div class="notice-item">
-        <div class="notice-date"><i class="fa-regular fa-clock"></i> Academic Results</div>
+    <div class="d-flex flex-column gap-3 p-3">
+      <div class="pb-2 border-bottom">
+        <div class="badge bg-info-subtle text-primary text-uppercase mb-1"><i class="fa-regular fa-clock"></i> Academic Results</div>
         <a href="assets/pdf/List-of-MCA-Toppers-24-25.PDF" target="_blank"
           rel="noopener noreferrer" class="notice-link">Congratulations to FYMCA and SYMCA MCA TOPPERS (2024-25)</a>
       </div>
-      <div class="notice-item">
-        <div class="notice-date"><i class="fa-regular fa-clock"></i> Student Notices</div>
+      <div class="pb-2 border-bottom">
+        <div class="badge bg-info-subtle text-primary text-uppercase mb-1"><i class="fa-regular fa-clock"></i> Student Notices</div>
         <a href="notices.php" class="notice-link">View All Scholarship, Library OPAC &amp; Session Circulars</a>
       </div>
-      <div class="notice-item">
-        <div class="notice-date"><i class="fa-regular fa-clock"></i> Admissions 2026-27</div>
+      <div>
+        <div class="badge bg-info-subtle text-primary text-uppercase mb-1"><i class="fa-regular fa-clock"></i> Admissions 2026-27</div>
         <a href="admission.php" class="notice-link">DTE Code 6175: Eligibility, Cut Off &amp; Fee Structure Details</a>
       </div>
       <!-- Preserved Commented Scholarship Announcements from original home:

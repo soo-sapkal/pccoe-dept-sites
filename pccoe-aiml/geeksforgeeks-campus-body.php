@@ -52,7 +52,7 @@ $pageKeywords = 'GeeksforGeeks PCCOE, student chapter, coding culture, hackathon
 
           <div class="row g-4 align-items-center mb-4">
             <div class="col-lg-8">
-              <div class="fdp-meta-box mb-3">
+              <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg mb-3">
                 <h3 class="h6 fw-bold text-uppercase mb-2">VISION</h3>
                 <p class="mb-0 text-justify">
                   Our vision is to empower GeeksforGeeks Student Chapter to become a comprehensive
@@ -61,7 +61,7 @@ $pageKeywords = 'GeeksforGeeks PCCOE, student chapter, coding culture, hackathon
                   their chosen paths.
                 </p>
               </div>
-              <div class="fdp-meta-box">
+              <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg">
                 <h3 class="h6 fw-bold text-uppercase mb-2">MISSION</h3>
                 <p class="mb-0 text-justify">
                   Our mission is to cultivate a thriving coding culture at PCCOE (Pimpri Chinchwad College of
