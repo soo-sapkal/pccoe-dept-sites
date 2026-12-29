@@ -14,7 +14,7 @@ elements/
 │   └── pccoe-elements.css      # Catalog preview CSS (tokens, common & *-new showcase styles)
 ├── HOW_TO_USE.md               # This integration handbook
 ├── CODE_REGULATIONS.md         # Mandatory Bootstrap 5.3.3, CSS Split & Video Ratio rules
-├── common/                     # Shared elements across ENTC, AI&ML, and MCA (28 components)
+├── common/                     # Shared elements across ENTC, AI&ML, and MCA (36 components)
 ├── aiml-new/                   # Live widgets currently unique to pccoe-aiml (1 component)
 ├── mca-new/                    # Live widgets currently unique to pccoe-mca (2 components)
 └── entc-new/                   # Live widgets currently unique to pccoe-entc (3 components)
@@ -35,7 +35,7 @@ Each department site loads two stylesheets in `partials/head.php` right after Bo
 
 | Category Tab | Count | Meaning & Usage Rule |
 | --- | --- | --- |
-| **common** | 28 | Core shell, unified Hero Slider/Stage, Sidebar, Content Cards/Lists, Accordions + Expand/Collapse Toolbar, Tables, Faculty/PDF/Glance Cards, Tier-1 Metric Cards, Tier-2 Chips/Lists/Media Box, Pill Tabs, Responsive Video Stack, Recruiter Logo Grid, Single-Border Outcome List, Checked Feature Lists, Pill Badges & Action Pills, Contact Channels List, Directory Search & Filter Pill Toolbar, Inline Split Photo Carousel, Testimonial Grid/Carousel Track, Gallery Lightbox, and Footer. **Always reuse from `common` first.** |
+| **common** | 36 | Core shell, unified Hero Slider/Stage, Sidebar, Content Cards/Lists, Accordions + Expand/Collapse Toolbar, Tables, Faculty/PDF/Glance Cards, Tier-1 Metric Cards, Tier-2 Chips/Lists/Media Box, Pill Tabs, Responsive Video Stack, Recruiter Logo Grid, Single-Border Outcome List, Checked Feature Lists, Pill Badges & Action Pills, Contact Channels List, Directory Search & Filter Pill Toolbar, Inline Split Photo Carousel, Typography (`h1`–`h6`), Responsive Images/Figures, Buttons/CTAs, Alerts/Blockquotes, Forms/Inputs, Info Modals, Ordered/Flush Lists, and Surface/Color Utilities. **Always reuse from `common` first.** |
 | **aiml-new** | 1 | Gold Co-Teaching/FDP Meta Box (`.fdp-meta-box`). |
 | **mca-new** | 2 | Book Cover Showcase Card (`.mca-book-card`) and Sidebar Notice Clock Feed (`.notice-feed`). |
 | **entc-new** | 3 | Homepage Highlights & Action Tiles (`.highlights-panel`, `.about-action-card`), Dual Portal Callout Banners (`.portal-callout-card`), and Vertical Icon Feature Cards (`.program-card`). |
