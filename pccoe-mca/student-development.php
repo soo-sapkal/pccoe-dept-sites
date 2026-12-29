@@ -54,7 +54,7 @@ $ogUrl = 'https://mca.pccoepune.com/student-development.php';
         </section>
 
         <!-- Section Navigation Tabs -->
-        <ul class="nav mca-tabs" id="sdwNavTabs" role="tablist">
+        <ul class="nav pccoe-tabs mca-tabs" id="sdwNavTabs" role="tablist">
           <li class="nav-item" role="presentation"><button class="nav-link active" id="tab-sdwHome" data-bs-toggle="tab" data-bs-target="#sdwHome" type="button" role="tab">SDW Home</button></li>
           <li class="nav-item" role="presentation"><button class="nav-link" id="tab-psc" data-bs-toggle="tab" data-bs-target="#psc" type="button" role="tab">Professional Student Chapter</button></li>
           <li class="nav-item" role="presentation"><button class="nav-link" id="tab-mcasasection" data-bs-toggle="tab" data-bs-target="#mcasasection" type="button" role="tab">MCASA</button></li>

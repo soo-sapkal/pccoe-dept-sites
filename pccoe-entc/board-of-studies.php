@@ -235,22 +235,22 @@ $sidebarSection = 'about';
               <div class="content-card-header">
                 <h2 class="content-card-title"><i class="fa-solid fa-list-check"></i> Functions Of Board Of Studies</h2>
               </div>
-              <div class="outcome-items-list">
-                <div class="outcome-row"><span class="outcome-code-tag">1</span>
-                  <div class="outcome-desc-text">To assist in preparing syllabi for various courses keeping in view the
+              <div class="pccoe-outcome-card">
+                <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">1</span>
+                  <div class="pccoe-outcome-body">To assist in preparing syllabi for various courses keeping in view the
                     objectives of the college, interest of the stakeholders and national requirement for consideration
                     and approval of the Academic Council.</div>
                 </div>
-                <div class="outcome-row"><span class="outcome-code-tag">2</span>
-                  <div class="outcome-desc-text">Suggest methodologies for innovative teaching and evaluation
+                <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">2</span>
+                  <div class="pccoe-outcome-body">Suggest methodologies for innovative teaching and evaluation
                     techniques.</div>
                 </div>
-                <div class="outcome-row"><span class="outcome-code-tag">3</span>
-                  <div class="outcome-desc-text">Suggest panel of names to the Academic Council for appointment of
+                <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">3</span>
+                  <div class="pccoe-outcome-body">Suggest panel of names to the Academic Council for appointment of
                     examiners.</div>
                 </div>
-                <div class="outcome-row"><span class="outcome-code-tag">4</span>
-                  <div class="outcome-desc-text">Co-ordinate research, teaching, extension and other academic activities
+                <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">4</span>
+                  <div class="pccoe-outcome-body">Co-ordinate research, teaching, extension and other academic activities
                     in the department/college.</div>
                 </div>
               </div>

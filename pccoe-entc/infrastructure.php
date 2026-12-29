@@ -41,67 +41,30 @@ $sidebarSection  = 'about';
 <div class="content-card-header">
 <h2 class="content-card-title"><i class="fa-solid fa-flask"></i> Department Laboratories</h2>
 </div>
-<div class="lab-list-view">
-<article class="lab-list-item">
-<div class="lab-list-left"><span class="lab-list-num">01</span><h3 class="lab-title mb-0 lab-title-sm">Electronic Instrument &amp; Measurement Lab</h3></div>
-<span class="lab-list-badge"><i class="fa-solid fa-microchip me-1"></i>Measurement &amp; Calibration</span>
-</article>
-<article class="lab-list-item">
-<div class="lab-list-left"><span class="lab-list-num">02</span><h3 class="lab-title mb-0 lab-title-sm">Basic Communication Lab</h3></div>
-<span class="lab-list-badge"><i class="fa-solid fa-microchip me-1"></i>Analog &amp; Digital Comms</span>
-</article>
-<article class="lab-list-item">
-<div class="lab-list-left"><span class="lab-list-num">03</span><h3 class="lab-title mb-0 lab-title-sm">Advance Communication Lab</h3></div>
-<span class="lab-list-badge"><i class="fa-solid fa-microchip me-1"></i>RF, Microwave &amp; Optical</span>
-</article>
-<article class="lab-list-item">
-<div class="lab-list-left"><span class="lab-list-num">04</span><h3 class="lab-title mb-0 lab-title-sm">Basic Electronics Lab</h3></div>
-<span class="lab-list-badge"><i class="fa-solid fa-microchip me-1"></i>Core Fundamentals</span>
-</article>
-<article class="lab-list-item">
-<div class="lab-list-left"><span class="lab-list-num">05</span><h3 class="lab-title mb-0 lab-title-sm">Digital Electronics Lab</h3></div>
-<span class="lab-list-badge"><i class="fa-solid fa-microchip me-1"></i>Logic Design &amp; ICs</span>
-</article>
-<article class="lab-list-item">
-<div class="lab-list-left"><span class="lab-list-num">06</span><h3 class="lab-title mb-0 lab-title-sm">Network and Computing Lab</h3></div>
-<span class="lab-list-badge"><i class="fa-solid fa-microchip me-1"></i>Simulation &amp; Networking</span>
-</article>
-<article class="lab-list-item">
-<div class="lab-list-left"><span class="lab-list-num">07</span><h3 class="lab-title mb-0 lab-title-sm">Electronic Devices &amp; Circuits Lab</h3></div>
-<span class="lab-list-badge"><i class="fa-solid fa-microchip me-1"></i>Analog Circuits</span>
-</article>
-<article class="lab-list-item">
-<div class="lab-list-left"><span class="lab-list-num">08</span><h3 class="lab-title mb-0 lab-title-sm">Embedded Systems Lab</h3></div>
-<span class="lab-list-badge"><i class="fa-solid fa-microchip me-1"></i>Microcontrollers &amp; RTOS</span>
-</article>
-<article class="lab-list-item">
-<div class="lab-list-left"><span class="lab-list-num">09</span><h3 class="lab-title mb-0 lab-title-sm">Digital Signal Processing Lab</h3></div>
-<span class="lab-list-badge"><i class="fa-solid fa-microchip me-1"></i>DSP Kits &amp; MATLAB</span>
-</article>
-<article class="lab-list-item">
-<div class="lab-list-left"><span class="lab-list-num">10</span><h3 class="lab-title mb-0 lab-title-sm">Electronic Design and Project Lab</h3></div>
-<span class="lab-list-badge"><i class="fa-solid fa-microchip me-1"></i>PCB &amp; Prototyping</span>
-</article>
-<article class="lab-list-item">
-<div class="lab-list-left"><span class="lab-list-num">11</span><h3 class="lab-title mb-0 lab-title-sm">Basic Electrical Lab</h3></div>
-<span class="lab-list-badge"><i class="fa-solid fa-microchip me-1"></i>Electrical Circuits</span>
-</article>
-<article class="lab-list-item">
-<div class="lab-list-left"><span class="lab-list-num">12</span><h3 class="lab-title mb-0 lab-title-sm">Electrical Machines Lab</h3></div>
-<span class="lab-list-badge"><i class="fa-solid fa-microchip me-1"></i>Drives &amp; Machines</span>
-</article>
-<article class="lab-list-item">
-<div class="lab-list-left"><span class="lab-list-num">13</span><h3 class="lab-title mb-0 lab-title-sm">Automation and Mechatronics Lab</h3></div>
-<span class="lab-list-badge"><i class="fa-solid fa-microchip me-1"></i>PLC, SCADA &amp; Sensors</span>
-</article>
-<article class="lab-list-item">
-<div class="lab-list-left"><span class="lab-list-num">14</span><h3 class="lab-title mb-0 lab-title-sm">VLSI Design Lab</h3></div>
-<span class="lab-list-badge"><i class="fa-solid fa-microchip me-1"></i>EDA &amp; HDL Tools</span>
-</article>
-<article class="lab-list-item">
-<div class="lab-list-left"><span class="lab-list-num">15</span><h3 class="lab-title mb-0 lab-title-sm">Advanced VLSI and Embedded Systems Lab</h3></div>
-<span class="lab-list-badge"><i class="fa-solid fa-microchip me-1"></i>PG &amp; Research Suite</span>
-</article>
+<div class="row g-3">
+<div class="col-md-6">
+<ul class="mb-0 text-secondary">
+<li class="mb-2"><strong>Electronic Instrument &amp; Measurement Lab</strong> — Measurement &amp; Calibration</li>
+<li class="mb-2"><strong>Basic Communication Lab</strong> — Analog &amp; Digital Comms</li>
+<li class="mb-2"><strong>Advance Communication Lab</strong> — RF, Microwave &amp; Optical</li>
+<li class="mb-2"><strong>Basic Electronics Lab</strong> — Core Fundamentals</li>
+<li class="mb-2"><strong>Digital Electronics Lab</strong> — Logic Design &amp; ICs</li>
+<li class="mb-2"><strong>Network and Computing Lab</strong> — Simulation &amp; Networking</li>
+<li class="mb-2"><strong>Electronic Devices &amp; Circuits Lab</strong> — Analog Circuits</li>
+<li class="mb-0"><strong>Embedded Systems Lab</strong> — Microcontrollers &amp; RTOS</li>
+</ul>
+</div>
+<div class="col-md-6">
+<ul class="mb-0 text-secondary">
+<li class="mb-2"><strong>Digital Signal Processing Lab</strong> — DSP Kits &amp; MATLAB</li>
+<li class="mb-2"><strong>Electronic Design and Project Lab</strong> — PCB &amp; Prototyping</li>
+<li class="mb-2"><strong>Basic Electrical Lab</strong> — Electrical Circuits</li>
+<li class="mb-2"><strong>Electrical Machines Lab</strong> — Drives &amp; Machines</li>
+<li class="mb-2"><strong>Automation and Mechatronics Lab</strong> — PLC, SCADA &amp; Sensors</li>
+<li class="mb-2"><strong>VLSI Design Lab</strong> — EDA &amp; HDL Tools</li>
+<li class="mb-0"><strong>Advanced VLSI and Embedded Systems Lab</strong> — PG &amp; Research Suite</li>
+</ul>
+</div>
 </div>
 </section>
 <section class="content-card">
@@ -114,7 +77,7 @@ $sidebarSection  = 'about';
 <div class="facility-chip-card">
 <div class="facility-chip-icon"><i class="fa-solid fa-microchip"></i></div>
 <div>
-<div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.3;">Virtex 5 FPGA Kit</div>
+<div class="fw-bold small text-navy lh-sm">Virtex 5 FPGA Kit</div>
 <small class="text-muted facility-sublabel">FPGA Board</small>
 </div>
 </div>
@@ -123,7 +86,7 @@ $sidebarSection  = 'about';
 <div class="facility-chip-card">
 <div class="facility-chip-icon"><i class="fa-solid fa-microchip"></i></div>
 <div>
-<div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.3;">Virtex 7 FPGA Kit</div>
+<div class="fw-bold small text-navy lh-sm">Virtex 7 FPGA Kit</div>
 <small class="text-muted facility-sublabel">FPGA Board</small>
 </div>
 </div>
@@ -132,7 +95,7 @@ $sidebarSection  = 'about';
 <div class="facility-chip-card">
 <div class="facility-chip-icon"><i class="fa-solid fa-layer-group"></i></div>
 <div>
-<div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.3;">Zed Board</div>
+<div class="fw-bold small text-navy lh-sm">Zed Board</div>
 <small class="text-muted facility-sublabel">Zynq SoC</small>
 </div>
 </div>
@@ -141,7 +104,7 @@ $sidebarSection  = 'about';
 <div class="facility-chip-card">
 <div class="facility-chip-icon"><i class="fa-solid fa-microchip"></i></div>
 <div>
-<div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.3;">Spartan 6</div>
+<div class="fw-bold small text-navy lh-sm">Spartan 6</div>
 <small class="text-muted facility-sublabel">FPGA Kit</small>
 </div>
 </div>
@@ -150,7 +113,7 @@ $sidebarSection  = 'about';
 <div class="facility-chip-card">
 <div class="facility-chip-icon"><i class="fa-solid fa-sliders"></i></div>
 <div>
-<div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.3;">PSoc3 Evaluation Kit</div>
+<div class="fw-bold small text-navy lh-sm">PSoc3 Evaluation Kit</div>
 <small class="text-muted facility-sublabel">Mixed-Signal</small>
 </div>
 </div>
@@ -159,7 +122,7 @@ $sidebarSection  = 'about';
 <div class="facility-chip-card">
 <div class="facility-chip-icon"><i class="fa-solid fa-wave-square"></i></div>
 <div>
-<div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.3;">OMAP L138 Setup</div>
+<div class="fw-bold small text-navy lh-sm">OMAP L138 Setup</div>
 <small class="text-muted facility-sublabel">DSP + ARM</small>
 </div>
 </div>
@@ -168,7 +131,7 @@ $sidebarSection  = 'about';
 <div class="facility-chip-card">
 <div class="facility-chip-icon"><i class="fa-solid fa-wave-square"></i></div>
 <div>
-<div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.3;">ADSP-BF561 Dual Core Blackfin</div>
+<div class="fw-bold small text-navy lh-sm">ADSP-BF561 Dual Core Blackfin</div>
 <small class="text-muted facility-sublabel">Dual Core DSP</small>
 </div>
 </div>
@@ -177,7 +140,7 @@ $sidebarSection  = 'about';
 <div class="facility-chip-card">
 <div class="facility-chip-icon"><i class="fa-solid fa-desktop"></i></div>
 <div>
-<div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.3;">WT-DIPLAB-1.0 Setup</div>
+<div class="fw-bold small text-navy lh-sm">WT-DIPLAB-1.0 Setup</div>
 <small class="text-muted facility-sublabel">Image Processing</small>
 </div>
 </div>

@@ -514,10 +514,10 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
             "assets/images/Student%20Achievements/atharva-joshi-best-speaker-03.webp"
           ],
           html: `
-            <div class="ratio ratio-16x9 mb-3 w-100 rounded overflow-hidden shadow-sm border" style="max-width: 640px;">
+            <div class="ratio ratio-16x9 mb-3 w-100 mw-680 rounded overflow-hidden shadow-sm border">
               <iframe src="https://www.youtube.com/embed/UntanPU7tfk" title="Best Speaker Prose and Code - Atharva Joshi"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy" style="border: 0;"></iframe>
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy" class="border-0"></iframe>
             </div>
             <p class="mb-0 text-justify">
               <b>Atharva Joshi</b> from <b>T.Y.B.Tech of CSE (AI &amp; ML) department</b> secured <b>1st Prize and a Cash Prize of Rs 5000/- in the Best Speaker competition</b> held by <b>Josh Software via Prose and Code</b> at <b>PCET/PCU/University level</b> for the topic <b>"MASTERING THE ART OF LEADERSHIP"</b>.

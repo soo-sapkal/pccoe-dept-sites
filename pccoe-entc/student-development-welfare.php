@@ -43,22 +43,22 @@ $sidebarSection  = 'student';
 </section>
 <section class="content-card">
 <div class="content-card-header"><h2 class="content-card-title"><i class="fa-solid fa-bullseye"></i> Objectives &amp; Cells</h2></div>
-<div class="outcome-items-list mb-4">
-<div class="outcome-row"><span class="outcome-code-tag">1</span><div class="outcome-desc-text">Support holistic academic, professional and personal development</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">2</span><div class="outcome-desc-text">Enhance technical competence and employability skills</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">3</span><div class="outcome-desc-text">Provide career guidance, mentoring and industry exposure</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">4</span><div class="outcome-desc-text">Promote student welfare, mental well-being and inclusivity</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">5</span><div class="outcome-desc-text">Encourage ethical values, leadership and social responsibility</div></div>
+<div class="pccoe-outcome-card mb-4">
+<div class="pccoe-outcome-item"><span class="pccoe-outcome-code">1</span><div class="pccoe-outcome-body">Support holistic academic, professional and personal development</div></div>
+<div class="pccoe-outcome-item"><span class="pccoe-outcome-code">2</span><div class="pccoe-outcome-body">Enhance technical competence and employability skills</div></div>
+<div class="pccoe-outcome-item"><span class="pccoe-outcome-code">3</span><div class="pccoe-outcome-body">Provide career guidance, mentoring and industry exposure</div></div>
+<div class="pccoe-outcome-item"><span class="pccoe-outcome-code">4</span><div class="pccoe-outcome-body">Promote student welfare, mental well-being and inclusivity</div></div>
+<div class="pccoe-outcome-item"><span class="pccoe-outcome-code">5</span><div class="pccoe-outcome-body">Encourage ethical values, leadership and social responsibility</div></div>
 </div>
 <div class="row row-cols-2 row-cols-md-4 g-3">
-<div class="col"><a class="sdw-cell-card" href="#sdwCoordinators"><span class="sdw-cell-icon"><i class="fa-solid fa-heart-pulse"></i></span><span class="fw-bold small">Student Welfare</span></a></div>
-<div class="col"><a class="sdw-cell-card" href="etsa.php"><span class="sdw-cell-icon"><i class="fa-solid fa-microchip"></i></span><span class="fw-bold small">ETSA</span></a></div>
-<div class="col"><a class="sdw-cell-card" href="ieee-sps-chapter.php"><span class="sdw-cell-icon"><i class="fa-solid fa-award"></i></span><span class="fw-bold small">Professional Chapter</span></a></div>
-<div class="col"><a class="sdw-cell-card" href="art-circle.php"><span class="sdw-cell-icon"><i class="fa-solid fa-palette"></i></span><span class="fw-bold small">Art Circle</span></a></div>
-<div class="col"><a class="sdw-cell-card" href="#sdwCoordinators"><span class="sdw-cell-icon"><i class="fa-solid fa-handshake-angle"></i></span><span class="fw-bold small">NSS</span></a></div>
-<div class="col"><a class="sdw-cell-card" href="#sdwCoordinators"><span class="sdw-cell-icon"><i class="fa-solid fa-seedling"></i></span><span class="fw-bold small">ISR</span></a></div>
-<div class="col"><a class="sdw-cell-card" href="#sdwCoordinators"><span class="sdw-cell-icon"><i class="fa-solid fa-graduation-cap"></i></span><span class="fw-bold small">HSC</span></a></div>
-<div class="col"><a class="sdw-cell-card" href="#sdwCoordinators"><span class="sdw-cell-icon"><i class="fa-solid fa-trophy"></i></span><span class="fw-bold small">Sports</span></a></div>
+<div class="col"><a class="facility-chip-card text-decoration-none" href="#sdwCoordinators"><span class="facility-chip-icon"><i class="fa-solid fa-heart-pulse" aria-hidden="true"></i></span><span class="fw-bold small text-navy-dark">Student Welfare</span></a></div>
+<div class="col"><a class="facility-chip-card text-decoration-none" href="etsa.php"><span class="facility-chip-icon"><i class="fa-solid fa-microchip" aria-hidden="true"></i></span><span class="fw-bold small text-navy-dark">ETSA</span></a></div>
+<div class="col"><a class="facility-chip-card text-decoration-none" href="ieee-sps-chapter.php"><span class="facility-chip-icon"><i class="fa-solid fa-award" aria-hidden="true"></i></span><span class="fw-bold small text-navy-dark">Professional Chapter</span></a></div>
+<div class="col"><a class="facility-chip-card text-decoration-none" href="art-circle.php"><span class="facility-chip-icon"><i class="fa-solid fa-palette" aria-hidden="true"></i></span><span class="fw-bold small text-navy-dark">Art Circle</span></a></div>
+<div class="col"><a class="facility-chip-card text-decoration-none" href="#sdwCoordinators"><span class="facility-chip-icon"><i class="fa-solid fa-handshake-angle" aria-hidden="true"></i></span><span class="fw-bold small text-navy-dark">NSS</span></a></div>
+<div class="col"><a class="facility-chip-card text-decoration-none" href="#sdwCoordinators"><span class="facility-chip-icon"><i class="fa-solid fa-seedling" aria-hidden="true"></i></span><span class="fw-bold small text-navy-dark">ISR</span></a></div>
+<div class="col"><a class="facility-chip-card text-decoration-none" href="#sdwCoordinators"><span class="facility-chip-icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></span><span class="fw-bold small text-navy-dark">HSC</span></a></div>
+<div class="col"><a class="facility-chip-card text-decoration-none" href="#sdwCoordinators"><span class="facility-chip-icon"><i class="fa-solid fa-trophy" aria-hidden="true"></i></span><span class="fw-bold small text-navy-dark">Sports</span></a></div>
 </div>
 </section>
 <section class="content-card" id="sdwCoordinators">

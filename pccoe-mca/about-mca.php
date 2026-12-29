@@ -86,29 +86,29 @@ $ogUrl = 'https://mca.pccoepune.com/about-mca.php';
           </div>
           <div class="row g-3">
             <div class="col-md-4">
-              <div class="mca-overview-card">
-                <div class="mca-overview-icon"><i class="fa-solid fa-building"></i></div>
+              <div class="metric-card h-100">
+                <div class="metric-icon-box"><i class="fa-solid fa-building"></i></div>
                 <div>
-                  <div class="mca-overview-label">Year of Establishment</div>
-                  <div class="mca-overview-value">2007 (Intake : 60)</div>
+                  <div class="metric-label">Year of Establishment</div>
+                  <div class="metric-number fs-5">2007 (Intake : 60)</div>
                 </div>
               </div>
             </div>
             <div class="col-md-4">
-              <div class="mca-overview-card overview-gold">
-                <div class="mca-overview-icon"><i class="fa-solid fa-key"></i></div>
+              <div class="metric-card accent-gold h-100">
+                <div class="metric-icon-box"><i class="fa-solid fa-key"></i></div>
                 <div>
-                  <div class="mca-overview-label">DTE Code</div>
-                  <div class="mca-overview-value">6175</div>
+                  <div class="metric-label">DTE Code</div>
+                  <div class="metric-number fs-5">6175</div>
                 </div>
               </div>
             </div>
             <div class="col-md-4">
-              <div class="mca-overview-card overview-cyan">
-                <div class="mca-overview-icon"><i class="fa-solid fa-handshake"></i></div>
+              <div class="metric-card accent-sky h-100">
+                <div class="metric-icon-box"><i class="fa-solid fa-handshake"></i></div>
                 <div>
-                  <div class="mca-overview-label">Affiliated to</div>
-                  <div class="mca-overview-value">Savitribai Phule Pune University, Pune</div>
+                  <div class="metric-label">Affiliated to</div>
+                  <div class="metric-number fs-5">Savitribai Phule Pune University, Pune</div>
                 </div>
               </div>
             </div>
@@ -120,16 +120,16 @@ $ogUrl = 'https://mca.pccoepune.com/about-mca.php';
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-user-tie"></i> HOD Desk</h2>
           </div>
-          <div class="row g-4 align-items-start">
-            <div class="col-md-4 text-center">
-              <div class="p-3 rounded-3 border bg-light">
+          <div class="hod-profile-layout mb-0">
+            <article class="coordinator-profile-card text-center">
+              <div class="profile-photo-wrap">
                 <img src="assets/images/faculty-anjana-arakerimath.webp" alt="Dr. Anjana Arakerimath"
-                  class="img-fluid rounded-3 shadow-sm mx-auto mb-3" style="max-height: 260px; object-fit: cover;">
-                <h3 class="h5 fw-bold mb-1 text-navy-dark">Dr. Anjana Arakerimath</h3>
-                <p class="small fw-semibold text-muted mb-0">(Head of Department)</p>
+                  class="profile-photo" loading="lazy" decoding="async">
               </div>
-            </div>
-            <div class="col-md-8 profile-message">
+              <h3 class="h5 fw-bold mb-1 text-navy-dark">Dr. Anjana Arakerimath</h3>
+              <p class="small fw-semibold text-muted mb-0">(Head of Department)</p>
+            </article>
+            <div class="profile-message">
               <p>Leading the Department of MCA today comes with the responsibility of preparing students for a rapidly evolving technological world. Our focus is to ensure that students are not only academically strong but also capable of applying their knowledge in real-world situations.</p>
               <p>The programme is structured to strengthen core concepts while encouraging practical learning, innovation, and continuous skill development. We emphasize industry relevance, problem-solving ability, and adaptability so that our students are well-prepared for professional challenges.</p>
               <p>With dedicated faculty, supportive infrastructure, and a positive academic environment, we strive to create opportunities that help students grow both technically and personally. Discipline, teamwork, and professional ethics remain at the core of our approach.</p>

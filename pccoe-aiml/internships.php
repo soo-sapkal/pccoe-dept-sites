@@ -93,7 +93,7 @@ $pageKeywords = 'AI ML internships, industry training, placement statistics, PCC
                         </div>
                         <a target="_blank" rel="noopener"
                           href="assets/docs/Internships/Int_1_Permission%20Letter%20for%20Internship.pdf"
-                          class="pdf-pill-btn align-self-start">
+                          class="pccoe-pill-pdf pdf-pill-btn align-self-start">
                           <i class="fa-solid fa-file-pdf"></i> Click Here
                         </a>
                       </div>
@@ -112,7 +112,7 @@ $pageKeywords = 'AI ML internships, industry training, placement statistics, PCC
                         </div>
                         <a target="_blank" rel="noopener"
                           href="assets/docs/Internships/Int_2_Parent%20Consent%20Form%20for%20%20Internship.pdf"
-                          class="pdf-pill-btn align-self-start">
+                          class="pccoe-pill-pdf pdf-pill-btn align-self-start">
                           <i class="fa-solid fa-file-pdf"></i> Click Here
                         </a>
                       </div>
@@ -132,7 +132,7 @@ $pageKeywords = 'AI ML internships, industry training, placement statistics, PCC
             </h2>
           </div>
 
-          <ul class="nav aiml-tabs" id="internshipOfferTabs" role="tablist">
+          <ul class="nav pccoe-tabs aiml-tabs" id="internshipOfferTabs" role="tablist">
             <li class="nav-item" role="presentation">
               <button class="nav-link active" id="tab-int-2027" data-bs-toggle="tab" data-bs-target="#panel-int-2027"
                 type="button" role="tab" aria-controls="panel-int-2027" aria-selected="true">Batch 2027 (11)</button>

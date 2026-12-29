@@ -38,7 +38,7 @@
   </h6>
   <div class="card-body p-3">
     <div class="aiml-video-item card border shadow-xs">
-      <div class="ratio ratio-16x9 aiml-video-frame">
+      <div class="ratio ratio-drive-sidebar aiml-video-frame">
         <iframe src="https://drive.google.com/file/d/1_IItQfIKuRyARV58DSNJiU2TV9LfFAt2/preview"
           title="ARTIMAS 2024" loading="lazy" allow="autoplay; encrypted-media; fullscreen"
           referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -52,7 +52,7 @@
     </div>
 
     <div class="aiml-video-item card border shadow-xs">
-      <div class="ratio ratio-16x9 aiml-video-frame">
+      <div class="ratio ratio-drive-sidebar aiml-video-frame">
         <iframe src="https://drive.google.com/file/d/17Te-rBdNtFqrdw_ik_OVaphNV9ySGe3A/preview"
           title="ARTIMAS 2023" loading="lazy" allow="autoplay; encrypted-media; fullscreen"
           referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

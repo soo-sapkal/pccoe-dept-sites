@@ -109,12 +109,12 @@ $sidebarSection  = 'student';
 </section>
 <section class="content-card">
 <div class="content-card-header"><h2 class="content-card-title"><i class="fa-solid fa-list-check"></i> Functions</h2></div>
-<div class="outcome-items-list">
-<div class="outcome-row"><span class="outcome-code-tag">1</span><div class="outcome-desc-text">To plan, coordinate and control cultural activities of the students.</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">2</span><div class="outcome-desc-text">To guide students to participate in various competitions.</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">3</span><div class="outcome-desc-text">To provide proper guidance to students through experts.</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">4</span><div class="outcome-desc-text">To arrange essential facilities for preparation and practice.</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">5</span><div class="outcome-desc-text">Monitor and maintain discipline during events.</div></div>
+<div class="pccoe-outcome-card">
+<div class="pccoe-outcome-item"><span class="pccoe-outcome-code">1</span><div class="pccoe-outcome-body">To plan, coordinate and control cultural activities of the students.</div></div>
+<div class="pccoe-outcome-item"><span class="pccoe-outcome-code">2</span><div class="pccoe-outcome-body">To guide students to participate in various competitions.</div></div>
+<div class="pccoe-outcome-item"><span class="pccoe-outcome-code">3</span><div class="pccoe-outcome-body">To provide proper guidance to students through experts.</div></div>
+<div class="pccoe-outcome-item"><span class="pccoe-outcome-code">4</span><div class="pccoe-outcome-body">To arrange essential facilities for preparation and practice.</div></div>
+<div class="pccoe-outcome-item"><span class="pccoe-outcome-code">5</span><div class="pccoe-outcome-body">Monitor and maintain discipline during events.</div></div>
 </div>
 </section>
 <section class="content-card">

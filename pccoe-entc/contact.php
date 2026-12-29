@@ -199,24 +199,30 @@ $csrfToken = csrf_token();
                                 <h2 class="content-card-title"><i class="fa-solid fa-address-book"></i> Contact Details
                                 </h2>
                             </div>
-                            <div class="outcome-items-list">
-                                <div class="outcome-row">
-                                    <span class="outcome-code-tag"><i class="fa-solid fa-location-dot"></i></span>
-                                    <div class="outcome-desc-text"><strong>Address:</strong><br />E&amp;TC Engg Dept,
-                                        Pimpri Chinchwad College Of Engineering, Sector - 26, Pradhikaran, Nigdi, Near
-                                        Akurdi Railway Station, Pune - 411 044.</div>
+                            <div class="pccoe-contact-list">
+                                <div class="pccoe-contact-item">
+                                    <span class="pccoe-contact-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span>
+                                    <div>
+                                        <h3 class="h6 fw-bold text-navy-dark mb-1">Address</h3>
+                                        <p class="small text-secondary mb-0">E&amp;TC Engg Dept, Pimpri Chinchwad College Of Engineering, Sector - 26, Pradhikaran, Nigdi, Near Akurdi Railway Station, Pune - 411 044.</p>
+                                    </div>
                                 </div>
-                                <div class="outcome-row">
-                                    <span class="outcome-code-tag"><i class="fa-solid fa-phone"></i></span>
-                                    <div class="outcome-desc-text"><strong>HoD Office:</strong>
-                                        020-27600000-2101</div>
+                                <div class="pccoe-contact-item">
+                                    <span class="pccoe-contact-icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></span>
+                                    <div>
+                                        <h3 class="h6 fw-bold text-navy-dark mb-1">Phone</h3>
+                                        <p class="small mb-0"><a href="tel:02027600000" class="fw-semibold text-decoration-none">020-27600000-2101</a></p>
+                                    </div>
                                 </div>
-                                <div class="outcome-row">
-                                    <span class="outcome-code-tag"><i class="fa-solid fa-envelope"></i></span>
-                                    <div class="outcome-desc-text">
-                                        <strong>Email:</strong><br /><a
-                                            href="mailto:<?= e($contactEmail) ?>"><?= e($contactEmail) ?></a><br />
-                                        <a href="mailto:ajit.patil@pccoepune.org">ajit.patil@pccoepune.org</a></div>
+                                <div class="pccoe-contact-item">
+                                    <span class="pccoe-contact-icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></span>
+                                    <div>
+                                        <h3 class="h6 fw-bold text-navy-dark mb-1">Email</h3>
+                                        <p class="small mb-0">
+                                            <a href="mailto:<?= e($contactEmail) ?>" class="fw-semibold text-decoration-none"><?= e($contactEmail) ?></a><br />
+                                            <a href="mailto:ajit.patil@pccoepune.org" class="fw-semibold text-decoration-none">ajit.patil@pccoepune.org</a>
+                                        </p>
+                                    </div>
                                 </div>
                             </div>
                         </section>

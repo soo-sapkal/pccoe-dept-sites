@@ -9,7 +9,6 @@ document.addEventListener('DOMContentLoaded', () => {
   initSidebarAccordion();
   initStickyNav();
   initHeroSlider();
-  initGlanceShowcase();
   initTestimonialsCarousel();
   initCounters();
   initAccordions();
@@ -686,39 +685,6 @@ function initBackToTop() {
   }, { passive: true });
   btn.addEventListener('click', () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
-  });
-}
-
-/* --------------------------------------------------------------------------
-   11. INTERACTIVE DEPARTMENT AT A GLANCE SHOWCASE (Home Page)
-   -------------------------------------------------------------------------- */
-function initGlanceShowcase() {
-  const navItems = document.querySelectorAll('.glance-nav-item[data-glance-title]');
-  const stageImg = document.getElementById('glanceStageImg');
-  const stageBadge = document.getElementById('glanceStageBadge');
-  const stageTitle = document.getElementById('glanceStageTitle');
-  const stageDesc = document.getElementById('glanceStageDesc');
-  const stageLink = document.getElementById('glanceStageLink');
-
-  if (!navItems.length || !stageImg || !stageTitle) return;
-
-  const activate = (btn) => {
-    navItems.forEach(b => {
-      b.classList.remove('active');
-      b.setAttribute('aria-selected', 'false');
-    });
-    btn.classList.add('active');
-    btn.setAttribute('aria-selected', 'true');
-    stageImg.src = btn.getAttribute('data-glance-img') || '';
-    stageImg.alt = btn.getAttribute('data-glance-title') || '';
-    if (stageBadge) stageBadge.textContent = btn.getAttribute('data-glance-badge') || '';
-    stageTitle.textContent = btn.getAttribute('data-glance-title') || '';
-    if (stageDesc) stageDesc.textContent = btn.getAttribute('data-glance-desc') || '';
-    if (stageLink) stageLink.href = btn.getAttribute('data-glance-href') || '#';
-  };
-
-  navItems.forEach(btn => {
-    btn.addEventListener('click', () => activate(btn));
   });
 }
 

@@ -51,9 +51,9 @@ $extraHead = '<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/d
               </p>
             </div>
             <div class="col-lg-4">
-              <div class="aiml-lottie-box">
+              <div class="pccoe-media-box aiml-lottie-box">
                 <lottie-player src="https://assets10.lottiefiles.com/packages/lf20_zrqthn6o.json"
-                  background="transparent" speed="1" style="width: 240px; height: 240px;" loop autoplay></lottie-player>
+                  background="transparent" speed="1" class="aiml-lottie-player" loop autoplay></lottie-player>
               </div>
             </div>
           </div>
@@ -85,17 +85,17 @@ $extraHead = '<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/d
               <i class="fa-solid fa-chevron-down accordion-chevron"></i>
             </button>
             <div class="faculty-accordion-body">
-              <div class="outcomes-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));">
-                <div class="outcome-card"><div class="outcome-desc">Builds a solid foundation in advanced technologies of machine learning through industry-oriented curriculum.</div></div>
-                <div class="outcome-card"><div class="outcome-desc">&lsquo;Industry-Academia Collaboration Framework&rsquo; encourages students to Learn, Collaborate and Discover.</div></div>
-                <div class="outcome-card"><div class="outcome-desc">Exposure of In-house Incubation Cell nurturing various Startups.</div></div>
-                <div class="outcome-card"><div class="outcome-desc">The graduates of the program can pursue higher education and research at premier national or international universities with a great future in research.</div></div>
-                <div class="outcome-card"><div class="outcome-desc">Strong emphasis on Project, Labs, and Case Study based learning.</div></div>
-                <div class="outcome-card"><div class="outcome-desc">Opportunity to gain expertise in advanced topics such as robotics, machine learning components, intelligent reasoning, deep learning, pattern recognition, computer vision, cognitive computing, human-computer interaction, various AI tools and technologies etc.</div></div>
-                <div class="outcome-card"><div class="outcome-desc">Hands-on with industry projects and sessions by industry experts.</div></div>
-                <div class="outcome-card"><div class="outcome-desc">Acquire ability to design models, intelligent solutions in variety of domains &amp; business applications.</div></div>
-                <div class="outcome-card"><div class="outcome-desc">Unique in-depth learning on emerging technologies.</div></div>
-                <div class="outcome-card"><div class="outcome-desc">Student participation in global competitions.</div></div>
+              <div class="pccoe-outcome-card">
+                <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">01</span><div class="pccoe-outcome-body">Builds a solid foundation in advanced technologies of machine learning through industry-oriented curriculum.</div></div>
+                <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">02</span><div class="pccoe-outcome-body">&lsquo;Industry-Academia Collaboration Framework&rsquo; encourages students to Learn, Collaborate and Discover.</div></div>
+                <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">03</span><div class="pccoe-outcome-body">Exposure of In-house Incubation Cell nurturing various Startups.</div></div>
+                <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">04</span><div class="pccoe-outcome-body">The graduates of the program can pursue higher education and research at premier national or international universities with a great future in research.</div></div>
+                <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">05</span><div class="pccoe-outcome-body">Strong emphasis on Project, Labs, and Case Study based learning.</div></div>
+                <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">06</span><div class="pccoe-outcome-body">Opportunity to gain expertise in advanced topics such as robotics, machine learning components, intelligent reasoning, deep learning, pattern recognition, computer vision, cognitive computing, human-computer interaction, various AI tools and technologies etc.</div></div>
+                <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">07</span><div class="pccoe-outcome-body">Hands-on with industry projects and sessions by industry experts.</div></div>
+                <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">08</span><div class="pccoe-outcome-body">Acquire ability to design models, intelligent solutions in variety of domains &amp; business applications.</div></div>
+                <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">09</span><div class="pccoe-outcome-body">Unique in-depth learning on emerging technologies.</div></div>
+                <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">10</span><div class="pccoe-outcome-body">Student participation in global competitions.</div></div>
               </div>
               <!-- Preserved commented-out Program Overview block from source about_dept -->
               <!--
@@ -154,23 +154,11 @@ $extraHead = '<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/d
               <i class="fa-solid fa-chevron-down accordion-chevron"></i>
             </button>
             <div class="faculty-accordion-body">
-              <div class="outcomes-grid">
-                <div class="outcome-card">
-                  <div class="outcome-tag">PEO-1</div>
-                  <div class="outcome-desc">Graduates of the program will demonstrate world-class expertise in AI and ML and emerging technologies which help them to stands in crowd and grow careers in the technological era.</div>
-                </div>
-                <div class="outcome-card">
-                  <div class="outcome-tag">PEO-2</div>
-                  <div class="outcome-desc">Graduates of the program will exhibit technical competency with learning attitude.</div>
-                </div>
-                <div class="outcome-card">
-                  <div class="outcome-tag">PEO-3</div>
-                  <div class="outcome-desc">Graduates of the program will practice their professional career with ethical and social responsibilities.</div>
-                </div>
-                <div class="outcome-card">
-                  <div class="outcome-tag">PEO-4</div>
-                  <div class="outcome-desc">Graduates of the program will demonstrate research aptitude and innovation throughout their career.</div>
-                </div>
+              <div class="pccoe-outcome-card">
+                <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PEO-1</span><div class="pccoe-outcome-body">Graduates of the program will demonstrate world-class expertise in AI and ML and emerging technologies which help them to stands in crowd and grow careers in the technological era.</div></div>
+                <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PEO-2</span><div class="pccoe-outcome-body">Graduates of the program will exhibit technical competency with learning attitude.</div></div>
+                <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PEO-3</span><div class="pccoe-outcome-body">Graduates of the program will practice their professional career with ethical and social responsibilities.</div></div>
+                <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PEO-4</span><div class="pccoe-outcome-body">Graduates of the program will demonstrate research aptitude and innovation throughout their career.</div></div>
               </div>
             </div>
           </div>
@@ -182,19 +170,19 @@ $extraHead = '<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/d
               <i class="fa-solid fa-chevron-down accordion-chevron"></i>
             </button>
             <div class="faculty-accordion-body">
-              <div class="outcomes-grid">
-                <div class="outcome-card"><div class="outcome-tag">PO-1</div><div class="outcome-title">Engineering knowledge</div><div class="outcome-desc">Apply the knowledge of mathematics, science, engineering fundamentals, and an engineering specialization to the solution of complex engineering problems.</div></div>
-                <div class="outcome-card"><div class="outcome-tag">PO-2</div><div class="outcome-title">Problem analysis</div><div class="outcome-desc">Identify, formulate, review research literature, and analyze complex engineering problems reaching substantiated conclusions using first principles of mathematics, natural sciences, and engineering sciences.</div></div>
-                <div class="outcome-card"><div class="outcome-tag">PO-3</div><div class="outcome-title">Design/development of solutions</div><div class="outcome-desc">Design solutions for complex engineering problems and design system components or processes that meet the specified needs with appropriate consideration for the public health and safety, and the cultural, societal, and environmental considerations.</div></div>
-                <div class="outcome-card"><div class="outcome-tag">PO-4</div><div class="outcome-title">Conduct investigations of complex problems</div><div class="outcome-desc">Use research-based knowledge and research methods including design of experiments, analysis and interpretation of data, and synthesis of the information to provide valid conclusions.</div></div>
-                <div class="outcome-card"><div class="outcome-tag">PO-5</div><div class="outcome-title">Modern tool usage</div><div class="outcome-desc">Create, select, and apply appropriate techniques, resources, and modern engineering and IT tools including prediction and modeling to complex engineering activities with an understanding of the limitations.</div></div>
-                <div class="outcome-card"><div class="outcome-tag">PO-6</div><div class="outcome-title">The engineer and society</div><div class="outcome-desc">Apply reasoning informed by the contextual knowledge to assess societal, health, safety, legal and cultural issues and the consequent responsibilities relevant to the professional engineering practice.</div></div>
-                <div class="outcome-card"><div class="outcome-tag">PO-7</div><div class="outcome-title">Environment and sustainability</div><div class="outcome-desc">Understand the impact of the professional engineering solutions in societal and environmental contexts, and demonstrate the knowledge of, and need for sustainable development.</div></div>
-                <div class="outcome-card"><div class="outcome-tag">PO-8</div><div class="outcome-title">Ethics</div><div class="outcome-desc">Apply ethical principles and commit to professional ethics and responsibilities and norms of the engineering practice.</div></div>
-                <div class="outcome-card"><div class="outcome-tag">PO-9</div><div class="outcome-title">Individual and team work</div><div class="outcome-desc">Function effectively as an individual, and as a member or leader in diverse teams, and in multidisciplinary settings.</div></div>
-                <div class="outcome-card"><div class="outcome-tag">PO-10</div><div class="outcome-title">Communication</div><div class="outcome-desc">Communicate effectively on complex engineering activities with the engineering community and with society at large, such as, being able to comprehend and write effective reports and design documentation, make effective presentations, and give and receive clear instructions.</div></div>
-                <div class="outcome-card"><div class="outcome-tag">PO-11</div><div class="outcome-title">Project management and finance</div><div class="outcome-desc">Demonstrate knowledge and understanding of the engineering and management principles and apply these to one&rsquo;s own work, as a member and leader in a team, to manage projects and in multidisciplinary environments.</div></div>
-                <div class="outcome-card"><div class="outcome-tag">PO-12</div><div class="outcome-title">Life-long learning</div><div class="outcome-desc">Recognize the need for, and have the preparation and ability to engage in independent and life-long learning in the broadest context of technological change.</div></div>
+              <div class="pccoe-outcome-card">
+                <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PO-1</span><div class="pccoe-outcome-body"><strong>Engineering knowledge:</strong> Apply the knowledge of mathematics, science, engineering fundamentals, and an engineering specialization to the solution of complex engineering problems.</div></div>
+                <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PO-2</span><div class="pccoe-outcome-body"><strong>Problem analysis:</strong> Identify, formulate, review research literature, and analyze complex engineering problems reaching substantiated conclusions using first principles of mathematics, natural sciences, and engineering sciences.</div></div>
+                <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PO-3</span><div class="pccoe-outcome-body"><strong>Design/development of solutions:</strong> Design solutions for complex engineering problems and design system components or processes that meet the specified needs with appropriate consideration for the public health and safety, and the cultural, societal, and environmental considerations.</div></div>
+                <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PO-4</span><div class="pccoe-outcome-body"><strong>Conduct investigations of complex problems:</strong> Use research-based knowledge and research methods including design of experiments, analysis and interpretation of data, and synthesis of the information to provide valid conclusions.</div></div>
+                <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PO-5</span><div class="pccoe-outcome-body"><strong>Modern tool usage:</strong> Create, select, and apply appropriate techniques, resources, and modern engineering and IT tools including prediction and modeling to complex engineering activities with an understanding of the limitations.</div></div>
+                <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PO-6</span><div class="pccoe-outcome-body"><strong>The engineer and society:</strong> Apply reasoning informed by the contextual knowledge to assess societal, health, safety, legal and cultural issues and the consequent responsibilities relevant to the professional engineering practice.</div></div>
+                <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PO-7</span><div class="pccoe-outcome-body"><strong>Environment and sustainability:</strong> Understand the impact of the professional engineering solutions in societal and environmental contexts, and demonstrate the knowledge of, and need for sustainable development.</div></div>
+                <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PO-8</span><div class="pccoe-outcome-body"><strong>Ethics:</strong> Apply ethical principles and commit to professional ethics and responsibilities and norms of the engineering practice.</div></div>
+                <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PO-9</span><div class="pccoe-outcome-body"><strong>Individual and team work:</strong> Function effectively as an individual, and as a member or leader in diverse teams, and in multidisciplinary settings.</div></div>
+                <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PO-10</span><div class="pccoe-outcome-body"><strong>Communication:</strong> Communicate effectively on complex engineering activities with the engineering community and with society at large, such as, being able to comprehend and write effective reports and design documentation, make effective presentations, and give and receive clear instructions.</div></div>
+                <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PO-11</span><div class="pccoe-outcome-body"><strong>Project management and finance:</strong> Demonstrate knowledge and understanding of the engineering and management principles and apply these to one&rsquo;s own work, as a member and leader in a team, to manage projects and in multidisciplinary environments.</div></div>
+                <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PO-12</span><div class="pccoe-outcome-body"><strong>Life-long learning:</strong> Recognize the need for, and have the preparation and ability to engage in independent and life-long learning in the broadest context of technological change.</div></div>
               </div>
             </div>
           </div>
@@ -206,15 +194,9 @@ $extraHead = '<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/d
               <i class="fa-solid fa-chevron-down accordion-chevron"></i>
             </button>
             <div class="faculty-accordion-body">
-              <div class="outcomes-grid">
-                <div class="outcome-card">
-                  <div class="outcome-tag">PSO-1</div>
-                  <div class="outcome-desc">Graduates will be able to design and develop intelligent, efficient, and scalable computing solutions by applying Computer Science and AI-ML fundamentals.</div>
-                </div>
-                <div class="outcome-card">
-                  <div class="outcome-tag">PSO-2</div>
-                  <div class="outcome-desc">Graduates will be able to integrate AI&amp;ML with Robotics, cloud computing, cyber security, IoT, Agentic AI and other contemporary technologies to develop innovative, sustainable and secure applications.</div>
-                </div>
+              <div class="pccoe-outcome-card">
+                <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PSO-1</span><div class="pccoe-outcome-body">Graduates will be able to design and develop intelligent, efficient, and scalable computing solutions by applying Computer Science and AI-ML fundamentals.</div></div>
+                <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PSO-2</span><div class="pccoe-outcome-body">Graduates will be able to integrate AI&amp;ML with Robotics, cloud computing, cyber security, IoT, Agentic AI and other contemporary technologies to develop innovative, sustainable and secure applications.</div></div>
               </div>
             </div>
           </div>

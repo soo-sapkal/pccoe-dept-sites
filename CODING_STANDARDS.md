@@ -10,7 +10,8 @@ These rules exist so any contributor with zero prior context can read, modify, a
 Before writing **any** CSS rule or class:
 1. **Check Bootstrap 5.3.3 utilities first** (grid, flex, spacing, borders, shadows, colors, typography, `object-fit`, `overflow`, `ratio`).
 2. **Check Bootstrap 5.3.3 components second** (`.card`, `.accordion`, `.nav-tabs`, `.nav-pills`, `.modal`, `.table`, `.table-responsive`, `.alert`, `.badge`, `.btn`).
-3. **Only write custom CSS** for genuine brand/shell components that Bootstrap does not provide (e.g., `.brand-header`, `.site-navigation` mega-menu, `.broad-hero-section`, `.spotlight-ticker-viewport`, `.master-footer`).
+3. **Reuse from [`elements/`](file:///d:/INTERNSHIP/pccoe-dept-sites/elements/index.html) third** (check `common/` first before introducing any department-specific styling).
+4. **Tier Hierarchy for Stat/Chip Cards & Common Utility Primitives:** Use **Tier-1 Primary `.metric-card`** for quantitative KPIs, IPR counts (text-only — no progress bars), placement metrics, and UG/PG/PhD establishment facts; use **Tier-2 `.facility-chip-card` / `.ejournal-card` / `.pccoe-media-box`** strictly for dense directories (6+ hardware, e-journal, MoU/CoE/SDW, or BOS function items) and bounded media containers; use unified **`.pccoe-pill*`** (`pccoe-pill`, `pccoe-pill-top`, `pccoe-pill-pdf`, `pccoe-pill-tag`) for scores/PDFs/tags and **`.pccoe-contact-list`** for department Contact Details across all 3 sites.
 
 ---
 
@@ -19,12 +20,12 @@ Before writing **any** CSS rule or class:
 ### 2.1 Zero Inline `style="..."` Attributes
 - **DO NOT** write `style="..."` for colors, spacing, font sizes, borders, alignment, or `object-fit`.
   - Bad: `<h4 style="color: var(--pccoe-navy-darkest); margin-bottom: 12px;">`
-  - Good: `<h4 class="text-secondary mb-3">`
+  - Good: `<h4 class="text-navy-dark mb-3">`
   - Bad: `<img src="..." style="object-fit: cover; border-radius: 8px;">`
   - Good: `<img src="..." class="img-fluid object-fit-cover rounded-3">`
   - Bad: `<div style="background: #fffbeb; border-left: 4px solid var(--pccoe-gold-primary); padding: 12px 16px;">`
   - Good: `<div class="alert alert-warning border-0 border-start border-4 border-warning p-3 rounded-2">`
-- **Only exception:** Truly dynamic values computed per item (e.g., `style="width: <?= $pct ?>%"` on a progress bar) or a single-use aspect-ratio/max-height where no utility fits. Even for `max-height` on images/scroll boxes, prefer a shared utility class (e.g., `.mh-240`, `.mh-420`).
+- Avoid inline styles even on media heights (`mh-240`, `mh-420`, `.ratio` classes) and avoid decorative progress breakdown bars on stat summary cards.
 
 ### 2.2 No `<style>` Blocks Inside Page Files
 - **DO NOT** add `<style>...</style>` tags inside individual `.php` pages.
@@ -33,12 +34,14 @@ Before writing **any** CSS rule or class:
 ### 2.3 Always Use Bootstrap 5.3.3 Components & Grids
 | UI Need | Required Bootstrap Pattern | Forbidden Custom Pattern |
 | --- | --- | --- |
-| Multi-column card / PDF / gallery grids | `.row.row-cols-1.row-cols-md-2.row-cols-lg-3.g-3` + `.col` + `.card.h-100` | Custom `display: grid` wrappers like `.pdf-grid`, `.aiml-gallery-grid`, `.mca-gallery-grid` |
-| Horizontal flex rows / alignment | `.d-flex.align-items-center.justify-content-between.gap-2` | Custom `.flex-row` / `.card-header-row` CSS |
-| Collapsible sections / FAQs | `.accordion` + `.accordion-item` + `.accordion-button` | Custom `.collapsible-card` / `.collapsible-header` JS+CSS |
-| Tabs | `.nav.nav-tabs` (or `.nav-pills`) + `.tab-content` + `.tab-pane` | Custom tab JS or overriding `.nav-item { height: ... }` |
-| Modals / Lightboxes | `.modal.fade` + `.modal-dialog` + `.modal-content` | Custom `.modal-overlay` or overriding Bootstrap's `.modal-dialog` |
-| Tables | `.table-responsive` > `<table class="table table-bordered align-middle mb-0">` | Custom table padding/hover/search JS or non-responsive fixed-width tables |
+| Multi-column card / PDF / recruiter / gallery grids | `.row.row-cols-1.row-cols-md-2.row-cols-lg-3.g-3` + `.col` + `.card.h-100` | Custom `display: grid` wrappers like `.pdf-grid`, `.mca-recruiter-grid` |
+| Mission / PEO / PO / Objective lists | Single `.pccoe-outcome-card` container with `.pccoe-outcome-item` dividers + `.pccoe-outcome-code` | Dozens of separate stacked bordered `.outcome-row` / `.outcome-card` boxes |
+| Lab / Campus Service lists | Clean `.content-card` + semantic `<ul class="mb-0">` bullets | Custom numbered flex bars (`.lab-list-view`) |
+| Collapsible sections / FAQs | `.accordion.pccoe-accordion` — **first item `.show` only** | All items expanded or custom `.collapsible-header` JS+CSS |
+| Tabs | `.nav.pccoe-tabs` + `.tab-content` + `.tab-pane` | Custom `.entc-tabs`/`.aiml-tabs`/`.mca-tabs` drift or `.nav-item { height: ... }` |
+| Modals / Lightboxes | `.modal.fade` + `.modal-dialog.lightbox-dialog` + `.modal-content` | Separate Zoom/Full Image buttons or full-height stretched lightbox modals |
+| Tables | `.table-responsive` > `<table class="table table-bordered align-middle pccoe-table mb-0">` | Table search JS inputs, row hover highlight fills, or non-responsive tables |
+| Video & Google Drive embeds | Inspect actual video dimensions first: `.ratio.ratio-16x9`, `.ratio.ratio-4x3`, or `.ratio.ratio-drive-sidebar` (`>= 215px` height in sidebars); wrap `<video>` in `.ratio` | Assuming `ratio-16x9` blindly for 4:3 videos or fixed `<video height="240">` |
 
 ### 2.4 Headings & Semantic Structure
 - Do **not** wrap extra decorative `<span>` tags inside or after `<h2>` page headings that break mobile wrapping. Use clean `<h2 class="h4 fw-bold text-primary mb-3">`.

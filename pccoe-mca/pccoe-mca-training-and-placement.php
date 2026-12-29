@@ -399,58 +399,58 @@ $ogUrl = 'https://mca.pccoepune.com/pccoe-mca-training-and-placement.php';
             </div>
             <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3 mb-4">
               <div class="col">
-                <div class="mca-overview-card">
-                  <div class="mca-overview-icon"><i class="fa-solid fa-chart-line"></i></div>
+                <div class="metric-card h-100">
+                  <div class="metric-icon-box"><i class="fa-solid fa-chart-line"></i></div>
                   <div>
-                    <div class="mca-overview-label">5-Year Average Placement</div>
-                    <div class="mca-overview-value fs-4">90.57%</div>
-                    <div class="small text-muted">Average Placement in Last Five Years (%)</div>
+                    <div class="metric-label">5-Year Average Placement</div>
+                    <div class="metric-number fs-4">90.57%</div>
+                    <div class="metric-subtext">Average Placement in Last Five Years (%)</div>
                   </div>
                 </div>
               </div>
               <div class="col">
-                <div class="mca-overview-card overview-gold">
-                  <div class="mca-overview-icon"><i class="fa-solid fa-building"></i></div>
+                <div class="metric-card accent-gold h-100">
+                  <div class="metric-icon-box"><i class="fa-solid fa-building"></i></div>
                   <div>
-                    <div class="mca-overview-label">Annual Recruiter Visits</div>
-                    <div class="mca-overview-value fs-4">50+</div>
-                    <div class="small text-muted">Minimum no. of Companies Visit the Campus Every Year for Placement (50)</div>
+                    <div class="metric-label">Annual Recruiter Visits</div>
+                    <div class="metric-number fs-4">50+</div>
+                    <div class="metric-subtext">Minimum no. of Companies Visit the Campus Every Year for Placement (50)</div>
                   </div>
                 </div>
               </div>
               <div class="col">
-                <div class="mca-overview-card overview-cyan">
-                  <div class="mca-overview-icon"><i class="fa-solid fa-calendar-check"></i></div>
+                <div class="metric-card accent-sky h-100">
+                  <div class="metric-icon-box"><i class="fa-solid fa-calendar-check"></i></div>
                   <div>
-                    <div class="mca-overview-label">Placement Activities</div>
-                    <div class="mca-overview-value fs-4">20+</div>
-                    <div class="small text-muted">No. of Placement Activities</div>
+                    <div class="metric-label">Placement Activities</div>
+                    <div class="metric-number fs-4">20+</div>
+                    <div class="metric-subtext">No. of Placement Activities</div>
                   </div>
                 </div>
               </div>
               <div class="col">
-                <div class="mca-overview-card overview-gold">
-                  <div class="mca-overview-icon"><i class="fa-solid fa-indian-rupee-sign"></i></div>
+                <div class="metric-card accent-gold h-100">
+                  <div class="metric-icon-box"><i class="fa-solid fa-indian-rupee-sign"></i></div>
                   <div>
-                    <div class="mca-overview-label">Average Compensation</div>
-                    <div class="mca-overview-value fs-4">5.5 - 6.5 LPA</div>
-                    <div class="small text-muted">Average Salary In LPA</div>
+                    <div class="metric-label">Average Compensation</div>
+                    <div class="metric-number fs-4">5.5 - 6.5 LPA</div>
+                    <div class="metric-subtext">Average Salary In LPA</div>
                   </div>
                 </div>
               </div>
               <div class="col">
-                <div class="mca-overview-card">
-                  <div class="mca-overview-icon"><i class="fa-solid fa-briefcase"></i></div>
+                <div class="metric-card h-100">
+                  <div class="metric-icon-box"><i class="fa-solid fa-briefcase"></i></div>
                   <div>
-                    <div class="mca-overview-label">Off-Campus Drives</div>
-                    <div class="mca-overview-value fs-4">20</div>
-                    <div class="small text-muted">No. of Off-Campus Drives</div>
+                    <div class="metric-label">Off-Campus Drives</div>
+                    <div class="metric-number fs-4">20</div>
+                    <div class="metric-subtext">No. of Off-Campus Drives</div>
                   </div>
                 </div>
               </div>
             </div>
             <div class="text-center p-3 bg-light rounded border img-zoomable" data-lightbox-src="assets/images/placement-statistics.webp" data-lightbox-caption="PCCOE MCA Five-Year Placement Statistics Summary">
-              <img src="assets/images/placement-statistics.webp" alt="PCCOE MCA Placement Statistics Chart" class="img-fluid rounded shadow-sm" style="max-height: 460px;">
+              <img src="assets/images/placement-statistics.webp" alt="PCCOE MCA Placement Statistics Chart" class="img-fluid rounded shadow-sm mh-420">
               <p class="small text-muted mt-2 mb-0"><i class="fa-solid fa-magnifying-glass-plus me-1"></i> Click infographic to enlarge placement statistics chart.</p>
             </div>
           </section>
@@ -460,44 +460,19 @@ $ogUrl = 'https://mca.pccoepune.com/pccoe-mca-training-and-placement.php';
             <div class="content-card-header">
               <h2 class="content-card-title"><i class="fa-solid fa-building-columns"></i> Major Recruiters</h2>
             </div>
-            <div class="mca-recruiter-grid">
-              
-                  <div class="mca-recruiter-logo-card" title="KPIT">
-                    <img src="assets/images/recruiter-kpit.webp" alt="KPIT logo" loading="lazy">
-                  </div>
-                  <div class="mca-recruiter-logo-card" title="IBM">
-                    <img src="assets/images/recruiter-ibm.webp" alt="IBM logo" loading="lazy">
-                  </div>
-                  <div class="mca-recruiter-logo-card" title="MICROSOFT">
-                    <img src="assets/images/recruiter-microsoft.webp" alt="MICROSOFT logo" loading="lazy">
-                  </div>
-                  <div class="mca-recruiter-logo-card" title="INFOSYS">
-                    <img src="assets/images/recruiter-infosys.webp" alt="INFOSYS logo" loading="lazy">
-                  </div>
-                  <div class="mca-recruiter-logo-card" title="WIPRO">
-                    <img src="assets/images/recruiter-wipro.webp" alt="WIPRO logo" loading="lazy">
-                  </div>
-                  <div class="mca-recruiter-logo-card" title="ZENSAR">
-                    <img src="assets/images/recruiter-zensar.webp" alt="ZENSAR logo" loading="lazy">
-                  </div>
-                  <div class="mca-recruiter-logo-card" title="SYNECHRON">
-                    <img src="assets/images/recruiter-synechron.webp" alt="SYNECHRON logo" loading="lazy">
-                  </div>
-                  <div class="mca-recruiter-logo-card" title="NVIDIA">
-                    <img src="assets/images/recruiter-nvidia.webp" alt="NVIDIA logo" loading="lazy">
-                  </div>
-                  <div class="mca-recruiter-logo-card" title="INTEGRICHAIN">
-                    <img src="assets/images/recruiter-integrichain.webp" alt="INTEGRICHAIN logo" loading="lazy">
-                  </div>
-                  <div class="mca-recruiter-logo-card" title="IVALUA">
-                    <img src="assets/images/recruiter-ivalua.webp" alt="IVALUA logo" loading="lazy">
-                  </div>
-                  <div class="mca-recruiter-logo-card" title="TCS">
-                    <img src="assets/images/recruiter-tcs.webp" alt="TCS logo" loading="lazy">
-                  </div>
-                  <div class="mca-recruiter-logo-card" title="CAPGEMINI">
-                    <img src="assets/images/recruiter-capgemini.webp" alt="CAPGEMINI logo" loading="lazy">
-                  </div>
+            <div class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 g-3">
+              <div class="col"><div class="pccoe-recruiter-logo-card" title="KPIT"><img src="assets/images/recruiter-kpit.webp" alt="KPIT logo" loading="lazy"></div></div>
+              <div class="col"><div class="pccoe-recruiter-logo-card" title="IBM"><img src="assets/images/recruiter-ibm.webp" alt="IBM logo" loading="lazy"></div></div>
+              <div class="col"><div class="pccoe-recruiter-logo-card" title="MICROSOFT"><img src="assets/images/recruiter-microsoft.webp" alt="MICROSOFT logo" loading="lazy"></div></div>
+              <div class="col"><div class="pccoe-recruiter-logo-card" title="INFOSYS"><img src="assets/images/recruiter-infosys.webp" alt="INFOSYS logo" loading="lazy"></div></div>
+              <div class="col"><div class="pccoe-recruiter-logo-card" title="WIPRO"><img src="assets/images/recruiter-wipro.webp" alt="WIPRO logo" loading="lazy"></div></div>
+              <div class="col"><div class="pccoe-recruiter-logo-card" title="ZENSAR"><img src="assets/images/recruiter-zensar.webp" alt="ZENSAR logo" loading="lazy"></div></div>
+              <div class="col"><div class="pccoe-recruiter-logo-card" title="SYNECHRON"><img src="assets/images/recruiter-synechron.webp" alt="SYNECHRON logo" loading="lazy"></div></div>
+              <div class="col"><div class="pccoe-recruiter-logo-card" title="NVIDIA"><img src="assets/images/recruiter-nvidia.webp" alt="NVIDIA logo" loading="lazy"></div></div>
+              <div class="col"><div class="pccoe-recruiter-logo-card" title="INTEGRICHAIN"><img src="assets/images/recruiter-integrichain.webp" alt="INTEGRICHAIN logo" loading="lazy"></div></div>
+              <div class="col"><div class="pccoe-recruiter-logo-card" title="IVALUA"><img src="assets/images/recruiter-ivalua.webp" alt="IVALUA logo" loading="lazy"></div></div>
+              <div class="col"><div class="pccoe-recruiter-logo-card" title="TCS"><img src="assets/images/recruiter-tcs.webp" alt="TCS logo" loading="lazy"></div></div>
+              <div class="col"><div class="pccoe-recruiter-logo-card" title="CAPGEMINI"><img src="assets/images/recruiter-capgemini.webp" alt="CAPGEMINI logo" loading="lazy"></div></div>
             </div>
           </section>
 

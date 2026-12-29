@@ -44,50 +44,36 @@ $pageKeywords = 'intellectual property rights, AI ML patents, PCCOE research, fa
             </h2>
           </div>
 
-          <div class="row g-3 mb-3">
+          <div class="row g-3">
             <div class="col-md-4 col-sm-6">
-              <div class="ipr-stat-card ipr-stat-patents h-100">
-                <div class="ipr-stat-icon"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i></div>
-                <div class="ipr-stat-body">
-                  <div class="ipr-stat-value">10</div>
-                  <div class="ipr-stat-label">Total Patents Count till date</div>
-                  <div class="ipr-stat-meta">3 Granted &bull; 6 Published &bull; 1 Filed</div>
+              <div class="metric-card h-100">
+                <div class="metric-icon-box"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i></div>
+                <div>
+                  <div class="metric-number">10</div>
+                  <div class="metric-label">Total Patents Count till date</div>
+                  <div class="small text-muted mt-1">3 Granted &bull; 6 Published &bull; 1 Filed</div>
                 </div>
               </div>
             </div>
             <div class="col-md-4 col-sm-6">
-              <div class="ipr-stat-card ipr-stat-copyrights h-100">
-                <div class="ipr-stat-icon"><i class="fa-solid fa-copyright" aria-hidden="true"></i></div>
-                <div class="ipr-stat-body">
-                  <div class="ipr-stat-value">11</div>
-                  <div class="ipr-stat-label">Total Copyrights Count till date</div>
-                  <div class="ipr-stat-meta">Registered &amp; Filed Software / Literary</div>
+              <div class="metric-card accent-gold h-100">
+                <div class="metric-icon-box"><i class="fa-solid fa-copyright" aria-hidden="true"></i></div>
+                <div>
+                  <div class="metric-number">11</div>
+                  <div class="metric-label">Total Copyrights Count till date</div>
+                  <div class="small text-muted mt-1">Registered &amp; Filed Software / Literary</div>
                 </div>
               </div>
             </div>
             <div class="col-md-4 col-12">
-              <div class="ipr-stat-card ipr-stat-total h-100">
-                <div class="ipr-stat-icon"><i class="fa-solid fa-award" aria-hidden="true"></i></div>
-                <div class="ipr-stat-body">
-                  <div class="ipr-stat-value">21</div>
-                  <div class="ipr-stat-label">Combined IPR Portfolio</div>
-                  <div class="ipr-stat-meta">Faculty &amp; Student Innovations</div>
+              <div class="metric-card accent-sky h-100">
+                <div class="metric-icon-box"><i class="fa-solid fa-award" aria-hidden="true"></i></div>
+                <div>
+                  <div class="metric-number">21</div>
+                  <div class="metric-label">Combined IPR Portfolio</div>
+                  <div class="small text-muted mt-1">Faculty &amp; Student Innovations</div>
                 </div>
               </div>
-            </div>
-          </div>
-
-          <div class="ipr-breakdown-card p-3 rounded border bg-white">
-            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
-              <span class="fw-bold small text-uppercase text-navy-dark">IPR Portfolio Breakdown</span>
-              <div class="d-flex flex-wrap gap-3 small fw-semibold">
-                <span class="text-primary"><i class="fa-solid fa-square me-1"></i> Patents (10)</span>
-                <span class="text-gold-dark"><i class="fa-solid fa-square me-1"></i> Copyrights (11)</span>
-              </div>
-            </div>
-            <div class="progress" style="height: 12px;" role="img" aria-label="10 Patents and 11 Copyrights">
-              <div class="progress-bar" style="width: 47.6%; background-color: var(--pccoe-navy);"></div>
-              <div class="progress-bar" style="width: 52.4%; background-color: var(--pccoe-gold-primary);"></div>
             </div>
           </div>
         </section>

@@ -32,10 +32,10 @@ $sidebarSection  = 'student';
 </div>
 <div class="col-md-9">
 <p class="text-secondary">ETSA is Electronics &amp; Telecommunication Students Association run by students of Department of Electronics &amp; Telecommunication (E &amp; TC) at PCCOE, Pune. Team ETSA was formed in academic year 2008-09.</p>
-<div class="outcome-items-list">
-<div class="outcome-row"><span class="outcome-code-tag">Obj 1</span><div class="outcome-desc-text">To inculcate the overall development of students in curricular, co-curricular, Cultural &amp; social activities.</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">Obj 2</span><div class="outcome-desc-text">To enhance students’ personality by excellent communication, team building and managerial skills.</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">Scope</span><div class="outcome-desc-text">ETSA conducts various technical and non-technical activities under professional societies / chapters: IEEE SPS Student branch chapter, IETE Student Forum (ISF), and CSI etc.</div></div>
+<div class="pccoe-outcome-card">
+<div class="pccoe-outcome-item"><span class="pccoe-outcome-code">Obj 1</span><div class="pccoe-outcome-body">To inculcate the overall development of students in curricular, co-curricular, Cultural &amp; social activities.</div></div>
+<div class="pccoe-outcome-item"><span class="pccoe-outcome-code">Obj 2</span><div class="pccoe-outcome-body">To enhance students’ personality by excellent communication, team building and managerial skills.</div></div>
+<div class="pccoe-outcome-item"><span class="pccoe-outcome-code">Scope</span><div class="pccoe-outcome-body">ETSA conducts various technical and non-technical activities under professional societies / chapters: IEEE SPS Student branch chapter, IETE Student Forum (ISF), and CSI etc.</div></div>
 </div>
 </div>
 </div>

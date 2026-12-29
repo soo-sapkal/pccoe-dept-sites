@@ -26,11 +26,11 @@ $sidebarSection  = 'phd';
 <div class="content-card-header">
 <h2 class="content-card-title"><i class="fa-solid fa-building-columns"></i> Ph.D. Research Centre Electronics and Telecommunication Engineering</h2>
 </div>
-<div class="outcome-items-list mb-4">
-  <div class="outcome-row"><span class="outcome-code-tag">SPPU</span><div class="outcome-desc-text">Received permission for Research Center in E&amp;TC Engineering by letter No <strong>CA/453 dated 5/06/2017</strong> and renewal by letter No. <strong>CA/1389 dated 25/08/2025</strong>.</div></div>
-  <div class="outcome-row"><span class="outcome-code-tag">Coordinator</span><div class="outcome-desc-text">Research Centre Co-ordinator: <strong>Dr. Deepti S. Khurge</strong></div></div>
-  <div class="outcome-row"><span class="outcome-code-tag">18</span><div class="outcome-desc-text">Scholars currently enrolled at Research Centre: <strong>18</strong></div></div>
-  <div class="outcome-row"><span class="outcome-code-tag">07</span><div class="outcome-desc-text">Ph.D. Guides and Scholars at Research Centre: <strong>07</strong></div></div>
+<div class="pccoe-outcome-card mb-4">
+  <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">SPPU</span><div class="pccoe-outcome-body">Received permission for Research Center in E&amp;TC Engineering by letter No <strong>CA/453 dated 5/06/2017</strong> and renewal by letter No. <strong>CA/1389 dated 25/08/2025</strong>.</div></div>
+  <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">Coordinator</span><div class="pccoe-outcome-body">Research Centre Co-ordinator: <strong>Dr. Deepti S. Khurge</strong></div></div>
+  <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">18</span><div class="pccoe-outcome-body">Scholars currently enrolled at Research Centre: <strong>18</strong></div></div>
+  <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">07</span><div class="pccoe-outcome-body">Ph.D. Guides and Scholars at Research Centre: <strong>07</strong></div></div>
 </div>
 
 <h3 class="h5 fw-bold mb-2 text-primary">Current Status of PhD E&amp;TC Center</h3>

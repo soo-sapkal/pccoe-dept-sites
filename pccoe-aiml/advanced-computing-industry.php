@@ -187,13 +187,13 @@ $pageKeywords = 'advanced computing PCCOE, AICTE VAANI workshop, Industry 4.0, A
             <i class="fa-solid fa-file-arrow-down text-primary me-2" aria-hidden="true"></i> Downloads &amp; Documents
           </h3>
           <div class="d-flex flex-wrap gap-2">
-            <a href="assets/pdf/AICTE_VAANI_Participant_NOC_Annexure.docx" target="_blank" rel="noopener noreferrer" class="pdf-pill-btn">
+            <a href="assets/pdf/AICTE_VAANI_Participant_NOC_Annexure.docx" target="_blank" rel="noopener noreferrer" class="pccoe-pill-pdf pdf-pill-btn">
               <i class="fa-solid fa-file-word"></i> Participant NOC Annexure
             </a>
-            <a href="assets/pdf/AICTE-VAANI-Schedule.pdf" target="_blank" rel="noopener noreferrer" class="pdf-pill-btn">
+            <a href="assets/pdf/AICTE-VAANI-Schedule.pdf" target="_blank" rel="noopener noreferrer" class="pccoe-pill-pdf pdf-pill-btn">
               <i class="fa-solid fa-file-pdf"></i> AICTE VAANI Schedule PCCOE
             </a>
-            <a href="assets/pdf/AICTE-VAANI-Workshop-Brouchure.pdf" target="_blank" rel="noopener noreferrer" class="pdf-pill-btn">
+            <a href="assets/pdf/AICTE-VAANI-Workshop-Brouchure.pdf" target="_blank" rel="noopener noreferrer" class="pccoe-pill-pdf pdf-pill-btn">
               <i class="fa-solid fa-file-pdf"></i> Workshop Brochure
             </a>
             <!--

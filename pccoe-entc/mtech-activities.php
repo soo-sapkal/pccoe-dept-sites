@@ -114,9 +114,9 @@ $archiveEvents = [
 <div class="content-card-header">
 <h2 class="content-card-title"><i class="fa-solid fa-chalkboard"></i> Seminars, FDPs &amp; Technical Trainings</h2>
 </div>
-<div class="outcome-items-list">
+<div class="pccoe-outcome-card">
 <?php foreach ($seminarsNoPhoto as $idx => [$title, $desc]): ?>
-  <div class="outcome-row"><span class="outcome-code-tag"><?= e(str_pad((string)($idx + 1), 2, '0', STR_PAD_LEFT)) ?></span><div class="outcome-desc-text"><strong><?= e($title) ?>:</strong> <?= e($desc) ?></div></div>
+  <div class="pccoe-outcome-item"><span class="pccoe-outcome-code"><?= e(str_pad((string)($idx + 1), 2, '0', STR_PAD_LEFT)) ?></span><div class="pccoe-outcome-body"><strong><?= e($title) ?>:</strong> <?= e($desc) ?></div></div>
 <?php endforeach; ?>
 </div>
 </section>

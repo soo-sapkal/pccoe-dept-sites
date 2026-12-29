@@ -91,7 +91,7 @@ $ogUrl = 'https://mca.pccoepune.com/governance.php';
                         Head of Department</td>
                 <td>HoD-MCA and  Subject Head</td>
                 <td>Ex-officio</td>
-                <td><span class="mca-year-badge">Chairman</span></td>
+                <td><span class="pccoe-pill-tag mca-year-badge">Chairman</span></td>
               </tr>
               <tr>
                 <td class="text-center fw-bold">2</td>
@@ -217,32 +217,31 @@ $ogUrl = 'https://mca.pccoepune.com/governance.php';
             <h2 class="content-card-title"><i class="fa-solid fa-gears"></i> Functions of Board of Studies</h2>
           </div>
           <div class="row g-3">
-            
             <div class="col-md-6">
-              <div class="pillar-mini-card h-100 text-start d-flex gap-3 align-items-start">
-                <i class="fas fa-bullseye fs-4 flex-shrink-0 mt-1 text-info"></i>
-                <p class="mb-0" style="font-size: 0.88rem; color: var(--text-secondary);">To assist in preparing syllabi for various courses keeping in view the objectives of the college, interest of the stakeholders and national requirement for consideration and approval of the Academic Council.</p>
+              <div class="facility-chip-card align-items-start">
+                <div class="facility-chip-icon"><i class="fa-solid fa-bullseye" aria-hidden="true"></i></div>
+                <p class="mb-0 small text-secondary lh-relaxed">To assist in preparing syllabi for various courses keeping in view the objectives of the college, interest of the stakeholders and national requirement for consideration and approval of the Academic Council.</p>
               </div>
             </div>
 
             <div class="col-md-6">
-              <div class="pillar-mini-card h-100 text-start d-flex gap-3 align-items-start">
-                <i class="fas fa-pencil-alt fs-4 flex-shrink-0 mt-1 text-info"></i>
-                <p class="mb-0" style="font-size: 0.88rem; color: var(--text-secondary);">Suggest methodologies for innovative teaching and evaluation techniques.</p>
+              <div class="facility-chip-card align-items-start">
+                <div class="facility-chip-icon"><i class="fa-solid fa-pen-to-square" aria-hidden="true"></i></div>
+                <p class="mb-0 small text-secondary lh-relaxed">Suggest methodologies for innovative teaching and evaluation techniques.</p>
               </div>
             </div>
 
             <div class="col-md-6">
-              <div class="pillar-mini-card h-100 text-start d-flex gap-3 align-items-start">
-                <i class="fas fa-users fs-4 flex-shrink-0 mt-1 text-info"></i>
-                <p class="mb-0" style="font-size: 0.88rem; color: var(--text-secondary);">Suggest panel of names to the Academic Council for appointment of examiners.</p>
+              <div class="facility-chip-card align-items-start">
+                <div class="facility-chip-icon"><i class="fa-solid fa-users" aria-hidden="true"></i></div>
+                <p class="mb-0 small text-secondary lh-relaxed">Suggest panel of names to the Academic Council for appointment of examiners.</p>
               </div>
             </div>
 
             <div class="col-md-6">
-              <div class="pillar-mini-card h-100 text-start d-flex gap-3 align-items-start">
-                <i class="fas fa-cogs fs-4 flex-shrink-0 mt-1 text-info"></i>
-                <p class="mb-0" style="font-size: 0.88rem; color: var(--text-secondary);">Co-ordinate research, teaching, extension and other academic activities in the department/college.</p>
+              <div class="facility-chip-card align-items-start">
+                <div class="facility-chip-icon"><i class="fa-solid fa-gears" aria-hidden="true"></i></div>
+                <p class="mb-0 small text-secondary lh-relaxed">Co-ordinate research, teaching, extension and other academic activities in the department/college.</p>
               </div>
             </div>
           </div>

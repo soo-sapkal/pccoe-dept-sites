@@ -90,9 +90,11 @@ $pageKeywords = 'student activities, ARTIMAS, AiMSA, GeeksforGeeks chapter, tech
               <!-- Preserved commented poster from source stud-activities:
               <img src="assets/images/unused-images/AiMSA/ARTIMAS%202024/POSTERMAIN.webp" width="300px" alt="ARTIMAS">
               -->
-              <video class="w-100 rounded-3 border bg-dark" height="240" controls muted playsinline>
-                <source src="https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS%202024/trailer.mkv" type="video/mp4">
-              </video>
+              <div class="ratio ratio-16x9 rounded-3 overflow-hidden border bg-dark">
+                <video class="w-100 h-100 object-fit-contain" controls muted playsinline>
+                  <source src="https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS%202024/trailer.mkv" type="video/mp4">
+                </video>
+              </div>
             </div>
           </div>
         </section>
@@ -110,7 +112,7 @@ $pageKeywords = 'student activities, ARTIMAS, AiMSA, GeeksforGeeks chapter, tech
             <h3 class="h5 fw-bold text-center mb-3 text-navy-dark">Academic Year 2025 - 26</h3>
             <div class="fdp-meta-box d-flex flex-wrap align-items-center justify-content-between gap-2">
               <span class="fw-bold">SDW Activities 2025-26 :</span>
-              <a class="pdf-pill-btn" href="assets/pdf/sdw-activities-2025-26.pdf" target="_blank" rel="noopener">
+              <a class="pccoe-pill-pdf pdf-pill-btn" href="assets/pdf/sdw-activities-2025-26.pdf" target="_blank" rel="noopener">
                 <i class="fa-solid fa-file-pdf"></i> Click Here
               </a>
             </div>
@@ -444,9 +446,11 @@ $pageKeywords = 'student activities, ARTIMAS, AiMSA, GeeksforGeeks chapter, tech
           <!-- Preserved commented poster from source ARTIMAS 2023:
           <img src="assets/images/unused-images/AiMSA/ARTIMAS%202024/POSTERMAIN.webp" width="300px" alt="ARTIMAS">
           -->
-          <video class="rounded-3 border bg-dark" style="max-width: 700px; width: 100%;" height="240" controls muted playsinline>
-            <source src="${BASE}assets/images/AiMSA/ARTIMAS/final%20bts.mp4" type="video/mp4">
-          </video>
+          <div class="ratio ratio-16x9 rounded-3 overflow-hidden border bg-dark mw-680 mx-auto">
+            <video class="w-100 h-100 object-fit-contain" controls muted playsinline>
+              <source src="${BASE}assets/images/AiMSA/ARTIMAS/final%20bts.mp4" type="video/mp4">
+            </video>
+          </div>
           <p class="fw-bold mt-2 mb-0">ARTIMAS 2023</p>
         </div>` +
         renderSubEvents([

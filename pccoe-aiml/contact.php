@@ -231,23 +231,28 @@ $csrfToken = $_SESSION['csrf_token'];
 
               <!-- Contact Info Column -->
               <div class="col-lg-4 col-md-5">
-                <div class="contact-info-box text-center d-flex flex-column justify-content-center h-100">
-                  <ul class="list-unstyled mb-0">
-                    <li class="contact-info-item">
-                      <i class="fa-solid fa-location-dot fa-2x contact-info-icon" aria-hidden="true"></i>
-                      <p class="contact-info-text">India</p>
-                    </li>
-                    <li class="contact-info-item">
-                      <i class="fa-solid fa-phone fa-2x contact-info-icon" aria-hidden="true"></i>
-                      <p class="contact-info-text"><a href="tel:02027653168"
-                          style="color: inherit;">020-27653168-2153</a></p>
-                    </li>
-                    <li class="contact-info-item">
-                      <i class="fa-solid fa-envelope fa-2x contact-info-icon" aria-hidden="true"></i>
-                      <p class="contact-info-text"><a href="mailto:<?= $esc($contactEmail) ?>"
-                          style="color: inherit; overflow-wrap: anywhere;"><?= $esc($contactEmail) ?></a></p>
-                    </li>
-                  </ul>
+                <div class="pccoe-contact-list h-100 justify-content-center">
+                  <div class="pccoe-contact-item">
+                    <span class="pccoe-contact-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span>
+                    <div>
+                      <h3 class="h6 fw-bold text-navy-dark mb-1">Address</h3>
+                      <p class="small text-secondary mb-0">CSE (AI &amp; ML) Dept, Pimpri Chinchwad College Of Engineering, Sector - 26, Pradhikaran, Nigdi, Pune - 411 044.</p>
+                    </div>
+                  </div>
+                  <div class="pccoe-contact-item">
+                    <span class="pccoe-contact-icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></span>
+                    <div>
+                      <h3 class="h6 fw-bold text-navy-dark mb-1">Phone</h3>
+                      <p class="small mb-0"><a href="tel:02027653168" class="fw-semibold text-decoration-none">020-27653168-2153</a></p>
+                    </div>
+                  </div>
+                  <div class="pccoe-contact-item">
+                    <span class="pccoe-contact-icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></span>
+                    <div>
+                      <h3 class="h6 fw-bold text-navy-dark mb-1">Email</h3>
+                      <p class="small mb-0"><a href="mailto:<?= $esc($contactEmail) ?>" class="fw-semibold text-decoration-none text-break"><?= $esc($contactEmail) ?></a></p>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>

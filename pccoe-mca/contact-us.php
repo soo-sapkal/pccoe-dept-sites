@@ -116,36 +116,34 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 <div class="content-card-header">
                   <h2 class="content-card-title"><i class="fa-solid fa-address-book"></i> Get in Touch</h2>
                 </div>
-                <div class="d-flex flex-column gap-3 mt-3">
-                  <div class="d-flex gap-3 align-items-start">
-                    <span class="badge bg-primary-subtle text-primary p-2 rounded-3"><i class="fa-solid fa-location-dot fs-5"></i></span>
+                <div class="pccoe-contact-list mt-3">
+                  <div class="pccoe-contact-item">
+                    <span class="pccoe-contact-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span>
                     <div>
-                      <h6 class="fw-bold mb-1">Address</h6>
-                      <p class="small text-muted mb-0">
+                      <h3 class="h6 fw-bold text-navy-dark mb-1">Address</h3>
+                      <p class="small text-secondary mb-0">
                         Pimpri Chinchwad Education Trust's<br>
-                        Pimpri Chinchwad College Of Engineering<br>
-                        Sector -26, Pradhikaran, Nigdi,<br>
-                        Near Akurdi Railway Station,<br>
-                        Pune - 411 044.
+                        Pimpri Chinchwad College Of Engineering,<br>
+                        Sector - 26, Pradhikaran, Nigdi, Near Akurdi Railway Station, Pune - 411 044.
                       </p>
                     </div>
                   </div>
-                  <div class="d-flex gap-3 align-items-start">
-                    <span class="badge bg-primary-subtle text-primary p-2 rounded-3"><i class="fa-solid fa-envelope fs-5"></i></span>
+                  <div class="pccoe-contact-item">
+                    <span class="pccoe-contact-icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></span>
                     <div>
-                      <h6 class="fw-bold mb-1">Email</h6>
-                      <p class="small mb-0"><a href="mailto:mcadept@pccoepune.org">mcadept@pccoepune.org</a></p>
+                      <h3 class="h6 fw-bold text-navy-dark mb-1">Phone</h3>
+                      <p class="small mb-0"><a href="tel:02027653168" class="fw-semibold text-decoration-none">020-27653168</a></p>
                     </div>
                   </div>
-                  <div class="d-flex gap-3 align-items-start">
-                    <span class="badge bg-primary-subtle text-primary p-2 rounded-3"><i class="fa-solid fa-phone fs-5"></i></span>
+                  <div class="pccoe-contact-item">
+                    <span class="pccoe-contact-icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></span>
                     <div>
-                      <h6 class="fw-bold mb-1">Call</h6>
-                      <p class="small text-muted mb-0"><a href="tel:02027653168">020-27653168</a></p>
+                      <h3 class="h6 fw-bold text-navy-dark mb-1">Email</h3>
+                      <p class="small mb-0"><a href="mailto:mcadept@pccoepune.org" class="fw-semibold text-decoration-none">mcadept@pccoepune.org</a></p>
                     </div>
                   </div>
-                  <a href="https://www.youtube.com/watch?v=MI1fzta6abA" target="_blank" rel="noopener" class="btn btn-outline-danger btn-sm rounded-pill mt-1">
-                    <i class="fa-brands fa-youtube me-1"></i> Watch PCCOE Campus Tour
+                  <a href="https://www.youtube.com/watch?v=MI1fzta6abA" target="_blank" rel="noopener" class="pccoe-pill-pdf align-self-start mt-1">
+                    <i class="fa-brands fa-youtube" aria-hidden="true"></i> Watch PCCOE Campus Tour
                   </a>
                 </div>
               </section>

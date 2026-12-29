@@ -70,17 +70,17 @@ $ogUrl = 'https://mca.pccoepune.com/';
             </h2>
           </div>
           <div class="block-body">
-            <div class="row g-4 align-items-center">
-              <div class="col-md-4 text-center">
-                <div class="p-3 rounded-3 border bg-light">
+            <div class="hod-profile-layout mb-0">
+              <article class="coordinator-profile-card text-center">
+                <div class="profile-photo-wrap">
                   <img src="assets/images/faculty-anjana-arakerimath.webp"
                     alt="Dr. Anjana Arakerimath - Head of MCA Department"
-                    class="img-fluid rounded-3 shadow-sm mx-auto mb-3" style="max-height: 240px; object-fit: cover;">
-                  <h3 class="h5 fw-bold mb-1 text-navy-dark">Dr. Anjana Arakerimath</h3>
-                  <div class="small fw-semibold text-muted">Head of Department (MCA)</div>
+                    class="profile-photo" loading="lazy" decoding="async">
                 </div>
-              </div>
-              <div class="col-md-8">
+                <h3 class="h5 fw-bold mb-1 text-navy-dark">Dr. Anjana Arakerimath</h3>
+                <div class="small fw-semibold text-muted">Head of Department (MCA)</div>
+              </article>
+              <div>
                 <p class="about-dept-intro">
                   Leading the Department of MCA today comes with the responsibility of preparing students for a rapidly evolving technological world. Our focus is to ensure that students are not only academically strong but also capable of applying their knowledge in real-world situations.
                 </p>

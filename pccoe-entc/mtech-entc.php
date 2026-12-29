@@ -116,11 +116,11 @@ $sidebarSection  = 'mtech';
 </div>
 <div class="col-lg-7">
 <h3 class="h5 fw-bold mb-2 text-primary">Department Mission</h3>
-<div class="outcome-items-list">
-<div class="outcome-row"><span class="outcome-code-tag">M1</span><div class="outcome-desc-text">To create competent Electronics and Tele-communication engineers with Knowledge, Skill and Attitude by establishing a conducive learning environment.</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">M2</span><div class="outcome-desc-text">To nurture technical competency, entrepreneurship skills and promote higher studies through the state-of-art facilities for building successful careers.</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">M3</span><div class="outcome-desc-text">To facilitate research by engaging in projects of industrial requirement and national importance.</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">M4</span><div class="outcome-desc-text">To impart Life skills, Ethical and Social values for self-sustainability.</div></div>
+<div class="pccoe-outcome-card">
+<div class="pccoe-outcome-item"><span class="pccoe-outcome-code">M1</span><div class="pccoe-outcome-body">To create competent Electronics and Tele-communication engineers with Knowledge, Skill and Attitude by establishing a conducive learning environment.</div></div>
+<div class="pccoe-outcome-item"><span class="pccoe-outcome-code">M2</span><div class="pccoe-outcome-body">To nurture technical competency, entrepreneurship skills and promote higher studies through the state-of-art facilities for building successful careers.</div></div>
+<div class="pccoe-outcome-item"><span class="pccoe-outcome-code">M3</span><div class="pccoe-outcome-body">To facilitate research by engaging in projects of industrial requirement and national importance.</div></div>
+<div class="pccoe-outcome-item"><span class="pccoe-outcome-code">M4</span><div class="pccoe-outcome-body">To impart Life skills, Ethical and Social values for self-sustainability.</div></div>
 </div>
 </div>
 </div>
@@ -138,11 +138,11 @@ $sidebarSection  = 'mtech';
 <h3 class="accordion-header" id="mtechH1"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#mtechB1" aria-expanded="true" aria-controls="mtechB1"><i class="fa-solid fa-list-check text-primary me-2"></i> Program Outcomes (POs)</button></h3>
 <div id="mtechB1" class="accordion-collapse collapse show" aria-labelledby="mtechH1">
 <div class="accordion-body">
-<div class="outcome-items-list">
-<div class="outcome-row"><span class="outcome-code-tag">PO1</span><div class="outcome-desc-text">An ability to independently carry out research /investigation and development work to solve practical problems.</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">PO2</span><div class="outcome-desc-text">An ability to write and present a substantial technical report/document.</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">PO3</span><div class="outcome-desc-text">Students should be able to demonstrate a degree of mastery over the area as per the specialization of the program. The mastery should be at a level higher than the requirements in the appropriate bachelor program.</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">PO4</span><div class="outcome-desc-text">Acquire competency in areas of VLSI and Embedded Systems, Design, Testing, Verification and prototype development focusing on applications.</div></div>
+<div class="pccoe-outcome-card">
+<div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PO1</span><div class="pccoe-outcome-body">An ability to independently carry out research /investigation and development work to solve practical problems.</div></div>
+<div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PO2</span><div class="pccoe-outcome-body">An ability to write and present a substantial technical report/document.</div></div>
+<div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PO3</span><div class="pccoe-outcome-body">Students should be able to demonstrate a degree of mastery over the area as per the specialization of the program. The mastery should be at a level higher than the requirements in the appropriate bachelor program.</div></div>
+<div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PO4</span><div class="pccoe-outcome-body">Acquire competency in areas of VLSI and Embedded Systems, Design, Testing, Verification and prototype development focusing on applications.</div></div>
 </div>
 </div>
 </div>
@@ -150,10 +150,10 @@ $sidebarSection  = 'mtech';
 <h3 class="accordion-header" id="mtechH2"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mtechB2" aria-expanded="false" aria-controls="mtechB2"><i class="fa-solid fa-bullseye text-primary me-2"></i> Program Educational Objectives (PEOs)</button></h3>
 <div id="mtechB2" class="accordion-collapse collapse" aria-labelledby="mtechH2">
 <div class="accordion-body">
-<div class="outcome-items-list">
-<div class="outcome-row"><span class="outcome-code-tag">PEO1</span><div class="outcome-desc-text">The students will be able to identify and apply appropriate Electronic Design Automation (EDA) to solve real world problems in VLSI and Embedded Systems domain to create innovative products and systems.</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">PEO2</span><div class="outcome-desc-text">The students will be able to develop managerial skill and apply appropriate approaches in the field of VLSI design and Embedded Systems and become a successful professional or an Entrepreneur.</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">PEO3</span><div class="outcome-desc-text">The students will be able to pursue career in research in VLSI Design and Embedded Systems through self learning and self directed on cutting edge technologies.</div></div>
+<div class="pccoe-outcome-card">
+<div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PEO1</span><div class="pccoe-outcome-body">The students will be able to identify and apply appropriate Electronic Design Automation (EDA) to solve real world problems in VLSI and Embedded Systems domain to create innovative products and systems.</div></div>
+<div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PEO2</span><div class="pccoe-outcome-body">The students will be able to develop managerial skill and apply appropriate approaches in the field of VLSI design and Embedded Systems and become a successful professional or an Entrepreneur.</div></div>
+<div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PEO3</span><div class="pccoe-outcome-body">The students will be able to pursue career in research in VLSI Design and Embedded Systems through self learning and self directed on cutting edge technologies.</div></div>
 </div>
 </div>
 </div>

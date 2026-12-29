@@ -46,15 +46,15 @@ $sidebarSection  = 'about';
 <div class="content-card-header">
 <h2 class="content-card-title"><i class="fa-solid fa-quote-left"></i> Message from the Head of Department</h2>
 </div>
-<div class="d-flex flex-column gap-3 text-secondary" style="text-align: justify; line-height: 1.75;">
+<div class="d-flex flex-column gap-3 text-secondary text-justify lh-loose">
 <p>Department of Electronics &amp; Telecommunication started with Industrial Electronics course in 1999-2000 and changed to Electronics &amp; Telecommunication in 2001-2002. The undergraduate course operates in two shifts with approved intake of 120 for Regular shift and 60 for second shift.</p>
 <p>We have also started postgraduate course in VLSI and Embedded Systems with the intake of 18. The Research Center has been started from the academic year 2017-18. To ensure high standards of education for its students, the department offers excellent infrastructure and resources in the form of knowledgeable faculty, constantly upgraded well equipped and fully furnished laboratories to supplement the theory courses and a department library having a good collection of informative books.</p>
 <p>Our Department has student-centric approach and aims at establishing in our students a foundation for continuing learning that is required for maintaining competency to solve new problems as they arise and groom our students as solution providers and not answer providers. The department is also taking care for the student’s professional behavior that requires adherence to the highest principles of ethical conduct.</p>
 </div>
-<div class="row g-3 mt-3">
-<div class="col-sm-4"><div class="facility-chip-card"><div class="facility-chip-icon"><i class="fa-solid fa-calendar-check"></i></div><div><div class="fw-bold small text-primary">UG Since 1999</div><small class="text-muted">Intake: 120 + 60</small></div></div></div>
-<div class="col-sm-4"><div class="facility-chip-card"><div class="facility-chip-icon"><i class="fa-solid fa-microchip"></i></div><div><div class="fw-bold small text-primary">PG Since 2012</div><small class="text-muted">VLSI &amp; ES (18)</small></div></div></div>
-<div class="col-sm-4"><div class="facility-chip-card"><div class="facility-chip-icon"><i class="fa-solid fa-microscope"></i></div><div><div class="fw-bold small text-primary">Ph.D Center</div><small class="text-muted">Est. 2017-18</small></div></div></div>
+<div class="row row-cols-1 row-cols-sm-3 g-3 mt-3">
+<div class="col"><div class="metric-card h-100"><div class="metric-icon-box"><i class="fa-solid fa-calendar-check"></i></div><div><div class="metric-number fs-5">UG Since 1999</div><div class="metric-label">Intake: 120 + 60</div></div></div></div>
+<div class="col"><div class="metric-card accent-gold h-100"><div class="metric-icon-box"><i class="fa-solid fa-microchip"></i></div><div><div class="metric-number fs-5">PG Since 2012</div><div class="metric-label">VLSI &amp; ES (18)</div></div></div></div>
+<div class="col"><div class="metric-card accent-sky h-100"><div class="metric-icon-box"><i class="fa-solid fa-microscope"></i></div><div><div class="metric-number fs-5">Ph.D Center</div><div class="metric-label">Est. 2017-18</div></div></div></div>
 </div>
 </div>
 </div>

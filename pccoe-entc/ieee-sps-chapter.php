@@ -42,12 +42,12 @@ $sidebarSection  = 'student';
 </div>
 </div>
 <h3 class="h5 fw-bold mb-3 text-primary"><i class="fa-solid fa-bullseye text-warning me-2"></i>Chapter Mission</h3>
-<div class="row row-cols-1 row-cols-md-2 g-3">
-<div class="col"><div class="outcome-row h-100"><span class="outcome-code-tag">M1</span><div class="outcome-desc-text">To Promote Knowledge &amp; Skills: Facilitate high-quality learning experiences in signal processing through workshops, webinars, technical talks, and hands-on projects.</div></div></div>
-<div class="col"><div class="outcome-row h-100"><span class="outcome-code-tag">M2</span><div class="outcome-desc-text">Encourage Research &amp; Innovation: Inspire and support students to engage in research, publish technical work, and participate in competitive events (conferences, hackathons, challenges).</div></div></div>
-<div class="col"><div class="outcome-row h-100"><span class="outcome-code-tag">M3</span><div class="outcome-desc-text">Build Professional Network: Create opportunities for meaningful interactions with IEEE members, researchers, industry professionals, and alumni to enhance career readiness.</div></div></div>
-<div class="col"><div class="outcome-row h-100"><span class="outcome-code-tag">M4</span><div class="outcome-desc-text">Foster Collaboration &amp; Community: Cultivate a supportive environment where students from Electronics &amp; Telecommunication Engineering collaborate, share ideas, and build multidisciplinary solutions.</div></div></div>
-<div class="col col-md-12"><div class="outcome-row h-100"><span class="outcome-code-tag">M5</span><div class="outcome-desc-text">Uphold Ethical and Global Standards: Install ethical practices and global perspectives in engineering through IEEE values, inclusivity, and responsible use of technology.</div></div></div>
+<div class="pccoe-outcome-card">
+<div class="pccoe-outcome-item"><span class="pccoe-outcome-code">M1</span><div class="pccoe-outcome-body">To Promote Knowledge &amp; Skills: Facilitate high-quality learning experiences in signal processing through workshops, webinars, technical talks, and hands-on projects.</div></div>
+<div class="pccoe-outcome-item"><span class="pccoe-outcome-code">M2</span><div class="pccoe-outcome-body">Encourage Research &amp; Innovation: Inspire and support students to engage in research, publish technical work, and participate in competitive events (conferences, hackathons, challenges).</div></div>
+<div class="pccoe-outcome-item"><span class="pccoe-outcome-code">M3</span><div class="pccoe-outcome-body">Build Professional Network: Create opportunities for meaningful interactions with IEEE members, researchers, industry professionals, and alumni to enhance career readiness.</div></div>
+<div class="pccoe-outcome-item"><span class="pccoe-outcome-code">M4</span><div class="pccoe-outcome-body">Foster Collaboration &amp; Community: Cultivate a supportive environment where students from Electronics &amp; Telecommunication Engineering collaborate, share ideas, and build multidisciplinary solutions.</div></div>
+<div class="pccoe-outcome-item"><span class="pccoe-outcome-code">M5</span><div class="pccoe-outcome-body">Uphold Ethical and Global Standards: Install ethical practices and global perspectives in engineering through IEEE values, inclusivity, and responsible use of technology.</div></div>
 </div>
 </section>
 <section class="content-card">
@@ -318,12 +318,12 @@ $sps2425Events = [
 </div>
 
 <div class="tab-pane fade" id="sps-ach">
-  <div class="outcome-items-list mb-4">
-    <div class="outcome-row"><span class="outcome-code-tag">Best 2025</span><div class="outcome-desc-text">PCCOE IEEE Signal Processing Society (SPS) Student Branch Chapter formed by E&amp;TC Deptartment won IEEE Best Student Chapter Award of the Year 2025</div></div>
-    <div class="outcome-row"><span class="outcome-code-tag">$2000</span><div class="outcome-desc-text">Received funding of US$2000 from IEEE for 2023 IEEE SPS Seasonal school on “Explainable AI for Signal and Image Processing”</div></div>
-    <div class="outcome-row"><span class="outcome-code-tag">$250</span><div class="outcome-desc-text">Student Branch Chapter Growth Reward: Received $250 growth reward for recruiting new Student or Graduate Student members to SPS at our Institution for 2024 and 2025</div></div>
-    <div class="outcome-row"><span class="outcome-code-tag">SSR 2024</span><div class="outcome-desc-text">Vibhav J. Dalvi (Final Year, B. Tech E&amp;TC) is selected as Student Section Representative (SSR) in IEEE Pune Section Student activities Committee 2024</div></div>
-    <div class="outcome-row"><span class="outcome-code-tag">Lead</span><div class="outcome-desc-text">Pradeep Saptasagar (T.Y. B. Tech E&amp;TC) is selected as Team Lead (Member Relations Team) in IEEE Pune Section Student activities Committee 2024</div></div>
+  <div class="pccoe-outcome-card mb-4">
+    <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">Best 2025</span><div class="pccoe-outcome-body">PCCOE IEEE Signal Processing Society (SPS) Student Branch Chapter formed by E&amp;TC Deptartment won IEEE Best Student Chapter Award of the Year 2025</div></div>
+    <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">$2000</span><div class="pccoe-outcome-body">Received funding of US$2000 from IEEE for 2023 IEEE SPS Seasonal school on “Explainable AI for Signal and Image Processing”</div></div>
+    <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">$250</span><div class="pccoe-outcome-body">Student Branch Chapter Growth Reward: Received $250 growth reward for recruiting new Student or Graduate Student members to SPS at our Institution for 2024 and 2025</div></div>
+    <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">SSR 2024</span><div class="pccoe-outcome-body">Vibhav J. Dalvi (Final Year, B. Tech E&amp;TC) is selected as Student Section Representative (SSR) in IEEE Pune Section Student activities Committee 2024</div></div>
+    <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">Lead</span><div class="pccoe-outcome-body">Pradeep Saptasagar (T.Y. B. Tech E&amp;TC) is selected as Team Lead (Member Relations Team) in IEEE Pune Section Student activities Committee 2024</div></div>
   </div>
 
   <div class="mb-4 pb-4 border-bottom">

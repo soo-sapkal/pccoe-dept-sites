@@ -122,16 +122,16 @@ $pageKeywords = 'B.Tech AI ML syllabus, PCCOE CSE AIML syllabus, SY B.Tech sylla
         if (s.text === '-') return '<td class="text-muted text-center">&mdash;</td>';
         return `<td>
           <div class="d-flex flex-column gap-1">
-            <span class="fw-semibold" style="color: var(--text-main);">${s.text}</span>
+            <span class="fw-semibold text-navy-dark">${s.text}</span>
             <div>
-              <a href="${s.link}" target="_blank" rel="noopener noreferrer" class="pdf-pill-btn">
+              <a href="${s.link}" target="_blank" rel="noopener noreferrer" class="pccoe-pill-pdf pdf-pill-btn">
                 <i class="fa-solid fa-file-pdf"></i> Download PDF
               </a>
             </div>
           </div>
         </td>`;
       }).join('');
-      tr.innerHTML = `<td><span class="aiml-year-badge">${year.range}</span></td>${cells}`;
+      tr.innerHTML = `<td><span class="pccoe-pill-tag aiml-year-badge">${year.range}</span></td>${cells}`;
       tbody.appendChild(tr);
     });
   </script>

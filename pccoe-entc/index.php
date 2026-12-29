@@ -187,43 +187,76 @@ $sidebarSection  = 'home';
 </div>
 </div>
 </section>
-<!-- Interactive Electronics Department at a Glance Spotlight -->
+<!-- Department at a Glance Feature Cards (Common Element #13) -->
 <section class="content-block-card">
 <div class="block-header">
 <h2 class="block-header-title"><i class="fa-solid fa-star"></i> Electronics Department at a Glance</h2>
 </div>
-<div class="glance-showcase">
-<div aria-label="Department Highlights Selector" class="glance-nav-list" role="tablist">
-<button aria-controls="glanceStagePanel" aria-selected="true" class="glance-nav-item active" data-glance-desc="The influence of good Teacher can never be Erased. Connect with 41 experienced professors, deans, and domain researchers." data-glance-href="faculty-profile.php" data-glance-img="assets/images/index/faculty.webp" data-glance-title="Meet Our Team" role="tab" type="button">
-<span class="glance-nav-icon"><i class="fa-solid fa-chalkboard-user"></i></span>
-<div><div class="fw-bold small text-primary">Meet Our Team</div><small class="text-muted">41 Qualified Faculty</small></div>
-</button>
-<button aria-controls="glanceStagePanel" aria-selected="false" class="glance-nav-item" data-glance-desc="Our department organizes various technical, cultural, and professional chapter activities for active involvement of students." data-glance-href="etsa-isf-activities.php" data-glance-img="assets/images/student-activities.webp" data-glance-title="Student Activities" role="tab" type="button">
-<span class="glance-nav-icon"><i class="fa-solid fa-calendar-check"></i></span>
-<div><div class="fw-bold small text-primary">Student Activities</div><small class="text-muted">ETSA, ISF &amp; IEEE SPS</small></div>
-</button>
-<button aria-controls="glanceStagePanel" aria-selected="false" class="glance-nav-item" data-glance-desc="The Goal of Education is advancement of knowledge. Read Dr. Ajit Patil's vision for E&amp;TC students." data-glance-href="hod-desk.php" data-glance-img="assets/images/ajit-patil-homepage.webp" data-glance-title="From HOD's Desk" role="tab" type="button">
-<span class="glance-nav-icon"><i class="fa-solid fa-user-tie"></i></span>
-<div><div class="fw-bold small text-primary">From HOD's Desk</div><small class="text-muted">Leadership Message</small></div>
-</button>
-<button aria-controls="glanceStagePanel" aria-selected="false" class="glance-nav-item" data-glance-desc="Research papers published in IEEE, Scopus indexed journals, funded grants, and granted international patents." data-glance-href="research-innovation.php" data-glance-img="assets/images/department-research.webp" data-glance-title="Research" role="tab" type="button">
-<span class="glance-nav-icon"><i class="fa-solid fa-microscope"></i></span>
-<div><div class="fw-bold small text-primary">Research</div><small class="text-muted">IEEE &amp; Scopus Output</small></div>
-</button>
-<button aria-controls="glanceStagePanel" aria-selected="false" class="glance-nav-item" data-glance-desc="Students have participated and won national and international competitions globally including Avishkar, SIH, Robocon, and SAE Aero." data-glance-href="student-achievements.php" data-glance-img="assets/images/student-achievements.webp" data-glance-title="Student Achievements" role="tab" type="button">
-<span class="glance-nav-icon"><i class="fa-solid fa-trophy"></i></span>
-<div><div class="fw-bold small text-primary">Student Achievements</div><small class="text-muted">Global Competitions</small></div>
-</button>
+<div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4">
+<div class="col">
+<article class="glance-card h-100">
+<div class="glance-media-box">
+<span class="glance-badge-tag">Faculty Team</span>
+<img alt="Meet Our Team" class="glance-img" decoding="async" loading="lazy" src="assets/images/index/faculty.webp"/>
 </div>
-<div class="glance-stage" id="glanceStagePanel" role="tabpanel">
-<div class="glance-stage-media">
-<img alt="Meet Our Team" decoding="async" id="glanceStageImg" loading="lazy" src="assets/images/index/faculty.webp"/>
+<div class="glance-content">
+<h3 class="glance-title">Meet Our Team</h3>
+<p class="glance-text mb-3">The influence of good Teacher can never be Erased. Connect with 41 experienced professors, deans, and domain researchers.</p>
+<a class="glance-btn" href="faculty-profile.php">Know More <i class="fa-solid fa-arrow-right"></i></a>
 </div>
-<div class="glance-stage-body">
-<h3 class="glance-title glance-title-lg" id="glanceStageTitle">Meet Our Team</h3>
-<p class="glance-text" id="glanceStageDesc">The influence of good Teacher can never be Erased. Connect with 41 experienced professors, deans, and domain researchers.</p>
-<a class="glance-btn mt-2" href="faculty-profile.php" id="glanceStageLink">Know More <i class="fa-solid fa-arrow-right"></i></a>
+</article>
 </div>
+<div class="col">
+<article class="glance-card h-100">
+<div class="glance-media-box">
+<span class="glance-badge-tag">ETSA &amp; Chapters</span>
+<img alt="Student Activities" class="glance-img" decoding="async" loading="lazy" src="assets/images/student-activities.webp"/>
+</div>
+<div class="glance-content">
+<h3 class="glance-title">Student Activities</h3>
+<p class="glance-text mb-3">Our department organizes various technical, cultural, and professional chapter activities for active involvement of students.</p>
+<a class="glance-btn" href="etsa-isf-activities.php">Know More <i class="fa-solid fa-arrow-right"></i></a>
+</div>
+</article>
+</div>
+<div class="col">
+<article class="glance-card h-100">
+<div class="glance-media-box hod-glance-box">
+<span class="glance-badge-tag">HOD Desk</span>
+<img alt="From HOD's Desk" class="glance-img hod-portrait-mode" decoding="async" loading="lazy" src="assets/images/ajit-patil-homepage.webp"/>
+</div>
+<div class="glance-content">
+<h3 class="glance-title">From HOD's Desk</h3>
+<p class="glance-text mb-3">The Goal of Education is advancement of knowledge. Read Dr. Ajit Patil's vision for E&amp;TC students.</p>
+<a class="glance-btn" href="hod-desk.php">Know More <i class="fa-solid fa-arrow-right"></i></a>
+</div>
+</article>
+</div>
+<div class="col">
+<article class="glance-card h-100">
+<div class="glance-media-box">
+<span class="glance-badge-tag">IEEE &amp; Scopus</span>
+<img alt="Research" class="glance-img" decoding="async" loading="lazy" src="assets/images/department-research.webp"/>
+</div>
+<div class="glance-content">
+<h3 class="glance-title">Research</h3>
+<p class="glance-text mb-3">Research papers published in IEEE, Scopus indexed journals, funded grants, and granted international patents.</p>
+<a class="glance-btn" href="research-innovation.php">Know More <i class="fa-solid fa-arrow-right"></i></a>
+</div>
+</article>
+</div>
+<div class="col">
+<article class="glance-card h-100">
+<div class="glance-media-box">
+<span class="glance-badge-tag">Global Wins</span>
+<img alt="Student Achievements" class="glance-img" decoding="async" loading="lazy" src="assets/images/student-achievements.webp"/>
+</div>
+<div class="glance-content">
+<h3 class="glance-title">Student Achievements</h3>
+<p class="glance-text mb-3">Students have participated and won national and international competitions globally including Avishkar, SIH, Robocon, and SAE Aero.</p>
+<a class="glance-btn" href="student-achievements.php">Know More <i class="fa-solid fa-arrow-right"></i></a>
+</div>
+</article>
 </div>
 </div>
 </section>

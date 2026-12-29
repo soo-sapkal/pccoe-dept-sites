@@ -907,9 +907,27 @@ button {
   color: #b45309;
 }
 
-.metric-card.accent-cyan .metric-icon-box {
+.metric-card.accent-sky::before {
+  background: var(--pccoe-navy-mid);
+}
+
+.metric-card.accent-cyan .metric-icon-box,
+.metric-card.accent-sky .metric-icon-box {
   background: #e0f2fe;
   color: var(--pccoe-navy-mid);
+}
+
+.metric-number-wrap {
+  display: flex;
+  align-items: baseline;
+  gap: 3px;
+}
+
+.metric-suffix {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--pccoe-gold-dark);
 }
 
 .metric-number {
@@ -6120,41 +6138,6 @@ main .content-card > .card-header.bg-info {
   margin-bottom: 0.5rem;
 }
 
-.contact-info-box {
-  background: #f8fafc;
-  border: 1px solid var(--border-light);
-  border-radius: var(--radius-md);
-  padding: 1.5rem 1rem;
-  height: 100%;
-}
-
-.contact-info-item {
-  padding: 0.75rem 0.5rem;
-}
-
-.contact-info-item + .contact-info-item {
-  border-top: 1px dashed var(--border-light);
-}
-
-.contact-info-icon {
-  color: var(--pccoe-navy);
-  transition: color var(--transition-fast), transform var(--transition-fast);
-  display: inline-block;
-}
-
-.contact-info-item:hover .contact-info-icon {
-  color: #dc3545;
-  transform: translateY(-2px);
-}
-
-.contact-info-text {
-  margin: 0.5rem 0 0;
-  font-size: 0.9rem;
-  font-weight: 600;
-  color: var(--text-primary);
-  word-break: break-word;
-}
-
 .contact-form-label {
   font-size: 0.85rem;
   font-weight: 600;
@@ -6192,7 +6175,10 @@ body.contrast-high .accordion-item,
 body.contrast-high .accordion-body,
 body.contrast-high .modal-content,
 body.contrast-high .profile-message,
-body.contrast-high .contact-info-box,
+body.contrast-high .facility-chip-card,
+body.contrast-high .ejournal-card,
+body.contrast-high .pccoe-media-box,
+body.contrast-high .pccoe-contact-item,
 body.contrast-high .fdp-meta-box,
 body.contrast-high main table.table,
 body.contrast-high main table.table th,
@@ -8098,6 +8084,29 @@ body.contrast-high .list-group-item.active span {
   color: var(--text-muted);
 }
 
+.pccoe-pill,
+.agpa-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 11px;
+  border-radius: var(--radius-full);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 0.8rem;
+  background: var(--pccoe-navy-subtle);
+  color: var(--pccoe-navy-darkest);
+  border: 1px solid rgba(3, 90, 145, 0.2);
+}
+
+.pccoe-pill.pccoe-pill-top,
+.agpa-pill.top-rank {
+  background: var(--pccoe-gold-soft);
+  color: var(--pccoe-gold-dark);
+  border-color: rgba(245, 158, 11, 0.45);
+}
+
+.pccoe-pill-pdf,
 .pdf-pill-btn {
   display: inline-flex;
   align-items: center;
@@ -8109,17 +8118,21 @@ body.contrast-high .list-group-item.active span {
   border: 1px solid #fecaca;
   font-size: 0.78rem;
   font-weight: 700;
+  text-decoration: none;
   transition: all var(--transition-fast);
   white-space: nowrap;
 }
 
+.pccoe-pill-pdf:hover,
 .pdf-pill-btn:hover {
   background: #dc2626;
   color: #ffffff !important;
   border-color: #dc2626;
 }
 
-.aiml-year-badge {
+.pccoe-pill-tag,
+.aiml-year-badge,
+.mca-year-badge {
   display: inline-block;
   padding: 3px 10px;
   border-radius: var(--radius-full);
@@ -8135,7 +8148,9 @@ body.contrast-high .list-group-item.active span {
 }
 
 td .aiml-year-badge,
-th .aiml-year-badge {
+th .aiml-year-badge,
+td .pccoe-pill-tag,
+th .pccoe-pill-tag {
   white-space: nowrap;
 }
 
@@ -8230,7 +8245,8 @@ th .aiml-year-badge {
 }
 
 /* NEW COMPONENT 4: Interactive Tabbed Content Switcher */
-.aiml-tabs {
+.aiml-tabs,
+.pccoe-tabs {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
@@ -8239,7 +8255,15 @@ th .aiml-year-badge {
   border-bottom: 2px solid var(--pccoe-navy-subtle);
 }
 
-.aiml-tabs .nav-link {
+.aiml-tabs .nav-item,
+.pccoe-tabs .nav-item {
+  height: auto;
+  display: inline-flex;
+  align-items: stretch;
+}
+
+.aiml-tabs .nav-link,
+.pccoe-tabs .nav-link {
   background: var(--pccoe-navy-wash);
   color: var(--pccoe-navy-darkest);
   border: 1px solid var(--pccoe-navy-subtle);
@@ -8250,12 +8274,14 @@ th .aiml-year-badge {
   transition: all var(--transition-fast);
 }
 
-.aiml-tabs .nav-link:hover {
+.aiml-tabs .nav-link:hover,
+.pccoe-tabs .nav-link:hover {
   background: var(--pccoe-navy-subtle);
   color: var(--pccoe-navy);
 }
 
-.aiml-tabs .nav-link.active {
+.aiml-tabs .nav-link.active,
+.pccoe-tabs .nav-link.active {
   background: linear-gradient(135deg, var(--pccoe-navy-darkest) 0%, var(--pccoe-navy) 100%);
   color: #ffffff;
   border-color: var(--pccoe-navy);
@@ -8278,14 +8304,22 @@ th .aiml-year-badge {
   min-height: 290px;
 }
 
+.pccoe-media-box,
 .aiml-lottie-box {
   background: linear-gradient(135deg, #f0f8ff 0%, #ffffff 100%);
   border: 1px solid var(--pccoe-navy-subtle);
   border-radius: var(--radius-md);
-  padding: 12px;
+  padding: 16px;
   display: flex;
   align-items: center;
   justify-content: center;
+}
+
+.aiml-lottie-player {
+  width: 240px;
+  height: 240px;
+  max-width: 100%;
+  display: block;
 }
 
 /* High-Contrast Spotlight & Sidebar Support */
@@ -8485,3 +8519,130 @@ html.monochrome :focus-visible { outline: 3px solid white; box-shadow: 0 0 0 5px
 .bg-navy-gradient { background: linear-gradient(135deg, var(--pccoe-navy-darkest), var(--pccoe-navy)); color: #fff; }
 .lh-relaxed { line-height: 1.65; }
 .lh-loose { line-height: 1.75; }
+.text-navy { color: var(--pccoe-navy); }
+.metric-card.accent-sky::before { background: var(--pccoe-navy-mid); }
+.ratio-drive-sidebar { --bs-aspect-ratio: 75%; min-height: 215px; }
+
+/* Common Recruiter Card, Hero Stage & Single-Border Outcome List */
+.pccoe-recruiter-logo-card {
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  height: 98px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-xs);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
+}
+.pccoe-recruiter-logo-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-sm); border-color: var(--pccoe-navy-mid); }
+.pccoe-recruiter-logo-card img { max-height: 60px; max-width: 100%; object-fit: contain; }
+
+.pccoe-hero-stage {
+  position: relative;
+  width: 100%;
+  min-height: 260px;
+  background: linear-gradient(115deg, #04223e 0%, #035a91 60%, #073860 100%);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  border-bottom: 3px solid var(--pccoe-gold-primary);
+}
+.pccoe-hero-stage-content { position: relative; z-index: 2; padding: 2rem 0; color: #ffffff; max-width: 820px; }
+.pccoe-hero-stage-kicker { display: inline-flex; align-items: center; gap: 8px; padding: 4px 14px; border-radius: var(--radius-full); background: rgba(245, 158, 11, 0.2); border: 1px solid rgba(251, 191, 36, 0.55); color: var(--pccoe-gold-bright); font-size: 0.78rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 0.85rem; }
+.pccoe-hero-stage-title { font-family: var(--font-display); font-size: clamp(1.55rem, 3vw, 2.35rem); font-weight: 800; line-height: 1.2; color: #ffffff; margin-bottom: 0.5rem; }
+.pccoe-hero-stage-title span { color: var(--pccoe-gold-bright); }
+.pccoe-hero-stage-subtitle { font-size: 0.98rem; color: #e2e8f0; margin-bottom: 1.15rem; }
+
+.pccoe-outcome-card {
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  border-left: 4px solid var(--pccoe-navy);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-xs);
+  overflow: hidden;
+}
+.pccoe-outcome-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 12px 18px;
+  border-bottom: 1px solid var(--border-light);
+}
+.pccoe-outcome-item:last-child { border-bottom: none; }
+.pccoe-outcome-item:nth-child(even) { background-color: #f8fbff; }
+.pccoe-outcome-code {
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--pccoe-navy);
+  min-width: 58px;
+  flex-shrink: 0;
+  padding-top: 1px;
+}
+.pccoe-outcome-body {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  min-width: 0;
+  flex: 1;
+}
+body.contrast-high .pccoe-outcome-card,
+body.high-contrast .pccoe-outcome-card,
+body.contrast-high .pccoe-outcome-item,
+body.high-contrast .pccoe-outcome-item {
+  background-color: #0b0f17 !important;
+  color: #ffffff !important;
+  border-color: #ffe066 !important;
+}
+body.contrast-high .pccoe-outcome-code,
+body.contrast-high .pccoe-outcome-body,
+body.high-contrast .pccoe-outcome-code,
+body.high-contrast .pccoe-outcome-body {
+  color: #ffffff !important;
+}
+
+/* Tier-2 Attribute Chips & Unified Contact Channels */
+.facility-chip-card {
+  background: var(--pccoe-navy-wash);
+  border: 1px solid var(--border-light);
+  border-left: 3px solid var(--pccoe-navy-mid);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  min-height: 74px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: all var(--transition-fast);
+}
+.facility-chip-card:hover { background: #ffffff; border-color: var(--pccoe-gold-primary); box-shadow: var(--shadow-xs); }
+.facility-chip-icon {
+  width: 36px; height: 36px; border-radius: var(--radius-sm);
+  background: #ffffff; border: 1px solid var(--border-light); color: var(--pccoe-navy);
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.facility-chip-num {
+  width: 30px; height: 30px; border-radius: var(--radius-sm);
+  background: var(--pccoe-navy-darkest); color: var(--pccoe-gold-wash);
+  font-family: var(--font-display); font-size: 0.75rem; font-weight: 800;
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.ejournal-card {
+  background: var(--pccoe-navy-wash); border: 1px solid var(--pccoe-navy-subtle);
+  border-radius: var(--radius-sm); padding: 12px 14px; display: flex; align-items: center; gap: 10px; height: 100%;
+}
+.ejournal-card i { color: var(--pccoe-gold-dark); font-size: 1.1rem; }
+
+.pccoe-contact-list { display: flex; flex-direction: column; gap: 12px; }
+.pccoe-contact-item {
+  display: flex; align-items: flex-start; gap: 12px; padding: 12px 14px;
+  background: var(--pccoe-navy-wash); border: 1px solid var(--border-light);
+  border-left: 3px solid var(--pccoe-navy); border-radius: var(--radius-sm);
+}
+.pccoe-contact-icon {
+  width: 38px; height: 38px; border-radius: var(--radius-sm);
+  background: #ffffff; border: 1px solid var(--pccoe-navy-subtle); color: var(--pccoe-navy);
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+}

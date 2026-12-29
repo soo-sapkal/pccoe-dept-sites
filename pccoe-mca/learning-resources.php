@@ -72,7 +72,7 @@ $ogUrl = 'https://mca.pccoepune.com/learning-resources.php';
           <div class="mca-video-grid">
             
             <div class="mca-video-card">
-              <div class="ratio ratio-16x9">
+              <div class="ratio ratio-4x3">
                 <iframe src="https://www.youtube.com/embed/nBxL1WgfpgY" title="AI Lecture Session 1" loading="lazy" allowfullscreen></iframe>
               </div>
               <div class="mca-video-card-label">
@@ -82,7 +82,7 @@ $ogUrl = 'https://mca.pccoepune.com/learning-resources.php';
             </div>
 
             <div class="mca-video-card">
-              <div class="ratio ratio-16x9">
+              <div class="ratio ratio-4x3">
                 <iframe src="https://www.youtube.com/embed/tSu3eW-Px1U" title="AI Lecture Session 2" loading="lazy" allowfullscreen></iframe>
               </div>
               <div class="mca-video-card-label">
@@ -92,7 +92,7 @@ $ogUrl = 'https://mca.pccoepune.com/learning-resources.php';
             </div>
 
             <div class="mca-video-card">
-              <div class="ratio ratio-16x9">
+              <div class="ratio ratio-4x3">
                 <iframe src="https://www.youtube.com/embed/0ISYody77GU" title="AI Lecture Session 3" loading="lazy" allowfullscreen></iframe>
               </div>
               <div class="mca-video-card-label">
@@ -109,7 +109,7 @@ $ogUrl = 'https://mca.pccoepune.com/learning-resources.php';
           <div class="mca-video-grid">
             
             <div class="mca-video-card">
-              <div class="ratio ratio-16x9">
+              <div class="ratio ratio-4x3">
                 <iframe src="https://www.youtube.com/embed/OnypV9FoCjs" title="Cloud Computing Session 1" loading="lazy" allowfullscreen></iframe>
               </div>
               <div class="mca-video-card-label">
@@ -119,7 +119,7 @@ $ogUrl = 'https://mca.pccoepune.com/learning-resources.php';
             </div>
 
             <div class="mca-video-card">
-              <div class="ratio ratio-16x9">
+              <div class="ratio ratio-4x3">
                 <iframe src="https://www.youtube.com/embed/6HBStPS7vB8" title="Cloud Computing Session 2" loading="lazy" allowfullscreen></iframe>
               </div>
               <div class="mca-video-card-label">
@@ -129,7 +129,7 @@ $ogUrl = 'https://mca.pccoepune.com/learning-resources.php';
             </div>
 
             <div class="mca-video-card">
-              <div class="ratio ratio-16x9">
+              <div class="ratio ratio-4x3">
                 <iframe src="https://www.youtube.com/embed/ube9_Oyrj24" title="Cloud Computing Session 3" loading="lazy" allowfullscreen></iframe>
               </div>
               <div class="mca-video-card-label">
@@ -139,7 +139,7 @@ $ogUrl = 'https://mca.pccoepune.com/learning-resources.php';
             </div>
 
             <div class="mca-video-card">
-              <div class="ratio ratio-16x9">
+              <div class="ratio ratio-4x3">
                 <iframe src="https://www.youtube.com/embed/Y6E_PzBfCEw" title="Cloud Computing Session 4" loading="lazy" allowfullscreen></iframe>
               </div>
               <div class="mca-video-card-label">
@@ -149,7 +149,7 @@ $ogUrl = 'https://mca.pccoepune.com/learning-resources.php';
             </div>
 
             <div class="mca-video-card">
-              <div class="ratio ratio-16x9">
+              <div class="ratio ratio-4x3">
                 <iframe src="https://www.youtube.com/embed/WcB1Z8QzqwA" title="Cloud Computing Session 5" loading="lazy" allowfullscreen></iframe>
               </div>
               <div class="mca-video-card-label">
@@ -159,7 +159,7 @@ $ogUrl = 'https://mca.pccoepune.com/learning-resources.php';
             </div>
 
             <div class="mca-video-card">
-              <div class="ratio ratio-16x9">
+              <div class="ratio ratio-4x3">
                 <iframe src="https://www.youtube.com/embed/gyI7sSBmAbs" title="Cloud Computing Session 6" loading="lazy" allowfullscreen></iframe>
               </div>
               <div class="mca-video-card-label">
@@ -169,7 +169,7 @@ $ogUrl = 'https://mca.pccoepune.com/learning-resources.php';
             </div>
 
             <div class="mca-video-card">
-              <div class="ratio ratio-16x9">
+              <div class="ratio ratio-4x3">
                 <iframe src="https://www.youtube.com/embed/WzOezu9D3H8" title="Cloud Computing Session 7" loading="lazy" allowfullscreen></iframe>
               </div>
               <div class="mca-video-card-label">
@@ -179,7 +179,7 @@ $ogUrl = 'https://mca.pccoepune.com/learning-resources.php';
             </div>
 
             <div class="mca-video-card">
-              <div class="ratio ratio-16x9">
+              <div class="ratio ratio-4x3">
                 <iframe src="https://www.youtube.com/embed/KFusXk4R9LU" title="Cloud Computing Session 8" loading="lazy" allowfullscreen></iframe>
               </div>
               <div class="mca-video-card-label">
@@ -189,7 +189,7 @@ $ogUrl = 'https://mca.pccoepune.com/learning-resources.php';
             </div>
 
             <div class="mca-video-card">
-              <div class="ratio ratio-16x9">
+              <div class="ratio ratio-4x3">
                 <iframe src="https://www.youtube.com/embed/CzfiriQsYHs" title="Cloud Computing Session 9" loading="lazy" allowfullscreen></iframe>
               </div>
               <div class="mca-video-card-label">
@@ -199,7 +199,7 @@ $ogUrl = 'https://mca.pccoepune.com/learning-resources.php';
             </div>
 
             <div class="mca-video-card">
-              <div class="ratio ratio-16x9">
+              <div class="ratio ratio-4x3">
                 <iframe src="https://www.youtube.com/embed/W1qQt0fubzE" title="Cloud Computing Session 10" loading="lazy" allowfullscreen></iframe>
               </div>
               <div class="mca-video-card-label">
@@ -209,7 +209,7 @@ $ogUrl = 'https://mca.pccoepune.com/learning-resources.php';
             </div>
 
             <div class="mca-video-card">
-              <div class="ratio ratio-16x9">
+              <div class="ratio ratio-4x3">
                 <iframe src="https://www.youtube.com/embed/TgiqreoZSzY" title="Cloud Computing Session 11" loading="lazy" allowfullscreen></iframe>
               </div>
               <div class="mca-video-card-label">
@@ -219,7 +219,7 @@ $ogUrl = 'https://mca.pccoepune.com/learning-resources.php';
             </div>
 
             <div class="mca-video-card">
-              <div class="ratio ratio-16x9">
+              <div class="ratio ratio-4x3">
                 <iframe src="https://www.youtube.com/embed/1ojY8F_XiEE" title="Cloud Computing Session 12" loading="lazy" allowfullscreen></iframe>
               </div>
               <div class="mca-video-card-label">

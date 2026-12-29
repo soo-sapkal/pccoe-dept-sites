@@ -78,7 +78,7 @@ $toppers = [
 <thead><tr><th>Batch</th><th>Name of the Student</th><th>CGPA</th></tr></thead>
 <tbody>
 <?php foreach ($toppers as [$batch, $student, $cgpa]): ?>
-  <tr><td class="fw-semibold text-nowrap"><?= e($batch) ?></td><td><?= e($student) ?></td><td><span class="agpa-pill top-rank"><?= e($cgpa) ?></span></td></tr>
+  <tr><td class="fw-semibold text-nowrap"><?= e($batch) ?></td><td><?= e($student) ?></td><td><span class="pccoe-pill pccoe-pill-top"><?= e($cgpa) ?></span></td></tr>
 <?php endforeach; ?>
 </tbody>
 </table>

@@ -37,126 +37,126 @@ $sidebarSection  = 'portal';
 </div>
 <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mb-4">
 <div class="col">
-<div class="mou-card">
-<span class="mou-num">01</span>
+<div class="facility-chip-card align-items-start">
+<span class="facility-chip-num">01</span>
 <div>
-<div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">Xilinx - CoreEL FPGA Center of Excellence (VLSI Design Lab)</div>
-<span class="badge mt-1 partner-badge bg-gold-soft">FPGA &amp; VLSI</span>
+<div class="fw-bold small text-navy lh-sm">Xilinx - CoreEL FPGA Center of Excellence (VLSI Design Lab)</div>
+<span class="pccoe-pill-tag mt-1">FPGA &amp; VLSI</span>
 </div>
 </div>
 </div>
 <div class="col">
-<div class="mou-card">
-<span class="mou-num">02</span>
+<div class="facility-chip-card align-items-start">
+<span class="facility-chip-num">02</span>
 <div>
-<div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">Mentor Graphics - CoreEL VLSI Center of Excellence</div>
-<span class="badge mt-1 partner-badge bg-gold-soft">EDA &amp; VLSI</span>
+<div class="fw-bold small text-navy lh-sm">Mentor Graphics - CoreEL VLSI Center of Excellence</div>
+<span class="pccoe-pill-tag mt-1">EDA &amp; VLSI</span>
 </div>
 </div>
 </div>
 <div class="col">
-<div class="mou-card">
-<span class="mou-num">03</span>
+<div class="facility-chip-card align-items-start">
+<span class="facility-chip-num">03</span>
 <div>
-<div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">KPIT Technology</div>
-<span class="badge mt-1 partner-badge bg-gold-soft">Automotive</span>
+<div class="fw-bold small text-navy lh-sm">KPIT Technology</div>
+<span class="pccoe-pill-tag mt-1">Automotive</span>
 </div>
 </div>
 </div>
 <div class="col">
-<div class="mou-card">
-<span class="mou-num">04</span>
+<div class="facility-chip-card align-items-start">
+<span class="facility-chip-num">04</span>
 <div>
-<div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">Engikart Labs Pvt. Ltd</div>
-<span class="badge mt-1 partner-badge bg-gold-soft">Embedded &amp; Robotics</span>
+<div class="fw-bold small text-navy lh-sm">Engikart Labs Pvt. Ltd</div>
+<span class="pccoe-pill-tag mt-1">Embedded &amp; Robotics</span>
 </div>
 </div>
 </div>
 <div class="col">
-<div class="mou-card">
-<span class="mou-num">05</span>
+<div class="facility-chip-card align-items-start">
+<span class="facility-chip-num">05</span>
 <div>
-<div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">Eduvance</div>
-<span class="badge mt-1 partner-badge bg-gold-soft">ARM &amp; Microcontrollers</span>
+<div class="fw-bold small text-navy lh-sm">Eduvance</div>
+<span class="pccoe-pill-tag mt-1">ARM &amp; Microcontrollers</span>
 </div>
 </div>
 </div>
 <div class="col">
-<div class="mou-card">
-<span class="mou-num">06</span>
+<div class="facility-chip-card align-items-start">
+<span class="facility-chip-num">06</span>
 <div>
-<div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">Mahindra Trucks &amp; Buses Division</div>
-<span class="badge mt-1 partner-badge bg-gold-soft">Automotive R&amp;D</span>
+<div class="fw-bold small text-navy lh-sm">Mahindra Trucks &amp; Buses Division</div>
+<span class="pccoe-pill-tag mt-1">Automotive R&amp;D</span>
 </div>
 </div>
 </div>
 <div class="col">
-<div class="mou-card">
-<span class="mou-num">07</span>
+<div class="facility-chip-card align-items-start">
+<span class="facility-chip-num">07</span>
 <div>
-<div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">Nayan Electronics</div>
-<span class="badge mt-1 partner-badge bg-gold-soft">Electronics Mfg</span>
+<div class="fw-bold small text-navy lh-sm">Nayan Electronics</div>
+<span class="pccoe-pill-tag mt-1">Electronics Mfg</span>
 </div>
 </div>
 </div>
 <div class="col">
-<div class="mou-card">
-<span class="mou-num">08</span>
+<div class="facility-chip-card align-items-start">
+<span class="facility-chip-num">08</span>
 <div>
-<div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">AIC Pinnacle</div>
-<span class="badge mt-1 partner-badge bg-gold-soft">Incubation &amp; Innovation</span>
+<div class="fw-bold small text-navy lh-sm">AIC Pinnacle</div>
+<span class="pccoe-pill-tag mt-1">Incubation &amp; Innovation</span>
 </div>
 </div>
 </div>
 <div class="col">
-<div class="mou-card">
-<span class="mou-num">09</span>
+<div class="facility-chip-card align-items-start">
+<span class="facility-chip-num">09</span>
 <div>
-<div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">3DPLM</div>
-<span class="badge mt-1 partner-badge bg-gold-soft">PLM &amp; Simulation</span>
+<div class="fw-bold small text-navy lh-sm">3DPLM</div>
+<span class="pccoe-pill-tag mt-1">PLM &amp; Simulation</span>
 </div>
 </div>
 </div>
 <div class="col">
-<div class="mou-card">
-<span class="mou-num">10</span>
+<div class="facility-chip-card align-items-start">
+<span class="facility-chip-num">10</span>
 <div>
-<div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">Masstrans Power Electronics</div>
-<span class="badge mt-1 partner-badge bg-gold-soft">Power Electronics</span>
+<div class="fw-bold small text-navy lh-sm">Masstrans Power Electronics</div>
+<span class="pccoe-pill-tag mt-1">Power Electronics</span>
 </div>
 </div>
 </div>
 <div class="col">
-<div class="mou-card">
-<span class="mou-num">11</span>
+<div class="facility-chip-card align-items-start">
+<span class="facility-chip-num">11</span>
 <div>
-<div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">Texas Instruments</div>
-<span class="badge mt-1 partner-badge bg-gold-soft">Semiconductors</span>
+<div class="fw-bold small text-navy lh-sm">Texas Instruments</div>
+<span class="pccoe-pill-tag mt-1">Semiconductors</span>
 </div>
 </div>
 </div>
 <div class="col">
-<div class="mou-card">
-<span class="mou-num">12</span>
+<div class="facility-chip-card align-items-start">
+<span class="facility-chip-num">12</span>
 <div>
-<div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">Infosys Campus Connect</div>
-<span class="badge mt-1 partner-badge bg-gold-soft">IT &amp; Software</span>
+<div class="fw-bold small text-navy lh-sm">Infosys Campus Connect</div>
+<span class="pccoe-pill-tag mt-1">IT &amp; Software</span>
 </div>
 </div>
 </div>
 <div class="col">
-<div class="mou-card">
-<span class="mou-num">13</span>
+<div class="facility-chip-card align-items-start">
+<span class="facility-chip-num">13</span>
 <div>
-<div class="fw-bold small" style="color: var(--pccoe-navy); line-height: 1.35;">B &amp; R Industrial Automation Pvt Ltd.</div>
-<span class="badge mt-1 partner-badge bg-gold-soft">Industrial Automation</span>
+<div class="fw-bold small text-navy lh-sm">B &amp; R Industrial Automation Pvt Ltd.</div>
+<span class="pccoe-pill-tag mt-1">Industrial Automation</span>
 </div>
 </div>
 </div></div>
 </section>
 <section class="content-card">
 <div class="content-card-header"><h2 class="content-card-title"><i class="fa-solid fa-award"></i> Centres Of Excellence Partners</h2></div>
-<div class="row row-cols-1 row-cols-md-2 g-2"><div class="col"><div class="coe-card"><i class="fa-solid fa-award text-warning"></i><span>CoreEL Technologies (I) Pvt. Ltd., Pune</span></div></div><div class="col"><div class="coe-card"><i class="fa-solid fa-award text-warning"></i><span>Xilinx CoreEL FPGA Center of Excellence</span></div></div><div class="col"><div class="coe-card"><i class="fa-solid fa-award text-warning"></i><span>Mentor Graphics CoreEL Center of Excellence</span></div></div><div class="col"><div class="coe-card"><i class="fa-solid fa-award text-warning"></i><span>Eduvance (Arm of Vanmat Technologies Pvt. Ltd., Mumbai)</span></div></div><div class="col"><div class="coe-card"><i class="fa-solid fa-award text-warning"></i><span>Cypress Semiconductors University Alliance (CUA)</span></div></div><div class="col"><div class="coe-card"><i class="fa-solid fa-award text-warning"></i><span>ARM University Program (AUP)</span></div></div></div>
+<div class="row row-cols-1 row-cols-md-2 g-2"><div class="col"><div class="facility-chip-card"><div class="facility-chip-icon"><i class="fa-solid fa-award text-warning" aria-hidden="true"></i></div><span class="fw-semibold small text-navy-dark">CoreEL Technologies (I) Pvt. Ltd., Pune</span></div></div><div class="col"><div class="facility-chip-card"><div class="facility-chip-icon"><i class="fa-solid fa-award text-warning" aria-hidden="true"></i></div><span class="fw-semibold small text-navy-dark">Xilinx CoreEL FPGA Center of Excellence</span></div></div><div class="col"><div class="facility-chip-card"><div class="facility-chip-icon"><i class="fa-solid fa-award text-warning" aria-hidden="true"></i></div><span class="fw-semibold small text-navy-dark">Mentor Graphics CoreEL Center of Excellence</span></div></div><div class="col"><div class="facility-chip-card"><div class="facility-chip-icon"><i class="fa-solid fa-award text-warning" aria-hidden="true"></i></div><span class="fw-semibold small text-navy-dark">Eduvance (Arm of Vanmat Technologies Pvt. Ltd., Mumbai)</span></div></div><div class="col"><div class="facility-chip-card"><div class="facility-chip-icon"><i class="fa-solid fa-award text-warning" aria-hidden="true"></i></div><span class="fw-semibold small text-navy-dark">Cypress Semiconductors University Alliance (CUA)</span></div></div><div class="col"><div class="facility-chip-card"><div class="facility-chip-icon"><i class="fa-solid fa-award text-warning" aria-hidden="true"></i></div><span class="fw-semibold small text-navy-dark">ARM University Program (AUP)</span></div></div></div>
 </section>
 <section class="content-card">
 <div class="content-card-header"><h2 class="content-card-title"><i class="fa-solid fa-bus"></i> Industry Visit / Training</h2></div>

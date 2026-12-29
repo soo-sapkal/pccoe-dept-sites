@@ -101,10 +101,10 @@ $sidebarSection  = 'research';
 </div>
 </div>
 <div class="col-lg-7">
-<div class="outcome-items-list">
-<div class="outcome-row"><span class="outcome-code-tag">M1</span><div class="outcome-desc-text">To provide infrastructure and training facilities that promote research, innovation, creativity and entrepreneurship.</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">M2</span><div class="outcome-desc-text">To execute research activities to get acquainted with newer technological trends.</div></div>
-<div class="outcome-row"><span class="outcome-code-tag">M3</span><div class="outcome-desc-text">To enhance collaborations between researchers, government bodies, research organizations and industries.</div></div>
+<div class="pccoe-outcome-card">
+<div class="pccoe-outcome-item"><span class="pccoe-outcome-code">M1</span><div class="pccoe-outcome-body">To provide infrastructure and training facilities that promote research, innovation, creativity and entrepreneurship.</div></div>
+<div class="pccoe-outcome-item"><span class="pccoe-outcome-code">M2</span><div class="pccoe-outcome-body">To execute research activities to get acquainted with newer technological trends.</div></div>
+<div class="pccoe-outcome-item"><span class="pccoe-outcome-code">M3</span><div class="pccoe-outcome-body">To enhance collaborations between researchers, government bodies, research organizations and industries.</div></div>
 </div>
 </div>
 </div>

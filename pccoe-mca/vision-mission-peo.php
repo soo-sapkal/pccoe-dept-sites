@@ -74,7 +74,7 @@ $ogUrl = 'https://mca.pccoepune.com/vision-mission-peo.php';
             <h3 class="h6 fw-bold text-uppercase mb-2 text-navy-dark">
               <i class="fa-solid fa-eye text-warning me-2"></i> Vision
             </h3>
-            <blockquote style="font-size: 0.98rem; line-height: 1.65; background: #fffbeb; border-left: 4px solid var(--pccoe-gold-primary); padding: 14px 18px; border-radius: 6px; color: var(--pccoe-navy-darkest); margin: 0;">
+            <blockquote class="alert bg-gold-soft border border-start border-4 border-warning p-3 rounded-2 m-0 text-navy-dark lh-relaxed">
               To be a renowned hub in Computer Application education dedicated to provide Ethical, Sustainable, and Value-Added Education, nurturing skilled professionals equipped for successful careers in the digital world.
             </blockquote>
           </div>
@@ -83,18 +83,18 @@ $ogUrl = 'https://mca.pccoepune.com/vision-mission-peo.php';
             <h3 class="h6 fw-bold text-uppercase mb-3 text-navy-dark">
               <i class="fa-solid fa-bullseye text-primary me-2"></i> Mission
             </h3>
-            <div class="mission-pillar-list">
-              <div class="mission-pillar-item">
-                <span class="mission-tag">M1</span>
-                <div class="mission-text">Cultivate a responsive community that addresses the evolving needs of society by providing essential learning environment and culture</div>
+            <div class="pccoe-outcome-card">
+              <div class="pccoe-outcome-item">
+                <span class="pccoe-outcome-code">M1</span>
+                <div class="pccoe-outcome-body">Cultivate a responsive community that addresses the evolving needs of society by providing essential learning environment and culture</div>
               </div>
-              <div class="mission-pillar-item m2">
-                <span class="mission-tag">M2</span>
-                <div class="mission-text">Empower students with the right Attitude, Skills, and Knowledge by providing a comprehensive curriculum in computer applications development and management</div>
+              <div class="pccoe-outcome-item">
+                <span class="pccoe-outcome-code">M2</span>
+                <div class="pccoe-outcome-body">Empower students with the right Attitude, Skills, and Knowledge by providing a comprehensive curriculum in computer applications development and management</div>
               </div>
-              <div class="mission-pillar-item m3">
-                <span class="mission-tag">M3</span>
-                <div class="mission-text">Foster the growth of globally competent and thoughtful graduates, researchers, and entrepreneurs who excel in demanding scenarios</div>
+              <div class="pccoe-outcome-item">
+                <span class="pccoe-outcome-code">M3</span>
+                <div class="pccoe-outcome-body">Foster the growth of globally competent and thoughtful graduates, researchers, and entrepreneurs who excel in demanding scenarios</div>
               </div>
             </div>
           </div>
@@ -122,27 +122,11 @@ $ogUrl = 'https://mca.pccoepune.com/vision-mission-peo.php';
           </h2>
           <div id="peos-body" class="accordion-collapse collapse show" aria-labelledby="peosHeading" data-bs-parent="#mcaOutcomesAccordion">
             <div class="accordion-body">
-            <div class="outcomes-grid">
-              
-            <div class="outcome-card">
-              <div class="outcome-tag">PEO 1</div>
-              <div class="outcome-desc">The post graduates of the program will be able to apply computer application development fundamentals in their profession.</div>
-            </div>
-
-            <div class="outcome-card">
-              <div class="outcome-tag">PEO 2</div>
-              <div class="outcome-desc">The post graduates of the program will be able to demonstrate the analytical and technical competencies in computer applications all through their careers.</div>
-            </div>
-
-            <div class="outcome-card">
-              <div class="outcome-tag">PEO 3</div>
-              <div class="outcome-desc">The post graduates of the program will be able to exhibit professional skills and life-long learning as an employee and /or as an entrepreneur</div>
-            </div>
-
-            <div class="outcome-card">
-              <div class="outcome-tag">PEO 4</div>
-              <div class="outcome-desc">The post graduates of the program will be able to demonstrate the social values in their professional careers.</div>
-            </div>
+            <div class="pccoe-outcome-card">
+              <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PEO 1</span><div class="pccoe-outcome-body">The post graduates of the program will be able to apply computer application development fundamentals in their profession.</div></div>
+              <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PEO 2</span><div class="pccoe-outcome-body">The post graduates of the program will be able to demonstrate the analytical and technical competencies in computer applications all through their careers.</div></div>
+              <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PEO 3</span><div class="pccoe-outcome-body">The post graduates of the program will be able to exhibit professional skills and life-long learning as an employee and /or as an entrepreneur</div></div>
+              <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PEO 4</span><div class="pccoe-outcome-body">The post graduates of the program will be able to demonstrate the social values in their professional careers.</div></div>
             </div>
           </div>
         </div>
@@ -157,67 +141,19 @@ $ogUrl = 'https://mca.pccoepune.com/vision-mission-peo.php';
           <div id="pos-body" class="accordion-collapse collapse" aria-labelledby="posHeading" data-bs-parent="#mcaOutcomesAccordion">
             <div class="accordion-body">
             <p class="fw-bold mb-3 text-navy-dark">Students in the Programme will attain:</p>
-            <div class="outcomes-grid">
-              
-            <div class="outcome-card">
-              <div class="outcome-tag">PO 1</div>
-              <div class="outcome-desc">An ability to apply knowledge of computing fundamentals, programming concepts, mathematics and management in the field of computer applications.</div>
-            </div>
-
-            <div class="outcome-card">
-              <div class="outcome-tag">PO 2</div>
-              <div class="outcome-desc">An ability to identify, analyze and formulate the computing requirements appropriate to its solution.</div>
-            </div>
-
-            <div class="outcome-card">
-              <div class="outcome-tag">PO 3</div>
-              <div class="outcome-desc">An ability to design and develop computer-based system, process, component, or program to meet requirements with consideration to the real life problem.</div>
-            </div>
-
-            <div class="outcome-card">
-              <div class="outcome-tag">PO 4</div>
-              <div class="outcome-desc">An ability to use analytical and technical skills to interpret data and provide suitable solutions.</div>
-            </div>
-
-            <div class="outcome-card">
-              <div class="outcome-tag">PO 5</div>
-              <div class="outcome-desc">An ability to use the new techniques, skill and tools necessary for computing practices.</div>
-            </div>
-
-            <div class="outcome-card">
-              <div class="outcome-tag">PO 6</div>
-              <div class="outcome-desc">An ability to understand professional, legal, social responsibilities and ethical values.</div>
-            </div>
-
-            <div class="outcome-card">
-              <div class="outcome-tag">PO 7</div>
-              <div class="outcome-desc">The ability of lifelong and self-motivated learning in the pursuit of knowledge for either personal or professional reasons.</div>
-            </div>
-
-            <div class="outcome-card">
-              <div class="outcome-tag">PO 8</div>
-              <div class="outcome-desc">An ability to manage the projects through the appropriate project management techniques.</div>
-            </div>
-
-            <div class="outcome-card">
-              <div class="outcome-tag">PO 9</div>
-              <div class="outcome-desc">An ability to communicate effectively in verbal, technical writing and formal means with range of audiences.</div>
-            </div>
-
-            <div class="outcome-card">
-              <div class="outcome-tag">PO 10</div>
-              <div class="outcome-desc">An ability to understand the IT needs of Industrial environment and the impact of computational solutions in a global, economic, environmental and societal context.</div>
-            </div>
-
-            <div class="outcome-card">
-              <div class="outcome-tag">PO 11</div>
-              <div class="outcome-desc">An ability to get readiness to collaborate in a multidisciplinary team.</div>
-            </div>
-
-            <div class="outcome-card">
-              <div class="outcome-tag">PO 12</div>
-              <div class="outcome-desc">Ability to exhibit skills for creating value/opportunity for the betterment of the individual and society at large.</div>
-            </div>
+            <div class="pccoe-outcome-card">
+              <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PO 1</span><div class="pccoe-outcome-body">An ability to apply knowledge of computing fundamentals, programming concepts, mathematics and management in the field of computer applications.</div></div>
+              <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PO 2</span><div class="pccoe-outcome-body">An ability to identify, analyze and formulate the computing requirements appropriate to its solution.</div></div>
+              <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PO 3</span><div class="pccoe-outcome-body">An ability to design and develop computer-based system, process, component, or program to meet requirements with consideration to the real life problem.</div></div>
+              <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PO 4</span><div class="pccoe-outcome-body">An ability to use analytical and technical skills to interpret data and provide suitable solutions.</div></div>
+              <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PO 5</span><div class="pccoe-outcome-body">An ability to use the new techniques, skill and tools necessary for computing practices.</div></div>
+              <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PO 6</span><div class="pccoe-outcome-body">An ability to understand professional, legal, social responsibilities and ethical values.</div></div>
+              <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PO 7</span><div class="pccoe-outcome-body">The ability of lifelong and self-motivated learning in the pursuit of knowledge for either personal or professional reasons.</div></div>
+              <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PO 8</span><div class="pccoe-outcome-body">An ability to manage the projects through the appropriate project management techniques.</div></div>
+              <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PO 9</span><div class="pccoe-outcome-body">An ability to communicate effectively in verbal, technical writing and formal means with range of audiences.</div></div>
+              <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PO 10</span><div class="pccoe-outcome-body">An ability to understand the IT needs of Industrial environment and the impact of computational solutions in a global, economic, environmental and societal context.</div></div>
+              <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PO 11</span><div class="pccoe-outcome-body">An ability to get readiness to collaborate in a multidisciplinary team.</div></div>
+              <div class="pccoe-outcome-item"><span class="pccoe-outcome-code">PO 12</span><div class="pccoe-outcome-body">Ability to exhibit skills for creating value/opportunity for the betterment of the individual and society at large.</div></div>
             </div>
           </div>
         </div>
