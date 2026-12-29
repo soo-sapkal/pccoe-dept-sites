@@ -157,12 +157,11 @@
 <div class="modal fade" id="lightboxModal" tabindex="-1" aria-labelledby="lightboxCaption" aria-hidden="true">
   <div class="modal-dialog modal-dialog-centered lightbox-dialog">
     <div class="modal-content border-0 shadow-lg overflow-hidden">
-      <div class="modal-header py-2 px-3 d-flex align-items-center justify-content-between gap-2"
-        style="background: linear-gradient(90deg, var(--pccoe-navy-darkest) 0%, var(--pccoe-navy) 100%); border-bottom: 2px solid var(--pccoe-gold-primary);">
+      <div class="modal-header py-2 px-3 d-flex align-items-center justify-content-between gap-2 bg-navy-gradient border-bottom border-warning border-2">
         <h5 class="modal-title text-white fw-bold text-truncate mb-0 fs-6" id="lightboxCaption">Photo Preview</h5>
         <button type="button" class="btn-close btn-close-white flex-shrink-0" data-bs-dismiss="modal" aria-label="Close"></button>
       </div>
-      <div class="modal-body p-2 text-center" id="lightboxBody" style="background: #0f172a;">
+      <div class="modal-body p-2 text-center bg-dark" id="lightboxBody">
         <img id="lightboxImage" src="" alt="Gallery Preview" class="img-fluid rounded mx-auto">
       </div>
     </div>

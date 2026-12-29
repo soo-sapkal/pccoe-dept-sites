@@ -179,7 +179,7 @@ $sideEscape = static function ($value) {
     </div>
 
     <!-- <a href="https://www.youtube.com/embed/eYlLB8Pz87s" target="_blank">
-      <div class="card hover-shadow" style="margin: 30px 0;">
+      <div class="card hover-shadow my-4">
         <iframe src="https://www.youtube.com/embed/eYlLB8Pz87s"></iframe>
         <div class="card-body">
           <h5 class="card-title">ACM PCL 2.0</h5>

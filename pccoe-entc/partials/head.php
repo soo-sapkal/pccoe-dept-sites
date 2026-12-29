@@ -25,6 +25,7 @@ $faviconType = $pageFaviconType ?? 'image/webp';
 <base href="/"/>
 <?php endif; ?>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="same-origin" name="view-transition"/>
 <title><?= e($title) ?></title>
 <?php if (empty($pageNoCanonical)): ?>
 <link href="<?= e($canonical) ?>" rel="canonical"/>
@@ -57,6 +58,13 @@ $faviconType = $pageFaviconType ?? 'image/webp';
   <noscript>
     <style>
       .top-strip { display: block; }
+      @media (max-width: 768px) {
+        .top-strip :is(.top-strip-inner, .top-contact-info, .top-links) {
+          flex-direction: column; align-items: flex-start; max-width: 100%;
+        }
+        .top-strip a { white-space: normal; overflow-wrap: anywhere; }
+        .strip-divider { display: none; }
+      }
       .sidebar-wrapper :is(.sitemap-sublist,.sidebar-acc-menu) { display: block; }
       .site-navigation .nav-links-wrapper { position: static; visibility: visible; height: auto; width: 100%; }
       .site-navigation .nav-container { display: block; height: auto; }
