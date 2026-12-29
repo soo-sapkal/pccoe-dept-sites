@@ -10,14 +10,24 @@ A unified, Bootstrap 5.3.3–first UI component library covering **100% of live 
 elements/
 ├── index.html                  # Searchable visual catalog + HTML / CSS / Bundle copy buttons
 ├── css/
-│   └── pccoe-elements.css      # Unified :root tokens, common CSS & dept-specific component CSS
+│   ├── common.css              # Byte-identical shared design system synced to all 3 sites
+│   └── pccoe-elements.css      # Catalog preview CSS (tokens, common & *-new showcase styles)
 ├── HOW_TO_USE.md               # This integration handbook
-├── CODE_REGULATIONS.md         # Mandatory Bootstrap 5.3.3, Hierarchy & Video Ratio rules
+├── CODE_REGULATIONS.md         # Mandatory Bootstrap 5.3.3, CSS Split & Video Ratio rules
 ├── common/                     # Shared elements across ENTC, AI&ML, and MCA (28 components)
 ├── aiml-new/                   # Live widgets currently unique to pccoe-aiml (1 component)
 ├── mca-new/                    # Live widgets currently unique to pccoe-mca (2 components)
 └── entc-new/                   # Live widgets currently unique to pccoe-entc (3 components)
 ```
+
+### Live Department Two-Layer CSS Architecture
+
+Each department site loads two stylesheets in `partials/head.php` right after Bootstrap 5.3.3:
+1. **`assets/css/common.css`** — Byte-identical across `pccoe-entc`, `pccoe-aiml`, `pccoe-mca`, and `elements/css/common.css`. Holds shared design tokens, header/nav/footer chrome, cards, tables, accordions, pills, and layout rules.
+2. **Department Override File** — Loads immediately after `common.css` for site-specific components and scoped overrides:
+   - `pccoe-entc/assets/css/entc-style.css`
+   - `pccoe-aiml/assets/css/aiml-style.css`
+   - `pccoe-mca/assets/css/mca-style.css`
 
 ---
 

@@ -10,7 +10,8 @@
 Before introducing **any** custom class or stylesheet rule:
 1. Check **Bootstrap 5.3.3 layout & utility classes** (`container`, `row`, `row-cols-*`, `col-*`, `g-*`, `d-flex`, `gap-*`, `p-*`, `m-*`, `border*`, `rounded-*`, `shadow-sm`, `object-fit-cover`, `ratio`).
 2. Check **Bootstrap 5.3.3 native components** (`.card`, `.accordion`, `.nav-tabs`, `.nav-pills`, `.modal`, `.table`, `.table-responsive`, `.badge`, `.alert`, `.btn`).
-3. Only reach for custom CSS from `elements/css/pccoe-elements.css` for institutional chrome and specialized cards (`brand-header`, `site-navigation`, `broad-hero-section`, `sitemap-sidebar-card`, `faculty-card`, `pdf-card`, `glance-card`, `metric-card`, `pccoe-outcome-card`).
+3. Only reach for custom CSS from `assets/css/common.css` (plus `elements/css/pccoe-elements.css` for `*-new` showcase widgets) for institutional chrome and specialized cards (`brand-header`, `site-navigation`, `broad-hero-section`, `sitemap-sidebar-card`, `faculty-card`, `pdf-card`, `glance-card`, `metric-card`, `pccoe-outcome-card`).
+4. **Two-Layer Site CSS Split:** Keep **`assets/css/common.css`** byte-identical across `pccoe-entc`, `pccoe-aiml`, `pccoe-mca`, and `elements/css/common.css`. Put department-only styles exclusively in **`assets/css/entc-style.css`**, **`assets/css/aiml-style.css`**, or **`assets/css/mca-style.css`** (loaded right after `common.css` in `partials/head.php`). Never re-introduce a monolithic `assets/css/style.css`.
 
 ---
 
