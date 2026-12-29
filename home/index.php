@@ -1,7 +1,7 @@
 <?php
 require_once __DIR__ . '/../pccoe-entc/includes/bootstrap.php';
 $pageTitle = 'E&TC Department Shell Template | PCCOE Pune';
-$pageDescription = 'E&TC-referenced starter shell containing head, header, navbar, spotlight, sidebar, footer, quick-access bar, and home.css.';
+$pageDescription = 'E&TC-referenced starter shell containing head, header, navbar, spotlight, sidebar, footer, quick-access bar, and main.css.';
 ?>
 <!DOCTYPE html>
 <html lang="en">

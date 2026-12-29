@@ -54,17 +54,17 @@ Before writing **any** CSS rule or class:
 - **DO NOT** redefine `.row`, `.col-*`, `.modal-dialog`, `.modal-header`, `.btn`, `.card`, `.badge`, `.nav-item`, or `.tab-content` with layout-breaking rules (`!important`, fixed `height`, `display` overrides).
 - Customize Bootstrap theme colors **only** through `:root` CSS variables (`--bs-primary`, `--bs-secondary`, `--bs-info`, `--bs-warning`, `--bs-body-bg`, `--bs-link-color`, `--bs-border-color`).
 
-### 3.2 Namespace & Layer Custom CSS (`common.css` + `<dept>-style.css`)
-- **Two-Layer Stylesheet Structure:** Every site loads **only** Bootstrap 5.3.3 first, then the byte-identical shared **`assets/css/common.css`**, and then its department stylesheet (**`assets/css/entc-style.css`**, **`assets/css/aiml-style.css`**, or **`assets/css/mca-style.css`**) in `partials/head.php`.
-- If a rule is shared across 2+ departments, it belongs in `assets/css/common.css` (synced across all 3 sites and `elements/css/common.css`); if a rule is unique to one department, prefix it clearly and place it in that site's `<dept>-style.css`.
+### 3.2 Namespace & Layer Custom CSS (`main.css` + `elements.css` + `<dept>-style.css`)
+- **Clean Layered Stylesheet Structure:** Every site loads **external Bootstrap 5.3.3 CDN** first, then byte-identical **`assets/css/main.css`** (site shell: tokens, header, navbar, spotlight, sidebar, footer), then byte-identical **`assets/css/elements.css`** (all reusable page elements `#04`, `#06`, `#08`–`#36`), and finally its department stylesheet (**`assets/css/entc-style.css`**, **`assets/css/aiml-style.css`**, or **`assets/css/mca-style.css`**) in `partials/head.php`.
+- Put shell/chrome changes in `main.css` and reusable component styles in `elements.css` (synced across all 3 sites and `elements/css/`); put department-only components in `<dept>-style.css`.
 - **DO NOT** add one-off page patches at the bottom of `<dept>-style.css` to fix a broken Bootstrap class caused by an earlier custom rule — fix the root conflicting rule instead.
 
 ### 3.3 Avoid `!important`
 - `!important` is forbidden in new CSS except inside accessibility/reduced-motion rules (`@media (prefers-reduced-motion: reduce)`) or `<noscript>` fallbacks.
 
 ### 3.4 Keep Custom CSS Organized & Minimal
-- Do not duplicate rules across `common.css` and `<dept>-style.css`.
-- Do not add dead/unused CSS from external templates (Flowbite, Splide, legacy monolithic `style.css`). Only `partials/head.php` should load stylesheets (`common.css` + `<dept>-style.css`).
+- Do not duplicate rules across `main.css`, `elements.css`, and `<dept>-style.css`.
+- Do not add dead/unused CSS from external templates (Flowbite, Splide, legacy `style.css`). Only `partials/head.php` should load stylesheets (`main.css` + `elements.css` + `<dept>-style.css`).
 
 ---
 

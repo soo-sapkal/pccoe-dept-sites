@@ -52,8 +52,9 @@ $faviconType = $pageFaviconType ?? 'image/webp';
 <link crossorigin="anonymous" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" referrerpolicy="no-referrer" rel="stylesheet"/>
 <!-- Bootstrap 5.3.3 -->
 <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" rel="stylesheet"/>
-<!-- Shared & E&TC Stylesheets -->
-<link href="assets/css/common.css?v=<?= e(ASSET_VERSION) ?>" rel="stylesheet"/>
+<!-- Site Shell, Reusable Elements & E&TC Stylesheets -->
+<link href="assets/css/main.css?v=<?= e(ASSET_VERSION) ?>" rel="stylesheet"/>
+<link href="assets/css/elements.css?v=<?= e(ASSET_VERSION) ?>" rel="stylesheet"/>
 <link href="assets/css/entc-style.css?v=<?= e(ASSET_VERSION) ?>" rel="stylesheet"/>
   <noscript>
     <style>

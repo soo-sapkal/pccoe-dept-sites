@@ -71,8 +71,9 @@ $canonicalPage = basename($_SERVER['SCRIPT_NAME']);
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
-  <!-- Shared & CSE (AI & ML) Stylesheets -->
-  <link rel="stylesheet" href="assets/css/common.css?v=<?= $assetVersion ?>">
+  <!-- Site Shell, Reusable Elements & CSE (AI & ML) Stylesheets -->
+  <link rel="stylesheet" href="assets/css/main.css?v=<?= $assetVersion ?>">
+  <link rel="stylesheet" href="assets/css/elements.css?v=<?= $assetVersion ?>">
   <link rel="stylesheet" href="assets/css/aiml-style.css?v=<?= $assetVersion ?>">
 
   <!-- Google tag (gtag.js) -->
