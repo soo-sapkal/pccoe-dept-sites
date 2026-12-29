@@ -151,9 +151,72 @@
 }
 
 .highlights-heading { font-size: 1.02rem; }
+
 .highlights-count-badge { font-size: 0.68rem; }
+
+.glance-card,
+.program-card,
+.faculty-card,
+.lab-card,
+.notice-card {
+  background: var(--bg-surface);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-normal);
+  position: relative;
+  overflow: hidden;
+}
+
+.about-action-main {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.about-action-title {
+  font-family: var(--font-display);
+  font-size: 0.94rem;
+  font-weight: 800;
+  margin: 0;
+}
+
+.portal-callout-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.portal-callout-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.14);
+  color: var(--pccoe-gold-bright);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  flex-shrink: 0;
+}
+
+.portal-callout-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
 
 @media (max-width: 991.98px) {
   .highlights-feed-wrap { min-height: 0; }
   .highlights-feed { position: static; max-height: 360px; }
+}
+
+@media (max-width: 1199.98px) {
+  .about-action-card { padding: 12px; gap: 6px; }
+  .about-action-icon { width: 30px; height: 30px; }
 }
