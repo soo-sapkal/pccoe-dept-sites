@@ -1,9 +1,9 @@
 /* ==========================================================================
    PCCOE E&TC — Department-Specific Styles (entc-style.css)
-   Loaded after assets/css/common.css. Contains strictly entc-new CSS rules
-   that Bootstrap utilities do not express (gradients, :hover, ::after, scroll).
+   Loaded after assets/css/common.css.
    ========================================================================== */
 
+/* --- [entc-new/03-program-feature-cards.html] Vertical Icon Feature Cards --- */
 .program-card {
   background: var(--bg-surface);
   border-radius: var(--radius-md);
@@ -41,6 +41,7 @@
   margin-bottom: 8px;
 }
 
+/* --- [entc-new/01-highlights-action-cards.html] Highlights Feed & Action Callouts --- */
 .highlights-panel {
   background: var(--pccoe-navy-wash);
   border-color: var(--border-light) !important;
@@ -136,6 +137,7 @@
   color: var(--pccoe-gold-bright);
 }
 
+/* --- [entc-new/02-portal-callout-card.html] Event & Portal Callout Cards --- */
 .portal-callout-card {
   border: 1px solid rgba(255, 255, 255, 0.14);
 }
@@ -150,10 +152,12 @@
   border-left: 4px solid var(--pccoe-gold-bright);
 }
 
+/* --- [entc-new/01-highlights-action-cards.html] Highlights Feed & Action Callouts --- */
 .highlights-heading { font-size: 1.02rem; }
 
 .highlights-count-badge { font-size: 0.68rem; }
 
+/* --- [common/11-faculty-profile-card.html] Faculty Profile Card Grid --- */
 .glance-card,
 .program-card,
 .faculty-card,
@@ -168,6 +172,7 @@
   overflow: hidden;
 }
 
+/* --- [entc-new/01-highlights-action-cards.html] Highlights Feed & Action Callouts --- */
 .about-action-main {
   display: flex;
   align-items: center;
@@ -182,6 +187,7 @@
   margin: 0;
 }
 
+/* --- [entc-new/02-portal-callout-card.html] Event & Portal Callout Cards --- */
 .portal-callout-top {
   display: flex;
   align-items: flex-start;
@@ -211,11 +217,13 @@
   border-top: 1px solid rgba(255, 255, 255, 0.14);
 }
 
+/* --- Responsive (@media (max-width: 991.98px)) : [entc-new/01-highlights-action-cards.html] Highlights Feed & Action Callouts --- */
 @media (max-width: 991.98px) {
   .highlights-feed-wrap { min-height: 0; }
   .highlights-feed { position: static; max-height: 360px; }
 }
 
+/* --- Responsive (@media (max-width: 1199.98px)) : [entc-new/01-highlights-action-cards.html] Highlights Feed & Action Callouts --- */
 @media (max-width: 1199.98px) {
   .about-action-card { padding: 12px; gap: 6px; }
   .about-action-icon { width: 30px; height: 30px; }

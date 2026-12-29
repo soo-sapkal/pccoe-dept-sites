@@ -1,8 +1,9 @@
 /* ==========================================================================
    PCCOE MCA — Department-Specific Styles (mca-style.css)
-   Loaded after assets/css/common.css. Contains only mca-new components.
+   Loaded after assets/css/common.css.
    ========================================================================== */
 
+/* --- [mca-new/02-notice-feed.html] Dated Notice & Circular Feed --- */
 .notice-link {
   font-size: 0.825rem;
   font-weight: 600;
@@ -18,6 +19,7 @@
   color: var(--pccoe-navy-mid);
 }
 
+/* --- [mca-new/01-mca-book-card.html] Book Publication Cover Grid --- */
 .mca-book-card {
   background: #ffffff;
   border: 1px solid var(--border-light);
