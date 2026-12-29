@@ -367,7 +367,7 @@ Street Lamp.”
 </table>
           </div>
           <div class="text-center">
-            <div class="gallery-card d-inline-block mb-3 mw-720" data-lightbox-caption="Avishkar 2025-26 State Level First Prize" data-lightbox-src="assets/images/student-achievements/avishkar25-26.webp">
+            <div class="gallery-card d-inline-block mb-3 mw-680" data-lightbox-caption="Avishkar 2025-26 State Level First Prize" data-lightbox-src="assets/images/student-achievements/avishkar25-26.webp">
               <img alt="Avishkar 2025-26 State Level First Prize" class="img-fluid rounded border shadow-sm img-zoomable" decoding="async" loading="lazy" src="assets/images/student-achievements/avishkar25-26.webp" />
             </div>
             <p class="text-secondary mb-0"><strong>Avishkar 2025–26 Success:</strong> E&amp;TC department of Pimpri
@@ -456,7 +456,7 @@ Street Lamp.”
             </h2>
           </div>
           <div class="text-center">
-            <div class="gallery-card d-inline-block mw-720" data-lightbox-caption="Higher Study Cell: GATE Qualified Students 2024" data-lightbox-src="assets/images/student-achievements/gate-qualified-students-2024.webp">
+            <div class="gallery-card d-inline-block mw-680" data-lightbox-caption="Higher Study Cell: GATE Qualified Students 2024" data-lightbox-src="assets/images/student-achievements/gate-qualified-students-2024.webp">
               <img alt="Higher Study Cell: GATE Qualified Students 2024" class="img-fluid rounded border shadow-sm img-zoomable" decoding="async" loading="lazy" src="assets/images/student-achievements/gate-qualified-students-2024.webp" />
               <div class="gallery-caption">Higher Study Cell — GATE Qualified Students (2024)</div>
             </div>

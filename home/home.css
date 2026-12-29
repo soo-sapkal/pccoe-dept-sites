@@ -95,30 +95,11 @@ img {
   display: block;
 }
 
-a {
-  color: var(--pccoe-navy-mid);
-  text-decoration: none;
-  transition: all var(--transition-fast);
-}
-
-a:hover {
-  color: var(--pccoe-gold-dark);
-}
-
 button {
   font-family: inherit;
   cursor: pointer;
   border: none;
   background: none;
-}
-
-.container {
-  width: 100%;
-  max-width: 1380px;
-  margin-left: auto;
-  margin-right: auto;
-  padding-left: 1.5rem;
-  padding-right: 1.5rem;
 }
 
 /* --- [common/01-top-strip.html] Top Utility Strip --- */
@@ -131,16 +112,6 @@ button {
   z-index: 1050;
   height: 32px;
   line-height: 32px;
-}
-
-.top-strip-inner {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: nowrap;
-  padding: 0;
-  height: 32px;
-  width: 100%;
 }
 
 .top-contact-info {
@@ -208,7 +179,7 @@ button {
 
 .top-enquiry-link:hover {
   background: var(--pccoe-gold-primary);
-  color: var(--pccoe-navy-darkest) !important;
+  color: var(--pccoe-navy-darkest);
 }
 
 .top-nav-link {
@@ -412,22 +383,6 @@ button {
   align-items: center;
 }
 
-.nav-link-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  color: rgba(255, 255, 255, 0.92);
-  font-size: 0.8rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.03em;
-  padding: 0 11px;
-  height: 100%;
-  border-radius: 0;
-  transition: all var(--transition-fast);
-  white-space: nowrap;
-}
-
 .nav-link-btn:hover,
 .nav-item:hover>.nav-link-btn {
   color: var(--pccoe-gold-bright);
@@ -555,14 +510,6 @@ button {
   font-size: 0.85rem;
 }
 
-.spotlight-ticker-viewport {
-  flex: 1;
-  overflow: hidden;
-  position: relative;
-  margin-left: 14px;
-  white-space: nowrap;
-}
-
 .spotlight-marquee {
   display: inline-flex;
   align-items: center;
@@ -617,13 +564,6 @@ button {
 }
 
 /* --- [common/07-sidebar-portal-nav.html] Portal Navigation Sidebar --- */
-.sidebar-wrapper {
-  display: flex;
-  flex-direction: column;
-  gap: 1.5rem;
-  align-self: flex-start;
-}
-
 .sidebar-card,
 .sidebar-box,
 .department-sidebar-card,
@@ -712,14 +652,6 @@ button {
   padding: 36px 0 32px;
 }
 
-.footer-columns-grid {
-  align-items: start;
-}
-
-.footer-counter-wrap {
-  margin-bottom: 8px;
-}
-
 .footer-counter-img {
   height: 22px;
   display: block;
@@ -784,9 +716,9 @@ button {
 }
 
 .footer-menu-heading {
-  font-weight: 700 !important;
-  font-size: 0.85rem !important;
-  color: var(--pccoe-gold-bright) !important;
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: var(--pccoe-gold-bright);
   letter-spacing: 0.02em;
   pointer-events: none;
 }
@@ -859,27 +791,8 @@ button {
 }
 
 .team-badge-link {
-  color: var(--pccoe-gold-bright) !important;
-  font-weight: 700;
-}
-
-.footer-useful-links {
-  margin-top: 22px;
-  padding-top: 14px;
-  border-top: 1px solid rgba(255, 255, 255, 0.14);
-  font-size: 0.78rem;
-  color: rgba(255, 255, 255, 0.85);
-}
-
-.footer-useful-links strong {
   color: var(--pccoe-gold-bright);
-  margin-right: 6px;
-}
-
-.footer-useful-links a {
-  color: rgba(255, 255, 255, 0.9);
-  margin: 0 6px;
-  transition: color var(--transition-fast);
+  font-weight: 700;
 }
 
 .footer-useful-links a:hover {
@@ -937,9 +850,9 @@ a:hover {
 
 /* --- [common/01-top-strip.html] Top Utility Strip --- */
 .access-btn.active {
-  background: var(--pccoe-gold-primary) !important;
-  color: var(--pccoe-navy-darkest) !important;
-  border-color: var(--pccoe-gold-primary) !important;
+  background: var(--pccoe-gold-primary);
+  color: var(--pccoe-navy-darkest);
+  border-color: var(--pccoe-gold-primary);
 }
 
 /* --- [common/07-sidebar-portal-nav.html] Portal Navigation Sidebar --- */
@@ -993,13 +906,6 @@ a:hover {
   background: var(--pccoe-navy);
   color: #ffffff;
   border-left: 4px solid var(--pccoe-gold-primary);
-}
-
-.sitemap-group-label {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  min-width: 0;
 }
 
 .sitemap-group-label i {
@@ -1111,7 +1017,7 @@ a:hover {
 
 /* --- [common/03-sticky-navbar.html] Sticky Department Navigation Bar --- */
 .mca-tabs .nav-item {
-  height: auto !important;
+  height: auto;
   display: inline-flex;
   align-items: stretch;
 }
@@ -1141,12 +1047,6 @@ a:hover {
   outline: 3px solid #d99d00; outline-offset: -3px;
 }
 
-/* --- Design Tokens & Base Resets (elements/css/common.css) --- */
-.skip-to-content:focus {
-  position: fixed; top: 4px; left: 4px; background: white; color: #07294d;
-  padding: 12px; z-index: 1100;
-}
-
 /* --- [common/07-sidebar-portal-nav.html] Portal Navigation Sidebar --- */
 .sidebar-wrapper, #department-links, .department-resources, .page-article, .main-content-stream {
   min-width: 0; overflow-wrap: anywhere;
@@ -1156,7 +1056,7 @@ a:hover {
 
 .sidebar-wrapper a[aria-current=page] { color: var(--pccoe-navy); background: #fff4d7; font-weight: 700; border-left: 3px solid var(--pccoe-gold-primary); }
 
-.sidebar-wrapper :is(.sidebar-header, .card-header.bg-info) i { color: var(--pccoe-gold-bright) !important; }
+.sidebar-wrapper :is(.sidebar-header, .card-header.bg-info) i { color: var(--pccoe-gold-bright); }
 
 /* --- [common/17-footer-quick-access.html] Master Footer & Sticky Quick-Access Bar --- */
 .footer-counter-wrap { min-height: 24px; }
@@ -1275,7 +1175,7 @@ a:hover {
 .sidebar-wrapper .card {
   background: #ffffff;
   border-radius: var(--radius-md);
-  box-shadow: 0 4px 12px rgba(3, 58, 108, 0.08), 0 1px 3px rgba(15, 23, 42, 0.05) !important;
+  box-shadow: 0 4px 12px rgba(3, 58, 108, 0.08), 0 1px 3px rgba(15, 23, 42, 0.05);
   border: 1px solid var(--border-light);
   overflow: hidden;
   transition: box-shadow var(--transition-fast);
@@ -1286,7 +1186,7 @@ a:hover {
 .department-sidebar-card:hover,
 .sitemap-sidebar-card:hover,
 .sidebar-wrapper .card:hover {
-  box-shadow: 0 6px 16px rgba(3, 58, 108, 0.11), 0 2px 5px rgba(15, 23, 42, 0.06) !important;
+  box-shadow: 0 6px 16px rgba(3, 58, 108, 0.11), 0 2px 5px rgba(15, 23, 42, 0.06);
 }
 
 /* --- [common/17-footer-quick-access.html] Master Footer & Sticky Quick-Access Bar --- */
@@ -1476,274 +1376,270 @@ a:hover {
 /* --- Responsive (@media (max-width: 575.98px)) : [common/02-brand-header.html] Institutional Brand Header --- */
 @media (max-width: 575.98px) {
   .brand-text-center .dept-title-text {
-                      padding: 0.38rem 1rem;
-                      letter-spacing: 0.04em;
-                      flex-wrap: wrap;
-                      text-align: center;
-                    }
+                        padding: 0.38rem 1rem;
+                        letter-spacing: 0.04em;
+                        flex-wrap: wrap;
+                        text-align: center;
+                      }
 }
 
 /* --- Responsive (@media (min-width: 1200px)) : [common/03-sticky-navbar.html] Sticky Department Navigation Bar --- */
 @media (min-width: 1200px) {
   .site-navigation.scrolled {
-                      backdrop-filter: blur(14px);
-                      -webkit-backdrop-filter: blur(14px);
-                    }
+                        backdrop-filter: blur(14px);
+                        -webkit-backdrop-filter: blur(14px);
+                      }
 }
 
 /* --- Responsive (@media (max-width: 991.98px)) : [common/02-brand-header.html] Institutional Brand Header, [common/07-sidebar-portal-nav.html] Portal Navigation Sidebar --- */
 @media (max-width: 991.98px) {
   .brand-header-grid {
-                      grid-template-columns: auto 1fr;
-                      text-align: left;
-                    }
+                        grid-template-columns: auto 1fr;
+                        text-align: left;
+                      }
   .brand-logo-right {
-                      display: none;
-                    }
+                        display: none;
+                      }
   .brand-text-center {
-                      text-align: left;
-                    }
+                        text-align: left;
+                      }
   .college-name {
-                      font-size: 1.12rem;
-                    }
+                        font-size: 1.12rem;
+                      }
   .accreditation-ribbon {
-                      justify-content: flex-start;
-                    }
+                        justify-content: flex-start;
+                      }
   .sidebar-wrapper,
-                    .internal-sidebar {
-                      position: static;
-                    }
+                      .internal-sidebar {
+                        position: static;
+                      }
 }
 
 /* --- Responsive (@media (max-width: 1199.98px)) : [common/03-sticky-navbar.html] Sticky Department Navigation Bar --- */
 @media (max-width: 1199.98px) {
   .mobile-menu-toggle {
-                      display: inline-flex;
-                      align-items: center;
-                      justify-content: center;
-                      background: transparent;
-                      border: 1px solid rgba(255, 255, 255, 0.25);
-                      border-radius: var(--radius-sm);
-                      width: 38px;
-                      height: 36px;
-                      cursor: pointer;
-                    }
+                        display: inline-flex;
+                        align-items: center;
+                        justify-content: center;
+                        background: transparent;
+                        border: 1px solid rgba(255, 255, 255, 0.25);
+                        border-radius: var(--radius-sm);
+                        width: 38px;
+                        height: 36px;
+                        cursor: pointer;
+                      }
   .mobile-drawer-header {
-                      display: flex;
-                      align-items: center;
-                      justify-content: space-between;
-                      padding: 0 4px 14px;
-                      margin-bottom: 12px;
-                      border-bottom: 1px solid var(--border-light);
-                    }
+                        display: flex;
+                        align-items: center;
+                        justify-content: space-between;
+                        padding: 0 4px 14px;
+                        margin-bottom: 12px;
+                        border-bottom: 1px solid var(--border-light);
+                      }
   .mobile-drawer-title {
-                      display: inline-flex;
-                      align-items: center;
-                      gap: 8px;
-                      font-family: var(--font-display);
-                      font-size: 1rem;
-                      font-weight: 800;
-                      color: var(--pccoe-navy-darkest);
-                    }
+                        display: inline-flex;
+                        align-items: center;
+                        gap: 8px;
+                        font-family: var(--font-display);
+                        font-size: 1rem;
+                        font-weight: 800;
+                        color: var(--pccoe-navy-darkest);
+                      }
   .mobile-drawer-title i {
-                      color: var(--pccoe-gold-dark);
-                    }
+                        color: var(--pccoe-gold-dark);
+                      }
   .mobile-drawer-close {
-                      display: inline-flex;
-                      align-items: center;
-                      justify-content: center;
-                      width: 34px;
-                      height: 34px;
-                      border-radius: var(--radius-full);
-                      border: 1px solid var(--border-light);
-                      background: #f8fafc;
-                      color: var(--pccoe-navy-darkest);
-                      font-size: 1.05rem;
-                      cursor: pointer;
-                    }
+                        display: inline-flex;
+                        align-items: center;
+                        justify-content: center;
+                        width: 34px;
+                        height: 34px;
+                        border-radius: var(--radius-full);
+                        border: 1px solid var(--border-light);
+                        background: #f8fafc;
+                        color: var(--pccoe-navy-darkest);
+                        font-size: 1.05rem;
+                        cursor: pointer;
+                      }
   .nav-links-wrapper {
-                      position: fixed;
-                      top: 0;
-                      right: 0;
-                      transform: translateX(100%);
-                      width: min(300px, 86vw);
-                      height: 100vh;
-                      height: 100dvh;
-                      background: #ffffff;
-                      box-shadow: -6px 0 24px rgba(0, 0, 0, 0.25);
-                      border-left: 3px solid var(--pccoe-gold-primary);
-                      flex-direction: column;
-                      align-items: stretch;
-                      padding: 16px 16px 28px;
-                      transition: transform var(--transition-normal), visibility var(--transition-normal);
-                      z-index: 1060;
-                      overflow-y: auto;
-                      pointer-events: auto;
-                    }
+                        position: fixed;
+                        top: 0;
+                        right: 0;
+                        transform: translateX(100%);
+                        width: min(300px, 86vw);
+                        height: 100vh;
+                        height: 100dvh;
+                        background: #ffffff;
+                        box-shadow: -6px 0 24px rgba(0, 0, 0, 0.25);
+                        border-left: 3px solid var(--pccoe-gold-primary);
+                        flex-direction: column;
+                        align-items: stretch;
+                        padding: 16px 16px 28px;
+                        transition: transform var(--transition-normal), visibility var(--transition-normal);
+                        z-index: 1060;
+                        overflow-y: auto;
+                        pointer-events: auto;
+                      }
   .nav-links-wrapper.open {
-                      transform: translateX(0);
-                      visibility: visible;
-                    }
+                        transform: translateX(0);
+                        visibility: visible;
+                      }
   .nav-list {
-                      flex-direction: column;
-                      align-items: stretch;
-                      height: auto;
-                      gap: 4px;
-                    }
+                        flex-direction: column;
+                        align-items: stretch;
+                        height: auto;
+                        gap: 4px;
+                      }
   .site-navigation .nav-item {
-                      height: auto;
-                      flex-direction: column;
-                      align-items: stretch;
-                    }
+                        height: auto;
+                        flex-direction: column;
+                        align-items: stretch;
+                      }
   .nav-link-btn {
-                      color: var(--pccoe-navy);
-                      justify-content: space-between;
-                      padding: 12px 14px;
-                      border-radius: var(--radius-sm);
-                      width: 100%;
-                    }
+                        color: var(--pccoe-navy);
+                        justify-content: space-between;
+                        padding: 12px 14px;
+                        border-radius: var(--radius-sm);
+                        width: 100%;
+                      }
   .nav-link-btn:hover {
-                      color: var(--pccoe-gold-dark);
-                      background: var(--pccoe-gold-soft);
-                    }
+                        color: var(--pccoe-gold-dark);
+                        background: var(--pccoe-gold-soft);
+                      }
   .nav-item.active .nav-link-btn {
-                      background: var(--pccoe-navy);
-                      color: var(--pccoe-gold-bright);
-                      box-shadow: none;
-                    }
+                        background: var(--pccoe-navy);
+                        color: var(--pccoe-gold-bright);
+                        box-shadow: none;
+                      }
   .nav-item.open .dropdown-chevron {
-                      transform: rotate(180deg);
-                    }
+                        transform: rotate(180deg);
+                      }
   .nav-dropdown {
-                      position: static;
-                      min-width: 0;
-                      width: 100%;
-                      visibility: visible;
-                      opacity: 1;
-                      transform: none;
-                      box-shadow: none;
-                      border: none;
-                      border-left: 2px solid var(--pccoe-gold-primary);
-                      padding: 4px 0 4px 10px;
-                      display: none;
-                      pointer-events: auto;
-                      background: #f8fafc;
-                      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
-                      margin-top: 2px;
-                    }
+                        position: static;
+                        min-width: 0;
+                        width: 100%;
+                        visibility: visible;
+                        opacity: 1;
+                        transform: none;
+                        box-shadow: none;
+                        border: none;
+                        border-left: 2px solid var(--pccoe-gold-primary);
+                        padding: 4px 0 4px 10px;
+                        display: none;
+                        pointer-events: auto;
+                        background: #f8fafc;
+                        border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+                        margin-top: 2px;
+                      }
   .nav-item.open>.nav-dropdown {
-                      display: block;
-                    }
+                        display: block;
+                      }
   .dropdown-item-link {
-                      color: var(--text-secondary);
-                      padding: 9px 12px;
-                      white-space: normal;
-                    }
+                        color: var(--text-secondary);
+                        padding: 9px 12px;
+                        white-space: normal;
+                      }
 }
 
 /* --- Responsive (@media (max-width: 768px)) : [common/01-top-strip.html] Top Utility Strip, [common/02-brand-header.html] Institutional Brand Header --- */
 @media (max-width: 768px) {
   .top-strip {
-                      display: none;
-                    }
+                        display: none;
+                      }
   .college-name {
-                      font-size: 0.98rem;
-                    }
+                        font-size: 0.98rem;
+                      }
   .brand-text-center .dept-title-text {
-                      font-size: 0.94rem;
-                    }
+                        font-size: 0.94rem;
+                      }
 }
 
 /* --- Responsive (@media (max-width: 640px)) : [common/02-brand-header.html] Institutional Brand Header, [common/05-spotlight-ticker.html] Spotlight & News Ticker --- */
 @media (max-width: 640px) {
   .brand-header {
-                      padding: 10px 0;
-                    }
+                        padding: 10px 0;
+                      }
   .brand-header-grid {
-                      grid-template-columns: 1fr;
-                      text-align: center;
-                      justify-items: center;
-                      gap: 0.65rem;
-                    }
+                        grid-template-columns: 1fr;
+                        text-align: center;
+                        justify-items: center;
+                        gap: 0.65rem;
+                      }
   .main-logo-img {
-                      max-width: 72px;
-                      height: auto;
-                    }
+                        max-width: 72px;
+                        height: auto;
+                      }
   .brand-text-center {
-                      text-align: center;
-                    }
+                        text-align: center;
+                      }
   .trust-title {
-                      font-size: 0.68rem;
-                      letter-spacing: 0.08em;
-                    }
+                        font-size: 0.68rem;
+                        letter-spacing: 0.08em;
+                      }
   .college-name {
-                      font-size: 0.88rem;
-                      line-height: 1.25;
-                    }
+                        font-size: 0.88rem;
+                        line-height: 1.25;
+                      }
   .brand-text-center .dept-title-text {
-                      font-size: 0.9rem;
-                    }
+                        font-size: 0.9rem;
+                      }
   .accreditation-ribbon {
-                      justify-content: center;
-                      font-size: 0.72rem;
-                      gap: 4px 8px;
-                    }
+                        justify-content: center;
+                        font-size: 0.72rem;
+                        gap: 4px 8px;
+                      }
   .spotlight-container {
-                      margin: 8px auto;
-                    }
+                        margin: 8px auto;
+                      }
   .spotlight-wrapper {
-                      padding: 6px 10px;
-                    }
-  .spotlight-badge {
-                      font-size: 0.7rem;
-                      padding-right: 10px;
-                    }
+                        padding: 6px 10px;
+                      }
 }
 
 /* --- Responsive (@media (max-width: 425px)) : [common/02-brand-header.html] Institutional Brand Header, [common/05-spotlight-ticker.html] Spotlight & News Ticker --- */
 @media (max-width: 425px) {
   .college-name {
-                      font-size: 0.9rem;
-                    }
+                        font-size: 0.9rem;
+                      }
   .brand-text-center .dept-title-text {
-                      font-size: 0.86rem;
-                      padding: 0.34rem 0.75rem;
-                    }
+                        font-size: 0.86rem;
+                        padding: 0.34rem 0.75rem;
+                      }
   .spotlight-badge {
-                      font-size: 0.66rem;
-                      padding-right: 8px;
-                      gap: 5px;
-                    }
+                        font-size: 0.66rem;
+                        padding-right: 8px;
+                        gap: 5px;
+                      }
   .spotlight-ticker-viewport {
-                      margin-left: 8px;
-                    }
+                        margin-left: 8px;
+                      }
   .ticker-item {
-                      font-size: 0.76rem;
-                    }
+                        font-size: 0.76rem;
+                      }
 }
 
 /* --- Responsive (@media (min-width: 1200px) and (max-width: 1320px)) : [common/03-sticky-navbar.html] Sticky Department Navigation Bar --- */
 @media (min-width: 1200px) and (max-width: 1320px) {
   .nav-link-btn {
-                      font-size: 0.75rem;
-                      padding: 0 9px;
-                      gap: 4px;
-                    }
+                        font-size: 0.75rem;
+                        padding: 0 9px;
+                        gap: 4px;
+                      }
 }
 
 /* --- Responsive (@media (max-width: 1199.98px)) : [common/03-sticky-navbar.html] Sticky Department Navigation Bar --- */
 @media (max-width: 1199.98px) {
   .nav-links-wrapper:not(.open) { visibility: hidden; }
-  .site-navigation .nav-dropdown { grid-column: 1/-1; translate: none !important; max-height: none; }
+  .site-navigation .nav-dropdown { grid-column: 1/-1; translate: none; max-height: none; }
   .site-navigation .nav-list { flex-shrink: 0; }
 }
 
 /* --- Responsive (@media (max-width: 991.98px)) : [common/07-sidebar-portal-nav.html] Portal Navigation Sidebar --- */
 @media (max-width: 991.98px) {
   .row > .sidebar-wrapper, .row > .page-article, .row > .main-content-stream,
-                    .internal-page-grid > .sidebar-wrapper, .portal-layout-grid > .sidebar-wrapper {
-                      width: 100%; order: 0;
-                    }
+                      .internal-page-grid > .sidebar-wrapper, .portal-layout-grid > .sidebar-wrapper {
+                        width: 100%; order: 0;
+                      }
   .sidebar-wrapper:has(.department-toggle) #department-links :is(.sidebar-header, .card-header) { display: none; }
 }
 
@@ -1755,7 +1651,7 @@ a:hover {
 /* --- Responsive (@media (min-width: 1200px)) : [common/03-sticky-navbar.html] Sticky Department Navigation Bar --- */
 @media (min-width: 1200px) {
   .site-navigation .nav-container, .site-navigation .nav-links-wrapper,
-                    .site-navigation .nav-list { height: auto; min-height: 50px; min-width: 0; }
+                      .site-navigation .nav-list { height: auto; min-height: 50px; min-width: 0; }
   .site-navigation .nav-list { flex-wrap: wrap; }
   .site-navigation .nav-item { height: 50px; }
 }
@@ -1763,33 +1659,33 @@ a:hover {
 /* --- Responsive (@media (max-width: 1199.98px)) : [common/03-sticky-navbar.html] Sticky Department Navigation Bar --- */
 @media (max-width: 1199.98px) {
   .mobile-quick-menu {
-                      display: flex;
-                      align-items: center;
-                      gap: 4px;
-                      flex: 1 1 auto;
-                      min-width: 0;
-                      overflow-x: auto;
-                      scrollbar-width: none;
-                      -webkit-overflow-scrolling: touch;
-                      padding-right: 6px;
-                    }
+                        display: flex;
+                        align-items: center;
+                        gap: 4px;
+                        flex: 1 1 auto;
+                        min-width: 0;
+                        overflow-x: auto;
+                        scrollbar-width: none;
+                        -webkit-overflow-scrolling: touch;
+                        padding-right: 6px;
+                      }
   .mobile-quick-menu::-webkit-scrollbar { display: none; }
   .mobile-quick-link {
-                      flex: 0 0 auto;
-                      color: rgba(255, 255, 255, 0.94);
-                      font-size: 0.74rem;
-                      font-weight: 700;
-                      text-transform: uppercase;
-                      letter-spacing: 0.02em;
-                      padding: 6px 9px;
-                      border-radius: var(--radius-sm);
-                      white-space: nowrap;
-                    }
+                        flex: 0 0 auto;
+                        color: rgba(255, 255, 255, 0.94);
+                        font-size: 0.74rem;
+                        font-weight: 700;
+                        text-transform: uppercase;
+                        letter-spacing: 0.02em;
+                        padding: 6px 9px;
+                        border-radius: var(--radius-sm);
+                        white-space: nowrap;
+                      }
   .mobile-quick-link:hover,
-                    .mobile-quick-link:focus-visible {
-                      color: var(--pccoe-gold-bright);
-                      background: rgba(212, 175, 55, 0.14);
-                    }
+                      .mobile-quick-link:focus-visible {
+                        color: var(--pccoe-gold-bright);
+                        background: rgba(212, 175, 55, 0.14);
+                      }
 }
 
 /* --- Responsive (@media (max-width: 575.98px)) : [common/17-footer-quick-access.html] Master Footer & Sticky Quick-Access Bar --- */
@@ -1800,205 +1696,205 @@ a:hover {
 /* --- Responsive (@media (max-width: 640px)) : [common/02-brand-header.html] Institutional Brand Header, [common/05-spotlight-ticker.html] Spotlight & News Ticker --- */
 @media (max-width: 640px) {
   .brand-text-center .dept-title-text,
-                    .dept-title-text {
-                      font-size: 0.9rem;
-                      padding: 0.38rem 1rem;
-                      letter-spacing: 0.04em;
-                      flex-wrap: wrap;
-                      text-align: center;
-                    }
+                      .dept-title-text {
+                        font-size: 0.9rem;
+                        padding: 0.38rem 1rem;
+                        letter-spacing: 0.04em;
+                        flex-wrap: wrap;
+                        text-align: center;
+                      }
   .spotlight-badge {
-                      font-size: 0.72rem;
-                      padding-right: 10px;
-                    }
+                        font-size: 0.72rem;
+                        padding-right: 10px;
+                      }
   .spotlight-ticker-viewport {
-                      margin-left: 10px;
-                    }
+                        margin-left: 10px;
+                      }
 }
 
 /* --- Responsive (@media (max-width: 425px)) : [common/02-brand-header.html] Institutional Brand Header --- */
 @media (max-width: 425px) {
   .brand-text-center .dept-title-text,
-                    .dept-title-text {
-                      font-size: 0.86rem;
-                      padding: 0.34rem 0.85rem;
-                    }
+                      .dept-title-text {
+                        font-size: 0.86rem;
+                        padding: 0.34rem 0.85rem;
+                      }
 }
 
 /* --- Responsive (@media (min-width: 1200px) and (max-width: 1399.98px)) : [common/03-sticky-navbar.html] Sticky Department Navigation Bar --- */
 @media (min-width: 1200px) and (max-width: 1399.98px) {
   .nav-link-btn {
-                      font-size: 0.72rem;
-                      padding: 0 7px;
-                      gap: 4px;
-                      letter-spacing: 0.015em;
-                    }
+                        font-size: 0.72rem;
+                        padding: 0 7px;
+                        gap: 4px;
+                        letter-spacing: 0.015em;
+                      }
 }
 
 /* --- Responsive (@media (prefers-reduced-motion: reduce)) : Reduced Motion Accessibility --- */
 @media (prefers-reduced-motion: reduce) {
   .spotlight-marquee,
-                    .marquee-track {
-                      animation: none !important;
-                    }
+                      .marquee-track {
+                        animation: none !important;
+                      }
   .slide-item {
-                      transition: none !important;
-                    }
+                        transition: none !important;
+                      }
 }
 
 /* --- Responsive (@media print) : Print Styles --- */
 @media print {
   .skip-to-content,
-                    .top-strip,
-                    .site-navigation,
-                    .ticker-component-wrap,
-                    .sidebar-wrapper,
-                    .internal-sidebar,
-                    .back-to-top-btn,
-                    .site-master-footer,
-                    .modal {
-                      display: none !important;
-                    }
+                      .top-strip,
+                      .site-navigation,
+                      .ticker-component-wrap,
+                      .sidebar-wrapper,
+                      .internal-sidebar,
+                      .back-to-top-btn,
+                      .site-master-footer,
+                      .modal {
+                        display: none !important;
+                      }
   body {
-                      background: #ffffff !important;
-                      color: #000000 !important;
-                    }
+                        background: #ffffff !important;
+                        color: #000000 !important;
+                      }
   .main-content-stream,
-                    .page-article {
-                      width: 100% !important;
-                      max-width: 100% !important;
-                    }
+                      .page-article {
+                        width: 100% !important;
+                        max-width: 100% !important;
+                      }
   .portal-layout-grid,
-                    .internal-page-grid {
-                      display: block !important;
-                    }
+                      .internal-page-grid {
+                        display: block !important;
+                      }
 }
 
 /* --- Responsive (@media (max-width: 991.98px)) : [common/02-brand-header.html] Institutional Brand Header --- */
 @media (max-width: 991.98px) {
   .brand-header {
-              padding: 12px 0;
-            }
+                padding: 12px 0;
+              }
   .main-logo-img,
-            .trust-logo-img {
-              width: 72px;
-              height: auto;
-            }
+              .trust-logo-img {
+                width: 72px;
+                height: auto;
+              }
   .trust-title {
-              font-size: 0.76rem;
-              letter-spacing: 0.1em;
-              margin-bottom: 3px;
-            }
+                font-size: 0.76rem;
+                letter-spacing: 0.1em;
+                margin-bottom: 3px;
+              }
   .brand-text-center .dept-title-text {
-              font-size: 0.94rem;
-              padding: 0.38rem 1.15rem;
-              letter-spacing: 0.045em;
-            }
+                font-size: 0.94rem;
+                padding: 0.38rem 1.15rem;
+                letter-spacing: 0.045em;
+              }
 }
 
 /* --- Responsive (@media (max-width: 768px)) : [common/02-brand-header.html] Institutional Brand Header, [common/05-spotlight-ticker.html] Spotlight & News Ticker, [common/17-footer-quick-access.html] Master Footer & Sticky Quick-Access Bar --- */
 @media (max-width: 768px) {
   .container,
-            .ticker-component-wrap,
-            .spotlight-container {
-              padding-left: 1rem;
-              padding-right: 1rem;
-            }
+              .ticker-component-wrap,
+              .spotlight-container {
+                padding-left: 1rem;
+                padding-right: 1rem;
+              }
   .brand-header-grid {
-              grid-template-columns: 58px minmax(0, 1fr) 58px;
-              gap: 0.75rem;
-            }
+                grid-template-columns: 58px minmax(0, 1fr) 58px;
+                gap: 0.75rem;
+              }
   .main-logo-img,
-            .trust-logo-img {
-              width: 56px;
-            }
+              .trust-logo-img {
+                width: 56px;
+              }
   .trust-title { font-size: 0.72rem; letter-spacing: 0.08em; }
   .accreditation-ribbon { font-size: 0.73rem; gap: 4px 8px; }
   .footer-bottom-inner {
-              flex-direction: column;
-              text-align: center;
-            }
+                flex-direction: column;
+                text-align: center;
+              }
 }
 
 /* --- Responsive (@media (max-width: 640px)) : [common/02-brand-header.html] Institutional Brand Header --- */
 @media (max-width: 640px) {
   .main-logo-img,
-            .trust-logo-img {
-              width: 46px;
-              max-width: 46px;
-              height: auto;
-            }
+              .trust-logo-img {
+                width: 46px;
+                max-width: 46px;
+                height: auto;
+              }
 }
 
 /* --- Responsive (@media (max-width: 440px)) : [common/01-top-strip.html] Top Utility Strip, [common/05-spotlight-ticker.html] Spotlight & News Ticker --- */
 @media (max-width: 440px) {
   .container,
-            .ticker-component-wrap,
-            .spotlight-container {
-              padding-left: 0.75rem;
-              padding-right: 0.75rem;
-            }
+              .ticker-component-wrap,
+              .spotlight-container {
+                padding-left: 0.75rem;
+                padding-right: 0.75rem;
+              }
   .top-contact-info,
-            .top-links { gap: 6px; }
+              .top-links { gap: 6px; }
 }
 
 /* --- Responsive (@media (max-width: 425px)) : [common/02-brand-header.html] Institutional Brand Header --- */
 @media (max-width: 425px) {
   .brand-logo-left,
-            .brand-logo-right,
-            .main-logo-img,
-            .trust-logo-img {
-              display: none;
-            }
+              .brand-logo-right,
+              .main-logo-img,
+              .trust-logo-img {
+                display: none;
+              }
   .brand-header-grid {
-              display: block;
-              grid-template-columns: minmax(0, 1fr);
-              gap: 0;
-            }
+                display: block;
+                grid-template-columns: minmax(0, 1fr);
+                gap: 0;
+              }
   .trust-title {
-              font-size: 0.68rem;
-              letter-spacing: 0.05em;
-            }
+                font-size: 0.68rem;
+                letter-spacing: 0.05em;
+              }
   .accreditation-ribbon {
-              justify-content: center;
-              font-size: 0.72rem;
-              gap: 4px 8px;
-            }
+                justify-content: center;
+                font-size: 0.72rem;
+                gap: 4px 8px;
+              }
 }
 
 /* --- Responsive (@media (max-width: 1100px)) : [common/03-sticky-navbar.html] Sticky Department Navigation Bar --- */
 @media (max-width: 1100px) {
   .mobile-quick-menu {
-              display: flex;
-              align-items: center;
-              gap: 4px;
-              flex: 1 1 auto;
-              min-width: 0;
-              overflow-x: auto;
-              scrollbar-width: none;
-              -webkit-overflow-scrolling: touch;
-              padding-right: 6px;
-            }
+                display: flex;
+                align-items: center;
+                gap: 4px;
+                flex: 1 1 auto;
+                min-width: 0;
+                overflow-x: auto;
+                scrollbar-width: none;
+                -webkit-overflow-scrolling: touch;
+                padding-right: 6px;
+              }
   .mobile-quick-link {
-              flex: 0 0 auto;
-              color: rgba(255, 255, 255, 0.94);
-              font-size: 0.74rem;
-              font-weight: 700;
-              text-transform: uppercase;
-              letter-spacing: 0.02em;
-              padding: 6px 9px;
-              border-radius: var(--radius-sm);
-              white-space: nowrap;
-            }
+                flex: 0 0 auto;
+                color: rgba(255, 255, 255, 0.94);
+                font-size: 0.74rem;
+                font-weight: 700;
+                text-transform: uppercase;
+                letter-spacing: 0.02em;
+                padding: 6px 9px;
+                border-radius: var(--radius-sm);
+                white-space: nowrap;
+              }
 }
 
 /* --- Responsive (@media (max-width: 991.98px)) : [common/07-sidebar-portal-nav.html] Portal Navigation Sidebar --- */
 @media (max-width: 991.98px) {
   .internal-page-grid,
-        .portal-layout-grid {
-          grid-template-columns: minmax(0, 1fr);
-          gap: 1.5rem;
-        }
+          .portal-layout-grid {
+            grid-template-columns: minmax(0, 1fr);
+            gap: 1.5rem;
+          }
 }
 
 /* --- Accessibility: Dark Grayscale Contrast Mode (html.contrast-high) --- */

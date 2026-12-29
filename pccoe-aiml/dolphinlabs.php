@@ -68,14 +68,14 @@ $pageKeywords = 'Dolphin Labs Pune, Applied AI Centre of Excellence, PCCOE AI ML
               <div id="dolphinCarousel" class="carousel slide fdp-carousel shadow-sm rounded overflow-hidden" data-bs-ride="carousel"
                 aria-label="Dolphin Labs Collaboration Photos">
                 <div class="carousel-inner">
-                  <div class="carousel-item active">
-                    <img src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs1.webp" class="d-block w-100 h-300 object-fit-cover" alt="Dolphin Labs Collaboration 1" data-lightbox-src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs1.webp" data-lightbox-caption="Dolphin Labs Pvt Ltd Collaboration (1/3)">
+                  <div class="carousel-item active ratio ratio-16x9">
+                    <img src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs1.webp" class="d-block w-100 h-100 object-fit-cover" alt="Dolphin Labs Collaboration 1" data-lightbox-src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs1.webp" data-lightbox-caption="Dolphin Labs Pvt Ltd Collaboration (1/3)">
                   </div>
-                  <div class="carousel-item">
-                    <img src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs2.webp" class="d-block w-100 h-300 object-fit-cover" alt="Dolphin Labs Collaboration 2" data-lightbox-src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs2.webp" data-lightbox-caption="Dolphin Labs Pvt Ltd Collaboration (2/3)">
+                  <div class="carousel-item ratio ratio-16x9">
+                    <img src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs2.webp" class="d-block w-100 h-100 object-fit-cover" alt="Dolphin Labs Collaboration 2" data-lightbox-src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs2.webp" data-lightbox-caption="Dolphin Labs Pvt Ltd Collaboration (2/3)">
                   </div>
-                  <div class="carousel-item">
-                    <img src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs3.webp" class="d-block w-100 h-300 object-fit-cover" alt="Dolphin Labs Collaboration 3" data-lightbox-src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs3.webp" data-lightbox-caption="Dolphin Labs Pvt Ltd Collaboration (3/3)">
+                  <div class="carousel-item ratio ratio-16x9">
+                    <img src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs3.webp" class="d-block w-100 h-100 object-fit-cover" alt="Dolphin Labs Collaboration 3" data-lightbox-src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs3.webp" data-lightbox-caption="Dolphin Labs Pvt Ltd Collaboration (3/3)">
                   </div>
                 </div>
                 <button class="carousel-control-prev" type="button" data-bs-target="#dolphinCarousel" data-bs-slide="prev">

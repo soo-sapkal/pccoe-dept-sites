@@ -63,11 +63,11 @@ $pageKeywords = 'Muks Robotics AI, AI Robotics Lab PCCOE, robotics internships, 
               <div id="muksCarousel" class="carousel slide fdp-carousel shadow-sm rounded overflow-hidden" data-bs-ride="carousel"
                 aria-label="Muks Robotics Collaboration Photos">
                 <div class="carousel-inner">
-                  <div class="carousel-item active">
-                    <img src="assets/images/Industry%20Interaction/muksrobotics/1.webp" class="d-block w-100 h-300 object-fit-cover" alt="Muks Robotics Collaboration 1" data-lightbox-src="assets/images/Industry%20Interaction/muksrobotics/1.webp" data-lightbox-caption="Muks Robotics AI Pvt Ltd Collaboration (1/2)">
+                  <div class="carousel-item active ratio ratio-16x9">
+                    <img src="assets/images/Industry%20Interaction/muksrobotics/1.webp" class="d-block w-100 h-100 object-fit-cover" alt="Muks Robotics Collaboration 1" data-lightbox-src="assets/images/Industry%20Interaction/muksrobotics/1.webp" data-lightbox-caption="Muks Robotics AI Pvt Ltd Collaboration (1/2)">
                   </div>
-                  <div class="carousel-item">
-                    <img src="assets/images/Industry%20Interaction/muksrobotics/2.webp" class="d-block w-100 h-300 object-fit-cover" alt="Muks Robotics Collaboration 2" data-lightbox-src="assets/images/Industry%20Interaction/muksrobotics/2.webp" data-lightbox-caption="Muks Robotics AI Pvt Ltd Collaboration (2/2)">
+                  <div class="carousel-item ratio ratio-16x9">
+                    <img src="assets/images/Industry%20Interaction/muksrobotics/2.webp" class="d-block w-100 h-100 object-fit-cover" alt="Muks Robotics Collaboration 2" data-lightbox-src="assets/images/Industry%20Interaction/muksrobotics/2.webp" data-lightbox-caption="Muks Robotics AI Pvt Ltd Collaboration (2/2)">
                   </div>
                 </div>
                 <button class="carousel-control-prev" type="button" data-bs-target="#muksCarousel" data-bs-slide="prev">

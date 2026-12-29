@@ -191,7 +191,7 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
         <h4 class="h5 fw-bold text-center mb-3 text-navy-dark">Second Year Students</h4>
         <div class="text-center mb-3">
           <div class="col">
-              <figure class="aiml-gallery-card mx-auto mw-520 h-100 mb-0">
+              <figure class="aiml-gallery-card mx-auto mw-680 h-100 mb-0">
             <img src="${BASE}assets/images/Student%20Achievements/team-automatons-2024.webp" alt="Team Automatons"
               data-lightbox-src="${BASE}assets/images/Student%20Achievements/team-automatons-2024.webp"
               data-lightbox-caption="Team Automatons - DD Robocon 2024">
@@ -213,7 +213,7 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
         </div>
         <div class="text-center mb-3">
           <div class="col">
-              <figure class="aiml-gallery-card mx-auto mw-520 h-100 mb-0">
+              <figure class="aiml-gallery-card mx-auto mw-680 h-100 mb-0">
             <img src="${BASE}assets/images/Student%20Achievements/team-maverick-2024.webp" alt="Team Maverick"
               data-lightbox-src="${BASE}assets/images/Student%20Achievements/team-maverick-2024.webp"
               data-lightbox-caption="Team Maverick - SAE International AeroDesign Challenge West 2024">
@@ -253,7 +253,7 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
         <h4 class="h5 fw-bold text-center mb-3 text-navy-dark">Third Year Students</h4>
         <div class="text-center mb-3">
           <div class="col">
-              <figure class="aiml-gallery-card mx-auto mw-520 h-100 mb-0">
+              <figure class="aiml-gallery-card mx-auto mw-680 h-100 mb-0">
             <img src="${BASE}assets/images/Student%20Achievements/team-red-baron-2023.webp" alt="Team Red Baron"
               data-lightbox-src="${BASE}assets/images/Student%20Achievements/team-red-baron-2023.webp"
               data-lightbox-caption="Team Red Baron - E-BAJA SAE INDIA 2023">
@@ -305,7 +305,7 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
 
         <div class="text-center mb-3">
           <div class="col">
-              <figure class="aiml-gallery-card mx-auto mw-520 h-100 mb-0">
+              <figure class="aiml-gallery-card mx-auto mw-680 h-100 mb-0">
             <img src="${BASE}assets/images/Student%20Achievements/team-automatons-2023.webp" alt="Team Automatons 2023"
               data-lightbox-src="${BASE}assets/images/Student%20Achievements/team-automatons-2023.webp"
               data-lightbox-caption="Team Automatons - National ABU Robocon 2023">
@@ -368,7 +368,7 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
 
         <div class="text-center mb-3">
           <div class="col">
-              <figure class="aiml-gallery-card mx-auto mw-520 h-100 mb-0">
+              <figure class="aiml-gallery-card mx-auto mw-680 h-100 mb-0">
             <img src="${BASE}assets/images/Student%20Achievements/team-maverick-2022.webp" alt="Team Maverick 2022"
               data-lightbox-src="${BASE}assets/images/Student%20Achievements/team-maverick-2022.webp"
               data-lightbox-caption="Team Maverick - SAEISS Aero Design Challenge 2022">

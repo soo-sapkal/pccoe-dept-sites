@@ -42,103 +42,103 @@ $ogUrl = 'https://mca.pccoepune.com/pccoe-mca-training-and-placement.php';
               <div class="carousel-inner">
                 
                   <div class="carousel-item active">
-                    <div class="img-zoomable" data-lightbox-src="assets/images/training-and-placement-17.webp" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (1/20)">
-                      <img src="assets/images/training-and-placement-17.webp" class="d-block w-100 rounded h-360 object-fit-cover" alt="Training and Placement Activity 1">
+                    <div class="img-zoomable ratio ratio-16x9" data-lightbox-src="assets/images/training-and-placement-17.webp" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (1/20)">
+                      <img src="assets/images/training-and-placement-17.webp" class="d-block w-100 h-100 rounded object-fit-cover" alt="Training and Placement Activity 1">
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div class="img-zoomable" data-lightbox-src="assets/images/training-and-placement-18.webp" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (2/20)">
-                      <img src="assets/images/training-and-placement-18.webp" class="d-block w-100 rounded h-360 object-fit-cover" alt="Training and Placement Activity 2">
+                    <div class="img-zoomable ratio ratio-16x9" data-lightbox-src="assets/images/training-and-placement-18.webp" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (2/20)">
+                      <img src="assets/images/training-and-placement-18.webp" class="d-block w-100 h-100 rounded object-fit-cover" alt="Training and Placement Activity 2">
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div class="img-zoomable" data-lightbox-src="assets/images/training-and-placement-19.webp" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (3/20)">
-                      <img src="assets/images/training-and-placement-19.webp" class="d-block w-100 rounded h-360 object-fit-cover" alt="Training and Placement Activity 3">
+                    <div class="img-zoomable ratio ratio-16x9" data-lightbox-src="assets/images/training-and-placement-19.webp" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (3/20)">
+                      <img src="assets/images/training-and-placement-19.webp" class="d-block w-100 h-100 rounded object-fit-cover" alt="Training and Placement Activity 3">
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div class="img-zoomable" data-lightbox-src="assets/images/training-and-placement-20.webp" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (4/20)">
-                      <img src="assets/images/training-and-placement-20.webp" class="d-block w-100 rounded h-360 object-fit-cover" alt="Training and Placement Activity 4">
+                    <div class="img-zoomable ratio ratio-16x9" data-lightbox-src="assets/images/training-and-placement-20.webp" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (4/20)">
+                      <img src="assets/images/training-and-placement-20.webp" class="d-block w-100 h-100 rounded object-fit-cover" alt="Training and Placement Activity 4">
                     </div>
                   </div>
                   <div class="carousel-item">
                     <div class="img-zoomable" data-lightbox-src="assets/images/industry-visit-2020-01.webp" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (5/20)">
-                      <img src="assets/images/industry-visit-2020-01.webp" class="d-block w-100 rounded h-360 object-fit-cover" alt="Training and Placement Activity 5">
+                      <img src="assets/images/industry-visit-2020-01.webp" class="d-block w-100 h-100 rounded object-fit-cover" alt="Training and Placement Activity 5">
                     </div>
                   </div>
                   <div class="carousel-item">
                     <div class="img-zoomable" data-lightbox-src="assets/images/industry-visit-2020-02.webp" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (6/20)">
-                      <img src="assets/images/industry-visit-2020-02.webp" class="d-block w-100 rounded h-360 object-fit-cover" alt="Training and Placement Activity 6">
+                      <img src="assets/images/industry-visit-2020-02.webp" class="d-block w-100 h-100 rounded object-fit-cover" alt="Training and Placement Activity 6">
                     </div>
                   </div>
                   <div class="carousel-item">
                     <div class="img-zoomable" data-lightbox-src="assets/images/industry-visit-2020-03.webp" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (7/20)">
-                      <img src="assets/images/industry-visit-2020-03.webp" class="d-block w-100 rounded h-360 object-fit-cover" alt="Training and Placement Activity 7">
+                      <img src="assets/images/industry-visit-2020-03.webp" class="d-block w-100 h-100 rounded object-fit-cover" alt="Training and Placement Activity 7">
                     </div>
                   </div>
                   <div class="carousel-item">
                     <div class="img-zoomable" data-lightbox-src="assets/images/industry-visit-2020-04.webp" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (8/20)">
-                      <img src="assets/images/industry-visit-2020-04.webp" class="d-block w-100 rounded h-360 object-fit-cover" alt="Training and Placement Activity 8">
+                      <img src="assets/images/industry-visit-2020-04.webp" class="d-block w-100 h-100 rounded object-fit-cover" alt="Training and Placement Activity 8">
                     </div>
                   </div>
                   <div class="carousel-item">
                     <div class="img-zoomable" data-lightbox-src="assets/images/mock-recruitment-drive-01.webp" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (9/20)">
-                      <img src="assets/images/mock-recruitment-drive-01.webp" class="d-block w-100 rounded h-360 object-fit-cover" alt="Training and Placement Activity 9">
+                      <img src="assets/images/mock-recruitment-drive-01.webp" class="d-block w-100 h-100 rounded object-fit-cover" alt="Training and Placement Activity 9">
                     </div>
                   </div>
                   <div class="carousel-item">
                     <div class="img-zoomable" data-lightbox-src="assets/images/mock-recruitment-drive-02.webp" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (10/20)">
-                      <img src="assets/images/mock-recruitment-drive-02.webp" class="d-block w-100 rounded h-360 object-fit-cover" alt="Training and Placement Activity 10">
+                      <img src="assets/images/mock-recruitment-drive-02.webp" class="d-block w-100 h-100 rounded object-fit-cover" alt="Training and Placement Activity 10">
                     </div>
                   </div>
                   <div class="carousel-item">
                     <div class="img-zoomable" data-lightbox-src="assets/images/mock-recruitment-drive-03.webp" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (11/20)">
-                      <img src="assets/images/mock-recruitment-drive-03.webp" class="d-block w-100 rounded h-360 object-fit-cover" alt="Training and Placement Activity 11">
+                      <img src="assets/images/mock-recruitment-drive-03.webp" class="d-block w-100 h-100 rounded object-fit-cover" alt="Training and Placement Activity 11">
                     </div>
                   </div>
                   <div class="carousel-item">
                     <div class="img-zoomable" data-lightbox-src="assets/images/campus-recruitment-training-01.webp" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (12/20)">
-                      <img src="assets/images/campus-recruitment-training-01.webp" class="d-block w-100 rounded h-360 object-fit-cover" alt="Training and Placement Activity 12">
+                      <img src="assets/images/campus-recruitment-training-01.webp" class="d-block w-100 h-100 rounded object-fit-cover" alt="Training and Placement Activity 12">
                     </div>
                   </div>
                   <div class="carousel-item">
                     <div class="img-zoomable" data-lightbox-src="assets/images/campus-recruitment-training-02.webp" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (13/20)">
-                      <img src="assets/images/campus-recruitment-training-02.webp" class="d-block w-100 rounded h-360 object-fit-cover" alt="Training and Placement Activity 13">
+                      <img src="assets/images/campus-recruitment-training-02.webp" class="d-block w-100 h-100 rounded object-fit-cover" alt="Training and Placement Activity 13">
                     </div>
                   </div>
                   <div class="carousel-item">
                     <div class="img-zoomable" data-lightbox-src="assets/images/internet-of-things-workshop-01.webp" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (14/20)">
-                      <img src="assets/images/internet-of-things-workshop-01.webp" class="d-block w-100 rounded h-360 object-fit-cover" alt="Training and Placement Activity 14">
+                      <img src="assets/images/internet-of-things-workshop-01.webp" class="d-block w-100 h-100 rounded object-fit-cover" alt="Training and Placement Activity 14">
                     </div>
                   </div>
                   <div class="carousel-item">
                     <div class="img-zoomable" data-lightbox-src="assets/images/internet-of-things-workshop-02.webp" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (15/20)">
-                      <img src="assets/images/internet-of-things-workshop-02.webp" class="d-block w-100 rounded h-360 object-fit-cover" alt="Training and Placement Activity 15">
+                      <img src="assets/images/internet-of-things-workshop-02.webp" class="d-block w-100 h-100 rounded object-fit-cover" alt="Training and Placement Activity 15">
                     </div>
                   </div>
                   <div class="carousel-item">
                     <div class="img-zoomable" data-lightbox-src="assets/images/alumni-interaction-angular-js-01.webp" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (16/20)">
-                      <img src="assets/images/alumni-interaction-angular-js-01.webp" class="d-block w-100 rounded h-360 object-fit-cover" alt="Training and Placement Activity 16">
+                      <img src="assets/images/alumni-interaction-angular-js-01.webp" class="d-block w-100 h-100 rounded object-fit-cover" alt="Training and Placement Activity 16">
                     </div>
                   </div>
                   <div class="carousel-item">
                     <div class="img-zoomable" data-lightbox-src="assets/images/alumni-interaction-angular-js-02.webp" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (17/20)">
-                      <img src="assets/images/alumni-interaction-angular-js-02.webp" class="d-block w-100 rounded h-360 object-fit-cover" alt="Training and Placement Activity 17">
+                      <img src="assets/images/alumni-interaction-angular-js-02.webp" class="d-block w-100 h-100 rounded object-fit-cover" alt="Training and Placement Activity 17">
                     </div>
                   </div>
                   <div class="carousel-item">
                     <div class="img-zoomable" data-lightbox-src="assets/images/industry-visit-adlabs-imagica-01.webp" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (18/20)">
-                      <img src="assets/images/industry-visit-adlabs-imagica-01.webp" class="d-block w-100 rounded h-360 object-fit-cover" alt="Training and Placement Activity 18">
+                      <img src="assets/images/industry-visit-adlabs-imagica-01.webp" class="d-block w-100 h-100 rounded object-fit-cover" alt="Training and Placement Activity 18">
                     </div>
                   </div>
                   <div class="carousel-item">
                     <div class="img-zoomable" data-lightbox-src="assets/images/industry-visit-adlabs-imagica-02.webp" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (19/20)">
-                      <img src="assets/images/industry-visit-adlabs-imagica-02.webp" class="d-block w-100 rounded h-360 object-fit-cover" alt="Training and Placement Activity 19">
+                      <img src="assets/images/industry-visit-adlabs-imagica-02.webp" class="d-block w-100 h-100 rounded object-fit-cover" alt="Training and Placement Activity 19">
                     </div>
                   </div>
                   <div class="carousel-item">
                     <div class="img-zoomable" data-lightbox-src="assets/images/industrial-talk-sudhir-jadhav-02.webp" data-lightbox-caption="PCCOE MCA Training &amp; Placement Activity (20/20)">
-                      <img src="assets/images/industrial-talk-sudhir-jadhav-02.webp" class="d-block w-100 rounded h-360 object-fit-cover" alt="Training and Placement Activity 20">
+                      <img src="assets/images/industrial-talk-sudhir-jadhav-02.webp" class="d-block w-100 h-100 rounded object-fit-cover" alt="Training and Placement Activity 20">
                     </div>
                   </div>
               </div>
