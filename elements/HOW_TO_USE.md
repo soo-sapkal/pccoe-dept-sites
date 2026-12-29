@@ -34,7 +34,23 @@ elements/
 
 ---
 
-## 3. Card Hierarchy & Video Ratio Quick Reference
+## 3. Where to Use Each Element (Context Quick Reference)
+
+Every card inside [`elements/index.html`](./index.html) lists **Where Used (Examples)** badges and indexes those page names in search. Quick developer lookup by page type:
+
+| Page / Section Need | Element(s) to Pick | Example Pages in Production |
+| --- | --- | --- |
+| **Site Header, Nav, Footer, Quick Dock** | `#01` Top Strip, `#02` Brand Header, `#03` Sticky Nav, `#05` Spotlight, `#06` Page Banner, `#07` Sidebar, `#17` Footer | `partials/header.php`, `partials/spotlight.php`, `partials/sidebar.php`, `partials/footer.php` |
+| **Homepage Hero & Dept Spotlights** | `#04` Hero Slider / Gradient Stage, `#13` Glance Feature & HOD Card, `#14` Tier-1 Metrics, `#15` Testimonials | `index.php` across ENTC, AI&ML, and MCA; `research-innovation.php` |
+| **HOD / Coordinator Desks** | `#18` HOD & Coordinator Split Desk, `#14` Intake/Milestone Metrics | `hod-desk.php`, `about-mca.php`, `academic-coordinator.php`, `phd-coordinator-desk.php` |
+| **Faculty / Staff / B.Tech Coordinators** | `#11` Faculty Profile Card Grid + `#27` Directory Filter Pill Toolbar | `faculty-profile.php`, `faculty.php`, `admin-staff.php`, `btech-entc.php`, `board-of-studies.php` |
+| **Vision, Mission, PEO, PO & Highlights** | `#23` Single-Border Outcome Card + `#09` Accordion List (with Expand/Collapse Toolbar) | `about.php`, `about-department.php`, `vision-mission-peo.php`, `mtech-entc.php`, `phd-entc.php` |
+| **Syllabus, Calendars & BOS Records** | `#12` Compact PDF Grid, `#10` Responsive Data Table, `#25` Unified Pills (`pccoe-pill-pdf` / `pccoe-pill-tag`) | `syllabus.php`, `syllabi.php`, `academic-calendar.php`, `downloads.php`, `governance.php` |
+| **Labs, MoUs, CoEs & E-Journals** | `#22` Tier-2 Chips, Bulleted Lab Lists & `.pccoe-media-box` (`#22` for 6+ partner/facility items; `#14` for numeric KPIs) | `infrastructure.php`, `industry-interaction.php`, `student-development-welfare.php`, `about-department.php` |
+| **Placements, Recruiters & Toppers** | `#14` Tier-1 KPIs, `#21` Recruiter Logo Wall, `#19` Pill Tabs, `#25` Rank Pills (`.pccoe-pill`) | `pccoe-mca-training-and-placement.php`, `placement.php`, `btech-entc.php`, `mtech-academics.php` |
+| **Events, Galleries, Videos & Contact** | `#16` Gallery + Lightbox, `#28` Inline Split Carousel, `#20` Aspect-Matched Video Embeds, `#26` Contact Channels Card | `dolphinlabs.php`, `teaching-learning.php`, `learning-resources.php`, `contact.php`, `contact-us.php` |
+
+## 4. Card Hierarchy & Video Ratio Quick Reference
 
 1. **Tier-1 Primary (`.metric-card`) vs Tier-2 Chip (`.facility-chip-card`):**
    - Use **Tier-1 `.metric-card`** (`common/14-metric-counter-cards.html`) for KPI counts, placement stats, UG/PG/PhD milestones, and IPR patent/copyright totals (text-only, no progress bars).
@@ -45,7 +61,7 @@ elements/
 
 ---
 
-## 4. Copying Elements via `elements/index.html`
+## 5. Copying Elements via `elements/index.html`
 
 1. Open `elements/index.html` via a local HTTP server (e.g., `php -S 127.0.0.1:8125` from repo root -> `http://127.0.0.1:8125/elements/index.html`).
 2. Switch category pills (`All Elements`, `common`, `aiml-new`, `mca-new`, `entc-new`) or search by keyword / Bootstrap class (e.g., `.table-responsive`, `ratio-4x3`, `outcome`, `recruiter`).
@@ -56,7 +72,7 @@ elements/
 
 ---
 
-## 5. Pre-Commit Checklist
+## 6. Pre-Commit Checklist
 
 - [ ] No inline `style="..."` added anywhere in markup.
 - [ ] Every `<table>` sits inside `<div class="table-responsive">` (zero search JS / row hover highlight).
