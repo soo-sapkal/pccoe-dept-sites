@@ -1,0 +1,334 @@
+/* ==========================================================================
+   PCCOE E&TC — Department-Specific Styles (entc-style.css)
+   Loaded after assets/css/common.css. Contains entc-new components,
+   E&TC-only page rules, and scoped parity overrides.
+   ========================================================================== */
+
+body.high-contrast .content-block-card,
+body.high-contrast .sidebar-card,
+body.high-contrast .metric-card,
+body.high-contrast .glance-card,
+body.high-contrast .program-card,
+body.high-contrast .faculty-card,
+body.high-contrast .lab-card,
+body.high-contrast .notice-card,
+body.high-contrast .collapsible-card,
+body.high-contrast .collapsible-header,
+body.high-contrast .collapsible-body,
+body.high-contrast .marquee-slider-section,
+body.high-contrast .testimonials-section,
+body.high-contrast .brand-header,
+body.high-contrast .spotlight-wrapper,
+body.high-contrast .entc-table-card,
+body.high-contrast .gallery-card,
+body.high-contrast .contact-card,
+body.high-contrast .highlight-item,
+body.high-contrast .facility-chip-card,
+body.high-contrast .ejournal-card,
+body.high-contrast .pccoe-media-box,
+body.high-contrast .pccoe-contact-item,
+body.high-contrast .glance-nav-item,
+body.high-contrast .glance-stage,
+body.high-contrast .portal-callout-card,
+body.high-contrast .about-action-card,
+body.high-contrast .highlights-panel,
+body.high-contrast .accreditation-ribbon,
+body.high-contrast .bg-light {
+  background-color: #0a0a0a !important;
+  color: #f8fafc !important;
+  border-color: #fbbf24 !important;
+}
+
+body.high-contrast p,
+body.high-contrast td,
+body.high-contrast th,
+body.high-contrast li,
+body.high-contrast span,
+body.high-contrast small,
+body.high-contrast .glance-text,
+body.high-contrast .faculty-degree,
+body.high-contrast .lab-specs,
+body.high-contrast .notice-desc,
+body.high-contrast .outcome-desc-text,
+body.high-contrast .testi-quote,
+body.high-contrast .metric-subtext,
+body.high-contrast .metric-label,
+body.high-contrast .highlight-title,
+body.high-contrast .highlight-meta-row,
+body.high-contrast .about-action-title,
+body.high-contrast .accreditation-item,
+body.high-contrast .text-muted,
+body.high-contrast .text-secondary {
+  color: #f1f5f9 !important;
+}
+
+.glance-card,
+.program-card,
+.faculty-card,
+.lab-card,
+.notice-card {
+  background: var(--bg-surface);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-normal);
+  position: relative;
+  overflow: hidden;
+}
+
+.glance-card:hover,
+.program-card:hover,
+.faculty-card:hover,
+.lab-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--pccoe-navy-mid);
+}
+
+.program-card {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.program-card::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--pccoe-navy-mid), var(--pccoe-gold-primary));
+}
+
+.program-title {
+  font-family: var(--font-display);
+  font-size: 1.18rem;
+  font-weight: 800;
+  color: var(--pccoe-navy);
+  margin-bottom: 8px;
+}
+
+.highlights-panel {
+  background: var(--pccoe-navy-wash);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.highlights-feed-wrap {
+  flex: 1 1 auto;
+  position: relative;
+  min-height: 190px;
+}
+
+.highlights-feed {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow-y: auto;
+  padding-right: 4px;
+  scrollbar-width: thin;
+}
+
+.highlight-item {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 11px 14px;
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  border-left: 3px solid var(--pccoe-navy-mid);
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  transition: background-color var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.highlight-item:hover {
+  background: #fffbeb;
+  border-color: var(--pccoe-gold-primary);
+  border-left-color: var(--pccoe-gold-primary);
+  box-shadow: var(--shadow-xs);
+}
+
+.highlight-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.highlight-tag {
+  font-size: var(--fs-label-sm);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  background: var(--pccoe-navy-subtle);
+  color: var(--pccoe-navy);
+}
+
+.highlight-tag.urgent {
+  background: var(--pccoe-gold-soft);
+  color: var(--pccoe-gold-dark);
+}
+
+.highlight-title {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--pccoe-navy-darkest);
+  line-height: 1.4;
+}
+
+.about-action-card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 14px 16px;
+  height: 100%;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-light);
+  background: var(--pccoe-navy-wash);
+  color: var(--pccoe-navy-darkest);
+  text-decoration: none !important;
+  transition: all var(--transition-normal);
+  box-shadow: var(--shadow-xs);
+}
+
+.about-action-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--pccoe-gold-primary);
+  background: #ffffff;
+  box-shadow: var(--shadow-md);
+  color: var(--pccoe-navy-darkest);
+}
+
+.about-action-card.primary-cta {
+  background: linear-gradient(135deg, var(--pccoe-navy-darkest) 0%, var(--pccoe-navy) 100%);
+  border-color: var(--pccoe-navy);
+  color: #ffffff;
+}
+
+.about-action-card.primary-cta:hover {
+  background: linear-gradient(135deg, var(--pccoe-navy) 0%, var(--pccoe-navy-mid) 100%);
+  border-color: var(--pccoe-gold-primary);
+  color: #ffffff;
+}
+
+.about-action-card.primary-cta .about-action-icon {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.2);
+  color: var(--pccoe-gold-bright);
+}
+
+.portal-callout-card {
+  border-radius: var(--radius-md);
+  padding: 20px 22px;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.portal-callout-card.festx {
+  background: linear-gradient(135deg, var(--pccoe-navy-darkest) 0%, var(--pccoe-navy) 100%);
+  border-left: 4px solid var(--pccoe-gold-primary);
+}
+
+.portal-callout-card.institute {
+  background: linear-gradient(135deg, var(--pccoe-navy) 0%, var(--pccoe-navy-mid) 100%);
+  border-left: 4px solid var(--pccoe-gold-bright);
+}
+
+.journals-scroll-wrap {
+  max-height: 440px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+
+.journals-scroll-wrap thead th {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+
+.ipr-award-thumb {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+@media (max-width: 991.98px) {
+  .highlights-feed-wrap {
+      min-height: 0;
+    }
+  .highlights-feed {
+      position: static;
+      max-height: 360px;
+    }
+}
+
+.highlights-heading { font-size: 1.02rem; }
+
+.highlights-count-badge { font-size: 0.68rem; }
+
+.hero-btn-sm { font-size: var(--fs-label-lg); padding: 8px 16px; min-height: 38px; }
+
+.facility-sublabel { font-size: var(--fs-label); }
+
+.ejournal-sublabel { font-size: 0.7rem; }
+
+.feature-h3 { font-size: 0.98rem; }
+
+.about-metric-card {
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 4px;
+  padding: 14px 16px;
+}
+
+.about-metric-card .metric-number-wrap,
+.about-metric-card .metric-label {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 1199.98px) {
+  .about-action-card { padding: 12px; gap: 6px; }
+}
+
+.bos-table-wrap:not(.journals-scroll-wrap) > .table-responsive,
+.dab-table-wrap > .table-responsive,
+.syllabus-batch-table-wrap > .table-responsive {
+  overflow-y: hidden;
+}
+
+.bos-table-wrap.journals-scroll-wrap {
+  overflow-y: auto;
+}
+
+@media (max-width: 640px) {
+  .pub-table {
+      min-width: 540px;
+    }
+  .pub-table th:first-child,
+    .pub-table td:first-child {
+      width: 96px !important;
+      min-width: 96px !important;
+      white-space: nowrap;
+    }
+}

@@ -1,0 +1,49 @@
+/* ==========================================================================
+   PCCOE CSE (AI & ML) — Department-Specific Styles (aiml-style.css)
+   Loaded after assets/css/common.css. Contains only aiml-new components.
+   ========================================================================== */
+
+.fdp-meta-box {
+  background: var(--pccoe-navy-wash);
+  border: 1px solid var(--pccoe-navy-subtle);
+  border-left: 4px solid var(--pccoe-gold-primary);
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+  margin-bottom: 16px;
+  font-size: 0.92rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+}
+
+.fdp-meta-box strong {
+  color: var(--pccoe-navy-darkest);
+}
+
+body.contrast-high .brand-header,
+body.contrast-high .card,
+body.contrast-high .content-card,
+body.contrast-high .content-block-card,
+body.contrast-high .faculty-card,
+body.contrast-high .metric-card,
+body.contrast-high .glance-card,
+body.contrast-high .award-card-wrap,
+body.contrast-high .award-card-body,
+body.contrast-high .pdf-card,
+body.contrast-high .elements-section-card,
+body.contrast-high .list-group-item,
+body.contrast-high .accordion-item,
+body.contrast-high .accordion-body,
+body.contrast-high .modal-content,
+body.contrast-high .profile-message,
+body.contrast-high .facility-chip-card,
+body.contrast-high .ejournal-card,
+body.contrast-high .pccoe-media-box,
+body.contrast-high .pccoe-contact-item,
+body.contrast-high .fdp-meta-box,
+body.contrast-high main table.table,
+body.contrast-high main table.table th,
+body.contrast-high main table.table td {
+  background-color: #0b0f17 !important;
+  color: #ffffff !important;
+  border-color: #ffe066 !important;
+}
