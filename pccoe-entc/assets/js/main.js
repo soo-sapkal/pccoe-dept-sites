@@ -295,8 +295,8 @@ function initAccessibility() {
   }
 
   function setContrast(enabled) {
-    root.classList.toggle('monochrome', enabled);
-    document.body.classList.toggle('high-contrast', enabled);
+    root.classList.toggle('contrast-high', enabled);
+    document.body.classList.toggle('contrast-high', enabled);
     if (contrast) {
       contrast.classList.toggle('active', enabled);
       contrast.setAttribute('aria-pressed', String(enabled));
@@ -309,7 +309,7 @@ function initAccessibility() {
   smaller?.addEventListener('click', () => setScale(scale - 10));
   reset?.addEventListener('click', () => setScale(100));
   larger?.addEventListener('click', () => setScale(scale + 10));
-  contrast?.addEventListener('click', () => setContrast(!root.classList.contains('monochrome')));
+  contrast?.addEventListener('click', () => setContrast(!root.classList.contains('contrast-high')));
 }
 
 /* --------------------------------------------------------------------------
@@ -547,7 +547,7 @@ function initTableFilters() {
           emptyBanner.setAttribute('role', 'status');
           emptyBanner.setAttribute('data-empty-for', targetKey);
           emptyBanner.innerHTML = '<i class="fa-solid fa-magnifying-glass me-2"></i>No matching records found. Clear search or choose another filter.';
-          const itemWrap = items[0].closest('.journals-scroll-wrap, .bos-table-wrap, .dab-table-wrap, .entc-table-card, .pdf-grid, .pdf-download-grid, .row, table');
+          const itemWrap = items[0].closest('.pccoe-table-scroll, .journals-scroll-wrap, .bos-table-wrap, .dab-table-wrap, .entc-table-card, .pdf-grid, .pdf-download-grid, .row, table');
           const searchBar = anchorEl ? anchorEl.closest('.faculty-search-bar, .faculty-toolbar-card') : null;
           const refEl = itemWrap || searchBar;
           if (refEl && refEl.parentNode) {

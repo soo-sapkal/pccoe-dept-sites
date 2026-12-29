@@ -47,10 +47,98 @@
   color: var(--pccoe-navy-mid);
 }
 
+.notice-feed {
+  padding: 12px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.notice-item {
+  padding-bottom: 10px;
+  border-bottom: 1px dashed var(--border-light);
+}
+
+.notice-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.notice-date {
+  font-size: 0.685rem;
+  font-weight: 800;
+  color: var(--pccoe-navy-mid);
+  background: var(--pccoe-navy-subtle);
+  display: inline-block;
+  padding: 2px 7px;
+  border-radius: 4px;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.notice-link {
+  font-size: 0.825rem;
+  font-weight: 600;
+  color: var(--text-main);
+  line-height: 1.35;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.notice-link:hover {
+  color: var(--pccoe-navy-mid);
+}
+
+.notice-feed {
+  padding: 12px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.notice-item {
+  padding-bottom: 10px;
+  border-bottom: 1px dashed var(--border-light);
+}
+
+.notice-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.notice-date {
+  font-size: 0.685rem;
+  font-weight: 800;
+  color: var(--pccoe-navy-mid);
+  background: var(--pccoe-navy-subtle);
+  display: inline-block;
+  padding: 2px 7px;
+  border-radius: 4px;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.notice-link {
+  font-size: 0.825rem;
+  font-weight: 600;
+  color: var(--text-main);
+  line-height: 1.35;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.notice-link:hover {
+  color: var(--pccoe-navy-mid);
+}
+
 @media (max-width: 640px) {
   #eventCalendarTable td.text-nowrap {
-      white-space: normal !important;
-    }
+          white-space: normal !important;
+        }
 }
 
 .mca-book-grid {
@@ -100,20 +188,4 @@
   display: flex;
   flex-direction: column;
   gap: 4px;
-}
-
-body.contrast-high .sitemap-sidebar-card,
-body.contrast-high .sitemap-direct-link,
-body.contrast-high .sitemap-group-btn,
-body.contrast-high .sitemap-sublist,
-body.contrast-high .important-link-item,
-body.contrast-high .mca-table-toolbar,
-body.contrast-high .mca-gallery-card,
-body.contrast-high .mca-book-card,
-body.contrast-high .mca-recruiter-logo-card,
-body.contrast-high .mca-video-card,
-body.contrast-high .search-result-item {
-  background-color: #0b0f17 !important;
-  color: #ffffff !important;
-  border-color: #ffe066 !important;
 }

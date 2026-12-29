@@ -497,7 +497,7 @@ function initAccessibility() {
   }
 
   function setContrast(enabled) {
-    root.classList.toggle('monochrome', enabled);
+    root.classList.toggle('contrast-high', enabled);
     document.body.classList.toggle('contrast-high', enabled);
     if (contrast) {
       contrast.classList.toggle('active', enabled);
@@ -511,7 +511,7 @@ function initAccessibility() {
   smaller?.addEventListener('click', () => setScale(scale - 10));
   reset?.addEventListener('click', () => setScale(100));
   larger?.addEventListener('click', () => setScale(scale + 10));
-  contrast?.addEventListener('click', () => setContrast(!root.classList.contains('monochrome')));
+  contrast?.addEventListener('click', () => setContrast(!root.classList.contains('contrast-high')));
 }
 
 /* ==========================================================================

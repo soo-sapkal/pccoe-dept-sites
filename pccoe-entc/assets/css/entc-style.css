@@ -4,64 +4,6 @@
    E&TC-only page rules, and scoped parity overrides.
    ========================================================================== */
 
-body.high-contrast .content-block-card,
-body.high-contrast .sidebar-card,
-body.high-contrast .metric-card,
-body.high-contrast .glance-card,
-body.high-contrast .program-card,
-body.high-contrast .faculty-card,
-body.high-contrast .lab-card,
-body.high-contrast .notice-card,
-body.high-contrast .collapsible-card,
-body.high-contrast .collapsible-header,
-body.high-contrast .collapsible-body,
-body.high-contrast .marquee-slider-section,
-body.high-contrast .testimonials-section,
-body.high-contrast .brand-header,
-body.high-contrast .spotlight-wrapper,
-body.high-contrast .entc-table-card,
-body.high-contrast .gallery-card,
-body.high-contrast .contact-card,
-body.high-contrast .highlight-item,
-body.high-contrast .facility-chip-card,
-body.high-contrast .ejournal-card,
-body.high-contrast .pccoe-media-box,
-body.high-contrast .pccoe-contact-item,
-body.high-contrast .glance-nav-item,
-body.high-contrast .glance-stage,
-body.high-contrast .portal-callout-card,
-body.high-contrast .about-action-card,
-body.high-contrast .highlights-panel,
-body.high-contrast .accreditation-ribbon,
-body.high-contrast .bg-light {
-  background-color: #0a0a0a !important;
-  color: #f8fafc !important;
-  border-color: #fbbf24 !important;
-}
-
-body.high-contrast p,
-body.high-contrast td,
-body.high-contrast th,
-body.high-contrast li,
-body.high-contrast span,
-body.high-contrast small,
-body.high-contrast .glance-text,
-body.high-contrast .faculty-degree,
-body.high-contrast .lab-specs,
-body.high-contrast .notice-desc,
-body.high-contrast .outcome-desc-text,
-body.high-contrast .testi-quote,
-body.high-contrast .metric-subtext,
-body.high-contrast .metric-label,
-body.high-contrast .highlight-title,
-body.high-contrast .highlight-meta-row,
-body.high-contrast .about-action-title,
-body.high-contrast .accreditation-item,
-body.high-contrast .text-muted,
-body.high-contrast .text-secondary {
-  color: #f1f5f9 !important;
-}
-
 .glance-card,
 .program-card,
 .faculty-card,
@@ -251,84 +193,20 @@ body.high-contrast .text-secondary {
   border-left: 4px solid var(--pccoe-gold-bright);
 }
 
-.journals-scroll-wrap {
-  max-height: 440px;
-  overflow-y: auto;
-  scrollbar-width: thin;
-}
-
-.journals-scroll-wrap thead th {
-  position: sticky;
-  top: 0;
-  z-index: 5;
-}
-
-.ipr-award-thumb {
-  width: 100%;
-  height: auto;
-  display: block;
-  object-fit: contain;
-}
-
 @media (max-width: 991.98px) {
   .highlights-feed-wrap {
-      min-height: 0;
-    }
+          min-height: 0;
+        }
   .highlights-feed {
-      position: static;
-      max-height: 360px;
-    }
+          position: static;
+          max-height: 360px;
+        }
 }
 
 .highlights-heading { font-size: 1.02rem; }
 
 .highlights-count-badge { font-size: 0.68rem; }
 
-.hero-btn-sm { font-size: var(--fs-label-lg); padding: 8px 16px; min-height: 38px; }
-
-.facility-sublabel { font-size: var(--fs-label); }
-
-.ejournal-sublabel { font-size: 0.7rem; }
-
-.feature-h3 { font-size: 0.98rem; }
-
-.about-metric-card {
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: center;
-  gap: 4px;
-  padding: 14px 16px;
-}
-
-.about-metric-card .metric-number-wrap,
-.about-metric-card .metric-label {
-  min-width: 0;
-  max-width: 100%;
-  overflow-wrap: anywhere;
-}
-
 @media (max-width: 1199.98px) {
   .about-action-card { padding: 12px; gap: 6px; }
-}
-
-.bos-table-wrap:not(.journals-scroll-wrap) > .table-responsive,
-.dab-table-wrap > .table-responsive,
-.syllabus-batch-table-wrap > .table-responsive {
-  overflow-y: hidden;
-}
-
-.bos-table-wrap.journals-scroll-wrap {
-  overflow-y: auto;
-}
-
-@media (max-width: 640px) {
-  .pub-table {
-      min-width: 540px;
-    }
-  .pub-table th:first-child,
-    .pub-table td:first-child {
-      width: 96px !important;
-      min-width: 96px !important;
-      white-space: nowrap;
-    }
 }

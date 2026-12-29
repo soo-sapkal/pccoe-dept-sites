@@ -32,9 +32,9 @@ $sidebarSection  = 'about';
               The Department of Electronics and Telecommunication Engineering has been playing a vital role in producing engineers of highest skills and caliber. Department of E&amp;TC has highly qualified and experienced faculty with expertise in the areas of Digital Image and Signal Processing, VLSI and Embedded System, Communication Engineering and Process Automation etc. The department has defined the programme outcomes and all the good initiatives are undertaken to facilitate and fulfill the same.
             </p>
 <div class="row row-cols-1 row-cols-sm-3 g-3 mt-2">
-<div class="col"><div class="metric-card about-metric-card h-100"><div class="metric-number-wrap"><span class="metric-number" data-target="45">45</span><span class="metric-suffix">+</span></div><div class="metric-label">Faculties</div></div></div>
-<div class="col"><div class="metric-card accent-gold about-metric-card h-100"><div class="metric-number-wrap"><span class="metric-number" data-target="25000">25000</span><span class="metric-suffix">+</span></div><div class="metric-label">Library Books</div></div></div>
-<div class="col"><div class="metric-card accent-sky about-metric-card h-100"><div class="metric-number-wrap"><span class="metric-number" data-target="20">20</span><span class="metric-suffix">+</span></div><div class="metric-label">Laboratories</div></div></div>
+<div class="col"><div class="metric-card flex-column align-items-start gap-1 p-3 h-100"><div class="metric-number-wrap"><span class="metric-number" data-target="45">45</span><span class="metric-suffix">+</span></div><div class="metric-label">Faculties</div></div></div>
+<div class="col"><div class="metric-card accent-gold flex-column align-items-start gap-1 p-3 h-100"><div class="metric-number-wrap"><span class="metric-number" data-target="25000">25000</span><span class="metric-suffix">+</span></div><div class="metric-label">Library Books</div></div></div>
+<div class="col"><div class="metric-card accent-sky flex-column align-items-start gap-1 p-3 h-100"><div class="metric-number-wrap"><span class="metric-number" data-target="20">20</span><span class="metric-suffix">+</span></div><div class="metric-label">Laboratories</div></div></div>
 </div>
 </div>
 <div class="col-lg-5">

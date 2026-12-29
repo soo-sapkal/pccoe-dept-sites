@@ -166,7 +166,7 @@ $sidebarSection  = 'home';
 </div>
 <div class="portal-callout-footer">
 <span class="small text-warning fw-semibold"><i class="fa-solid fa-users me-1"></i> ETSA &amp; IETE Forum</span>
-<a class="btn-hero-gold hero-btn-sm" href="https://etsaiete.github.io/FestX3.0/" rel="noopener" target="_blank">Explore FESTX <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+<a class="btn-hero-gold btn-sm" href="https://etsaiete.github.io/FestX3.0/" rel="noopener" target="_blank">Explore FESTX <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
 </div>
 </div>
 </div>
@@ -182,7 +182,7 @@ $sidebarSection  = 'home';
 </div>
 <div class="portal-callout-footer">
 <span class="small text-white-50 fw-semibold"><i class="fa-solid fa-globe me-1"></i> pccoepune.com</span>
-<a class="btn-hero-outline hero-btn-sm" href="https://www.pccoepune.com/" rel="noopener noreferrer" target="_blank">Institute Website <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+<a class="btn-hero-outline btn-sm" href="https://www.pccoepune.com/" rel="noopener noreferrer" target="_blank">Institute Website <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
 </div>
 </div>
 </div>

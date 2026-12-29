@@ -78,7 +78,7 @@ $sidebarSection  = 'about';
 <div class="facility-chip-icon"><i class="fa-solid fa-microchip"></i></div>
 <div>
 <div class="fw-bold small text-navy lh-sm">Virtex 5 FPGA Kit</div>
-<small class="text-muted facility-sublabel">FPGA Board</small>
+<small class="text-muted">FPGA Board</small>
 </div>
 </div>
 </div>
@@ -87,7 +87,7 @@ $sidebarSection  = 'about';
 <div class="facility-chip-icon"><i class="fa-solid fa-microchip"></i></div>
 <div>
 <div class="fw-bold small text-navy lh-sm">Virtex 7 FPGA Kit</div>
-<small class="text-muted facility-sublabel">FPGA Board</small>
+<small class="text-muted">FPGA Board</small>
 </div>
 </div>
 </div>
@@ -96,7 +96,7 @@ $sidebarSection  = 'about';
 <div class="facility-chip-icon"><i class="fa-solid fa-layer-group"></i></div>
 <div>
 <div class="fw-bold small text-navy lh-sm">Zed Board</div>
-<small class="text-muted facility-sublabel">Zynq SoC</small>
+<small class="text-muted">Zynq SoC</small>
 </div>
 </div>
 </div>
@@ -105,7 +105,7 @@ $sidebarSection  = 'about';
 <div class="facility-chip-icon"><i class="fa-solid fa-microchip"></i></div>
 <div>
 <div class="fw-bold small text-navy lh-sm">Spartan 6</div>
-<small class="text-muted facility-sublabel">FPGA Kit</small>
+<small class="text-muted">FPGA Kit</small>
 </div>
 </div>
 </div>
@@ -114,7 +114,7 @@ $sidebarSection  = 'about';
 <div class="facility-chip-icon"><i class="fa-solid fa-sliders"></i></div>
 <div>
 <div class="fw-bold small text-navy lh-sm">PSoc3 Evaluation Kit</div>
-<small class="text-muted facility-sublabel">Mixed-Signal</small>
+<small class="text-muted">Mixed-Signal</small>
 </div>
 </div>
 </div>
@@ -123,7 +123,7 @@ $sidebarSection  = 'about';
 <div class="facility-chip-icon"><i class="fa-solid fa-wave-square"></i></div>
 <div>
 <div class="fw-bold small text-navy lh-sm">OMAP L138 Setup</div>
-<small class="text-muted facility-sublabel">DSP + ARM</small>
+<small class="text-muted">DSP + ARM</small>
 </div>
 </div>
 </div>
@@ -132,7 +132,7 @@ $sidebarSection  = 'about';
 <div class="facility-chip-icon"><i class="fa-solid fa-wave-square"></i></div>
 <div>
 <div class="fw-bold small text-navy lh-sm">ADSP-BF561 Dual Core Blackfin</div>
-<small class="text-muted facility-sublabel">Dual Core DSP</small>
+<small class="text-muted">Dual Core DSP</small>
 </div>
 </div>
 </div>
@@ -141,7 +141,7 @@ $sidebarSection  = 'about';
 <div class="facility-chip-icon"><i class="fa-solid fa-desktop"></i></div>
 <div>
 <div class="fw-bold small text-navy lh-sm">WT-DIPLAB-1.0 Setup</div>
-<small class="text-muted facility-sublabel">Image Processing</small>
+<small class="text-muted">Image Processing</small>
 </div>
 </div>
 </div></div>
@@ -195,7 +195,7 @@ $sidebarSection  = 'about';
 <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
 <h3 class="h5 fw-bold mb-0 text-primary">List of Journals (Indian &amp; International)</h3>
 </div>
-<div aria-label="Subscribed Print Journals" class="bos-table-wrap journals-scroll-wrap table-responsive mb-4" data-expanded="false" id="journalsScrollWrap" role="region" tabindex="0">
+<div aria-label="Subscribed Print Journals" class="bos-table-wrap pccoe-table-scroll table-responsive mb-4" data-expanded="false" id="journalsScrollWrap" role="region" tabindex="0">
 <table class="infra-table" id="journalsTable">
 <thead>
 <tr>
@@ -295,10 +295,10 @@ $sidebarSection  = 'about';
 </div>
 <h3 class="h5 fw-bold mb-2 text-primary">E-Journals</h3>
 <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-4 g-2">
-<div class="col"><div class="ejournal-card"><i class="fa-solid fa-database"></i><div><div class="fw-bold small text-primary">IEL / IEEE</div><small class="text-muted ejournal-sublabel">Subscribed E-Journal</small></div></div></div>
-<div class="col"><div class="ejournal-card"><i class="fa-solid fa-book-journal-whills"></i><div><div class="fw-bold small text-primary">ASME</div><small class="text-muted ejournal-sublabel">Subscribed E-Journal</small></div></div></div>
-<div class="col"><div class="ejournal-card"><i class="fa-solid fa-flask"></i><div><div class="fw-bold small text-primary">ELSEVIER (Science Direct)</div><small class="text-muted ejournal-sublabel">Subscribed E-Journal</small></div></div></div>
-<div class="col"><div class="ejournal-card"><i class="fa-solid fa-building-columns"></i><div><div class="fw-bold small text-primary">ASCE</div><small class="text-muted ejournal-sublabel">Subscribed E-Journal</small></div></div></div>
+<div class="col"><div class="ejournal-card"><i class="fa-solid fa-database"></i><div><div class="fw-bold small text-primary">IEL / IEEE</div><small class="text-muted">Subscribed E-Journal</small></div></div></div>
+<div class="col"><div class="ejournal-card"><i class="fa-solid fa-book-journal-whills"></i><div><div class="fw-bold small text-primary">ASME</div><small class="text-muted">Subscribed E-Journal</small></div></div></div>
+<div class="col"><div class="ejournal-card"><i class="fa-solid fa-flask"></i><div><div class="fw-bold small text-primary">ELSEVIER (Science Direct)</div><small class="text-muted">Subscribed E-Journal</small></div></div></div>
+<div class="col"><div class="ejournal-card"><i class="fa-solid fa-building-columns"></i><div><div class="fw-bold small text-primary">ASCE</div><small class="text-muted">Subscribed E-Journal</small></div></div></div>
 </div>
 </section>
 </main>

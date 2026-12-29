@@ -41,7 +41,7 @@ $sidebarSection  = 'mtech';
 <div class="p-3 rounded-3 border bg-light h-100">
 <div class="d-flex align-items-center gap-2 mb-2">
 <span class="collapsible-icon-badge"><i class="fa-solid fa-book-open"></i></span>
-<h3 class="h5 fw-bold mb-0 feature-h3 text-primary">Comprehensive Curriculum</h3>
+<h3 class="fs-6 fw-bold mb-0 text-primary">Comprehensive Curriculum</h3>
 </div>
 <p class="small text-secondary mb-0">The program offers a well-rounded curriculum in line with the NEP structure that covers core subjects and offers a variety of elective courses allied to the domain of VLSI and embedded systems.</p>
 </div>
@@ -50,7 +50,7 @@ $sidebarSection  = 'mtech';
 <div class="p-3 rounded-3 border bg-light h-100">
 <div class="d-flex align-items-center gap-2 mb-2">
 <span class="collapsible-icon-badge"><i class="fa-solid fa-industry"></i></span>
-<h3 class="h5 fw-bold mb-0 feature-h3 text-primary">Industry-Driven Approach</h3>
+<h3 class="fs-6 fw-bold mb-0 text-primary">Industry-Driven Approach</h3>
 </div>
 <p class="small text-secondary mb-0">We collaborate closely with industry leaders to ensure that our students are well-versed in the latest technologies and trends in VLSI and embedded systems. Regular workshops, industry projects, and internships are integral parts of the learning experience.</p>
 </div>
@@ -59,7 +59,7 @@ $sidebarSection  = 'mtech';
 <div class="p-3 rounded-3 border bg-light h-100">
 <div class="d-flex align-items-center gap-2 mb-2">
 <span class="collapsible-icon-badge"><i class="fa-solid fa-microchip"></i></span>
-<h3 class="h5 fw-bold mb-0 feature-h3 text-primary">State-of-the-Art Laboratories</h3>
+<h3 class="fs-6 fw-bold mb-0 text-primary">State-of-the-Art Laboratories</h3>
 </div>
 <p class="small text-secondary mb-0">Our department is equipped with modern labs, offering industry-standard tools and software such as Xilinx, Microwind, MATLAB, Synopsys, and FPGA platforms, giving students hands-on exposure to real-world challenges.</p>
 </div>
@@ -68,7 +68,7 @@ $sidebarSection  = 'mtech';
 <div class="p-3 rounded-3 border bg-light h-100">
 <div class="d-flex align-items-center gap-2 mb-2">
 <span class="collapsible-icon-badge"><i class="fa-solid fa-flask"></i></span>
-<h3 class="h5 fw-bold mb-0 feature-h3 text-primary">Research Opportunities</h3>
+<h3 class="fs-6 fw-bold mb-0 text-primary">Research Opportunities</h3>
 </div>
 <p class="small text-secondary mb-0">The program encourages research in cutting-edge areas such as low-power VLSI design, reconfigurable architectures, embedded software development, and more.</p>
 </div>
@@ -77,7 +77,7 @@ $sidebarSection  = 'mtech';
 <div class="p-3 rounded-3 border bg-light h-100">
 <div class="d-flex align-items-center gap-2 mb-2">
 <span class="collapsible-icon-badge"><i class="fa-solid fa-chalkboard-user"></i></span>
-<h3 class="h5 fw-bold mb-0 feature-h3 text-primary">Experienced Faculty</h3>
+<h3 class="fs-6 fw-bold mb-0 text-primary">Experienced Faculty</h3>
 </div>
 <p class="small text-secondary mb-0">The faculty in the department are highly qualified with vast experience in both academia and industry, guiding students to achieve excellence in their chosen specialization.</p>
 </div>
@@ -86,7 +86,7 @@ $sidebarSection  = 'mtech';
 <div class="p-3 rounded-3 border bg-light h-100">
 <div class="d-flex align-items-center gap-2 mb-2">
 <span class="collapsible-icon-badge"><i class="fa-solid fa-briefcase"></i></span>
-<h3 class="h5 fw-bold mb-0 feature-h3 text-primary">Career Opportunities</h3>
+<h3 class="fs-6 fw-bold mb-0 text-primary">Career Opportunities</h3>
 </div>
 <p class="small text-secondary mb-0">Students from this program have been offered good internship and placement opportunities in core domains of VLSI and Embedded systems.</p>
 </div>
