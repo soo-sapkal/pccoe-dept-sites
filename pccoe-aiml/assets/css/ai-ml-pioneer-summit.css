@@ -684,3 +684,6 @@ body {
     100% { transform: translateX(-100%); }
 }
 
+
+/* Keep contact addresses within narrow screens. */
+p { overflow-wrap: anywhere; }

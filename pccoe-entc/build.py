@@ -110,7 +110,7 @@ def build():
     files = pages | {"404.php", ".htaccess", "robots.txt", "sitemap.xml",
         "includes/.htaccess", "partials/.htaccess", "includes/bootstrap.php",
         "includes/config.php", "partials/head.php", "partials/header.php", "partials/spotlight.php",
-        "partials/sidebar.php", "partials/footer.php", "assets/css/style.css", "assets/js/main.js"}
+        "partials/sidebar.php", "partials/footer.php", "assets/css/main.css", "assets/css/elements.css", "assets/css/entc-style.css", "assets/js/main.js"}
     media = public_media(files)
     files.update(media)
     DIST.mkdir(exist_ok=True)

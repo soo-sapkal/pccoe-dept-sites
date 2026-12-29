@@ -523,7 +523,7 @@ function initImageFallbacks() {
       if (this.dataset.fallbackApplied) return;
       this.dataset.fallbackApplied = 'true';
       const altText = this.alt || 'PCCOE CSE (AI & ML)';
-      this.src = `data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="400" height="260" viewBox="0 0 400 260"><rect fill="%23073860" width="100%" height="100%"/><text fill="%23ffffff" x="50%" y="44%" font-family="sans-serif" font-weight="bold" font-size="17" text-anchor="middle">PCCOE CSE (AI %26 ML)</text><text fill="%23fbbf24" x="50%" y="60%" font-family="sans-serif" font-size="12" text-anchor="middle">${encodeURIComponent(altText.slice(0, 42))}</text></svg>`;
+      this.src = `data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="400" height="260" viewBox="0 0 400 260"><rect fill="%23073860" width="100%" height="100%"/><text fill="%23ffffff" x="50%" y="44%" font-family="sans-serif" font-weight="bold" font-size="17" text-anchor="middle">PCCOE CSE (AI %26amp; ML)</text><text fill="%23fbbf24" x="50%" y="60%" font-family="sans-serif" font-size="12" text-anchor="middle">${encodeURIComponent(altText.slice(0, 42))}</text></svg>`;
     });
   });
 }

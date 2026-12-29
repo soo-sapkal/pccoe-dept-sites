@@ -138,14 +138,14 @@ $pageKeywords = 'intellectual property rights, AI ML patents, PCCOE research, fa
                   <td class="text-nowrap fw-semibold">202421014633</td>
                   <td>1. Harshad Gholve<br>2. Minal Azad<br>3. Om Bhavsar<br>4. Tushar Garad<br>5. Pallavi Nikumbh</td>
                   <td>College Preference List Recommendation System And Method</td>
-                  <td><span class="badge bg-success-subtle text-success border border-success-subtle px-2 py-1">Granted</span></td>
+                  <td><span class="badge bg-success-subtle text-success-emphasis border border-success-subtle px-2 py-1">Granted</span></td>
                 </tr>
                 <tr>
                   <th scope="row">7</th>
                   <td class="text-nowrap fw-semibold">202421020276</td>
                   <td>1. Atharva Galne<br>2. Utkarsh Patil<br>3. Sarthak Kshirsagar<br>4. Vaibhav Gangurde<br>5. Shailaja Pede</td>
                   <td>Realtime Crowd Distribution System And Method For A Railway Platform</td>
-                  <td><span class="badge bg-success-subtle text-success border border-success-subtle px-2 py-1">Granted</span></td>
+                  <td><span class="badge bg-success-subtle text-success-emphasis border border-success-subtle px-2 py-1">Granted</span></td>
                 </tr>
                 <tr>
                   <th scope="row">8</th>
@@ -159,7 +159,7 @@ $pageKeywords = 'intellectual property rights, AI ML patents, PCCOE research, fa
                   <td class="text-nowrap fw-semibold">464912-001</td>
                   <td>1. Pradnya Narkhede<br>2. Anuradha Thakare<br>3. Santwana Gudadhe<br>4. Sonal Gore</td>
                   <td>Dog Harness</td>
-                  <td><span class="badge bg-success-subtle text-success border border-success-subtle px-2 py-1">Granted</span></td>
+                  <td><span class="badge bg-success-subtle text-success-emphasis border border-success-subtle px-2 py-1">Granted</span></td>
                 </tr>
                 <tr>
                   <th scope="row">10</th>

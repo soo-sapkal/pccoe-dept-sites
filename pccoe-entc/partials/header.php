@@ -78,7 +78,11 @@ $activePage = $currentPage ?? current_page();
       <!-- Center Identity Text & Accreditation -->
       <div class="brand-text-center">
         <div class="trust-title">PIMPRI CHINCHWAD EDUCATION TRUST's</div>
-        <h1 class="college-name">PIMPRI CHINCHWAD COLLEGE OF ENGINEERING</h1>
+        <?php if ($activePage === 'index.php'): ?>
+          <h1 class="college-name">PIMPRI CHINCHWAD COLLEGE OF ENGINEERING</h1>
+        <?php else: ?>
+          <div class="college-name">PIMPRI CHINCHWAD COLLEGE OF ENGINEERING</div>
+        <?php endif; ?>
         <h2 class="dept-title-text">
           <span>DEPARTMENT OF <span class="dept-highlight-name">ELECTRONICS AND TELECOMMUNICATION
               ENGINEERING</span></span>

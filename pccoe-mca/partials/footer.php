@@ -155,7 +155,7 @@
         <button type="button" class="btn-close btn-close-white flex-shrink-0" data-bs-dismiss="modal" aria-label="Close"></button>
       </div>
       <div class="modal-body p-2 text-center bg-black">
-        <img id="lightboxImage" src="" alt="" class="img-fluid rounded mx-auto">
+        <img id="lightboxImage" alt="" class="img-fluid rounded mx-auto">
       </div>
     </div>
   </div>

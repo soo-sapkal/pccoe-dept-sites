@@ -7,8 +7,7 @@ $pageDescription = 'Reach PCCOE\'s E&TC department for admissions, research & in
 $sidebarSection = 'portal';
 
 $contactEmail = DEPT_EMAIL;
-// Temporary test routing. Set to $contactEmail after testing.
-$formRecipient = 'soham.sapkal24@pccoepune.org';
+$formRecipient = $contactEmail;
 $pageKeywords = 'Contact PCCOE E&TC, Akurdi Pune, ' . $contactEmail;
 
 $formData = [

@@ -188,67 +188,67 @@ $ogUrl = 'https://mca.pccoepune.com/pccoe-mca-training-and-placement.php';
             <div class="important-links-feed" id="placementNoticesFeed" style="max-height: 420px; overflow-y: auto;">
               
                   <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
+                    <span class="badge bg-success-subtle text-success-emphasis rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
                     <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch students Mohit Maurya , Latisha Jadhav , Nikita Lokhande for their selection with 20 LPA package at Workday.</span>
                   </div>
                   <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
+                    <span class="badge bg-success-subtle text-success-emphasis rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
                     <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch student Utkarsh Rajput for their selection with 10 LPA package at Evaao..</span>
                   </div>
                   <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
+                    <span class="badge bg-success-subtle text-success-emphasis rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
                     <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch student Nikhil Jha for their selection with 9 LPA package at Firstcry..</span>
                   </div>
                   <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
+                    <span class="badge bg-success-subtle text-success-emphasis rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
                     <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch students Vishal Patole , Lochan Narkhede , Aditya Bhosale , Moorfad Maruf for their selection with 7.2 LPA package at Owens & Minor..</span>
                   </div>
                   <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
+                    <span class="badge bg-success-subtle text-success-emphasis rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
                     <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch students Dhanashri Godge , Abhishek Dadhel , Jayraj Choudhari for their selection with 7.5 LPA package at Quorum..</span>
                   </div>
                   <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
+                    <span class="badge bg-success-subtle text-success-emphasis rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
                     <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch student Aditya Bhosale for their selection with 5.75 LPA package at Capgemini..</span>
                   </div>
                   <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
+                    <span class="badge bg-success-subtle text-success-emphasis rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
                     <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch students Sairaj Yadav, Gitanjali Yadav, Tanya Sharma, Vaibhav Mahale, Arif Jamadar for their selection with 5.5 LPA package at Value DX..</span>
                   </div>
                   <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
+                    <span class="badge bg-success-subtle text-success-emphasis rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
                     <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch students Disha Mishra, Lalit Chaudhari, Jagan Sakharkar for their selection with 5 LPA package at Agnotic..</span>
                   </div>
                   <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
+                    <span class="badge bg-success-subtle text-success-emphasis rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
                     <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch student Aditya Raje for their selection with 5 LPA package at Spaulding Ridge..</span>
                   </div>
                   <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
+                    <span class="badge bg-success-subtle text-success-emphasis rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
                     <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch student Sakshi Mishra for their selection with 4.3 LPA package at WebTech Developers..</span>
                   </div>
                   <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
+                    <span class="badge bg-success-subtle text-success-emphasis rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
                     <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch students Gitanjali Yadav, Sayammi Doshi, Bhavesh Narkhede for their selection with 4.2 LPA package at WNS..</span>
                   </div>
                   <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
+                    <span class="badge bg-success-subtle text-success-emphasis rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
                     <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch students Lochan Narkhede, Rahul Gupta, Om Ghare, Vishal Patole for their selection with 4.25 LPA package at Capgemini..</span>
                   </div>
                   <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
+                    <span class="badge bg-success-subtle text-success-emphasis rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
                     <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch students Gitanjali Yadav, Palak Thakare, Tanya Sharma, for their selection with 3.6 LPA package at Infosys..</span>
                   </div>
                   <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
+                    <span class="badge bg-success-subtle text-success-emphasis rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
                     <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch student Saurav Patil for their selection with 2.18 LPA package at Aloha Technology..</span>
                   </div>
                   <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
+                    <span class="badge bg-success-subtle text-success-emphasis rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
                     <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch student, Rohit Kumar and Aniket Wakte for their selection in Bluepineapple</span>
                   </div>
                   <div class="important-link-item justify-content-start align-items-start gap-2">
-                    <span class="badge bg-success-subtle text-success rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
+                    <span class="badge bg-success-subtle text-success-emphasis rounded-pill flex-shrink-0 mt-1">2026 Batch</span>
                     <span class="small text-dark">Heartiest Congratulations to PCET MCA 2026 batch student, Deepak More, Pawan Talekar and Santanu Deshpande for their selection in Synoptek</span>
                   </div>
                   <div class="important-link-item justify-content-start align-items-start gap-2">

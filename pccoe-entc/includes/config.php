@@ -5,7 +5,7 @@
  */
 
 define('SITE_BASE_URL', 'https://entc.pccoepune.com');
-define('ASSET_VERSION', '20261224a');
+define('ASSET_VERSION', '20261229a');
 define('DEPT_EMAIL', 'hod.entc@pccoepune.org');
 define('ADMIN_EMAIL', 'pccoeadmin@gmail.com');
 define('DEFAULT_OG_IMAGE', SITE_BASE_URL . '/assets/images/pccoe-campus-social-preview.webp');

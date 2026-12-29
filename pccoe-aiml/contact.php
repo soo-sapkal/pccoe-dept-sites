@@ -29,8 +29,7 @@ $utf8Len = static function (string $value): int {
 };
 
 $contactEmail = 'head.cse@pccoepune.org';
-// Temporary test routing. Set to $contactEmail after testing.
-$formRecipient = 'soham.sapkal24@pccoepune.org';
+$formRecipient = $contactEmail;
 
 $pageTitle = 'Contact AI & ML Department - PCCOE Pune | Get in Touch';
 $pageDescription = 'Contact PCCOE\'s AI & ML Department in Pune. Send inquiries about admissions, programs, or research. Call 020-27653168-2153 or email ' . $contactEmail . '.';

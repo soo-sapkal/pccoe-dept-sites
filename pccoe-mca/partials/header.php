@@ -83,7 +83,7 @@ $mcaIsActive = static function (array $pages) use ($mcaCurrentPage): bool {
       <!-- Center Identity Text & Accreditation -->
       <div class="brand-text-center">
         <div class="trust-title">PIMPRI CHINCHWAD EDUCATION TRUST's</div>
-        <h1 class="college-name">PIMPRI CHINCHWAD COLLEGE OF ENGINEERING</h1>
+        <div class="college-name">PIMPRI CHINCHWAD COLLEGE OF ENGINEERING</div>
         <h2 class="dept-title-text">
           <span>DEPARTMENT OF <span class="dept-highlight-name">MASTER OF COMPUTER APPLICATION</span></span>
         </h2>

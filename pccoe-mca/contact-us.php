@@ -33,8 +33,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   } elseif (strlen($contactSubject) < 4) {
     $contactStatusHtml = '<div class="alert alert-danger py-2 px-3 mb-0 small">Subject must be at least 4 characters long.</div>';
   } else {
-    // Temporary test routing. Restore mcadept@pccoepune.org after testing.
-    $formRecipient = 'soham.sapkal24@pccoepune.org';
+    $formRecipient = 'mcadept@pccoepune.org';
     $mailSubject = '[PCCOE MCA Website] ' . $contactSubject;
     $mailBody = "Name: {$contactName}\nEmail: {$contactEmail}\nSubject: {$contactSubject}\n\nMessage:\n{$contactMessage}\n";
     $headers = [
@@ -43,7 +42,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
       'From: PCCOE MCA Portal <noreply@pccoepune.com>',
       'Reply-To: ' . $contactEmail,
     ];
-    $canDispatch = true;
+    $canDispatch = function_exists('mail');
     if (PHP_OS_FAMILY === 'Windows' && trim((string)ini_get('sendmail_path')) === '') {
       $smtpHost = trim((string)ini_get('SMTP')) ?: 'localhost';
       $smtpPort = (int)ini_get('smtp_port') ?: 25;
