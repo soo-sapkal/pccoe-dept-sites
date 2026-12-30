@@ -33,7 +33,7 @@ $sidebarSection  = 'portal';
 <span class="badge bg-warning text-dark fw-bold mb-2">IPR Cell In-Charge</span>
 <h4 class="faculty-name">Dr. Ujwal Shirode</h4>
 <div class="faculty-designation">Assistant Professor, PCCOE</div>
-<div class="small text-muted mb-3">Ujwal.Shirode@pccoepune.org</div>
+<div class="faculty-card-email text-muted text-break mb-2">Ujwal.Shirode@pccoepune.org</div>
 <a class="faculty-btn primary" href="mailto:Ujwal.Shirode@pccoepune.org"><i class="fa-solid fa-envelope"></i> Contact In-Charge</a>
 </article>
 </div>

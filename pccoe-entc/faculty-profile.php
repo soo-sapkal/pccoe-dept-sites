@@ -35,12 +35,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Dr. A. B. Patil</h3>
 <div class="faculty-designation">Associate Dean III - Industry and Institute Interaction &amp; HoD E&amp;TC, Associate Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">ajit.patil@pccoepune.org</div>
 <div class="faculty-degree">M.E.(P.E.), Ph.D</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>26+ Years</span>
 <span class="faculty-tag">Power Electronics and Communication</span>
 </div>
-<div class="small text-muted mb-3">ajit.patil@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:ajit.patil@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -57,12 +57,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Dr. N. B. Chopade</h3>
 <div class="faculty-designation">Deputy Director &amp; Dean Administration &amp; Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">nilkanth.chopade@pccoepune.org</div>
 <div class="faculty-degree">Ph.D (Electronics Engg)</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>29+ Years</span>
 <span class="faculty-tag">Signal Processing &amp; Communication</span>
 </div>
-<div class="small text-muted mb-3">nilkanth.chopade@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:nilkanth.chopade@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -79,12 +79,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Dr. S. U. Bhandari</h3>
 <div class="faculty-designation">Dean Faculty Development and Welfare (FDW) &amp; Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">sheetal.bhandari@pccoepune.org</div>
 <div class="faculty-degree">Ph.D (Electronics Engg)</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>22+ Years</span>
 <span class="faculty-tag">VLSI &amp; Reconfigure Computing</span>
 </div>
-<div class="small text-muted mb-3">sheetal.bhandari@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:sheetal.bhandari@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -101,12 +101,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Dr. M. T. Kolte</h3>
 <div class="faculty-designation">Dean Library and Learning Resource Development &amp; Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">mtkolte@yahoo.com</div>
 <div class="faculty-degree">Ph.D (Electronics Engg.)</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>27+ Years</span>
 <span class="faculty-tag">Signal Processing</span>
 </div>
-<div class="small text-muted mb-3">mtkolte@yahoo.com</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:mtkolte@yahoo.com"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -123,12 +123,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Dr. S. L. Tade</h3>
 <div class="faculty-designation">Controller of Examinations &amp; Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">sunil.tade@pccoepune.org</div>
 <div class="faculty-degree">B.E.(E&amp;Tc) M.E. (Bio. Instru.) Ph.D (E &amp;Tc)</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>25+ Years</span>
 <span class="faculty-tag">Signal &amp; Image Processing, Machine Learning, Deep Learning</span>
 </div>
-<div class="small text-muted mb-3">sunil.tade@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:sunil.tade@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -145,12 +145,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Dr. A. R. Suryawanshi</h3>
 <div class="faculty-designation">Associate Dean of Higher Education and Competitive Exam Cell (विजिगीषा) &amp; Associate Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">ashok.suryawanshi@pccoepune.org</div>
 <div class="faculty-degree">B.E. (Electronics), M.E. Elect. (Industrial Electronics), Ph.D. (E&amp;Tc)</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>29+ Years</span>
 <span class="faculty-tag">Power Electronics and Renewable energy</span>
 </div>
-<div class="small text-muted mb-3">ashok.suryawanshi@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:ashok.suryawanshi@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -167,12 +167,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Dr. V. K. Harpale</h3>
 <div class="faculty-designation">Dean QA &amp; Associate Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">varsha.harpale@pccoepune.org</div>
 <div class="faculty-degree">Ph.D (Electronics and Telecommunication)</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>21+ Years</span>
 <span class="faculty-tag">VLSI &amp; Embedded Systems, Biomedical Engg</span>
 </div>
-<div class="small text-muted mb-3">varsha.harpale@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:varsha.harpale@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -189,12 +189,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Dr. P. K. Rajani</h3>
 <div class="faculty-designation">Dean Innovation and Entrepreneurship (IEN) &amp; Associate Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">rajani.pk@pccoepune.org</div>
 <div class="faculty-degree">M.E(Electronics-Digital Systems), Ph.D (E&amp;TC)</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>21+ Years</span>
 <span class="faculty-tag">Signal Processing, AI/ML, Bioinspired Algorithms, Data Structures</span>
 </div>
-<div class="small text-muted mb-3">rajani.pk@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:rajani.pk@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -211,12 +211,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Dr. Varsha S Bendre</h3>
 <div class="faculty-designation">Associate Dean Academics - II &amp; Associate Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">varsha.bendre@pccoepune.org</div>
 <div class="faculty-degree">B. E. (E&amp;TC) M.E. (Electronics), Ph.D (Electronics)</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>20+ Years</span>
 <span class="faculty-tag">Signal processing, Microelectronics, Low Power VLSI Design</span>
 </div>
-<div class="small text-muted mb-3">varsha.bendre@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:varsha.bendre@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -233,12 +233,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Dr. D. S. Khurge</h3>
 <div class="faculty-designation">Associate Dean R &amp; D - I &amp; Associate Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">dipti.khurge@pccoepune.org</div>
 <div class="faculty-degree">M.Tech ( Electronics), Ph.D</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>18+ Years</span>
 <span class="faculty-tag">Digital System Design, VLSI Design</span>
 </div>
-<div class="small text-muted mb-3">dipti.khurge@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:dipti.khurge@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -255,12 +255,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Dr. Suwarna Shete</h3>
 <div class="faculty-designation">Assistant Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">suvarna.shete@pccoepune.org</div>
 <div class="faculty-degree">ME (Electrical Power Systems), Ph.D</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>17+ Years</span>
 <span class="faculty-tag">Renewable Energy, Battery Management, EV</span>
 </div>
-<div class="small text-muted mb-3">suvarna.shete@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:suvarna.shete@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -277,12 +277,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Dr. A. S. Pawar</h3>
 <div class="faculty-designation">Assistant Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">aarti.pawar@pccoepune.org</div>
 <div class="faculty-degree">M.E. (Digital Electronics), Ph.D</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>19+ Years</span>
 <span class="faculty-tag">Renewable energy, Solar System and embedded System</span>
 </div>
-<div class="small text-muted mb-3">aarti.pawar@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:aarti.pawar@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -299,12 +299,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Dr. P. A. Jog</h3>
 <div class="faculty-designation">Assistant Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">pranjal.jog@pccoepune.org</div>
 <div class="faculty-degree">ME (Electrical Power Systems), Ph.D</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>18+ Years</span>
 <span class="faculty-tag">Wireless power transfer for EV charging</span>
 </div>
-<div class="small text-muted mb-3">pranjal.jog@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:pranjal.jog@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -321,12 +321,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Dr. A. A. Shrivastav</h3>
 <div class="faculty-designation">Assistant Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">anjali.shrivastav@pccoepune.org</div>
 <div class="faculty-degree">M.Tech (VLSI), Ph.D</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>15+ Years</span>
 <span class="faculty-tag">VLSI</span>
 </div>
-<div class="small text-muted mb-3">anjali.shrivastav@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:anjali.shrivastav@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -343,12 +343,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Dr. Swati P. Jagtap</h3>
 <div class="faculty-designation">Assistant Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">swati.jagtap@pccoepune.org</div>
 <div class="faculty-degree">ME. (Digital Systems), Ph.D (Electronics and Telecommunication)</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>15+ Years</span>
 <span class="faculty-tag">Signal Processing</span>
 </div>
-<div class="small text-muted mb-3">swati.jagtap@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:swati.jagtap@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -365,12 +365,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Dr. P. R. Sonawane</h3>
 <div class="faculty-designation">Assistant Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">pramod.sonawane@pccoepune.org</div>
 <div class="faculty-degree">M.E. (Microwave), Ph.D (Electronics and Telecommunication)</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>13+ Years</span>
 <span class="faculty-tag">Deep Learning, Renewable Energy, Drone Technology</span>
 </div>
-<div class="small text-muted mb-3">pramod.sonawane@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:pramod.sonawane@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -387,12 +387,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Dr. A. S. Shinde</h3>
 <div class="faculty-designation">Assistant Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">ashwini.shinde@pccoepune.org</div>
 <div class="faculty-degree">M.E. (Electronics), Ph.D</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>15+ Years</span>
 <span class="faculty-tag">Speech Processing,Signal Processing</span>
 </div>
-<div class="small text-muted mb-3">ashwini.shinde@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:ashwini.shinde@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -409,12 +409,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Dr. S. D. Nagarale</h3>
 <div class="faculty-designation">Assistant Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">satyashil.nagrale@pccoepune.org</div>
 <div class="faculty-degree">M.Tech (VLSI Systems), Ph.D</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>15+ Years</span>
 <span class="faculty-tag">AI,VLSI,Data Science,BMS</span>
 </div>
-<div class="small text-muted mb-3">satyashil.nagrale@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:satyashil.nagrale@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -431,12 +431,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Dr. K. B. Kotangale</h3>
 <div class="faculty-designation">Assistant Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">kapil.kotangale@pccoepune.org</div>
 <div class="faculty-degree">M.Tech (Electronic Instrumentation), Ph.D</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>12+ Years</span>
 <span class="faculty-tag">Communication, Analog &amp; Digital electronics</span>
 </div>
-<div class="small text-muted mb-3">kapil.kotangale@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:kapil.kotangale@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -453,12 +453,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Dr. M. M. Narkhede</h3>
 <div class="faculty-designation">Assistant Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">manish.narkhede@pccoepune.org</div>
 <div class="faculty-degree">M.Tech (Electronics), Ph.D (E&amp;TC Engg.)</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>12+ Years</span>
 <span class="faculty-tag">Automotive Electronics, Embedded Systems, AI, Computer Vision</span>
 </div>
-<div class="small text-muted mb-3">manish.narkhede@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:manish.narkhede@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -475,12 +475,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Dr. S. V. Patil</h3>
 <div class="faculty-designation">Assistant Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">swati.patil@pccoepune.org</div>
 <div class="faculty-degree">M.E. (E&amp;TC), Ph.D</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>15+ Years</span>
 <span class="faculty-tag">Image Processing</span>
 </div>
-<div class="small text-muted mb-3">swati.patil@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:swati.patil@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -497,12 +497,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Dr. G. R. Rahate</h3>
 <div class="faculty-designation">Associate Dean Administration - II &amp; Assistant Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">ganesh.rahate@pccoepune.org</div>
 <div class="faculty-degree">M.E. (Digital Electronics), Ph.D</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>26+ Years</span>
 <span class="faculty-tag">Wireless Communication and Networks, Microwave and Antenna</span>
 </div>
-<div class="small text-muted mb-3">ganesh.rahate@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:ganesh.rahate@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -519,12 +519,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Dr. U. R. Shirode</h3>
 <div class="faculty-designation">Associate Dean R &amp; D - I &amp;Assistant Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">ujjwal.shirode@pccoepune.org</div>
 <div class="faculty-degree">M.Tech (VLSI Design), Ph.D</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>9+ Years</span>
 <span class="faculty-tag">VLSI Design</span>
 </div>
-<div class="small text-muted mb-3">ujjwal.shirode@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:ujjwal.shirode@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -541,12 +541,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Dr. P. V. Sontakke</h3>
 <div class="faculty-designation">Assistant Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">prakash.sontakke@pccoepune.org</div>
 <div class="faculty-degree">M.Tech (Electronic Instrumentation), Ph.D</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>14+ Years</span>
 <span class="faculty-tag">Communication, Image Processing</span>
 </div>
-<div class="small text-muted mb-3">prakash.sontakke@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:prakash.sontakke@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -563,12 +563,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Dr. S. A. Patil</h3>
 <div class="faculty-designation">Assistant Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">sapatil1912@gmail.com</div>
 <div class="faculty-degree">M.E. ( Communication), Ph.D</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>17+ Years</span>
 <span class="faculty-tag">Embedded Systems and Microcontroller</span>
 </div>
-<div class="small text-muted mb-3">sapatil1912@gmail.com</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:sapatil1912@gmail.com"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -585,12 +585,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Dr. Rashmi Vishal Patil</h3>
 <div class="faculty-designation">Assistant Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">rashmi.patil@pccoepune.org</div>
 <div class="faculty-degree">Ph.D (Electronics), M. Tech (Electronics), B.E.(ENTC)</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>10+ Years</span>
 <span class="faculty-tag">Digital Electronics, VLSI</span>
 </div>
-<div class="small text-muted mb-3">rashmi.patil@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:rashmi.patil@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -607,12 +607,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Dr. Prasad N. Maldhure</h3>
 <div class="faculty-designation">Assistant Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">prasad.maldhure@pccoepune.org</div>
 <div class="faculty-degree">ME (Signal Processing), Ph.D</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>12+ Years</span>
 <span class="faculty-tag">Biomedical Image processing</span>
 </div>
-<div class="small text-muted mb-3">prasad.maldhure@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:prasad.maldhure@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -629,12 +629,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Dr. A. S. Gaadhe</h3>
 <div class="faculty-designation">Associate Dean IIED - II &amp; Assistant Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">ajay.gadhe@gmail.com</div>
 <div class="faculty-degree">M.Tech (VLSI Tech), Ph.D</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>8+ Years</span>
 <span class="faculty-tag">VLSI and Embedded System</span>
 </div>
-<div class="small text-muted mb-3">ajay.gadhe@gmail.com</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:ajay.gadhe@gmail.com"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -651,12 +651,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Mrs. V. A. Kulkarni</h3>
 <div class="faculty-designation">Assistant Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">veena.kulkarni@pccoepune.org</div>
 <div class="faculty-degree">M.E. (Digital Signal Processing)</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>25+ Years</span>
 <span class="faculty-tag">Biomedical Signal Processing</span>
 </div>
-<div class="small text-muted mb-3">veena.kulkarni@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:veena.kulkarni@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -673,12 +673,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Mrs. S. U. Deoghare</h3>
 <div class="faculty-designation">Assistant Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">seema.deoghare@pccoepune.org</div>
 <div class="faculty-degree">M.E. (Digital Systems)</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>17+ Years</span>
 <span class="faculty-tag">Speech Processing</span>
 </div>
-<div class="small text-muted mb-3">seema.deoghare@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:seema.deoghare@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -695,12 +695,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Mrs. S. P. Kadam</h3>
 <div class="faculty-designation">Assistant Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">suvarna.gaikwad@pccoepune.org</div>
 <div class="faculty-degree">M.Tech (E&amp;TC), Ph.D (Pursuing)</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>20+ Years</span>
 <span class="faculty-tag">Communication, Microwave Engineering, Antenna</span>
 </div>
-<div class="small text-muted mb-3">suvarna.gaikwad@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:suvarna.gaikwad@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -717,12 +717,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Mrs. S. M. Dhavale</h3>
 <div class="faculty-designation">Assistant Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">sharda.dhvale@pccoepune.org</div>
 <div class="faculty-degree">M.E. (Digital Systems)</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>19+ Years</span>
 <span class="faculty-tag">Image Processing</span>
 </div>
-<div class="small text-muted mb-3">sharda.dhvale@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:sharda.dhvale@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -739,12 +739,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Dr. M. S. Bhandarkar</h3>
 <div class="faculty-designation">Assistant Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">mrunalini.bhandarkar@pccoepune.org</div>
 <div class="faculty-degree">M.E. (Digital Systems), Ph.D. (Electronics Engineering)</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>19+ Years</span>
 <span class="faculty-tag">Speech Processing</span>
 </div>
-<div class="small text-muted mb-3">mrunalini.bhandarkar@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:mrunalini.bhandarkar@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -761,12 +761,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Mrs. S. Y. Sawant</h3>
 <div class="faculty-designation">Assistant Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">sonali.sawant@pccoepune.org</div>
 <div class="faculty-degree">M.E. (Signal processing), Ph.D (Pursuing)</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>19+ Years</span>
 <span class="faculty-tag">Signal processing</span>
 </div>
-<div class="small text-muted mb-3">sonali.sawant@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:sonali.sawant@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -783,12 +783,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Mr. S. S. Ayane</h3>
 <div class="faculty-designation">Assistant Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">swapnil.ayane@pccoepune.org</div>
 <div class="faculty-degree">M.E. (Digital Electronics), Ph.D (Pursuing)</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>14+ Years</span>
 <span class="faculty-tag">Image Processing</span>
 </div>
-<div class="small text-muted mb-3">swapnil.ayane@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:swapnil.ayane@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -805,12 +805,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Mrs. A. V. Bhamare</h3>
 <div class="faculty-designation">Assistant Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">archanabhamare1234@gmail.com</div>
 <div class="faculty-degree">M. E. (VLSI &amp; Embedded System), Ph.D (Pursuing)</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>10+ Years</span>
 <span class="faculty-tag">VLSI &amp; Embedded System, Image Processing</span>
 </div>
-<div class="small text-muted mb-3">archanabhamare1234@gmail.com</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:archanabhamare1234@gmail.com"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -827,12 +827,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Dr. Sonal I. Shirke</h3>
 <div class="faculty-designation">Assistant Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">sonalshirke@pccoepune.org</div>
 <div class="faculty-degree">ME Electronics, Ph.D. (Electronics Engineering)</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>19+ Years</span>
 <span class="faculty-tag">Communication</span>
 </div>
-<div class="small text-muted mb-3">sonalshirke@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:sonalshirke@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -849,12 +849,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Mrs. Vaishali Nilesh Patil</h3>
 <div class="faculty-designation">Assistant Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">vaishali.patil@pccoepune.org</div>
 <div class="faculty-degree">ME (VLSI and EMBEDDED SYSTEM)</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>2+ Years</span>
 <span class="faculty-tag">Embedded System and Speech Processing</span>
 </div>
-<div class="small text-muted mb-3">vaishali.patil@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:vaishali.patil@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -871,12 +871,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Mrs. Kalpana S. Patil</h3>
 <div class="faculty-designation">Assistant Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">kalpana.patil@pccoepune.org</div>
 <div class="faculty-degree">M.E. (VLSI &amp; Embedded System), Ph.D (Pursuing)</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>8+ Years</span>
 <span class="faculty-tag">VLSI &amp; Embedded System, Network Analysis &amp; Synthesis.</span>
 </div>
-<div class="small text-muted mb-3">kalpana.patil@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:kalpana.patil@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -893,12 +893,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Mrs. Isha Vyas</h3>
 <div class="faculty-designation">Assistant Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">isha.vyas@pccoepune.org</div>
 <div class="faculty-degree">MTech Electronics, PhD Pursuing</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>11+ Years</span>
 <span class="faculty-tag">Control Systems, Data Analytics</span>
 </div>
-<div class="small text-muted mb-3">isha.vyas@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:isha.vyas@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">
@@ -915,12 +915,12 @@ $sidebarSection  = 'people';
 </div>
 <h3 class="faculty-name">Ms. Vaishnavi Pujari</h3>
 <div class="faculty-designation">Assistant Professor</div>
+<div class="faculty-card-email text-muted text-break mb-2">vaishnavi.pujari@pccoepune.org</div>
 <div class="faculty-degree">ME VLSI and Embedded Systems, Ph.D Pursuing (Electronics Engineering)</div>
 <div class="faculty-tags">
 <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>4 years</span>
 <span class="faculty-tag">AIML, Robotics, Signals and Systems</span>
 </div>
-<div class="small text-muted mb-3">vaishnavi.pujari@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:vaishnavi.pujari@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <div class="dropdown">
 <button aria-expanded="false" class="faculty-btn outline dropdown-toggle" data-bs-toggle="dropdown" type="button">

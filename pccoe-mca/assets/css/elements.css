@@ -1095,6 +1095,11 @@ main .syllabus-batch-table tbody tr:nth-child(even) {
   margin-bottom: 4px;
 }
 
+.faculty-card-email {
+  font-size: 0.7rem;
+  line-height: 1.35;
+}
+
 .faculty-card-qual {
   font-size: 0.775rem;
   color: var(--text-muted);

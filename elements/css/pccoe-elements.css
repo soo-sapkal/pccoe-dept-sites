@@ -260,6 +260,7 @@ body {
 .faculty-avatar-img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; background: #ffffff; }
 .faculty-card-name { font-family: var(--font-display); font-size: 1.05rem; font-weight: 800; color: var(--pccoe-navy-darkest); margin-bottom: 3px; }
 .faculty-card-desig { font-size: 0.785rem; font-weight: 700; color: var(--pccoe-navy-mid); margin-bottom: 4px; }
+.faculty-card-email { font-size: 0.7rem; line-height: 1.35; }
 .faculty-card-qual { font-size: 0.775rem; color: var(--text-muted); margin-bottom: 8px; }
 .faculty-card-exp { display: inline-flex; align-items: center; gap: 4px; font-size: 0.725rem; font-weight: 700; color: var(--pccoe-gold-dark); background: #fffbeb; padding: 2px 8px; border-radius: 4px; margin-bottom: 10px; }
 .faculty-card-domains { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-bottom: 12px; }

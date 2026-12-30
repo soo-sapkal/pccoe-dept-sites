@@ -31,11 +31,11 @@ $sidebarSection  = 'about';
 </div>
 <h2 class="faculty-name">Dr. Ajit Patil</h2>
 <div class="faculty-designation">Head of Department (E&amp;TC)</div>
+<div class="faculty-card-email text-muted text-break mb-2">ajit.patil@pccoepune.org</div>
 <div class="faculty-degree">M.E. (Power Electronics), Ph.D.</div>
 <div class="faculty-tags">
 <span class="faculty-tag">26+ Years Experience</span>
 </div>
-<div class="small text-muted mb-3"><i class="fa-solid fa-envelope me-1 text-warning"></i> ajit.patil@pccoepune.org</div>
 <div class="faculty-actions">
 <a class="faculty-btn primary" href="mailto:ajit.patil@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
 <a class="faculty-btn outline" href="https://ajitpatil.wixsite.com/portfolio" rel="noopener" target="_blank"><i class="fa-solid fa-globe"></i> Personal Website</a>

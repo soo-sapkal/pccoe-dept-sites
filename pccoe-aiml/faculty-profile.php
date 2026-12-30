@@ -141,6 +141,7 @@ $pageKeywords = 'PCCOE faculty, AI & ML faculty, machine learning researchers, d
             </div>
             <h3 class="faculty-card-name">${f.name}</h3>
             <div class="faculty-card-desig">${f.designation}</div>
+            ${f.email ? `<div class="faculty-card-email text-muted text-break mb-2">${f.email}</div>` : ''}
             <div class="faculty-card-qual">${f.qualification}</div>
             <div class="faculty-card-exp"><i class="fa-solid fa-briefcase"></i> ${f.experience}</div>
             <div class="faculty-card-domains">

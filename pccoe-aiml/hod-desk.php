@@ -51,7 +51,8 @@ $pageKeywords = 'HOD AI & ML, Dr. Anuradha Thakare, PCCOE CSE AI ML, AI ML cours
                   alt="Dr. Anuradha Thakare - Professor &amp; Head CSE (AI &amp; ML)">
               </div>
               <h3 class="faculty-card-name">Dr. Anuradha Thakare</h3>
-              <p class="faculty-card-desig">Professor &amp; Head CSE (AI &amp; ML)</p>
+              <p class="faculty-card-desig mb-1">Professor &amp; Head CSE (AI &amp; ML)</p>
+              <div class="faculty-card-email text-muted text-break mb-2">anuradha.thakare@pccoepune.org</div>
               <div class="mt-3">
                 <a href="https://www.anuradhathakare.in" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
                   <i class="fa-solid fa-globe me-1"></i> Personal Website

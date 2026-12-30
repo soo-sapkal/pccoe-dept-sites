@@ -99,12 +99,12 @@ $ogUrl = 'https://mca.pccoepune.com/faculty.php';
                 </div>
                 <h3 class="faculty-name">Dr. Anjana R. Arakerimath</h3>
                 <div class="faculty-designation">Head of Department &amp; Associate Professor</div>
+                <div class="faculty-card-email text-muted text-break mb-2">a.anjana@pccoepune.org</div>
                 <div class="faculty-degree">MCA, Ph.D. pursuing</div>
                 <div class="faculty-tags">
                   <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>20+ Years</span>
                   <span class="faculty-tag">Software Engineering</span>
                 </div>
-                <div class="small text-muted mb-3">a.anjana@pccoepune.org</div>
                 <div class="faculty-actions">
                   <a class="faculty-btn primary" href="mailto:a.anjana@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
                   <a class="faculty-btn outline" href="https://dranjana.vercel.app/" rel="noopener noreferrer" target="_blank"><i class="fa-solid fa-globe"></i> Website</a>
@@ -120,12 +120,12 @@ $ogUrl = 'https://mca.pccoepune.com/faculty.php';
                 </div>
                 <h3 class="faculty-name">Dr. Rajkamal C. Sangole</h3>
                 <div class="faculty-designation">Associate Dean (SDW) &amp; Assistant Professor</div>
+                <div class="faculty-card-email text-muted text-break mb-2">rajkamal.sangole@pccoepune.org</div>
                 <div class="faculty-degree">MCA, Ph.D. pursuing</div>
                 <div class="faculty-tags">
                   <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>13+ Years</span>
                   <span class="faculty-tag">Software Application Development</span>
                 </div>
-                <div class="small text-muted mb-3">rajkamal.sangole@pccoepune.org</div>
                 <div class="faculty-actions">
                   <a class="faculty-btn primary" href="mailto:rajkamal.sangole@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
                   <a class="faculty-btn outline" href="https://rajkamalsangole.weebly.com/" rel="noopener noreferrer" target="_blank"><i class="fa-solid fa-globe"></i> Website</a>
@@ -141,12 +141,12 @@ $ogUrl = 'https://mca.pccoepune.com/faculty.php';
                 </div>
                 <h3 class="faculty-name">Dr. Avinash A. Chormale</h3>
                 <div class="faculty-designation">Assistant Professor</div>
+                <div class="faculty-card-email text-muted text-break mb-2">avinash.chormale@pccoepune.org</div>
                 <div class="faculty-degree">Ph.D., M. Tech. [CSE], MCA</div>
                 <div class="faculty-tags">
                   <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>12+ Years</span>
                   <span class="faculty-tag">Data Science</span>
                 </div>
-                <div class="small text-muted mb-3">avinash.chormale@pccoepune.org</div>
                 <div class="faculty-actions">
                   <a class="faculty-btn primary" href="mailto:avinash.chormale@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
                   <div class="dropdown">
@@ -171,12 +171,12 @@ $ogUrl = 'https://mca.pccoepune.com/faculty.php';
                 </div>
                 <h3 class="faculty-name">Mr. Bali S. Khurana</h3>
                 <div class="faculty-designation">Assistant Professor</div>
+                <div class="faculty-card-email text-muted text-break mb-2">bali.khurana@pccoepune.org</div>
                 <div class="faculty-degree">MCA, Ph.D. pursuing</div>
                 <div class="faculty-tags">
                   <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>16+ Years</span>
                   <span class="faculty-tag">Data Mining</span>
                 </div>
-                <div class="small text-muted mb-3">bali.khurana@pccoepune.org</div>
                 <div class="faculty-actions">
                   <a class="faculty-btn primary" href="mailto:bali.khurana@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
                   <a class="faculty-btn outline" href="https://sites.google.com/pccoepune.org/baliskhurana/home" rel="noopener noreferrer" target="_blank"><i class="fa-solid fa-globe"></i> Website</a>
@@ -192,12 +192,12 @@ $ogUrl = 'https://mca.pccoepune.com/faculty.php';
                 </div>
                 <h3 class="faculty-name">Mr. Anand A. Jain</h3>
                 <div class="faculty-designation">Assistant Professor</div>
+                <div class="faculty-card-email text-muted text-break mb-2">anand.jain@pccoepune.org</div>
                 <div class="faculty-degree">MCA</div>
                 <div class="faculty-tags">
                   <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>15+ Years</span>
                   <span class="faculty-tag">Blockchain</span>
                 </div>
-                <div class="small text-muted mb-3">anand.jain@pccoepune.org</div>
                 <div class="faculty-actions">
                   <a class="faculty-btn primary" href="mailto:anand.jain@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
                   <a class="faculty-btn outline" href="https://anandkumarjain.netlify.app/" rel="noopener noreferrer" target="_blank"><i class="fa-solid fa-globe"></i> Website</a>
@@ -213,12 +213,12 @@ $ogUrl = 'https://mca.pccoepune.com/faculty.php';
                 </div>
                 <h3 class="faculty-name">Mrs. Suchita N. Borkar</h3>
                 <div class="faculty-designation">Assistant Professor</div>
+                <div class="faculty-card-email text-muted text-break mb-2">suchita.borkar@pccoepune.org</div>
                 <div class="faculty-degree">MCA, Ph.D. pursuing</div>
                 <div class="faculty-tags">
                   <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>14+ Years</span>
                   <span class="faculty-tag">Machine Learning</span>
                 </div>
-                <div class="small text-muted mb-3">suchita.borkar@pccoepune.org</div>
                 <div class="faculty-actions">
                   <a class="faculty-btn primary" href="mailto:suchita.borkar@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
                   <div class="dropdown">
@@ -242,12 +242,12 @@ $ogUrl = 'https://mca.pccoepune.com/faculty.php';
                 </div>
                 <h3 class="faculty-name">Mr. Prakash K. Ukhalkar</h3>
                 <div class="faculty-designation">Assistant Professor</div>
+                <div class="faculty-card-email text-muted text-break mb-2">prakash.ukhalkar@pccoepune.org</div>
                 <div class="faculty-degree">MCA, Ph.D. pursuing</div>
                 <div class="faculty-tags">
                   <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>11+ Years</span>
                   <span class="faculty-tag">Data Analytics</span>
                 </div>
-                <div class="small text-muted mb-3">prakash.ukhalkar@pccoepune.org</div>
                 <div class="faculty-actions">
                   <a class="faculty-btn primary" href="mailto:prakash.ukhalkar@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
                   <div class="dropdown">
@@ -271,12 +271,12 @@ $ogUrl = 'https://mca.pccoepune.com/faculty.php';
                 </div>
                 <h3 class="faculty-name">Mrs. Prachiti S. Ballal</h3>
                 <div class="faculty-designation">Lab assistant</div>
+                <div class="faculty-card-email text-muted text-break mb-2">ballal.prachiti79@gmail.com</div>
                 <div class="faculty-degree">PDCA</div>
                 <div class="faculty-tags">
                   <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>14+ Years</span>
                   <span class="faculty-tag">Admin &amp; Lab Support</span>
                 </div>
-                <div class="small text-muted mb-3">ballal.prachiti79@gmail.com</div>
                 <div class="faculty-actions">
                   <a class="faculty-btn primary" href="mailto:ballal.prachiti79@gmail.com"><i class="fa-solid fa-envelope"></i> Email</a>
                 </div>
@@ -291,12 +291,12 @@ $ogUrl = 'https://mca.pccoepune.com/faculty.php';
                 </div>
                 <h3 class="faculty-name">Mr. Sandesh Mahske</h3>
                 <div class="faculty-designation">Supporting Staff</div>
+                <div class="faculty-card-email text-muted text-break mb-2">sandesh.mhaske@gmail.com</div>
                 <div class="faculty-degree">S.S.C.</div>
                 <div class="faculty-tags">
                   <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>14+ Years</span>
                   <span class="faculty-tag">Administration</span>
                 </div>
-                <div class="small text-muted mb-3">sandesh.mhaske@gmail.com</div>
                 <div class="faculty-actions">
                   <a class="faculty-btn primary" href="mailto:sandesh.mhaske@gmail.com"><i class="fa-solid fa-envelope"></i> Email</a>
                 </div>
@@ -311,12 +311,12 @@ $ogUrl = 'https://mca.pccoepune.com/faculty.php';
                 </div>
                 <h3 class="faculty-name">Abhishek Gudhekar</h3>
                 <div class="faculty-designation">Jr.Clerk</div>
+                <div class="faculty-card-email text-muted text-break mb-2">abhishek.gudhekar@pccoepune.org</div>
                 <div class="faculty-degree">B-com</div>
                 <div class="faculty-tags">
                   <span class="faculty-tag"><i class="fa-solid fa-briefcase me-1"></i>2 Yrs Industrial Experience</span>
                   <span class="faculty-tag">Administration</span>
                 </div>
-                <div class="small text-muted mb-3">abhishek.gudhekar@pccoepune.org</div>
                 <div class="faculty-actions">
                   <a class="faculty-btn primary" href="mailto:abhishek.gudhekar@pccoepune.org"><i class="fa-solid fa-envelope"></i> Email</a>
                 </div>

@@ -43,7 +43,7 @@ $sidebarSection  = 'academics';
 <span class="pccoe-pill-tag mb-2">Overall Coordinator</span>
 <h3 class="faculty-name">Dr. A. S. Pawar</h3>
 <div class="faculty-designation">Assistant Professor</div>
-<div class="small text-muted text-break mb-3">aarti.pawar@pccoepune.org</div>
+<div class="faculty-card-email text-muted text-break mb-3">aarti.pawar@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:aarti.pawar@pccoepune.org"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email</a></div>
 </article>
 </div>
@@ -53,7 +53,7 @@ $sidebarSection  = 'academics';
 <span class="pccoe-pill-tag mb-2">SY Coordinator</span>
 <h3 class="faculty-name">Mrs. S. U. Deoghare</h3>
 <div class="faculty-designation">Assistant Professor</div>
-<div class="small text-muted text-break mb-3">seema.deoghare@pccoepune.org</div>
+<div class="faculty-card-email text-muted text-break mb-3">seema.deoghare@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:seema.deoghare@pccoepune.org"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email</a></div>
 </article>
 </div>
@@ -63,7 +63,7 @@ $sidebarSection  = 'academics';
 <span class="pccoe-pill-tag mb-2">TY Coordinator</span>
 <h3 class="faculty-name">Mrs. M. S. Bhandarkar</h3>
 <div class="faculty-designation">Assistant Professor</div>
-<div class="small text-muted text-break mb-3">mrunalini.bhandarkar@pccoepune.org</div>
+<div class="faculty-card-email text-muted text-break mb-3">mrunalini.bhandarkar@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:mrunalini.bhandarkar@pccoepune.org"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email</a></div>
 </article>
 </div>
@@ -73,7 +73,7 @@ $sidebarSection  = 'academics';
 <span class="pccoe-pill-tag mb-2">B.Tech Coordinator</span>
 <h3 class="faculty-name">Mrs. S. P. Kadam</h3>
 <div class="faculty-designation">Assistant Professor</div>
-<div class="small text-muted text-break mb-3">suvarna.gaikwad@pccoepune.org</div>
+<div class="faculty-card-email text-muted text-break mb-3">suvarna.gaikwad@pccoepune.org</div>
 <div class="faculty-actions"><a class="faculty-btn primary" href="mailto:suvarna.gaikwad@pccoepune.org"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email</a></div>
 </article>
 </div>
