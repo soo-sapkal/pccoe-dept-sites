@@ -43,9 +43,9 @@ $pageKeywords = 'Adyra ESG Technologies, PCCOE AI ML MoU, sustainability educati
           </div>
 
           <figure class="aiml-gallery-card mb-4">
-            <img src="assets/images/Industry%20Interaction/switch-company.webp"
+            <img src="assets/images/industry-interaction/shared/switch-company.webp"
               alt="Collaboration for Climate Action - Adyra ESG Technologies LLP"
-              data-lightbox-src="assets/images/Industry%20Interaction/switch-company.webp"
+              data-lightbox-src="assets/images/industry-interaction/shared/switch-company.webp"
               data-lightbox-caption="Academic-Industry Partnership with Adyra ESG Technologies LLP">
             <figcaption>Academic-Industry Partnership for Sustainable and Climate-Ready Education</figcaption>
           </figure>

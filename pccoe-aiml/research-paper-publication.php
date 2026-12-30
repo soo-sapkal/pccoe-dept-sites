@@ -43,10 +43,10 @@ $pageKeywords = 'research publications, AI ML research, faculty profiles, Scopus
           </div>
 
           <div class="aiml-gallery-card"
-            data-lightbox-src="assets/images/Research/Publications/research-publications.webp"
+            data-lightbox-src="assets/images/research/research-paper-publication/research-publications.webp"
             data-lightbox-caption="Department of CSE (AI &amp; ML) Research Publications Summary">
             <div class="p-3 bg-white text-center">
-              <img src="assets/images/Research/Publications/research-publications.webp"
+              <img src="assets/images/research/research-paper-publication/research-publications.webp"
                 alt="Research Publications Statistics" class="img-fluid rounded mx-auto">
             </div>
             <div class="aiml-gallery-caption d-flex justify-content-between align-items-center">

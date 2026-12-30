@@ -45,7 +45,7 @@ $pageKeywords = 'research opportunities, AI research, ML research, faculty profi
           <div class="hod-profile-layout">
             <article class="faculty-card coordinator-profile-card text-center">
               <div class="profile-photo-wrap mb-3">
-                <img class="profile-photo" src="assets/images/faculty/j-s-kulkarni.webp"
+                <img class="profile-photo" src="assets/images/shared/faculty/j-s-kulkarni.webp"
                   alt="Dr. J. S. Kulkarni - Research and Innovation Coordinator">
               </div>
               <h3 class="faculty-card-name">Dr. J. S. Kulkarni</h3>

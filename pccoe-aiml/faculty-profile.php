@@ -104,7 +104,7 @@ $pageKeywords = 'PCCOE faculty, AI & ML faculty, machine learning researchers, d
   </main>
 
 <?php include __DIR__ . '/partials/footer.php'; ?>
-  <script src="data/faculty-data.js"></script>
+  <script src="data/faculty-data.js?v=2"></script>
   <script>
     document.addEventListener('DOMContentLoaded', () => {
       const data = typeof pccoeAimlFacultyData !== 'undefined' ? pccoeAimlFacultyData : [];

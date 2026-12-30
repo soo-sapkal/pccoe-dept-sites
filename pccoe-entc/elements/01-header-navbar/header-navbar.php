@@ -146,7 +146,7 @@
           <!-- PCCOE Main Emblem -->
           <div class="brand-logo-left">
             <a href="../../index.php" class="logo-link" title="PCCOE Pune Computer Dept">
-              <img src="../../assets/images/pccoe-logo/pccoe-logo.webp" alt="PCCoE Logo"
+              <img src="../../assets/images/shared/branding/pccoe-logo-pccoe-logo.webp" alt="PCCoE Logo"
                 class="main-logo-img">
             </a>
           </div>
@@ -190,7 +190,7 @@
           <div class="brand-logo-right">
             <a href="http://pcet.org.in/" class="logo-link" title="PCET Trust Portal" target="_blank"
               rel="noopener noreferrer">
-              <img src="../../assets/images/pccoe-logo/pcet-trust-logo.webp"
+              <img src="../../assets/images/shared/branding/pcet-trust-logo.webp"
                 alt="PCET Trust Logo" class="trust-logo-img">
             </a>
           </div>

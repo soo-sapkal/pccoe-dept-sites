@@ -69,13 +69,13 @@ $pageKeywords = 'Dolphin Labs Pune, Applied AI Centre of Excellence, PCCOE AI ML
                 aria-label="Dolphin Labs Collaboration Photos">
                 <div class="carousel-inner">
                   <div class="carousel-item active ratio ratio-16x9">
-                    <img src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs1.webp" class="d-block w-100 h-100 object-fit-cover" alt="Dolphin Labs Collaboration 1" data-lightbox-src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs1.webp" data-lightbox-caption="Dolphin Labs Pvt Ltd Collaboration (1/3)">
+                    <img src="assets/images/industry-interaction/industry-associations/dolphinlabs/dolphinlabs1.webp" class="d-block w-100 h-100 object-fit-cover" alt="Dolphin Labs Collaboration 1" data-lightbox-src="assets/images/industry-interaction/industry-associations/dolphinlabs/dolphinlabs1.webp" data-lightbox-caption="Dolphin Labs Pvt Ltd Collaboration (1/3)">
                   </div>
                   <div class="carousel-item ratio ratio-16x9">
-                    <img src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs2.webp" class="d-block w-100 h-100 object-fit-cover" alt="Dolphin Labs Collaboration 2" data-lightbox-src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs2.webp" data-lightbox-caption="Dolphin Labs Pvt Ltd Collaboration (2/3)">
+                    <img src="assets/images/industry-interaction/industry-associations/dolphinlabs/dolphinlabs2.webp" class="d-block w-100 h-100 object-fit-cover" alt="Dolphin Labs Collaboration 2" data-lightbox-src="assets/images/industry-interaction/industry-associations/dolphinlabs/dolphinlabs2.webp" data-lightbox-caption="Dolphin Labs Pvt Ltd Collaboration (2/3)">
                   </div>
                   <div class="carousel-item ratio ratio-16x9">
-                    <img src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs3.webp" class="d-block w-100 h-100 object-fit-cover" alt="Dolphin Labs Collaboration 3" data-lightbox-src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs3.webp" data-lightbox-caption="Dolphin Labs Pvt Ltd Collaboration (3/3)">
+                    <img src="assets/images/industry-interaction/industry-associations/dolphinlabs/dolphinlabs3.webp" class="d-block w-100 h-100 object-fit-cover" alt="Dolphin Labs Collaboration 3" data-lightbox-src="assets/images/industry-interaction/industry-associations/dolphinlabs/dolphinlabs3.webp" data-lightbox-caption="Dolphin Labs Pvt Ltd Collaboration (3/3)">
                   </div>
                 </div>
                 <button class="carousel-control-prev" type="button" data-bs-target="#dolphinCarousel" data-bs-slide="prev">
@@ -108,9 +108,9 @@ $pageKeywords = 'Dolphin Labs Pune, Applied AI Centre of Excellence, PCCOE AI ML
               <?php for ($i = 1; $i <= 5; $i++): ?>
               <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-                <img src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs-mou1-<?= $i ?>.webp"
+                <img src="assets/images/industry-interaction/industry-associations/dolphinlabs/dolphinlabs-mou1-<?= $i ?>.webp"
                   alt="Robotics Industry Training Program photo <?= $i ?>"
-                  data-lightbox-src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs-mou1-<?= $i ?>.webp"
+                  data-lightbox-src="assets/images/industry-interaction/industry-associations/dolphinlabs/dolphinlabs-mou1-<?= $i ?>.webp"
                   data-lightbox-caption="One-Week Robotics Industry Training (Aug 2025) - Photo <?= $i ?>">
               </figure>
             </div>
@@ -130,9 +130,9 @@ $pageKeywords = 'Dolphin Labs Pune, Applied AI Centre of Excellence, PCCOE AI ML
               <?php for ($i = 1; $i <= 5; $i++): ?>
               <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-                <img src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs-mou2-<?= $i ?>.webp"
+                <img src="assets/images/industry-interaction/industry-associations/dolphinlabs/dolphinlabs-mou2-<?= $i ?>.webp"
                   alt="Robotics Faculty Development Program photo <?= $i ?>"
-                  data-lightbox-src="assets/images/Industry%20Interaction/dolphinlabs/dolphinlabs-mou2-<?= $i ?>.webp"
+                  data-lightbox-src="assets/images/industry-interaction/industry-associations/dolphinlabs/dolphinlabs-mou2-<?= $i ?>.webp"
                   data-lightbox-caption="One-Week Robotics FDP (Feb 2026) - Photo <?= $i ?>">
               </figure>
             </div>

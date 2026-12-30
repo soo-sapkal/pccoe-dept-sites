@@ -27,7 +27,7 @@ body {
 .main {
     margin: auto;
     padding: 20px;
-    background: linear-gradient(to top, rgba(0, 0, 0, 0.7) 50%, rgba(0, 0, 0, 0.7) 50%), url("../images/ai-ml-pioneer-summit/ai-ml-pioneer-summit-2024-background.webp") center/cover no-repeat;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.7) 50%, rgba(0, 0, 0, 0.7) 50%), url("../images/student-corner/ai-ml-pioneer-summit/ai-ml-pioneer-summit-2024-background.webp") center/cover no-repeat;
     background-attachment: fixed; /* Ensures the background stays in place while scrolling */
     justify-content: center;
     align-items: center;

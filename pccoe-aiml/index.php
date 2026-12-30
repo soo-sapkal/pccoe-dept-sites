@@ -4,7 +4,7 @@ $pageDescription = 'Study AI & ML Engineering at PCCOE Pune. NBA accredited B.Te
 $pageKeywords = 'artificial intelligence, machine learning, B.Tech AI ML, PCCOE Pune, NBA accredited, NAAC A grade, NVIDIA partnership, Quantiphi collaboration, placement cell, faculty profiles';
 $pageAuthor = 'Pimpri Chinchwad College of Engineering - Department of Computer Science & Engineering (AI & ML)';
 $ogUrl = 'https://aiml.pccoepune.com/';
-$ogImage = 'assets/images/Student%20Achievements/team-matru-seva-koita-health-a-thon-2026.webp';
+$ogImage = 'assets/images/shared/multiple-pages/team-matru-seva-koita-health-a-thon-2026.webp';
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -22,63 +22,63 @@ $ogImage = 'assets/images/Student%20Achievements/team-matru-seva-koita-health-a-
       <div class="hero-slider">
 
         <div class="slide-item active" data-caption="Team MatruSeva Wins 1st Runner-Up at IIT Bombay Koita Health-a-thon 2026">
-          <img src="assets/images/Student%20Achievements/team-matru-seva-koita-health-a-thon-2026.webp"
+          <img src="assets/images/shared/multiple-pages/team-matru-seva-koita-health-a-thon-2026.webp"
             alt="Health-a-thon 2026" class="broad-slide-img">
         </div>
         <div class="slide-item" data-caption="Google Student Ambassador Achievement">
-          <img src="assets/images/slider/google-student-ambassador-achievement.webp"
+          <img src="assets/images/home/google-student-ambassador-achievement.webp"
             alt="Congratulations" class="broad-slide-img">
         </div>
         <div class="slide-item" data-caption="NHCX Hackathon 2026">
-          <img src="assets/images/slider/nhcx-hackathon-2026.webp"
+          <img src="assets/images/home/nhcx-hackathon-2026.webp"
             alt="NHCX Hackathon 2026" class="broad-slide-img">
         </div>
         <div class="slide-item" data-caption="Final Year B.Tech Batch 2024-25">
-          <img src="assets/images/slider/final-year-btech-batch-2024-25.webp"
+          <img src="assets/images/home/final-year-btech-batch-2024-25.webp"
             alt="Final Year B.Tech Batch 2024-25" class="broad-slide-img">
         </div>
         <div class="slide-item" data-caption="Program Overview">
-          <img src="assets/images/slider/aiml-program-overview.webp"
+          <img src="assets/images/home/aiml-program-overview.webp"
             alt="Program Overview" class="broad-slide-img">
         </div>
         <div class="slide-item" data-caption="PCCOE AiMSA, GFG Student Chapter and SDW Cells Student Co-ordinators (2024-25)">
-          <img src="assets/images/AIMSA-24/aimsa-gfg-sdw-student-coordinators-2024-25.webp"
+          <img src="assets/images/home/aimsa-gfg-sdw-student-coordinators-2024-25.webp"
             alt="PCCOE AiMSA, GFG Student Chapter and SDW Cells Student Co-ordinators (2024-25)" class="broad-slide-img">
         </div>
         <div class="slide-item" data-caption="PCCOE AiMSA's flagship event ARTIMAS">
-          <img src="assets/images/slider/aimsa-artimas-highlights.webp"
+          <img src="assets/images/home/aimsa-artimas-highlights.webp"
             alt="PCCOE AiMSA's flagship event ARTIMAS" class="broad-slide-img">
         </div>
         <div class="slide-item" data-caption="GeeksForGeeks Student Chapter Induction">
-          <img src="assets/images/slider/geeksforgeeks-student-chapter-induction.webp"
+          <img src="assets/images/home/geeksforgeeks-student-chapter-induction.webp"
             alt="GeeksForGeeks Student Chapter Induction" class="broad-slide-img">
         </div>
         <div class="slide-item" data-caption="Quantiphi Mentored AI-ML Skill Enhancement">
-          <img src="assets/images/quantiphi-mentored-ai-ml-training.webp"
+          <img src="assets/images/home/quantiphi-mentored-ai-ml-training.webp"
             alt="Quantiphi Mentored AI-ML Skill Enhancement" class="broad-slide-img">
         </div>
         <div class="slide-item" data-caption="Quantiphi Mentored AI-ML Skill Enhancement">
-          <img src="assets/images/quantiphi-skill-enhancement.webp"
+          <img src="assets/images/home/quantiphi-skill-enhancement.webp"
             alt="Quantiphi Mentored AI-ML Skill Enhancement" class="broad-slide-img">
         </div>
         <div class="slide-item" data-caption="PCCOE Campus">
-          <img src="assets/images/slider/pccoe-campus.webp"
+          <img src="assets/images/home/pccoe-campus.webp"
             alt="PCCOE Campus" class="broad-slide-img">
         </div>
         <div class="slide-item" data-caption="ARTIMAS 2023">
-          <img src="assets/images/slider/artimas-2023.webp"
+          <img src="assets/images/home/artimas-2023.webp"
             alt="ARTIMAS 2023" class="broad-slide-img">
         </div>
         <div class="slide-item" data-caption="NVIDIA AI/DL Embedded Lab">
-          <img src="assets/images/slider/nvidia-embedded-ai-lab.webp"
+          <img src="assets/images/home/nvidia-embedded-ai-lab.webp"
             alt="NVIDIA AI/DL Embedded Lab" class="broad-slide-img">
         </div>
         <div class="slide-item" data-caption="AiMSA Student Association">
-          <img src="assets/images/slider/aimsa-student-association.webp"
+          <img src="assets/images/home/aimsa-student-association.webp"
             alt="AiMSA" class="broad-slide-img">
         </div>
         <div class="slide-item" data-caption="BOS Members">
-          <img src="assets/images/slider/board-of-studies-members.webp"
+          <img src="assets/images/home/board-of-studies-members.webp"
             alt="BOS Members" class="broad-slide-img">
         </div>
 
@@ -149,7 +149,7 @@ $ogImage = 'assets/images/Student%20Achievements/team-matru-seva-koita-health-a-
 
               <div class="glance-card">
                 <div class="glance-media-box">
-                  <img src="assets/images/logo/pccoe-aiml-department-logo.webp"
+                  <img src="assets/images/home/pccoe-aiml-department-logo.webp"
                     alt="Department of Computer Science &amp; Engineering (AI &amp; ML)" class="glance-img contain-mode">
                 </div>
                 <div class="glance-content">
@@ -162,7 +162,7 @@ $ogImage = 'assets/images/Student%20Achievements/team-matru-seva-koita-health-a-
 
               <div class="glance-card">
                 <div class="glance-media-box hod-glance-box">
-                  <img src="assets/images/faculty/anuradha-thakare-homepage.webp"
+                  <img src="assets/images/home/anuradha-thakare-homepage.webp"
                     alt="From HOD Desk - Dr. Anuradha Thakare" class="glance-img hod-portrait-mode" width="943" height="853">
                 </div>
                 <div class="glance-content">

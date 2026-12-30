@@ -45,7 +45,7 @@ $pageKeywords = 'Academic Calendar PCCOE, CSE AI ML academic calendar, 2025-26 c
           <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1">
             <div class="col">
               <a class="pdf-card h-100" target="_blank" rel="noopener noreferrer"
-              href="assets/docs/Academic%20calendar/Academic_Calendar_2025-26.pdf">
+              href="assets/pdf/academics/academic-calendar/Academic_Calendar_2025-26.pdf">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -58,7 +58,7 @@ $pageKeywords = 'Academic Calendar PCCOE, CSE AI ML academic calendar, 2025-26 c
 
             <div class="col">
               <a class="pdf-card h-100" target="_blank" rel="noopener noreferrer"
-              href="assets/docs/Academic%20calendar/Academic%20Calendar%20for%20SY%2CTY%2CFinal%20Year%20B.tech%2Cand%20SY%2CTY%2CB.Voc%20Programs%20%28Academic%20Year%202024-25%29%20Semester%20-I.pdf">
+              href="assets/pdf/academics/academic-calendar/Academic%20Calendar%20for%20SY%2CTY%2CFinal%20Year%20B.tech%2Cand%20SY%2CTY%2CB.Voc%20Programs%20%28Academic%20Year%202024-25%29%20Semester%20-I.pdf">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -71,7 +71,7 @@ $pageKeywords = 'Academic Calendar PCCOE, CSE AI ML academic calendar, 2025-26 c
 
             <div class="col">
               <a class="pdf-card h-100" target="_blank" rel="noopener noreferrer"
-              href="assets/docs/Academic%20calendar/Academic-Calendar-2023-24.pdf">
+              href="assets/pdf/academics/academic-calendar/Academic-Calendar-2023-24.pdf">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -84,7 +84,7 @@ $pageKeywords = 'Academic Calendar PCCOE, CSE AI ML academic calendar, 2025-26 c
 
             <div class="col">
               <a class="pdf-card h-100" target="_blank" rel="noopener noreferrer"
-              href="assets/docs/Academic%20calendar/Event%20calender%20of%20the%20department%202023-24.pdf">
+              href="assets/pdf/academics/academic-calendar/Event%20calender%20of%20the%20department%202023-24.pdf">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -97,7 +97,7 @@ $pageKeywords = 'Academic Calendar PCCOE, CSE AI ML academic calendar, 2025-26 c
           </div>
 
           <!-- Preserved commented-out duplicate Event Calendar card from source academic_calendar:
-          Event calendar for the Department 2023-24 -> https://aiml.pccoepune.com/assets/docs/Academic%20calendar/Event%20calender%20of%20the%20department%202023-24.pdf
+          Event calendar for the Department 2023-24 -> https://aiml.pccoepune.com/assets/pdf/academics/academic-calendar/Event%20calender%20of%20the%20department%202023-24.pdf
           -->
         </section>
       </article>

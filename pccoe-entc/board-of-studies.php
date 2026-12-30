@@ -257,7 +257,7 @@ $sidebarSection = 'about';
               </div>
               <div class="row row-cols-1 g-3 mt-1">
                 <div class="col">
-                  <a class="pdf-card h-100" href="assets/images/pdf/E%26TC_SYB.Tech_2nd_BoS_MoM.pdf" rel="noopener"
+                  <a class="pdf-card h-100" href="assets/pdf/about-us/board-of-studies/E%26TC_SYB.Tech_2nd_BoS_MoM.pdf" rel="noopener"
                     target="_blank">
                     <div class="pdf-card-left">
                       <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div>
@@ -268,7 +268,7 @@ $sidebarSection = 'about';
                   </a>
                 </div>
                 <div class="col">
-                  <a class="pdf-card h-100" href="assets/images/pdf/E%26TC_BoS_meeting_MoM-1-5.pdf" rel="noopener"
+                  <a class="pdf-card h-100" href="assets/pdf/about-us/board-of-studies/E%26TC_BoS_meeting_MoM-1-5.pdf" rel="noopener"
                     target="_blank">
                     <div class="pdf-card-left">
                       <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div>

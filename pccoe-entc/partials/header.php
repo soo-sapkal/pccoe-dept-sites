@@ -71,7 +71,7 @@ $activePage = $currentPage ?? current_page();
       <!-- PCCOE Main Emblem -->
       <div class="brand-logo-left">
         <a href="index.php" class="logo-link" title="PCCOE Pune E&amp;TC Department">
-          <img src="assets/images/pccoe-logo/pccoe-logo.webp" alt="PCCoE Logo" class="main-logo-img" width="300" height="300">
+          <img src="assets/images/shared/branding/pccoe-logo-pccoe-logo.webp" alt="PCCoE Logo" class="main-logo-img" width="300" height="300">
         </a>
       </div>
 
@@ -112,7 +112,7 @@ $activePage = $currentPage ?? current_page();
       <div class="brand-logo-right">
         <a href="https://pcet.org.in/" class="logo-link" title="PCET Trust Portal" target="_blank"
           rel="noopener noreferrer">
-          <img src="assets/images/pccoe-logo/pcet-trust-logo.webp" alt="PCET Trust Logo" class="trust-logo-img" width="300" height="300">
+          <img src="assets/images/shared/branding/pcet-trust-logo.webp" alt="PCET Trust Logo" class="trust-logo-img" width="300" height="300">
         </a>
       </div>
 

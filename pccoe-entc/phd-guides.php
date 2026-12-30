@@ -43,7 +43,7 @@ $sidebarSection  = 'phd';
 <tbody>
 <tr>
 <td><div class="text-center">01</div></td>
-<td><img alt="" class="rounded border" src="assets/images/teachers/chopade.webp" width="64"/></td>
+<td><img alt="" class="rounded border" src="assets/images/shared/faculty/chopade.webp" width="64"/></td>
 <td>
 <strong>Dr. N. B. Chopade</strong><br/>
 Professor, Dean Academics<br/>
@@ -61,7 +61,7 @@ Exp. 27+ Yrs.<br/>
 </tr>
 <tr>
 <td><div class="text-center">02</div></td>
-<td><img alt="" class="rounded border" src="assets/images/teachers/s-u-bhandari.webp" width="64"/></td>
+<td><img alt="" class="rounded border" src="assets/images/shared/faculty/s-u-bhandari.webp" width="64"/></td>
 <td>
 <strong>Dr. S. U. Bhandari</strong><br/>
 Dean FDW &amp; Professor<br/>
@@ -79,7 +79,7 @@ Exp. 22+ Years<br/>
 </tr>
 <tr>
 <td><div class="text-center">03</div></td>
-<td><img alt="" class="rounded border" src="assets/images/teachers/harpale.webp" width="64"/></td>
+<td><img alt="" class="rounded border" src="assets/images/shared/faculty/harpale.webp" width="64"/></td>
 <td>
 <strong>Dr. V. K. Harpale</strong><br/>
 Dean QA &amp; Associate Professor<br/>
@@ -97,7 +97,7 @@ Exp. 21+ Years<br/>
 </tr>
 <tr>
 <td><div class="text-center">04</div></td>
-<td><img alt="" class="rounded border" src="assets/images/teachers/p-k-rajani.webp" width="64"/></td>
+<td><img alt="" class="rounded border" src="assets/images/shared/faculty/p-k-rajani.webp" width="64"/></td>
 <td>
 <strong>Dr. P. K. Rajani</strong><br/>
 Dean IEN &amp; Associate Professor<br/>
@@ -115,7 +115,7 @@ Exp. 21+ Years<br/>
 </tr>
 <tr>
 <td><div class="text-center">05</div></td>
-<td><img alt="" class="rounded border" src="assets/images/teachers/bendre.webp" width="64"/></td>
+<td><img alt="" class="rounded border" src="assets/images/shared/faculty/bendre.webp" width="64"/></td>
 <td>
 <strong>Dr. Varsha S Bendre</strong><br/>
 Associate Dean Academics &amp; Associate Professor<br/>
@@ -133,7 +133,7 @@ Exp. 20+ Years<br/>
 </tr>
 <tr>
 <td><div class="text-center">06</div></td>
-<td><img alt="" class="rounded border" src="assets/images/teachers/dysakhare.webp" width="64"/></td>
+<td><img alt="" class="rounded border" src="assets/images/academics/phd/guides/dysakhare.webp" width="64"/></td>
 <td>
 <strong>Dr. Dipti Y. Sakhare</strong><br/>
 Professor and HOD (E&amp;TC)<br/>
@@ -151,7 +151,7 @@ Exp. 21+ Years<br/>
 </tr>
 <tr>
 <td><div class="text-center">07</div></td>
-<td><img alt="" class="rounded border" src="assets/images/teachers/jskulkarni.webp" width="64"/></td>
+<td><img alt="" class="rounded border" src="assets/images/academics/phd/guides/jskulkarni.webp" width="64"/></td>
 <td>
 <strong>Dr. Jyoti Kulkarni</strong><br/>
 Associate Dean SDW &amp; Associate Professor<br/>
@@ -169,7 +169,7 @@ Exp. 21+ Years<br/>
 </tr>
 <tr>
 <td><div class="text-center">08</div></td>
-<td><img alt="" class="rounded border" src="assets/images/teachers/shirode.webp" width="64"/></td>
+<td><img alt="" class="rounded border" src="assets/images/academics/phd/guides/shirode.webp" width="64"/></td>
 <td>
 <strong>Dr. U. R. Shirode</strong><br/>
 Associate Dean R &amp; D &amp; Assistant Professor<br/>

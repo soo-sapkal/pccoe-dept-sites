@@ -15,7 +15,7 @@ $mtechFaculty = [
         'interest' => 'Signal Processing & Communication',
         'email' => 'nilkanth.chopade@pccoepune.org',
         'phone' => '9423722805',
-        'img' => 'assets/images/teachers/chopade.webp',
+        'img' => 'assets/images/shared/faculty/chopade.webp',
         'links' => [
             'Personal Website' => 'https://nilkanthchopade.wixsite.com/portfolio',
             'Google Scholar'   => 'https://scholar.google.co.in/citations?user=E-bWVrUAAAAJ&hl=en',
@@ -31,7 +31,7 @@ $mtechFaculty = [
         'experience' => '22+ Years',
         'interest' => 'VLSI & Reconfigure Computing',
         'email' => 'sheetal.bhandari@pccoepune.org',
-        'img' => 'assets/images/teachers/subhandari.webp',
+        'img' => 'assets/images/academics/mtech/staff/subhandari.webp',
         'links' => [
             'Personal Website' => 'https://sheetalbhandari.weebly.com/',
             'Google Scholar'   => 'https://scholar.google.co.in/citations?user=vLU9b80AAAAJ&hl=en',
@@ -47,7 +47,7 @@ $mtechFaculty = [
         'experience' => '27+ Years',
         'interest' => 'Signal Processing',
         'email' => 'mtkolte@yahoo.com',
-        'img' => 'assets/images/hod-sq.webp',
+        'img' => 'assets/images/academics/mtech/staff/hod-sq.webp',
         'links' => [
             'Personal Website' => 'https://mtkolte.wixsite.com/website',
             'Google Scholar'   => 'https://scholar.google.com/citations?user=NjnYY2oAAAAJ&hl=en',
@@ -63,7 +63,7 @@ $mtechFaculty = [
         'experience' => '21+ Years',
         'interest' => 'VLSI & Embedded Systems, Biomedical Engg',
         'email' => 'varsha.harpale@pccoepune.org',
-        'img' => 'assets/images/teachers/harpale.webp',
+        'img' => 'assets/images/shared/faculty/harpale.webp',
         'links' => [
             'Personal Website' => 'https://varshaharpale.weebly.com/',
             'Google Scholar'   => 'https://scholar.google.co.in/citations?user=So_XI2AAAAAJ&hl=en',
@@ -79,7 +79,7 @@ $mtechFaculty = [
         'experience' => '19+ Years',
         'interest' => 'Signal processing, Microelectronics, Low Power VLSI Design',
         'email' => 'varsha.bendre@pccoepune.org',
-        'img' => 'assets/images/teachers/bendre.webp',
+        'img' => 'assets/images/shared/faculty/bendre.webp',
         'links' => [
             'Personal Website' => 'https://varshaa-bendre.github.io/',
             'Google Scholar'   => 'https://scholar.google.co.in/citations?user=cXjs6CYAAAAJ&hl=en',
@@ -95,7 +95,7 @@ $mtechFaculty = [
         'experience' => '12+ Years',
         'interest' => 'Digital System Design, VLSI Design',
         'email' => 'dipti.khurge@pccoepune.org',
-        'img' => 'assets/images/teachers/khurge.webp',
+        'img' => 'assets/images/academics/mtech/staff/khurge.webp',
         'links' => [
             'Personal Website' => 'https://diptikhurge.wixsite.com/drdsk',
             'Google Scholar'   => 'https://scholar.google.co.in/citations?user=fD8UbDUAAAAJ&hl=en',
@@ -111,7 +111,7 @@ $mtechFaculty = [
         'experience' => '15+ Years',
         'interest' => 'VLSI',
         'email' => 'anjali.shrivastav@pccoepune.org',
-        'img' => 'assets/images/teachers/shriwastav.webp',
+        'img' => 'assets/images/shared/faculty/shriwastav.webp',
         'links' => [
             'Personal Website' => 'https://sites.google.com/view/anjalishrivastav',
             'Google Scholar'   => 'https://scholar.google.co.in/citations?user=lyJWX2IAAAAJ&hl=en',
@@ -124,7 +124,7 @@ $mtechFaculty = [
         'experience' => '15+ Years',
         'interest' => 'AI, VLSI, Data Science, BMS',
         'email' => 'satyashil.nagrale@pccoepune.org',
-        'img' => 'assets/images/teachers/nagarale.webp',
+        'img' => 'assets/images/academics/mtech/staff/nagarale.webp',
         'links' => [
             'Personal Website' => 'https://satyashilnagrale.wixsite.com/website',
             'Google Scholar'   => 'https://scholar.google.com/citations?hl=en&user=MY3wWqsAAAAJ',
@@ -139,7 +139,7 @@ $mtechFaculty = [
         'experience' => '12+ Years',
         'interest' => 'Automotive Electronics, Embedded Systems, AI, Computer Vision',
         'email' => 'manish.narkhede@pccoepune.org',
-        'img' => 'assets/images/teachers/narkhede.webp',
+        'img' => 'assets/images/academics/mtech/staff/narkhede.webp',
         'links' => [
             'Personal Website' => 'https://sites.google.com/view/mmnarkhede',
             'Google Scholar'   => 'https://scholar.google.com/citations?user=GCvQuPIAAAAJ',
@@ -155,7 +155,7 @@ $mtechFaculty = [
         'experience' => '10+ Years',
         'interest' => 'Digital Electronics, VLSI',
         'email' => 'rashmi.patil@pccoepune.org',
-        'img' => 'assets/images/teachers/Rashmi_Patil.webp',
+        'img' => 'assets/images/academics/mtech/staff/Rashmi_Patil.webp',
         'links' => [
             'Personal Website' => 'https://sites.google.com/view/rashmivpatil/home',
             'Google Scholar'   => 'https://scholar.google.co.in/citations?hl=en&user=jfsNwD0AAAAJ',
@@ -169,7 +169,7 @@ $mtechFaculty = [
         'experience' => '8+ Years',
         'interest' => 'VLSI and Embedded System',
         'email' => 'ajay.gadhe@gmail.com',
-        'img' => 'assets/images/teachers/gadhe.webp',
+        'img' => 'assets/images/academics/mtech/staff/gadhe.webp',
         'links' => [
             'Personal Website' => 'https://sites.google.com/view/ajjaysg/',
             'Google Scholar'   => 'https://scholar.google.com/citations?user=ASTDpbwAAAAJ&hl=en',
@@ -232,7 +232,7 @@ $mtechFaculty = [
   <div class="col-md-6 col-xl-4">
     <article class="faculty-card h-100">
       <div class="faculty-avatar-wrap">
-        <img alt="Mrs. N. P. Sonar" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/adminfaculty/sonar.webp"/>
+        <img alt="Mrs. N. P. Sonar" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/academics/mtech/staff/sonar.webp"/>
       </div>
       <h3 class="faculty-name">Mrs. N. P. Sonar</h3>
       <div class="faculty-designation">Lab Assistant</div>

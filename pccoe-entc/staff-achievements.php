@@ -61,13 +61,13 @@ product of "<strong>Automatic Sanitary Napkin Vending Machine</strong>”
 </div>
 <div class="row g-3 mt-3">
 <div class="col-md-6">
-<div class="gallery-card" data-lightbox-caption="Contactless Hand Sanitizer Dispenser — Mr. Ujwal Shirode &amp; Mr. Ajay Gadhe" data-lightbox-src="assets/images/achievements/faculty-appreciation-shirode-gaadhe.webp">
-<img alt="Faculty Appreciation — Mr. Ujwal Shirode and Mr. Ajay Gadhe" class="gallery-thumb object-fit-contain bg-light" decoding="async" loading="lazy" src="assets/images/achievements/faculty-appreciation-shirode-gaadhe.webp"/>
+<div class="gallery-card" data-lightbox-caption="Contactless Hand Sanitizer Dispenser — Mr. Ujwal Shirode &amp; Mr. Ajay Gadhe" data-lightbox-src="assets/images/people/staff-achievements/faculty-appreciation-shirode-gaadhe.webp">
+<img alt="Faculty Appreciation — Mr. Ujwal Shirode and Mr. Ajay Gadhe" class="gallery-thumb object-fit-contain bg-light" decoding="async" loading="lazy" src="assets/images/people/staff-achievements/faculty-appreciation-shirode-gaadhe.webp"/>
 </div>
 </div>
 <div class="col-md-6">
-<div class="gallery-card" data-lightbox-caption="SIM ElectroConnect — Mrs. S. I. Shirke" data-lightbox-src="assets/images/achievements/faculty-appreciation-sonal-shirke.webp">
-<img alt="Faculty Appreciation — Mrs. S. I. Shirke" class="gallery-thumb object-fit-contain bg-light" decoding="async" loading="lazy" src="assets/images/achievements/faculty-appreciation-sonal-shirke.webp"/>
+<div class="gallery-card" data-lightbox-caption="SIM ElectroConnect — Mrs. S. I. Shirke" data-lightbox-src="assets/images/people/staff-achievements/faculty-appreciation-sonal-shirke.webp">
+<img alt="Faculty Appreciation — Mrs. S. I. Shirke" class="gallery-thumb object-fit-contain bg-light" decoding="async" loading="lazy" src="assets/images/people/staff-achievements/faculty-appreciation-sonal-shirke.webp"/>
 </div>
 </div>
 </div>
@@ -86,8 +86,8 @@ product of "<strong>Automatic Sanitary Napkin Vending Machine</strong>”
 </div>
 <div class="row g-3 mt-3">
 <div class="col-md-6">
-<div class="gallery-card" data-lightbox-caption="Dr. Sheetal U. Bhandari — Special Recognition" data-lightbox-src="assets/images/achievements/faculty-appreciation-s-u-bhandari.webp">
-<img alt="Dr. Sheetal U. Bhandari Special Recognition" class="gallery-thumb object-fit-contain bg-light" decoding="async" loading="lazy" src="assets/images/achievements/faculty-appreciation-s-u-bhandari.webp"/>
+<div class="gallery-card" data-lightbox-caption="Dr. Sheetal U. Bhandari — Special Recognition" data-lightbox-src="assets/images/people/staff-achievements/faculty-appreciation-s-u-bhandari.webp">
+<img alt="Dr. Sheetal U. Bhandari Special Recognition" class="gallery-thumb object-fit-contain bg-light" decoding="async" loading="lazy" src="assets/images/people/staff-achievements/faculty-appreciation-s-u-bhandari.webp"/>
 </div>
 </div>
 </div>
@@ -111,13 +111,13 @@ product of "<strong>Automatic Sanitary Napkin Vending Machine</strong>”
 </div>
 <div class="row g-3 mt-3">
 <div class="col-md-6">
-<div class="gallery-card" data-lightbox-caption="Dr. V. K. Harpale — Ph.D. Awarded" data-lightbox-src="assets/images/achievements/faculty-appreciation-varsha-harpale.webp">
-<img alt="Dr. V. K. Harpale Ph.D. Awarded" class="gallery-thumb object-fit-contain bg-light" decoding="async" loading="lazy" src="assets/images/achievements/faculty-appreciation-varsha-harpale.webp"/>
+<div class="gallery-card" data-lightbox-caption="Dr. V. K. Harpale — Ph.D. Awarded" data-lightbox-src="assets/images/people/staff-achievements/faculty-appreciation-varsha-harpale.webp">
+<img alt="Dr. V. K. Harpale Ph.D. Awarded" class="gallery-thumb object-fit-contain bg-light" decoding="async" loading="lazy" src="assets/images/people/staff-achievements/faculty-appreciation-varsha-harpale.webp"/>
 </div>
 </div>
 <div class="col-md-6">
-<div class="gallery-card" data-lightbox-caption="Dr. V. S. Bendre — Ph.D. Awarded" data-lightbox-src="assets/images/achievements/faculty-appreciation-varsha-bendre.webp">
-<img alt="Dr. V. S. Bendre Ph.D. Awarded" class="gallery-thumb object-fit-contain bg-light" decoding="async" loading="lazy" src="assets/images/achievements/faculty-appreciation-varsha-bendre.webp"/>
+<div class="gallery-card" data-lightbox-caption="Dr. V. S. Bendre — Ph.D. Awarded" data-lightbox-src="assets/images/people/staff-achievements/faculty-appreciation-varsha-bendre.webp">
+<img alt="Dr. V. S. Bendre Ph.D. Awarded" class="gallery-thumb object-fit-contain bg-light" decoding="async" loading="lazy" src="assets/images/people/staff-achievements/faculty-appreciation-varsha-bendre.webp"/>
 </div>
 </div>
 </div>
@@ -244,13 +244,13 @@ Impaired</td>
 </div>
 <div class="row g-3 mt-3">
 <div class="col-md-6">
-<div class="gallery-card" data-lightbox-caption="Dr. K. S. Kinage — Book Published" data-lightbox-src="assets/images/achievements/faculty-appreciation-kishor-kinage.webp">
-<img alt="Dr. K. S. Kinage Book Published" class="gallery-thumb object-fit-contain bg-light" decoding="async" loading="lazy" src="assets/images/achievements/faculty-appreciation-kishor-kinage.webp"/>
+<div class="gallery-card" data-lightbox-caption="Dr. K. S. Kinage — Book Published" data-lightbox-src="assets/images/people/staff-achievements/faculty-appreciation-kishor-kinage.webp">
+<img alt="Dr. K. S. Kinage Book Published" class="gallery-thumb object-fit-contain bg-light" decoding="async" loading="lazy" src="assets/images/people/staff-achievements/faculty-appreciation-kishor-kinage.webp"/>
 </div>
 </div>
 <div class="col-md-6">
-<div class="gallery-card" data-lightbox-caption="Dr. Varsha K. Harpale — Book Published" data-lightbox-src="assets/images/achievements/faculty-appreciation-varsha-harpale-collage.webp">
-<img alt="Dr. Varsha K. Harpale Book Published" class="gallery-thumb object-fit-contain bg-light" decoding="async" loading="lazy" src="assets/images/achievements/faculty-appreciation-varsha-harpale-collage.webp"/>
+<div class="gallery-card" data-lightbox-caption="Dr. Varsha K. Harpale — Book Published" data-lightbox-src="assets/images/people/staff-achievements/faculty-appreciation-varsha-harpale-collage.webp">
+<img alt="Dr. Varsha K. Harpale Book Published" class="gallery-thumb object-fit-contain bg-light" decoding="async" loading="lazy" src="assets/images/people/staff-achievements/faculty-appreciation-varsha-harpale-collage.webp"/>
 </div>
 </div>
 </div>

@@ -159,17 +159,17 @@ $pageKeywords = 'Industry Co-Teaching, Quantiphi Analytics, Cognizant Credit Pro
             </h2>
           </div>
           <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
-            <div class="aiml-gallery-card" data-lightbox-src="assets/images/Industry%20Interaction/Quantiphi/quantiphi-co-teaching-students.webp"
+            <div class="aiml-gallery-card" data-lightbox-src="assets/images/academics/co-teaching-programs-with-industry/quantiphi-co-teaching-students.webp"
               data-lightbox-caption="Co-Teaching Program Event Photo 1">
               <div class="aiml-gallery-thumb">
-                <img src="assets/images/Industry%20Interaction/Quantiphi/quantiphi-co-teaching-students.webp" alt="Co-Teaching Program Event Photo 1" loading="lazy">
+                <img src="assets/images/academics/co-teaching-programs-with-industry/quantiphi-co-teaching-students.webp" alt="Co-Teaching Program Event Photo 1" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
             </div>
-            <div class="aiml-gallery-card" data-lightbox-src="assets/images/Industry%20Interaction/Quantiphi/quantiphi-co-teaching-talk.webp"
+            <div class="aiml-gallery-card" data-lightbox-src="assets/images/academics/co-teaching-programs-with-industry/quantiphi-co-teaching-talk.webp"
               data-lightbox-caption="Co-Teaching Program Event Photo 2">
               <div class="aiml-gallery-thumb">
-                <img src="assets/images/Industry%20Interaction/Quantiphi/quantiphi-co-teaching-talk.webp" alt="Co-Teaching Program Event Photo 2" loading="lazy">
+                <img src="assets/images/academics/co-teaching-programs-with-industry/quantiphi-co-teaching-talk.webp" alt="Co-Teaching Program Event Photo 2" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
             </div>

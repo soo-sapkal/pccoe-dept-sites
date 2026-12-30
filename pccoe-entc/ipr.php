@@ -29,7 +29,7 @@ $sidebarSection  = 'portal';
 <div class="row g-4 align-items-start">
 <div class="col-lg-4">
 <article class="faculty-card">
-<div class="faculty-avatar-wrap"><img alt="Dr. Ujwal Shirode" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/ujwal-shirode-ipr.webp"/></div>
+<div class="faculty-avatar-wrap"><img alt="Dr. Ujwal Shirode" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/ipr/ujwal-shirode-ipr.webp"/></div>
 <span class="badge bg-warning text-dark fw-bold mb-2">IPR Cell In-Charge</span>
 <h4 class="faculty-name">Dr. Ujwal Shirode</h4>
 <div class="faculty-designation">Assistant Professor, PCCOE</div>

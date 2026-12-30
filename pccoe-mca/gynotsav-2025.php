@@ -53,7 +53,7 @@ $ogUrl = 'https://mca.pccoepune.com/gynotsav-2025.php';
             <li class="mb-2">Potential projects are shortlisted for Copyright filing</li>
             <li class="mb-2">Based on the experts evaluation reports few projects will be extended further as their mini projects.</li>
           </ul>
-          <a class="btn btn-outline-primary mt-3" href="assets/pdf/Baby-Conference-Report-Gynotsav-2025.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> Conference report (PDF)</a>
+          <a class="btn btn-outline-primary mt-3" href="assets/pdf/academics/gynotsav-2025/Baby-Conference-Report-Gynotsav-2025.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> Conference report (PDF)</a>
         </section>
 
       </article>

@@ -48,7 +48,7 @@ $pageKeywords = 'student development welfare, PCCOE AI ML, career guidance, GATE
             <div class="col-lg-5">
               <article class="faculty-card profile-card text-center">
                 <div class="profile-photo-wrap">
-                  <img class="profile-photo" src="assets/images/pallavi-v-dhade.webp"
+                  <img class="profile-photo" src="assets/images/shared/faculty/pallavi-v-dhade.webp"
                     alt="Prof. Pallavi V. Dhade - SDW Co-ordinator">
                 </div>
                 <h3 class="faculty-card-name">Prof. Pallavi V. Dhade</h3>
@@ -138,7 +138,7 @@ $pageKeywords = 'student development welfare, PCCOE AI ML, career guidance, GATE
                     <div class="col-md-4 col-sm-6">
                       <article class="faculty-card profile-card text-center h-100">
                         <div class="profile-photo-wrap">
-                          <img class="profile-photo" src="assets/images/sdw-cells/sarika-bartakke.webp" alt="Prof. Sarika Bartakke">
+                          <img class="profile-photo" src="assets/images/student-corner/student-development-and-welfare/sarika-bartakke.webp" alt="Prof. Sarika Bartakke">
                         </div>
                         <h5 class="faculty-card-name">Prof. Sarika Bartakke</h5>
                         <p class="faculty-card-desig mb-0">Faculty Coordinator</p>
@@ -147,7 +147,7 @@ $pageKeywords = 'student development welfare, PCCOE AI ML, career guidance, GATE
                     <div class="col-md-4 col-sm-6">
                       <article class="faculty-card profile-card text-center h-100">
                         <div class="profile-photo-wrap">
-                          <img class="profile-photo" src="assets/images/sdw-cells/himanshu-dhakad.webp" alt="Himanshu Dhakad">
+                          <img class="profile-photo" src="assets/images/student-corner/student-development-and-welfare/himanshu-dhakad.webp" alt="Himanshu Dhakad">
                         </div>
                         <h5 class="faculty-card-name">Himanshu Dhakad</h5>
                         <p class="faculty-card-desig mb-0">Student Coordinator</p>
@@ -156,7 +156,7 @@ $pageKeywords = 'student development welfare, PCCOE AI ML, career guidance, GATE
                     <div class="col-md-4 col-sm-6">
                       <article class="faculty-card profile-card text-center h-100">
                         <div class="profile-photo-wrap">
-                          <img class="profile-photo" src="assets/images/sdw-cells/abhay-patil.webp" alt="Abhay Patil">
+                          <img class="profile-photo" src="assets/images/student-corner/student-development-and-welfare/abhay-patil.webp" alt="Abhay Patil">
                         </div>
                         <h5 class="faculty-card-name">Abhay Patil</h5>
                         <p class="faculty-card-desig mb-0">Student Coordinator</p>
@@ -200,7 +200,7 @@ $pageKeywords = 'student development welfare, PCCOE AI ML, career guidance, GATE
                     <div class="col-md-4 col-sm-6">
                       <article class="faculty-card profile-card text-center h-100">
                         <div class="profile-photo-wrap">
-                          <img class="profile-photo" src="assets/images/sdw-cells/pallavi-nikumbh.webp" alt="Prof. Pallavi Nikumbh">
+                          <img class="profile-photo" src="assets/images/student-corner/student-development-and-welfare/pallavi-nikumbh.webp" alt="Prof. Pallavi Nikumbh">
                         </div>
                         <h5 class="faculty-card-name">Prof. Pallavi Nikumbh</h5>
                         <p class="faculty-card-desig mb-0">Faculty Coordinator</p>
@@ -209,7 +209,7 @@ $pageKeywords = 'student development welfare, PCCOE AI ML, career guidance, GATE
                     <div class="col-md-4 col-sm-6">
                       <article class="faculty-card profile-card text-center h-100">
                         <div class="profile-photo-wrap">
-                          <img class="profile-photo" src="assets/images/sdw-cells/ruturaj-pandharkar.webp" alt="Ruturaj Pandharkar">
+                          <img class="profile-photo" src="assets/images/student-corner/student-development-and-welfare/ruturaj-pandharkar.webp" alt="Ruturaj Pandharkar">
                         </div>
                         <h5 class="faculty-card-name">Ruturaj Pandharkar</h5>
                         <p class="faculty-card-desig mb-0">Student Coordinator</p>
@@ -218,7 +218,7 @@ $pageKeywords = 'student development welfare, PCCOE AI ML, career guidance, GATE
                     <div class="col-md-4 col-sm-6">
                       <article class="faculty-card profile-card text-center h-100">
                         <div class="profile-photo-wrap">
-                          <img class="profile-photo" src="assets/images/sdw-cells/prithviraj-more.webp" alt="Prithviraj More">
+                          <img class="profile-photo" src="assets/images/student-corner/student-development-and-welfare/prithviraj-more.webp" alt="Prithviraj More">
                         </div>
                         <h5 class="faculty-card-name">Prithviraj More</h5>
                         <p class="faculty-card-desig mb-0">Student Coordinator</p>
@@ -264,7 +264,7 @@ $pageKeywords = 'student development welfare, PCCOE AI ML, career guidance, GATE
                     <div class="col-md-4 col-sm-6">
                       <article class="faculty-card profile-card text-center h-100">
                         <div class="profile-photo-wrap">
-                          <img class="profile-photo" src="assets/images/sdw-cells/rajesh-lomte.webp" alt="Prof. Rajesh Lomte">
+                          <img class="profile-photo" src="assets/images/student-corner/student-development-and-welfare/rajesh-lomte.webp" alt="Prof. Rajesh Lomte">
                         </div>
                         <h5 class="faculty-card-name">Prof. Rajesh Lomte</h5>
                         <p class="faculty-card-desig mb-0">Faculty Coordinator</p>
@@ -273,7 +273,7 @@ $pageKeywords = 'student development welfare, PCCOE AI ML, career guidance, GATE
                     <div class="col-md-4 col-sm-6">
                       <article class="faculty-card profile-card text-center h-100">
                         <div class="profile-photo-wrap">
-                          <img class="profile-photo" src="assets/images/sdw-cells/govind-bamble.webp" alt="Govind Bamble">
+                          <img class="profile-photo" src="assets/images/student-corner/student-development-and-welfare/govind-bamble.webp" alt="Govind Bamble">
                         </div>
                         <h5 class="faculty-card-name">Govind Bamble</h5>
                         <p class="faculty-card-desig mb-0">Student Coordinator</p>
@@ -282,7 +282,7 @@ $pageKeywords = 'student development welfare, PCCOE AI ML, career guidance, GATE
                     <div class="col-md-4 col-sm-6">
                       <article class="faculty-card profile-card text-center h-100">
                         <div class="profile-photo-wrap">
-                          <img class="profile-photo" src="assets/images/sdw-cells/shraddha-golekar.webp" alt="Shraddha Golekar">
+                          <img class="profile-photo" src="assets/images/student-corner/student-development-and-welfare/shraddha-golekar.webp" alt="Shraddha Golekar">
                         </div>
                         <h5 class="faculty-card-name">Shraddha Golekar</h5>
                         <p class="faculty-card-desig mb-0">Student Coordinator</p>
@@ -322,7 +322,7 @@ $pageKeywords = 'student development welfare, PCCOE AI ML, career guidance, GATE
                     <div class="col-md-4 col-sm-6">
                       <article class="faculty-card profile-card text-center h-100">
                         <div class="profile-photo-wrap">
-                          <img class="profile-photo" src="assets/images/sdw-cells/suvarna-bhatsangve.webp" alt="Prof. Suvarna Bhatsangve">
+                          <img class="profile-photo" src="assets/images/student-corner/student-development-and-welfare/suvarna-bhatsangve.webp" alt="Prof. Suvarna Bhatsangve">
                         </div>
                         <h5 class="faculty-card-name">Prof. Suvarna Bhatsangve</h5>
                         <p class="faculty-card-desig mb-0">Faculty Coordinator</p>
@@ -331,7 +331,7 @@ $pageKeywords = 'student development welfare, PCCOE AI ML, career guidance, GATE
                     <div class="col-md-4 col-sm-6">
                       <article class="faculty-card profile-card text-center h-100">
                         <div class="profile-photo-wrap">
-                          <img class="profile-photo" src="assets/images/sdw-cells/adinna-thaware.webp" alt="Adinna Thaware">
+                          <img class="profile-photo" src="assets/images/student-corner/student-development-and-welfare/adinna-thaware.webp" alt="Adinna Thaware">
                         </div>
                         <h5 class="faculty-card-name">Adinna Thaware</h5>
                         <p class="faculty-card-desig mb-0">Student Coordinator</p>
@@ -373,7 +373,7 @@ $pageKeywords = 'student development welfare, PCCOE AI ML, career guidance, GATE
                     <div class="col-md-4 col-sm-6">
                       <article class="faculty-card profile-card text-center h-100">
                         <div class="profile-photo-wrap">
-                          <img class="profile-photo" src="assets/images/sdw-cells/pallavi-nikumbh.webp" alt="Prof. Pallavi Nikumbh">
+                          <img class="profile-photo" src="assets/images/student-corner/student-development-and-welfare/pallavi-nikumbh.webp" alt="Prof. Pallavi Nikumbh">
                         </div>
                         <h5 class="faculty-card-name">Prof. Pallavi Nikumbh</h5>
                         <p class="faculty-card-desig mb-0">Faculty Coordinator</p>
@@ -382,7 +382,7 @@ $pageKeywords = 'student development welfare, PCCOE AI ML, career guidance, GATE
                     <div class="col-md-4 col-sm-6">
                       <article class="faculty-card profile-card text-center h-100">
                         <div class="profile-photo-wrap">
-                          <img class="profile-photo" src="assets/images/sdw-cells/vipul-phatangare.webp" alt="Vipul Phatangare">
+                          <img class="profile-photo" src="assets/images/student-corner/student-development-and-welfare/vipul-phatangare.webp" alt="Vipul Phatangare">
                         </div>
                         <h5 class="faculty-card-name">Vipul Phatangare</h5>
                         <p class="faculty-card-desig mb-0">Student Coordinator</p>
@@ -391,7 +391,7 @@ $pageKeywords = 'student development welfare, PCCOE AI ML, career guidance, GATE
                     <div class="col-md-4 col-sm-6">
                       <article class="faculty-card profile-card text-center h-100">
                         <div class="profile-photo-wrap">
-                          <img class="profile-photo" src="assets/images/sdw-cells/sandesh-phad.webp" alt="Sandesh Phad">
+                          <img class="profile-photo" src="assets/images/student-corner/student-development-and-welfare/sandesh-phad.webp" alt="Sandesh Phad">
                         </div>
                         <h5 class="faculty-card-name">Sandesh Phad</h5>
                         <p class="faculty-card-desig mb-0">Student Coordinator</p>
@@ -439,7 +439,7 @@ $pageKeywords = 'student development welfare, PCCOE AI ML, career guidance, GATE
                     <div class="col-md-4 col-sm-6">
                       <article class="faculty-card profile-card text-center h-100">
                         <div class="profile-photo-wrap">
-                          <img class="profile-photo" src="assets/images/sdw-cells/suvarna-bhatsangve.webp" alt="Prof. Suvarna Bhatsangve">
+                          <img class="profile-photo" src="assets/images/student-corner/student-development-and-welfare/suvarna-bhatsangve.webp" alt="Prof. Suvarna Bhatsangve">
                         </div>
                         <h5 class="faculty-card-name">Prof. Suvarna Bhatsangve</h5>
                         <p class="faculty-card-desig mb-0">Faculty Coordinator</p>
@@ -448,7 +448,7 @@ $pageKeywords = 'student development welfare, PCCOE AI ML, career guidance, GATE
                     <div class="col-md-4 col-sm-6">
                       <article class="faculty-card profile-card text-center h-100">
                         <div class="profile-photo-wrap">
-                          <img class="profile-photo" src="assets/images/sdw-cells/piyush-patil.webp" alt="Piyush Patil">
+                          <img class="profile-photo" src="assets/images/student-corner/student-development-and-welfare/piyush-patil.webp" alt="Piyush Patil">
                         </div>
                         <h5 class="faculty-card-name">Piyush Patil</h5>
                         <p class="faculty-card-desig mb-0">Student Coordinator</p>
@@ -457,7 +457,7 @@ $pageKeywords = 'student development welfare, PCCOE AI ML, career guidance, GATE
                     <div class="col-md-4 col-sm-6">
                       <article class="faculty-card profile-card text-center h-100">
                         <div class="profile-photo-wrap">
-                          <img class="profile-photo" src="assets/images/sdw-cells/digvijay-bhadgale.webp" alt="Digvijay Bhadgale">
+                          <img class="profile-photo" src="assets/images/student-corner/student-development-and-welfare/digvijay-bhadgale.webp" alt="Digvijay Bhadgale">
                         </div>
                         <h5 class="faculty-card-name">Digvijay Bhadgale</h5>
                         <p class="faculty-card-desig mb-0">Student Coordinator</p>
@@ -483,7 +483,7 @@ $pageKeywords = 'student development welfare, PCCOE AI ML, career guidance, GATE
             <div class="col-md-4 col-sm-6">
               <article class="faculty-card profile-card text-center h-100">
                 <div class="profile-photo-wrap">
-                  <img class="profile-photo" src="assets/images/anuradha-thakare.webp" alt="Prof. Dr. Anuradha Thakare">
+                  <img class="profile-photo" src="assets/images/shared/multiple-pages/anuradha-thakare.webp" alt="Prof. Dr. Anuradha Thakare">
                 </div>
                 <h3 class="faculty-card-name mb-0">Prof. Dr. Anuradha Thakare</h3>
               </article>
@@ -491,7 +491,7 @@ $pageKeywords = 'student development welfare, PCCOE AI ML, career guidance, GATE
             <div class="col-md-4 col-sm-6">
               <article class="faculty-card profile-card text-center h-100">
                 <div class="profile-photo-wrap">
-                  <img class="profile-photo" src="assets/images/Student%20Development%20%26%20Welfare/sonal-gore.webp" alt="Dr. Sonal Gore">
+                  <img class="profile-photo" src="assets/images/student-corner/student-development-and-welfare/sonal-gore.webp" alt="Dr. Sonal Gore">
                 </div>
                 <h3 class="faculty-card-name mb-0">Dr. Sonal Gore</h3>
               </article>
@@ -499,7 +499,7 @@ $pageKeywords = 'student development welfare, PCCOE AI ML, career guidance, GATE
             <div class="col-md-4 col-sm-6">
               <article class="faculty-card profile-card text-center h-100">
                 <div class="profile-photo-wrap">
-                  <img class="profile-photo" src="assets/images/pallavi-v-dhade.webp" alt="Prof. Pallavi Dhade">
+                  <img class="profile-photo" src="assets/images/shared/faculty/pallavi-v-dhade.webp" alt="Prof. Pallavi Dhade">
                 </div>
                 <h3 class="faculty-card-name mb-0">Prof. Pallavi Dhade</h3>
               </article>

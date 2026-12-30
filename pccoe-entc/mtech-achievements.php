@@ -10,7 +10,7 @@ $studentAchievements = [
     [
         'name' => 'Sai Patil',
         'batch' => 'FY M.Tech, Batch 2025–27',
-        'img' => 'assets/images/mtech/sai-patil.webp',
+        'img' => 'assets/images/academics/mtech/achievements/sai-patil.webp',
         'items' => [
             'Completed the Certificate of Competency – Getting Started with AI on Jetson Nano, issued by NVIDIA on 2 September 2025.',
             'Completed a Summer Internship in the ASIC / Embedded Domain at eInfochips (An Arrow Electronics Company), Ahmedabad, serving as a Summer Intern from 17 May to 17 July 2024.',
@@ -27,7 +27,7 @@ $studentAchievements = [
     [
         'name' => 'Utkarsh Kanawade',
         'batch' => 'FY M.Tech, Batch 2025–27',
-        'img' => 'assets/images/mtech/utkarsh-kanawade.webp',
+        'img' => 'assets/images/academics/mtech/achievements/utkarsh-kanawade.webp',
         'items' => [
             'Completed the AWS Academy Cloud Foundations course issued by Amazon Web Services (AWS) through AWS Academy.',
             'Completed the AWS Academy Cloud Architecting course issued by Amazon Web Services (AWS) through AWS Academy.',
@@ -46,7 +46,7 @@ $studentAchievements = [
     [
         'name' => 'Rupam Bhadane',
         'batch' => 'SY M.Tech, Batch 2024–26',
-        'img' => 'assets/images/mtech/rupam-bhadane.webp',
+        'img' => 'assets/images/academics/mtech/achievements/rupam-bhadane.webp',
         'items' => [
             'Published a research paper in the 9th IEEE International Conference on on Computing, Communication, Control& Automation (ICCUBA-2025).',
             'Presented the research paper at ICCUBA-2025 and received the Best Paper Award for the quality of research and presentation.',

@@ -39,7 +39,7 @@ $sidebarSection  = 'academics';
 <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-4 g-3">
 <div class="col">
 <article class="faculty-card h-100">
-<div class="faculty-avatar-wrap"><img alt="Dr. A. S. Pawar" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/a-s-pawar.webp"/></div>
+<div class="faculty-avatar-wrap"><img alt="Dr. A. S. Pawar" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/a-s-pawar.webp"/></div>
 <span class="pccoe-pill-tag mb-2">Overall Coordinator</span>
 <h3 class="faculty-name">Dr. A. S. Pawar</h3>
 <div class="faculty-designation">Assistant Professor</div>
@@ -49,7 +49,7 @@ $sidebarSection  = 'academics';
 </div>
 <div class="col">
 <article class="faculty-card h-100">
-<div class="faculty-avatar-wrap"><img alt="Mrs. S. U. Deoghare" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/s-u-deoghare.webp"/></div>
+<div class="faculty-avatar-wrap"><img alt="Mrs. S. U. Deoghare" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/s-u-deoghare.webp"/></div>
 <span class="pccoe-pill-tag mb-2">SY Coordinator</span>
 <h3 class="faculty-name">Mrs. S. U. Deoghare</h3>
 <div class="faculty-designation">Assistant Professor</div>
@@ -59,7 +59,7 @@ $sidebarSection  = 'academics';
 </div>
 <div class="col">
 <article class="faculty-card h-100">
-<div class="faculty-avatar-wrap"><img alt="Mrs. M. S. Bhandarkar" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/m-s-bhandarkar.webp"/></div>
+<div class="faculty-avatar-wrap"><img alt="Mrs. M. S. Bhandarkar" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/m-s-bhandarkar.webp"/></div>
 <span class="pccoe-pill-tag mb-2">TY Coordinator</span>
 <h3 class="faculty-name">Mrs. M. S. Bhandarkar</h3>
 <div class="faculty-designation">Assistant Professor</div>
@@ -69,7 +69,7 @@ $sidebarSection  = 'academics';
 </div>
 <div class="col">
 <article class="faculty-card h-100">
-<div class="faculty-avatar-wrap"><img alt="Mrs. S. P. Kadam" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/s-p-kadam.webp"/></div>
+<div class="faculty-avatar-wrap"><img alt="Mrs. S. P. Kadam" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/s-p-kadam.webp"/></div>
 <span class="pccoe-pill-tag mb-2">B.Tech Coordinator</span>
 <h3 class="faculty-name">Mrs. S. P. Kadam</h3>
 <div class="faculty-designation">Assistant Professor</div>
@@ -224,7 +224,7 @@ $sidebarSection  = 'academics';
 </div>
 </div>
 <div class="text-center">
-<img alt="Result Analysis Autonomy" class="img-fluid rounded-3 border shadow-sm img-zoomable" data-lightbox-caption="Result Analysis (Autonomy)" data-lightbox-src="assets/images/btech-autonomous-result-analysis.webp" decoding="async" loading="lazy" src="assets/images/btech-autonomous-result-analysis.webp"/>
+<img alt="Result Analysis Autonomy" class="img-fluid rounded-3 border shadow-sm img-zoomable" data-lightbox-caption="Result Analysis (Autonomy)" data-lightbox-src="assets/images/academics/btech-entc/btech-autonomous-result-analysis.webp" decoding="async" loading="lazy" src="assets/images/academics/btech-entc/btech-autonomous-result-analysis.webp"/>
 </div>
 </section>
 <section class="content-card">

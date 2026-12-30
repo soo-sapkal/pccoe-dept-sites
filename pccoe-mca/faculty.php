@@ -95,7 +95,7 @@ $ogUrl = 'https://mca.pccoepune.com/faculty.php';
             <div class="col faculty-filter-item" data-category="teaching" data-search="dr. anjana r. arakerimath associate professor hod mca ph.d. pursuing 20+ years software engineering a.anjana@pccoepune.org">
               <article class="content-card faculty-card h-100">
                 <div class="faculty-avatar-wrap">
-                  <img alt="Dr. Anjana R. Arakerimath" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/faculty-anjana-arakerimath.webp">
+                  <img alt="Dr. Anjana R. Arakerimath" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/faculty-anjana-arakerimath.webp">
                 </div>
                 <h3 class="faculty-name">Dr. Anjana R. Arakerimath</h3>
                 <div class="faculty-designation">Head of Department &amp; Associate Professor</div>
@@ -116,7 +116,7 @@ $ogUrl = 'https://mca.pccoepune.com/faculty.php';
             <div class="col faculty-filter-item" data-category="teaching" data-search="dr. rajkamal c. sangole associate dean sdw assistant professor tpo mca ph.d. pursuing 13+ years software application development rajkamal.sangole@pccoepune.org">
               <article class="content-card faculty-card h-100">
                 <div class="faculty-avatar-wrap">
-                  <img alt="Dr. Rajkamal C. Sangole" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/faculty-rajkamal-c-sangole.webp">
+                  <img alt="Dr. Rajkamal C. Sangole" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/faculty-rajkamal-c-sangole.webp">
                 </div>
                 <h3 class="faculty-name">Dr. Rajkamal C. Sangole</h3>
                 <div class="faculty-designation">Associate Dean (SDW) &amp; Assistant Professor</div>
@@ -137,7 +137,7 @@ $ogUrl = 'https://mca.pccoepune.com/faculty.php';
             <div class="col faculty-filter-item" data-category="teaching" data-search="dr. avinash a. chormale assistant professor ph.d. m. tech. cse mca 12+ years data science avinash.chormale@pccoepune.org">
               <article class="content-card faculty-card h-100">
                 <div class="faculty-avatar-wrap">
-                  <img alt="Dr. Avinash A. Chormale" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/faculty-avinash-a-chormale.webp">
+                  <img alt="Dr. Avinash A. Chormale" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/about-us/faculty/faculty-avinash-a-chormale.webp">
                 </div>
                 <h3 class="faculty-name">Dr. Avinash A. Chormale</h3>
                 <div class="faculty-designation">Assistant Professor</div>
@@ -167,7 +167,7 @@ $ogUrl = 'https://mca.pccoepune.com/faculty.php';
             <div class="col faculty-filter-item" data-category="teaching" data-search="mr. bali s. khurana assistant professor mca ph.d. pursuing 16+ years data mining bali.khurana@pccoepune.org">
               <article class="content-card faculty-card h-100">
                 <div class="faculty-avatar-wrap">
-                  <img alt="Mr. Bali S. Khurana" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/faculty-bali-s-khurana.webp">
+                  <img alt="Mr. Bali S. Khurana" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/about-us/faculty/faculty-bali-s-khurana.webp">
                 </div>
                 <h3 class="faculty-name">Mr. Bali S. Khurana</h3>
                 <div class="faculty-designation">Assistant Professor</div>
@@ -188,7 +188,7 @@ $ogUrl = 'https://mca.pccoepune.com/faculty.php';
             <div class="col faculty-filter-item" data-category="teaching" data-search="mr. anand a. jain assistant professor mca 15+ years blockchain anand.jain@pccoepune.org">
               <article class="content-card faculty-card h-100">
                 <div class="faculty-avatar-wrap">
-                  <img alt="Mr. Anand A. Jain" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/faculty-anand-a-jain.webp">
+                  <img alt="Mr. Anand A. Jain" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/about-us/faculty/faculty-anand-a-jain.webp">
                 </div>
                 <h3 class="faculty-name">Mr. Anand A. Jain</h3>
                 <div class="faculty-designation">Assistant Professor</div>
@@ -209,7 +209,7 @@ $ogUrl = 'https://mca.pccoepune.com/faculty.php';
             <div class="col faculty-filter-item" data-category="teaching" data-search="mrs. suchita n. borkar assistant professor academic coordinator mca ph.d. pursuing 14+ years machine learning suchita.borkar@pccoepune.org">
               <article class="content-card faculty-card h-100">
                 <div class="faculty-avatar-wrap">
-                  <img alt="Mrs. Suchita N. Borkar" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/faculty-suchita-n-borkar.webp">
+                  <img alt="Mrs. Suchita N. Borkar" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/about-us/faculty/faculty-suchita-n-borkar.webp">
                 </div>
                 <h3 class="faculty-name">Mrs. Suchita N. Borkar</h3>
                 <div class="faculty-designation">Assistant Professor</div>
@@ -238,7 +238,7 @@ $ogUrl = 'https://mca.pccoepune.com/faculty.php';
             <div class="col faculty-filter-item" data-category="teaching" data-search="mr. prakash k. ukhalkar assistant professor mca ph.d. pursuing 11+ years data analytics prakash.ukhalkar@pccoepune.org">
               <article class="content-card faculty-card h-100">
                 <div class="faculty-avatar-wrap">
-                  <img alt="Mr. Prakash K. Ukhalkar" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/faculty-prakash-k-ukhalkar.webp">
+                  <img alt="Mr. Prakash K. Ukhalkar" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/about-us/faculty/faculty-prakash-k-ukhalkar.webp">
                 </div>
                 <h3 class="faculty-name">Mr. Prakash K. Ukhalkar</h3>
                 <div class="faculty-designation">Assistant Professor</div>
@@ -267,7 +267,7 @@ $ogUrl = 'https://mca.pccoepune.com/faculty.php';
             <div class="col faculty-filter-item" data-category="admin" data-search="mrs. prachiti s. ballal lab assistant pdca 14+ years admin ballal.prachiti79@gmail.com">
               <article class="content-card faculty-card h-100">
                 <div class="faculty-avatar-wrap">
-                  <img alt="Mrs. Prachiti S. Ballal" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/admin-prachiti-s-ballal.webp">
+                  <img alt="Mrs. Prachiti S. Ballal" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/about-us/faculty/admin-prachiti-s-ballal.webp">
                 </div>
                 <h3 class="faculty-name">Mrs. Prachiti S. Ballal</h3>
                 <div class="faculty-designation">Lab assistant</div>
@@ -287,7 +287,7 @@ $ogUrl = 'https://mca.pccoepune.com/faculty.php';
             <div class="col faculty-filter-item" data-category="admin" data-search="mr. sandesh mahske supporting staff s.s.c. 14+ years admin sandesh.mhaske@gmail.com">
               <article class="content-card faculty-card h-100">
                 <div class="faculty-avatar-wrap">
-                  <img alt="Mr. Sandesh Mahske" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/admin-sandesh-mahske.webp">
+                  <img alt="Mr. Sandesh Mahske" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/about-us/faculty/admin-sandesh-mahske.webp">
                 </div>
                 <h3 class="faculty-name">Mr. Sandesh Mahske</h3>
                 <div class="faculty-designation">Supporting Staff</div>
@@ -307,7 +307,7 @@ $ogUrl = 'https://mca.pccoepune.com/faculty.php';
             <div class="col faculty-filter-item" data-category="admin" data-search="abhishek gudhekar jr.clerk b-com 2 yrs industrial experience admin abhishek.gudhekar@pccoepune.org">
               <article class="content-card faculty-card h-100">
                 <div class="faculty-avatar-wrap">
-                  <img alt="Abhishek Gudhekar" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/admin-abhishek-gudhekar.webp">
+                  <img alt="Abhishek Gudhekar" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/about-us/faculty/admin-abhishek-gudhekar.webp">
                 </div>
                 <h3 class="faculty-name">Abhishek Gudhekar</h3>
                 <div class="faculty-designation">Jr.Clerk</div>

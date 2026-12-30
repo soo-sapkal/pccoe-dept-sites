@@ -30,7 +30,7 @@ $sidebarSection  = 'mtech';
   <div class="col-lg-4">
     <article class="faculty-card">
       <div class="faculty-avatar-wrap">
-        <img alt="Dr. Anjali A. Shrivastav" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/shriwastav.webp"/>
+        <img alt="Dr. Anjali A. Shrivastav" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/shriwastav.webp"/>
       </div>
       <span class="badge bg-warning text-dark fw-bold mb-2">M.Tech Coordinator</span>
       <h3 class="faculty-name h5">Dr. Anjali A. Shrivastav</h3>

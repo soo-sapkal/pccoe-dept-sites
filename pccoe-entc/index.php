@@ -15,10 +15,10 @@ $sidebarSection  = 'home';
 <div class="broad-slider-container">
 <div aria-label="E&amp;TC Department Hero Slideshow" class="hero-slider">
 <div class="slide-item active" data-caption="Welcome to Department of Electronics &amp; Telecommunication Engineering">
-<img alt="PCCOE Campus" class="broad-slide-img" decoding="async" loading="lazy" src="assets/images/pccoe-campus-home-banner.webp"/>
+<img alt="PCCOE Campus" class="broad-slide-img" decoding="async" loading="lazy" src="assets/images/home/pccoe-campus-home-banner.webp"/>
 </div>
 <div class="slide-item" data-caption="The Excellence at its Best!">
-<img alt="Excellence at its Best" class="broad-slide-img" decoding="async" loading="lazy" src="assets/images/home-banner-excellence.webp"/>
+<img alt="Excellence at its Best" class="broad-slide-img" decoding="async" loading="lazy" src="assets/images/home/home-banner-excellence.webp"/>
 </div>
 <button aria-label="Previous slide" class="slider-arrow-btn prev" type="button"><i class="fa-solid fa-chevron-left"></i></button>
 <button aria-label="Next slide" class="slider-arrow-btn next" type="button"><i class="fa-solid fa-chevron-right"></i></button>
@@ -82,19 +82,19 @@ $sidebarSection  = 'home';
 <div class="highlights-feed-wrap">
 <div class="highlights-feed">
 <div class="highlights-feed-group">
-<a class="highlight-item" href="assets/images/abhiyantrix-2026.webp" rel="noopener" target="_blank">
+<a class="highlight-item" href="assets/images/shared/spotlight/abhiyantrix-2026.webp" rel="noopener" target="_blank">
 <div class="d-flex align-items-center justify-content-between gap-2"><span class="badge rounded-pill text-uppercase highlight-tag urgent">Conference 2026</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
 <div class="highlight-title">Fourth Student-Led Conference - Abhiyantrix 2026 - For the students, by the students.</div>
 </a>
-<a class="highlight-item" href="assets/images/ieee-young-professionals-tinyml-funding-2026.webp" rel="noopener" target="_blank">
+<a class="highlight-item" href="assets/images/shared/spotlight/ieee-young-professionals-tinyml-funding-2026.webp" rel="noopener" target="_blank">
 <div class="d-flex align-items-center justify-content-between gap-2"><span class="badge rounded-pill text-uppercase highlight-tag">IEEE YP Grant • $250</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
 <div class="highlight-title">PCCOE IEEE SPS Student Branch Chapter got funding of 250$ from IEEE YP for Young Professionals in the Making.</div>
 </a>
-<a class="highlight-item" href="assets/images/adas-sttp-announcement-2025.webp" rel="noopener" target="_blank">
+<a class="highlight-item" href="assets/images/shared/spotlight/adas-sttp-announcement-2025.webp" rel="noopener" target="_blank">
 <div class="d-flex align-items-center justify-content-between gap-2"><span class="badge rounded-pill text-uppercase highlight-tag">STTP • Jun-Jul 2025</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
 <div class="highlight-title">Online STTP on Advancing Autonomous Mobility through ADAS (June 30 - July 04, 2025).</div>
 </a>
-<a class="highlight-item" href="assets/pdf/Abhiyantrix25%20Invitation.pdf" rel="noopener" target="_blank">
+<a class="highlight-item" href="assets/pdf/shared/spotlight/Abhiyantrix25%20Invitation.pdf" rel="noopener" target="_blank">
 <div class="d-flex align-items-center justify-content-between gap-2"><span class="badge rounded-pill text-uppercase highlight-tag urgent">TechFest 2025</span><i class="fa-solid fa-file-pdf fa-xs text-danger"></i></div>
 <div class="highlight-title">E&amp;TC Department TechFest - Nexus 2025.</div>
 </a>
@@ -102,29 +102,29 @@ $sidebarSection  = 'home';
 <div class="d-flex align-items-center justify-content-between gap-2"><span class="badge rounded-pill text-uppercase highlight-tag">Event • Jan 2024</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
 <div class="highlight-title">Event Announcement - FESTX 3.0 - 18, 19 January 2024. Reserve Your Spots Now.</div>
 </a>
-<a class="highlight-item" href="assets/images/nptel-elite-medals-2023.webp" rel="noopener" target="_blank">
+<a class="highlight-item" href="assets/images/shared/spotlight/nptel-elite-medals-2023.webp" rel="noopener" target="_blank">
 <div class="d-flex align-items-center justify-content-between gap-2"><span class="badge rounded-pill text-uppercase highlight-tag">NPTEL • 7 Medals</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
 <div class="highlight-title">7 Students Scored Elite, Elite + Silver Medal in NPTEL MOOC Courses (July - Oct 2023).</div>
 </a>
-<a class="highlight-item" href="assets/pdf/Letter%20of%20Appreciation-for%20Australian%20Innovation%20patents%20Grant%20certificate.pdf" rel="noopener" target="_blank">
+<a class="highlight-item" href="assets/pdf/shared/spotlight/Letter%20of%20Appreciation-for%20Australian%20Innovation%20patents%20Grant%20certificate.pdf" rel="noopener" target="_blank">
 <div class="d-flex align-items-center justify-content-between gap-2"><span class="badge rounded-pill text-uppercase highlight-tag urgent">3 Australian Patents</span><i class="fa-solid fa-file-pdf fa-xs text-danger"></i></div>
 <div class="highlight-title">Congratulations to E&amp;TC department for getting 3 Australian international patents granted.</div>
 </a>
 </div>
 <div class="highlights-feed-group" aria-hidden="true">
-<a class="highlight-item" tabindex="-1" href="assets/images/abhiyantrix-2026.webp" rel="noopener" target="_blank">
+<a class="highlight-item" tabindex="-1" href="assets/images/shared/spotlight/abhiyantrix-2026.webp" rel="noopener" target="_blank">
 <div class="d-flex align-items-center justify-content-between gap-2"><span class="badge rounded-pill text-uppercase highlight-tag urgent">Conference 2026</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
 <div class="highlight-title">Fourth Student-Led Conference - Abhiyantrix 2026 - For the students, by the students.</div>
 </a>
-<a class="highlight-item" tabindex="-1" href="assets/images/ieee-young-professionals-tinyml-funding-2026.webp" rel="noopener" target="_blank">
+<a class="highlight-item" tabindex="-1" href="assets/images/shared/spotlight/ieee-young-professionals-tinyml-funding-2026.webp" rel="noopener" target="_blank">
 <div class="d-flex align-items-center justify-content-between gap-2"><span class="badge rounded-pill text-uppercase highlight-tag">IEEE YP Grant • $250</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
 <div class="highlight-title">PCCOE IEEE SPS Student Branch Chapter got funding of 250$ from IEEE YP for Young Professionals in the Making.</div>
 </a>
-<a class="highlight-item" tabindex="-1" href="assets/images/adas-sttp-announcement-2025.webp" rel="noopener" target="_blank">
+<a class="highlight-item" tabindex="-1" href="assets/images/shared/spotlight/adas-sttp-announcement-2025.webp" rel="noopener" target="_blank">
 <div class="d-flex align-items-center justify-content-between gap-2"><span class="badge rounded-pill text-uppercase highlight-tag">STTP • Jun-Jul 2025</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
 <div class="highlight-title">Online STTP on Advancing Autonomous Mobility through ADAS (June 30 - July 04, 2025).</div>
 </a>
-<a class="highlight-item" tabindex="-1" href="assets/pdf/Abhiyantrix25%20Invitation.pdf" rel="noopener" target="_blank">
+<a class="highlight-item" tabindex="-1" href="assets/pdf/shared/spotlight/Abhiyantrix25%20Invitation.pdf" rel="noopener" target="_blank">
 <div class="d-flex align-items-center justify-content-between gap-2"><span class="badge rounded-pill text-uppercase highlight-tag urgent">TechFest 2025</span><i class="fa-solid fa-file-pdf fa-xs text-danger"></i></div>
 <div class="highlight-title">E&amp;TC Department TechFest - Nexus 2025.</div>
 </a>
@@ -132,11 +132,11 @@ $sidebarSection  = 'home';
 <div class="d-flex align-items-center justify-content-between gap-2"><span class="badge rounded-pill text-uppercase highlight-tag">Event • Jan 2024</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
 <div class="highlight-title">Event Announcement - FESTX 3.0 - 18, 19 January 2024. Reserve Your Spots Now.</div>
 </a>
-<a class="highlight-item" tabindex="-1" href="assets/images/nptel-elite-medals-2023.webp" rel="noopener" target="_blank">
+<a class="highlight-item" tabindex="-1" href="assets/images/shared/spotlight/nptel-elite-medals-2023.webp" rel="noopener" target="_blank">
 <div class="d-flex align-items-center justify-content-between gap-2"><span class="badge rounded-pill text-uppercase highlight-tag">NPTEL • 7 Medals</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
 <div class="highlight-title">7 Students Scored Elite, Elite + Silver Medal in NPTEL MOOC Courses (July - Oct 2023).</div>
 </a>
-<a class="highlight-item" tabindex="-1" href="assets/pdf/Letter%20of%20Appreciation-for%20Australian%20Innovation%20patents%20Grant%20certificate.pdf" rel="noopener" target="_blank">
+<a class="highlight-item" tabindex="-1" href="assets/pdf/shared/spotlight/Letter%20of%20Appreciation-for%20Australian%20Innovation%20patents%20Grant%20certificate.pdf" rel="noopener" target="_blank">
 <div class="d-flex align-items-center justify-content-between gap-2"><span class="badge rounded-pill text-uppercase highlight-tag urgent">3 Australian Patents</span><i class="fa-solid fa-file-pdf fa-xs text-danger"></i></div>
 <div class="highlight-title">Congratulations to E&amp;TC department for getting 3 Australian international patents granted.</div>
 </a>
@@ -157,31 +157,31 @@ $sidebarSection  = 'home';
 <div class="row row-cols-2 row-cols-md-5 g-3 text-center">
 <div class="col">
 <div class="p-3 rounded-3 border h-100 bg-light">
-<img alt="Project-based Learning" class="mb-2" decoding="async" height="56" loading="lazy" src="assets/images/values/project-based-learning.webp" width="56"/>
+<img alt="Project-based Learning" class="mb-2" decoding="async" height="56" loading="lazy" src="assets/images/home/project-based-learning.webp" width="56"/>
 <div class="fw-bold small text-primary">Project-based Learning</div>
 </div>
 </div>
 <div class="col">
 <div class="p-3 rounded-3 border h-100 bg-light">
-<img alt="Excellent Academics" class="mb-2" decoding="async" height="56" loading="lazy" src="assets/images/values/excellent-academics.webp" width="56"/>
+<img alt="Excellent Academics" class="mb-2" decoding="async" height="56" loading="lazy" src="assets/images/home/excellent-academics.webp" width="56"/>
 <div class="fw-bold small text-primary">Excellent Academics</div>
 </div>
 </div>
 <div class="col">
 <div class="p-3 rounded-3 border h-100 bg-light">
-<img alt="Research Orientation" class="mb-2" decoding="async" height="56" loading="lazy" src="assets/images/values/research-orientation.webp" width="56"/>
+<img alt="Research Orientation" class="mb-2" decoding="async" height="56" loading="lazy" src="assets/images/home/research-orientation.webp" width="56"/>
 <div class="fw-bold small text-primary">Research Orientation</div>
 </div>
 </div>
 <div class="col">
 <div class="p-3 rounded-3 border h-100 bg-light">
-<img alt="Good Infrastructure" class="mb-2" decoding="async" height="56" loading="lazy" src="assets/images/values/infrastructure.webp" width="56"/>
+<img alt="Good Infrastructure" class="mb-2" decoding="async" height="56" loading="lazy" src="assets/images/home/infrastructure.webp" width="56"/>
 <div class="fw-bold small text-primary">Good Infrastructure</div>
 </div>
 </div>
 <div class="col col-12">
 <div class="p-3 rounded-3 border h-100 bg-light">
-<img alt="Top Placements" class="mb-2" decoding="async" height="56" loading="lazy" src="assets/images/values/placements.webp" width="56"/>
+<img alt="Top Placements" class="mb-2" decoding="async" height="56" loading="lazy" src="assets/images/home/placements.webp" width="56"/>
 <div class="fw-bold small text-primary">Top Placements</div>
 </div>
 </div>
@@ -233,7 +233,7 @@ $sidebarSection  = 'home';
 <div class="col">
 <article class="glance-card h-100">
 <div class="glance-media-box">
-<img alt="Meet Our Team" class="glance-img" decoding="async" loading="lazy" src="assets/images/index/faculty.webp"/>
+<img alt="Meet Our Team" class="glance-img" decoding="async" loading="lazy" src="assets/images/home/faculty.webp"/>
 </div>
 <div class="glance-content">
 <h3 class="glance-title">Meet Our Team</h3>
@@ -245,7 +245,7 @@ $sidebarSection  = 'home';
 <div class="col">
 <article class="glance-card h-100">
 <div class="glance-media-box">
-<img alt="Student Activities" class="glance-img" decoding="async" loading="lazy" src="assets/images/student-activities.webp"/>
+<img alt="Student Activities" class="glance-img" decoding="async" loading="lazy" src="assets/images/home/student-activities.webp"/>
 </div>
 <div class="glance-content">
 <h3 class="glance-title">Student Activities</h3>
@@ -257,7 +257,7 @@ $sidebarSection  = 'home';
 <div class="col">
 <article class="glance-card h-100">
 <div class="glance-media-box hod-glance-box">
-<img alt="From HOD's Desk" class="glance-img hod-portrait-mode" decoding="async" loading="lazy" src="assets/images/ajit-patil-homepage.webp"/>
+<img alt="From HOD's Desk" class="glance-img hod-portrait-mode" decoding="async" loading="lazy" src="assets/images/home/ajit-patil-homepage.webp"/>
 </div>
 <div class="glance-content">
 <h3 class="glance-title">From HOD's Desk</h3>
@@ -269,7 +269,7 @@ $sidebarSection  = 'home';
 <div class="col">
 <article class="glance-card h-100">
 <div class="glance-media-box">
-<img alt="Research" class="glance-img" decoding="async" loading="lazy" src="assets/images/department-research.webp"/>
+<img alt="Research" class="glance-img" decoding="async" loading="lazy" src="assets/images/home/department-research.webp"/>
 </div>
 <div class="glance-content">
 <h3 class="glance-title">Research</h3>
@@ -281,7 +281,7 @@ $sidebarSection  = 'home';
 <div class="col">
 <article class="glance-card h-100">
 <div class="glance-media-box">
-<img alt="Student Achievements" class="glance-img" decoding="async" loading="lazy" src="assets/images/student-achievements.webp"/>
+<img alt="Student Achievements" class="glance-img" decoding="async" loading="lazy" src="assets/images/home/student-achievements.webp"/>
 </div>
 <div class="glance-content">
 <h3 class="glance-title">Student Achievements</h3>
@@ -304,21 +304,21 @@ $sidebarSection  = 'home';
 <div class="testimonial-track">
 <div class="testimonial-slide-page">
 <article class="testimonial-modern-card">
-<div class="testi-avatar-frame"><img alt="Hiral Bhuptani" class="testi-avatar-img" decoding="async" loading="lazy" src="assets/images/testimonial/hiral-bhuptani.webp"/></div>
+<div class="testi-avatar-frame"><img alt="Hiral Bhuptani" class="testi-avatar-img" decoding="async" loading="lazy" src="assets/images/home/hiral-bhuptani.webp"/></div>
 <h3 class="testi-name">Hiral Bhuptani</h3>
 <div class="testi-role">ENTC Engineering</div>
 <p class="testi-quote">"I am extremely grateful and fortunate to be the part of Pimpri Chinchwad College of Engineering where I can grow. The entire faculty and department leaves no stone unturned to shape one's future. My three years at PCCOE have been a wonderful experience of learning with prolific exposure."</p>
 <div class="testi-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
 </article>
 <article class="testimonial-modern-card">
-<div class="testi-avatar-frame"><img alt="Darshan Khope" class="testi-avatar-img" decoding="async" loading="lazy" src="assets/images/testimonial/darshan-khope.webp"/></div>
+<div class="testi-avatar-frame"><img alt="Darshan Khope" class="testi-avatar-img" decoding="async" loading="lazy" src="assets/images/home/darshan-khope.webp"/></div>
 <h3 class="testi-name">Darshan Khope</h3>
 <div class="testi-role">ENTC Engineering</div>
 <p class="testi-quote">"It was a great experience studying at Pimpri Chinchwad College of Engineering. My experience here was full of learning and grooming. The faculty helped me not only academically but also in shaping my personality."</p>
 <div class="testi-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
 </article>
 <article class="testimonial-modern-card">
-<div class="testi-avatar-frame"><img alt="Madhav Pujari" class="testi-avatar-img" decoding="async" loading="lazy" src="assets/images/index/3.webp"/></div>
+<div class="testi-avatar-frame"><img alt="Madhav Pujari" class="testi-avatar-img" decoding="async" loading="lazy" src="assets/images/home/3.webp"/></div>
 <h3 class="testi-name">Madhav Pujari</h3>
 <div class="testi-role">ENTC Engineering</div>
 <p class="testi-quote">"I am very grateful to study at PCCOE, one of the esteemed colleges of Maharashtra. I gained great opportunities to build both academic and co-curricular skills. It has been an amazing learning experience."</p>

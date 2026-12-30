@@ -33,7 +33,7 @@ $sidebarSection  = 'about';
             </p>
 </div>
 <div class="col-lg-5">
-<img alt="Infrastructure" class="img-fluid rounded-3 shadow-sm border" decoding="async" loading="lazy" src="assets/images/infrastructure/new4.webp"/>
+<img alt="Infrastructure" class="img-fluid rounded-3 shadow-sm border" decoding="async" loading="lazy" src="assets/images/about-us/infrastructure/new4.webp"/>
 </div>
 </div>
 </section>
@@ -148,7 +148,7 @@ $sidebarSection  = 'about';
 <div class="p-4 rounded-3 border bg-light">
 <div class="row g-4 align-items-center">
 <div class="col-md-4 text-center">
-<img alt="e-Yantra Lab Setup Initiative" class="img-fluid rounded-3 shadow-sm" decoding="async" loading="lazy" src="assets/images/e-yantra-lab-setup.webp"/>
+<img alt="e-Yantra Lab Setup Initiative" class="img-fluid rounded-3 shadow-sm" decoding="async" loading="lazy" src="assets/images/about-us/infrastructure/e-yantra-lab-setup.webp"/>
 </div>
 <div class="col-md-8">
 <span class="badge bg-primary mb-2">IIT Bombay Initiative</span>

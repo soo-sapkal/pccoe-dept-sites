@@ -47,22 +47,22 @@ $pageKeywords = 'industry expert sessions, PCCOE AI ML, campus to corporate, ver
             aria-label="Industry Expert Session Posters">
             <div class="carousel-inner">
               <div class="carousel-item active">
-                <img class="d-block w-100 mh-360 object-fit-contain bg-dark" alt="" src="assets/images/Industry%20Interaction/Version%20Control/apptitude-dev-placement.webp" data-lightbox-src="assets/images/Industry%20Interaction/Version%20Control/apptitude-dev-placement.webp">
+                <img class="d-block w-100 mh-360 object-fit-contain bg-dark" alt="" src="assets/images/industry-interaction/industry-associations/industry-expert/version-control/apptitude-dev-placement.webp" data-lightbox-src="assets/images/industry-interaction/industry-associations/industry-expert/version-control/apptitude-dev-placement.webp">
               </div>
               <div class="carousel-item">
-                <img class="d-block w-100 mh-360 object-fit-contain bg-dark" alt="" src="assets/images/Industry%20Interaction/Version%20Control/industry-expert-session.webp" data-lightbox-src="assets/images/Industry%20Interaction/Version%20Control/industry-expert-session.webp">
+                <img class="d-block w-100 mh-360 object-fit-contain bg-dark" alt="" src="assets/images/industry-interaction/industry-associations/industry-expert/version-control/industry-expert-session.webp" data-lightbox-src="assets/images/industry-interaction/industry-associations/industry-expert/version-control/industry-expert-session.webp">
               </div>
               <div class="carousel-item">
-                <img class="d-block w-100 mh-360 object-fit-contain bg-dark" alt="" src="assets/images/Industry%20Interaction/Version%20Control/Niraj_session_poster.webp" data-lightbox-src="assets/images/Industry%20Interaction/Version%20Control/Niraj_session_poster.webp">
+                <img class="d-block w-100 mh-360 object-fit-contain bg-dark" alt="" src="assets/images/industry-interaction/industry-associations/industry-expert/version-control/Niraj_session_poster.webp" data-lightbox-src="assets/images/industry-interaction/industry-associations/industry-expert/version-control/Niraj_session_poster.webp">
               </div>
               <div class="carousel-item">
-                <img src="assets/images/Industry%20Interaction/Practical%20Approach/Purba_session_poster.webp" class="d-block w-100 mh-360 object-fit-contain bg-dark" alt="Campus to Corporate Session Poster" data-lightbox-src="assets/images/Industry%20Interaction/Practical%20Approach/Purba_session_poster.webp" data-lightbox-caption="Practical Approach: Campus to Corporate Session Poster">
+                <img src="assets/images/industry-interaction/industry-associations/industry-expert/practical-approach/Purba_session_poster.webp" class="d-block w-100 mh-360 object-fit-contain bg-dark" alt="Campus to Corporate Session Poster" data-lightbox-src="assets/images/industry-interaction/industry-associations/industry-expert/practical-approach/Purba_session_poster.webp" data-lightbox-caption="Practical Approach: Campus to Corporate Session Poster">
               </div>
               <div class="carousel-item">
-                <img src="assets/images/Industry%20Interaction/Agile%20Development/agile_poster_croped.webp" class="d-block w-100 mh-360 object-fit-contain bg-dark" alt="Agile Development Session Poster" data-lightbox-src="assets/images/Industry%20Interaction/Agile%20Development/agile_poster_croped.webp" data-lightbox-caption="Agile Development Session Poster">
+                <img src="assets/images/industry-interaction/industry-associations/industry-expert/agile-development/agile_poster_croped.webp" class="d-block w-100 mh-360 object-fit-contain bg-dark" alt="Agile Development Session Poster" data-lightbox-src="assets/images/industry-interaction/industry-associations/industry-expert/agile-development/agile_poster_croped.webp" data-lightbox-caption="Agile Development Session Poster">
               </div>
               <div class="carousel-item">
-                <img src="assets/images/Industry%20Interaction/Object%20detection%20on%20Edge%20devices%20using%20Machine%20Learning/Expert_session.webp" class="d-block w-100 mh-360 object-fit-contain bg-dark" alt="Object Detection on Edge Devices Session Poster" data-lightbox-src="assets/images/Industry%20Interaction/Object%20detection%20on%20Edge%20devices%20using%20Machine%20Learning/Expert_session.webp" data-lightbox-caption="Object Detection on Edge Devices using ML - Expert Session">
+                <img src="assets/images/industry-interaction/industry-associations/industry-expert/object-detection-on-edge-devices/Expert_session.webp" class="d-block w-100 mh-360 object-fit-contain bg-dark" alt="Object Detection on Edge Devices Session Poster" data-lightbox-src="assets/images/industry-interaction/industry-associations/industry-expert/object-detection-on-edge-devices/Expert_session.webp" data-lightbox-caption="Object Detection on Edge Devices using ML - Expert Session">
               </div>
             </div>
             <button class="carousel-control-prev" type="button" data-bs-target="#expertPostersCarousel" data-bs-slide="prev">
@@ -98,9 +98,9 @@ $pageKeywords = 'industry expert sessions, PCCOE AI ML, campus to corporate, ver
                     <div class="col-md-5">
                       <div class="col">
               <figure class="aiml-gallery-card mb-0 h-100 mb-0">
-                        <img src="assets/images/Industry%20Interaction/Practical%20Approach/apptitude-dev-placement-2024-25.webp"
+                        <img src="assets/images/industry-interaction/industry-associations/industry-expert/practical-approach/apptitude-dev-placement-2024-25.webp"
                           alt="Importance of Aptitude Development for Placements"
-                          data-lightbox-src="assets/images/Industry%20Interaction/Practical%20Approach/apptitude-dev-placement-2024-25.webp"
+                          data-lightbox-src="assets/images/industry-interaction/industry-associations/industry-expert/practical-approach/apptitude-dev-placement-2024-25.webp"
                           data-lightbox-caption="Session on Importance of Aptitude Development for Placements (AY 2024-25)">
                       </figure>
             </div>
@@ -135,9 +135,9 @@ $pageKeywords = 'industry expert sessions, PCCOE AI ML, campus to corporate, ver
                     <?php for ($i = 1; $i <= 3; $i++): ?>
                     <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-                      <img src="assets/images/Industry%20Interaction/Practical%20Approach/dsc-2024-25-0<?= $i ?>.webp"
+                      <img src="assets/images/industry-interaction/industry-associations/industry-expert/practical-approach/dsc-2024-25-0<?= $i ?>.webp"
                         alt="Personality Development Session Photo <?= $i ?>"
-                        data-lightbox-src="assets/images/Industry%20Interaction/Practical%20Approach/dsc-2024-25-0<?= $i ?>.webp"
+                        data-lightbox-src="assets/images/industry-interaction/industry-associations/industry-expert/practical-approach/dsc-2024-25-0<?= $i ?>.webp"
                         data-lightbox-caption="Personality Development &amp; Soft Skills Session (Feb 2025) - Photo <?= $i ?>">
                     </figure>
             </div>
@@ -160,9 +160,9 @@ $pageKeywords = 'industry expert sessions, PCCOE AI ML, campus to corporate, ver
                     <div class="col-md-5">
                       <div class="col">
               <figure class="aiml-gallery-card mb-0 h-100 mb-0">
-                        <img src="assets/images/Industry%20Interaction/Practical%20Approach/IMG-20230914-WA0029.webp"
+                        <img src="assets/images/industry-interaction/industry-associations/industry-expert/practical-approach/IMG-20230914-WA0029.webp"
                           alt="Practical Approach: Campus To Corporate"
-                          data-lightbox-src="assets/images/Industry%20Interaction/Practical%20Approach/IMG-20230914-WA0029.webp"
+                          data-lightbox-src="assets/images/industry-interaction/industry-associations/industry-expert/practical-approach/IMG-20230914-WA0029.webp"
                           data-lightbox-caption="Practical Approach: Campus To Corporate (14th Sep 2023)">
                       </figure>
             </div>
@@ -192,9 +192,9 @@ $pageKeywords = 'industry expert sessions, PCCOE AI ML, campus to corporate, ver
                     <div class="col-md-5">
                       <div class="col">
               <figure class="aiml-gallery-card mb-0 h-100 mb-0">
-                        <img src="assets/images/Industry%20Interaction/Version%20Control/IMG-20230912-WA0014.webp"
+                        <img src="assets/images/industry-interaction/industry-associations/industry-expert/version-control/IMG-20230912-WA0014.webp"
                           alt="Version Control System in Project Development"
-                          data-lightbox-src="assets/images/Industry%20Interaction/Version%20Control/IMG-20230912-WA0014.webp"
+                          data-lightbox-src="assets/images/industry-interaction/industry-associations/industry-expert/version-control/IMG-20230912-WA0014.webp"
                           data-lightbox-caption="Version Control System in Project Development (12th Sep 2023)">
                       </figure>
             </div>
@@ -229,9 +229,9 @@ $pageKeywords = 'industry expert sessions, PCCOE AI ML, campus to corporate, ver
                     <?php foreach (['IMG_1433.webp', 'IMG_1448.webp', 'IMG_1442.webp'] as $idx => $img): ?>
                     <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-                      <img src="assets/images/Industry%20Interaction/Applications%20of%20%20NoSQL%20databases%20in%20Social%20Media/<?= $img ?>"
+                      <img src="assets/images/industry-interaction/industry-associations/industry-expert/nosql-in-social-media/<?= $img ?>"
                         alt="NoSQL Databases Session Photo <?= $idx + 1 ?>"
-                        data-lightbox-src="assets/images/Industry%20Interaction/Applications%20of%20%20NoSQL%20databases%20in%20Social%20Media/<?= $img ?>"
+                        data-lightbox-src="assets/images/industry-interaction/industry-associations/industry-expert/nosql-in-social-media/<?= $img ?>"
                         data-lightbox-caption="Applications of NoSQL Databases in Social Media - Photo <?= $idx + 1 ?>">
                     </figure>
             </div>
@@ -261,9 +261,9 @@ $pageKeywords = 'industry expert sessions, PCCOE AI ML, campus to corporate, ver
                     <?php for ($i = 1; $i <= 3; $i++): ?>
                     <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-                      <img src="assets/images/Industry%20Interaction/Object%20detection%20on%20Edge%20devices%20using%20Machine%20Learning/photo<?= $i ?>.webp"
+                      <img src="assets/images/industry-interaction/industry-associations/industry-expert/object-detection-on-edge-devices/photo<?= $i ?>.webp"
                         alt="Edge ML Object Detection Photo <?= $i ?>"
-                        data-lightbox-src="assets/images/Industry%20Interaction/Object%20detection%20on%20Edge%20devices%20using%20Machine%20Learning/photo<?= $i ?>.webp"
+                        data-lightbox-src="assets/images/industry-interaction/industry-associations/industry-expert/object-detection-on-edge-devices/photo<?= $i ?>.webp"
                         data-lightbox-caption="Object Detection on Edge Devices using ML - Photo <?= $i ?>">
                     </figure>
             </div>
@@ -291,9 +291,9 @@ $pageKeywords = 'industry expert sessions, PCCOE AI ML, campus to corporate, ver
                     <?php foreach (['1686543783099.webp', '1686543783119.webp', '1686543783131.webp'] as $idx => $img): ?>
                     <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-                      <img src="assets/images/Industry%20Interaction/Agile%20Development/<?= $img ?>"
+                      <img src="assets/images/industry-interaction/industry-associations/industry-expert/agile-development/<?= $img ?>"
                         alt="Agile Development Session Photo <?= $idx + 1 ?>"
-                        data-lightbox-src="assets/images/Industry%20Interaction/Agile%20Development/<?= $img ?>"
+                        data-lightbox-src="assets/images/industry-interaction/industry-associations/industry-expert/agile-development/<?= $img ?>"
                         data-lightbox-caption="Agile Development Session - Photo <?= $idx + 1 ?>">
                     </figure>
             </div>

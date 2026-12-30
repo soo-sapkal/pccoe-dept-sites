@@ -351,7 +351,7 @@
                     direction="left" onmouseover="this.stop();" onmouseout="this.start();" scrollamount="10">
                     <span class="notification me-2  mt-0 mb-0 text-primary fw-bold">
                         <span class="dot "></span>
-                        <a class="text-success" href="assets/pdf/List-of-MCA-Toppers-24-25.PDF" target="_blank">
+                        <a class="text-success" href="assets/pdf/shared/spotlight/List-of-MCA-Toppers-24-25.PDF" target="_blank">
                             Congratulations to FYMCA and SYMCA MCA TOPPERS (2024-25)
                         </a>
                         <span class="dot "></span>

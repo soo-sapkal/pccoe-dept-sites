@@ -27,7 +27,7 @@ $ogUrl = 'https://mca.pccoepune.com/';
   <!-- ========================================================================
        5. MCA HERO STAGE
        ======================================================================== -->
-  <section class="mca-hero-stage" style="background-image: url('assets/images/home-mca-hero.webp');" aria-label="PCCOE MCA Department Hero">
+  <section class="mca-hero-stage" style="background-image: url('assets/images/home/home-mca-hero.webp');" aria-label="PCCOE MCA Department Hero">
     <div class="container">
       <div class="mca-hero-content">
         <div class="mca-hero-kicker">
@@ -73,7 +73,7 @@ $ogUrl = 'https://mca.pccoepune.com/';
             <div class="hod-profile-layout mb-0">
               <article class="coordinator-profile-card text-center">
                 <div class="profile-photo-wrap">
-                  <img src="assets/images/faculty-anjana-arakerimath.webp"
+                  <img src="assets/images/shared/faculty/faculty-anjana-arakerimath.webp"
                     alt="Dr. Anjana Arakerimath - Head of MCA Department"
                     class="profile-photo" loading="lazy" decoding="async">
                 </div>
@@ -112,48 +112,48 @@ $ogUrl = 'https://mca.pccoepune.com/';
                   <div class="carousel-inner">
                     
                   <div class="carousel-item active">
-                    <div class="mca-gallery-card ratio mca-glance-slide border-0 rounded-0" data-lightbox-src="assets/images/home-department-at-a-glance.webp" data-lightbox-caption="MCA Department">
-                      <img src="assets/images/home-department-at-a-glance.webp" class="d-block w-100 h-100 object-fit-cover" alt="MCA Department">
+                    <div class="mca-gallery-card ratio mca-glance-slide border-0 rounded-0" data-lightbox-src="assets/images/home/home-department-at-a-glance.webp" data-lightbox-caption="MCA Department">
+                      <img src="assets/images/home/home-department-at-a-glance.webp" class="d-block w-100 h-100 object-fit-cover" alt="MCA Department">
                     </div>
                     <div class="carousel-caption d-block bg-dark bg-opacity-75 rounded px-3 py-2 mb-2">
                       <h5 class="mb-0 fs-6 fw-bold text-warning">MCA Department</h5>
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div class="mca-gallery-card ratio mca-glance-slide border-0 rounded-0" data-lightbox-src="assets/images/home-insperia-state-level-event.webp" data-lightbox-caption="Insperia — State Level Event">
-                      <img src="assets/images/home-insperia-state-level-event.webp" class="d-block w-100 h-100 object-fit-cover" alt="Insperia — State Level Event">
+                    <div class="mca-gallery-card ratio mca-glance-slide border-0 rounded-0" data-lightbox-src="assets/images/home/home-insperia-state-level-event.webp" data-lightbox-caption="Insperia — State Level Event">
+                      <img src="assets/images/home/home-insperia-state-level-event.webp" class="d-block w-100 h-100 object-fit-cover" alt="Insperia — State Level Event">
                     </div>
                     <div class="carousel-caption d-block bg-dark bg-opacity-75 rounded px-3 py-2 mb-2">
                       <h5 class="mb-0 fs-6 fw-bold text-warning">Insperia — State Level Event</h5>
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div class="mca-gallery-card ratio mca-glance-slide border-0 rounded-0" data-lightbox-src="assets/images/home-mca-students.webp" data-lightbox-caption="Our Students">
-                      <img src="assets/images/home-mca-students.webp" class="d-block w-100 h-100 object-fit-cover" alt="Our Students">
+                    <div class="mca-gallery-card ratio mca-glance-slide border-0 rounded-0" data-lightbox-src="assets/images/home/home-mca-students.webp" data-lightbox-caption="Our Students">
+                      <img src="assets/images/home/home-mca-students.webp" class="d-block w-100 h-100 object-fit-cover" alt="Our Students">
                     </div>
                     <div class="carousel-caption d-block bg-dark bg-opacity-75 rounded px-3 py-2 mb-2">
                       <h5 class="mb-0 fs-6 fw-bold text-warning">Our Students</h5>
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div class="mca-gallery-card ratio mca-glance-slide border-0 rounded-0" data-lightbox-src="assets/images/home-industry-visit.webp" data-lightbox-caption="Industry Visit">
-                      <img src="assets/images/home-industry-visit.webp" class="d-block w-100 h-100 object-fit-cover" alt="Industry Visit">
+                    <div class="mca-gallery-card ratio mca-glance-slide border-0 rounded-0" data-lightbox-src="assets/images/home/home-industry-visit.webp" data-lightbox-caption="Industry Visit">
+                      <img src="assets/images/home/home-industry-visit.webp" class="d-block w-100 h-100 object-fit-cover" alt="Industry Visit">
                     </div>
                     <div class="carousel-caption d-block bg-dark bg-opacity-75 rounded px-3 py-2 mb-2">
                       <h5 class="mb-0 fs-6 fw-bold text-warning">Industry Visit</h5>
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div class="mca-gallery-card ratio mca-glance-slide border-0 rounded-0" data-lightbox-src="assets/images/home-mca-faculty.webp" data-lightbox-caption="Our Staff">
-                      <img src="assets/images/home-mca-faculty.webp" class="d-block w-100 h-100 object-fit-cover" alt="Our Staff">
+                    <div class="mca-gallery-card ratio mca-glance-slide border-0 rounded-0" data-lightbox-src="assets/images/home/home-mca-faculty.webp" data-lightbox-caption="Our Staff">
+                      <img src="assets/images/home/home-mca-faculty.webp" class="d-block w-100 h-100 object-fit-cover" alt="Our Staff">
                     </div>
                     <div class="carousel-caption d-block bg-dark bg-opacity-75 rounded px-3 py-2 mb-2">
                       <h5 class="mb-0 fs-6 fw-bold text-warning">Our Staff</h5>
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div class="mca-gallery-card ratio mca-glance-slide border-0 rounded-0" data-lightbox-src="assets/images/home-felicitation-of-achievers.webp" data-lightbox-caption="Felicitation of Achievers">
-                      <img src="assets/images/home-felicitation-of-achievers.webp" class="d-block w-100 h-100 object-fit-cover" alt="Felicitation of Achievers">
+                    <div class="mca-gallery-card ratio mca-glance-slide border-0 rounded-0" data-lightbox-src="assets/images/home/home-felicitation-of-achievers.webp" data-lightbox-caption="Felicitation of Achievers">
+                      <img src="assets/images/home/home-felicitation-of-achievers.webp" class="d-block w-100 h-100 object-fit-cover" alt="Felicitation of Achievers">
                     </div>
                     <div class="carousel-caption d-block bg-dark bg-opacity-75 rounded px-3 py-2 mb-2">
                       <h5 class="mb-0 fs-6 fw-bold text-warning">Felicitation of Achievers</h5>
@@ -202,7 +202,7 @@ $ogUrl = 'https://mca.pccoepune.com/';
               <div class="col-md-6">
                 <div class="testimonial-modern-card h-100">
                   <div class="testi-avatar-frame">
-                    <img src="assets/images/testimonial-anupam-sharma.webp" alt="Anupam Sharma" class="testi-avatar-img">
+                    <img src="assets/images/home/testimonial-anupam-sharma.webp" alt="Anupam Sharma" class="testi-avatar-img">
                   </div>
                   <h3 class="testi-name">Anupam Sharma</h3>
                   <div class="testi-role">Alumni</div>
@@ -217,7 +217,7 @@ $ogUrl = 'https://mca.pccoepune.com/';
               <div class="col-md-6">
                 <div class="testimonial-modern-card h-100">
                   <div class="testi-avatar-frame">
-                    <img src="assets/images/testimonial-ajinkya-pathak.webp" alt="Ajinkya Pathak" class="testi-avatar-img">
+                    <img src="assets/images/home/testimonial-ajinkya-pathak.webp" alt="Ajinkya Pathak" class="testi-avatar-img">
                   </div>
                   <h3 class="testi-name">Ajinkya Pathak</h3>
                   <div class="testi-role">Alumni</div>

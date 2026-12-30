@@ -75,7 +75,7 @@ $pageKeywords = 'International Neural Network Society, INNS PCCOE, neural networ
             <div class="col-md-4 col-sm-6">
               <article class="faculty-card profile-card text-center h-100">
                 <div class="profile-photo-wrap">
-                  <img class="profile-photo" src="assets/images/anuradha-thakare.webp" alt="Dr. Anuradha Thakare">
+                  <img class="profile-photo" src="assets/images/shared/multiple-pages/anuradha-thakare.webp" alt="Dr. Anuradha Thakare">
                 </div>
                 <h3 class="faculty-card-name">Dr. Anuradha Thakare</h3>
                 <p class="faculty-card-desig mb-0">Faculty Advisor</p>
@@ -84,7 +84,7 @@ $pageKeywords = 'International Neural Network Society, INNS PCCOE, neural networ
             <div class="col-md-4 col-sm-6">
               <article class="faculty-card profile-card text-center h-100">
                 <div class="profile-photo-wrap">
-                  <img class="profile-photo" src="assets/images/faculty/j-s-kulkarni.webp" alt="Dr. Jyoti Kulkarni">
+                  <img class="profile-photo" src="assets/images/shared/faculty/j-s-kulkarni.webp" alt="Dr. Jyoti Kulkarni">
                 </div>
                 <h3 class="faculty-card-name">Dr. Jyoti Kulkarni</h3>
                 <p class="faculty-card-desig mb-0">Faculty Coordinator</p>
@@ -93,7 +93,7 @@ $pageKeywords = 'International Neural Network Society, INNS PCCOE, neural networ
             <div class="col-md-4 col-sm-6">
               <article class="faculty-card profile-card text-center h-100">
                 <div class="profile-photo-wrap">
-                  <img class="profile-photo" src="assets/images/faculty/puja-pohakar.webp" alt="Mrs. Puja Pohakar">
+                  <img class="profile-photo" src="assets/images/shared/faculty/puja-pohakar.webp" alt="Mrs. Puja Pohakar">
                 </div>
                 <h3 class="faculty-card-name">Mrs. Puja Pohakar</h3>
                 <p class="faculty-card-desig mb-0">Faculty Coordinator</p>
@@ -128,22 +128,22 @@ $pageKeywords = 'International Neural Network Society, INNS PCCOE, neural networ
           <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
             <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-              <img src="assets/images/inns/inns-inauguration-2024-01.webp" alt="INNS Inauguration Event Photo 1"
-                data-lightbox-src="assets/images/inns/inns-inauguration-2024-01.webp"
+              <img src="assets/images/student-corner/international-neural-network-society/inns-inauguration-2024-01.webp" alt="INNS Inauguration Event Photo 1"
+                data-lightbox-src="assets/images/student-corner/international-neural-network-society/inns-inauguration-2024-01.webp"
                 data-lightbox-caption="INNS Inauguration Event - 24th October 2024">
             </figure>
             </div>
             <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-              <img src="assets/images/inns/inns-inauguration-2024-02.webp" alt="INNS Inauguration Event Photo 2"
-                data-lightbox-src="assets/images/inns/inns-inauguration-2024-02.webp"
+              <img src="assets/images/student-corner/international-neural-network-society/inns-inauguration-2024-02.webp" alt="INNS Inauguration Event Photo 2"
+                data-lightbox-src="assets/images/student-corner/international-neural-network-society/inns-inauguration-2024-02.webp"
                 data-lightbox-caption="INNS Inauguration Event - 24th October 2024">
             </figure>
             </div>
             <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-              <img src="assets/images/inns/inns-inauguration-2024-03.webp" alt="INNS Inauguration Event Photo 3"
-                data-lightbox-src="assets/images/inns/inns-inauguration-2024-03.webp"
+              <img src="assets/images/student-corner/international-neural-network-society/inns-inauguration-2024-03.webp" alt="INNS Inauguration Event Photo 3"
+                data-lightbox-src="assets/images/student-corner/international-neural-network-society/inns-inauguration-2024-03.webp"
                 data-lightbox-caption="INNS Inauguration Event - 24th October 2024">
             </figure>
             </div>
@@ -179,7 +179,7 @@ $pageKeywords = 'International Neural Network Society, INNS PCCOE, neural networ
                     <div class="col-md-4 col-sm-6">
                       <article class="faculty-card profile-card text-center h-100">
                         <div class="profile-photo-wrap">
-                          <img class="profile-photo" src="assets/images/AIMSA-26/shamal-dighole-2026-27.webp" alt="Shamal Dighole">
+                          <img class="profile-photo" src="assets/images/student-corner/shared/student-groups/team-2026/shamal-dighole-2026-27.webp" alt="Shamal Dighole">
                         </div>
                         <h4 class="faculty-card-name">Shamal Dighole</h4>
                         <p class="faculty-card-desig mb-0">President (INNS)</p>
@@ -188,7 +188,7 @@ $pageKeywords = 'International Neural Network Society, INNS PCCOE, neural networ
                     <div class="col-md-4 col-sm-6">
                       <article class="faculty-card profile-card text-center h-100">
                         <div class="profile-photo-wrap">
-                          <img class="profile-photo" src="assets/images/AIMSA-26/rutuja-pawar-2026-27.webp" alt="Rutuja Pawar">
+                          <img class="profile-photo" src="assets/images/student-corner/shared/student-groups/team-2026/rutuja-pawar-2026-27.webp" alt="Rutuja Pawar">
                         </div>
                         <h4 class="faculty-card-name">Rutuja Pawar</h4>
                         <p class="faculty-card-desig mb-0">Vice- President</p>
@@ -197,7 +197,7 @@ $pageKeywords = 'International Neural Network Society, INNS PCCOE, neural networ
                     <div class="col-md-4 col-sm-6">
                       <article class="faculty-card profile-card text-center h-100">
                         <div class="profile-photo-wrap">
-                          <img class="profile-photo" src="assets/images/AIMSA-26/meet-shah-2026-27.webp" alt="Meet Shah">
+                          <img class="profile-photo" src="assets/images/student-corner/shared/student-groups/team-2026/meet-shah-2026-27.webp" alt="Meet Shah">
                         </div>
                         <h4 class="faculty-card-name">Meet Shah</h4>
                         <p class="faculty-card-desig mb-0">Secretary</p>

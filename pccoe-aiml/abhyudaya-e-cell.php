@@ -60,63 +60,63 @@ $pageKeywords = 'Abhyudaya E-Cell, PCCOE entrepreneurship, startup incubator, st
             </div>
             <div class="carousel-inner">
               <div class="carousel-item active">
-                <img src="assets/images/ecell/abhyudaya-e-cell-highlights-01.webp" class="d-block w-100"
+                <img src="assets/images/student-corner/abhyudaya-e-cell/abhyudaya-e-cell-highlights-01.webp" class="d-block w-100"
                   alt="Abhyudaya E-Cell Highlight 1"
-                  data-lightbox-src="assets/images/ecell/abhyudaya-e-cell-highlights-01.webp"
+                  data-lightbox-src="assets/images/student-corner/abhyudaya-e-cell/abhyudaya-e-cell-highlights-01.webp"
                   data-lightbox-caption="Abhyudaya E-Cell - Slide 1">
               </div>
               <div class="carousel-item">
-                <img src="assets/images/ecell/abhyudaya-e-cell-highlights-02.webp" class="d-block w-100"
+                <img src="assets/images/student-corner/abhyudaya-e-cell/abhyudaya-e-cell-highlights-02.webp" class="d-block w-100"
                   alt="Abhyudaya E-Cell Highlight 2"
-                  data-lightbox-src="assets/images/ecell/abhyudaya-e-cell-highlights-02.webp"
+                  data-lightbox-src="assets/images/student-corner/abhyudaya-e-cell/abhyudaya-e-cell-highlights-02.webp"
                   data-lightbox-caption="Abhyudaya E-Cell - Slide 2">
               </div>
               <div class="carousel-item">
-                <img src="assets/images/ecell/abhyudaya-e-cell-highlights-03.webp" class="d-block w-100"
+                <img src="assets/images/student-corner/abhyudaya-e-cell/abhyudaya-e-cell-highlights-03.webp" class="d-block w-100"
                   alt="Abhyudaya E-Cell Highlight 3"
-                  data-lightbox-src="assets/images/ecell/abhyudaya-e-cell-highlights-03.webp"
+                  data-lightbox-src="assets/images/student-corner/abhyudaya-e-cell/abhyudaya-e-cell-highlights-03.webp"
                   data-lightbox-caption="Abhyudaya E-Cell - Slide 3">
               </div>
               <div class="carousel-item">
-                <img src="assets/images/ecell/abhyudaya-e-cell-highlights-04.webp" class="d-block w-100"
+                <img src="assets/images/student-corner/abhyudaya-e-cell/abhyudaya-e-cell-highlights-04.webp" class="d-block w-100"
                   alt="Abhyudaya E-Cell Highlight 4"
-                  data-lightbox-src="assets/images/ecell/abhyudaya-e-cell-highlights-04.webp"
+                  data-lightbox-src="assets/images/student-corner/abhyudaya-e-cell/abhyudaya-e-cell-highlights-04.webp"
                   data-lightbox-caption="Abhyudaya E-Cell - Slide 4">
               </div>
               <div class="carousel-item">
-                <img src="assets/images/ecell/abhyudaya-e-cell-highlights-05.webp" class="d-block w-100"
+                <img src="assets/images/student-corner/abhyudaya-e-cell/abhyudaya-e-cell-highlights-05.webp" class="d-block w-100"
                   alt="Abhyudaya E-Cell Highlight 5"
-                  data-lightbox-src="assets/images/ecell/abhyudaya-e-cell-highlights-05.webp"
+                  data-lightbox-src="assets/images/student-corner/abhyudaya-e-cell/abhyudaya-e-cell-highlights-05.webp"
                   data-lightbox-caption="Abhyudaya E-Cell - Slide 5">
               </div>
               <div class="carousel-item">
-                <img src="assets/images/ecell/abhyudaya-e-cell-highlights-06.webp" class="d-block w-100"
+                <img src="assets/images/student-corner/abhyudaya-e-cell/abhyudaya-e-cell-highlights-06.webp" class="d-block w-100"
                   alt="Abhyudaya E-Cell Highlight 6"
-                  data-lightbox-src="assets/images/ecell/abhyudaya-e-cell-highlights-06.webp"
+                  data-lightbox-src="assets/images/student-corner/abhyudaya-e-cell/abhyudaya-e-cell-highlights-06.webp"
                   data-lightbox-caption="Abhyudaya E-Cell - Slide 6">
               </div>
               <div class="carousel-item">
-                <img src="assets/images/ecell/abhyudaya-e-cell-highlights-07.webp" class="d-block w-100"
+                <img src="assets/images/student-corner/abhyudaya-e-cell/abhyudaya-e-cell-highlights-07.webp" class="d-block w-100"
                   alt="Abhyudaya E-Cell Highlight 7"
-                  data-lightbox-src="assets/images/ecell/abhyudaya-e-cell-highlights-07.webp"
+                  data-lightbox-src="assets/images/student-corner/abhyudaya-e-cell/abhyudaya-e-cell-highlights-07.webp"
                   data-lightbox-caption="Abhyudaya E-Cell - Slide 7">
               </div>
               <div class="carousel-item">
-                <img src="assets/images/ecell/abhyudaya-e-cell-highlights-08.webp" class="d-block w-100"
+                <img src="assets/images/student-corner/abhyudaya-e-cell/abhyudaya-e-cell-highlights-08.webp" class="d-block w-100"
                   alt="Abhyudaya E-Cell Highlight 8"
-                  data-lightbox-src="assets/images/ecell/abhyudaya-e-cell-highlights-08.webp"
+                  data-lightbox-src="assets/images/student-corner/abhyudaya-e-cell/abhyudaya-e-cell-highlights-08.webp"
                   data-lightbox-caption="Abhyudaya E-Cell - Slide 8">
               </div>
               <div class="carousel-item">
-                <img src="assets/images/ecell/abhyudaya-e-cell-highlights-09.webp" class="d-block w-100"
+                <img src="assets/images/student-corner/abhyudaya-e-cell/abhyudaya-e-cell-highlights-09.webp" class="d-block w-100"
                   alt="Abhyudaya E-Cell Highlight 9"
-                  data-lightbox-src="assets/images/ecell/abhyudaya-e-cell-highlights-09.webp"
+                  data-lightbox-src="assets/images/student-corner/abhyudaya-e-cell/abhyudaya-e-cell-highlights-09.webp"
                   data-lightbox-caption="Abhyudaya E-Cell - Slide 9">
               </div>
               <div class="carousel-item">
-                <img src="assets/images/ecell/abhyudaya-e-cell-highlights-10.webp" class="d-block w-100"
+                <img src="assets/images/student-corner/abhyudaya-e-cell/abhyudaya-e-cell-highlights-10.webp" class="d-block w-100"
                   alt="Abhyudaya E-Cell Highlight 10"
-                  data-lightbox-src="assets/images/ecell/abhyudaya-e-cell-highlights-10.webp"
+                  data-lightbox-src="assets/images/student-corner/abhyudaya-e-cell/abhyudaya-e-cell-highlights-10.webp"
                   data-lightbox-caption="Abhyudaya E-Cell - Slide 10">
               </div>
             </div>
@@ -154,7 +154,7 @@ $pageKeywords = 'Abhyudaya E-Cell, PCCOE entrepreneurship, startup incubator, st
             </div>
             <div class="col-lg-4 text-center">
               <figure class="aiml-gallery-card m-0">
-                <img src="assets/images/ecell/abhyudaya-e-cell-logo.webp"
+                <img src="assets/images/student-corner/abhyudaya-e-cell/abhyudaya-e-cell-logo.webp"
                   alt="AiMSA Abhyudaya E-Cell Logo">
                 <figcaption>AiMSA's Abhyudaya E-Cell</figcaption>
               </figure>
@@ -174,7 +174,7 @@ $pageKeywords = 'Abhyudaya E-Cell, PCCOE entrepreneurship, startup incubator, st
             <div class="col-lg-4">
               <article class="faculty-card profile-card text-center">
                 <div class="profile-photo-wrap">
-                  <img class="profile-photo" src="assets/images/ecell/ayush-khandelwal.webp"
+                  <img class="profile-photo" src="assets/images/student-corner/abhyudaya-e-cell/ayush-khandelwal.webp"
                     alt="Ayush Khandelwal - Student Mentor">
                 </div>
                 <h3 class="faculty-card-name">Ayush Khandelwal</h3>

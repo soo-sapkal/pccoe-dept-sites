@@ -34,7 +34,7 @@ $sidebarSection  = 'research';
 <div class="p-4 rounded-3 border bg-light">
 <div class="row g-4 align-items-center">
 <div class="col-md-3 text-center">
-<div class="faculty-avatar-wrap mx-auto"><img alt="Dr. Swati P. Jagtap" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/swati-p-jagtap.webp"/></div>
+<div class="faculty-avatar-wrap mx-auto"><img alt="Dr. Swati P. Jagtap" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/swati-p-jagtap.webp"/></div>
 <h3 class="faculty-name mt-2 mb-0">Dr. Swati P. Jagtap</h3>
 <small class="fw-bold text-gold-dark">R&amp;D Coordinator</small>
 </div>
@@ -50,42 +50,42 @@ $sidebarSection  = 'research';
 <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-3 g-3">
 <div class="col">
 <article class="faculty-card h-100">
-<div class="faculty-avatar-wrap"><img alt="Dr. Swati P. Jagtap" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/swati-p-jagtap.webp"/></div>
+<div class="faculty-avatar-wrap"><img alt="Dr. Swati P. Jagtap" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/swati-p-jagtap.webp"/></div>
 <h3 class="faculty-name">Dr. Swati P. Jagtap</h3>
 <div class="faculty-designation">Overall R&amp;D Coordinator</div>
 </article>
 </div>
 <div class="col">
 <article class="faculty-card h-100">
-<div class="faculty-avatar-wrap"><img alt="Mr. S. S. Ayane" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/s-s-ayane.webp"/></div>
+<div class="faculty-avatar-wrap"><img alt="Mr. S. S. Ayane" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/research/research-innovation/s-s-ayane.webp"/></div>
 <h3 class="faculty-name">Mr. S. S. Ayane</h3>
 <div class="faculty-designation">R-1: Research &amp; Innovation Committee / Funding Proposals Coordinator</div>
 </article>
 </div>
 <div class="col">
 <article class="faculty-card h-100">
-<div class="faculty-avatar-wrap"><img alt="Mr. Ajjay Gaadhe" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/a-s-gaadhe.webp"/></div>
+<div class="faculty-avatar-wrap"><img alt="Mr. Ajjay Gaadhe" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/a-s-gaadhe.webp"/></div>
 <h3 class="faculty-name">Mr. Ajjay Gaadhe</h3>
 <div class="faculty-designation">R-2: Quality Publications, Consultancy, Sponsored Research</div>
 </article>
 </div>
 <div class="col">
 <article class="faculty-card h-100">
-<div class="faculty-avatar-wrap"><img alt="Dr. U. R. Shirode" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/u-r-shirode.webp"/></div>
+<div class="faculty-avatar-wrap"><img alt="Dr. U. R. Shirode" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/u-r-shirode.webp"/></div>
 <h3 class="faculty-name">Dr. U. R. Shirode</h3>
 <div class="faculty-designation">R-3: Patents and IPR</div>
 </article>
 </div>
 <div class="col">
 <article class="faculty-card h-100">
-<div class="faculty-avatar-wrap"><img alt="Dr. Rajani P.K" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/p-k-rajani.webp"/></div>
+<div class="faculty-avatar-wrap"><img alt="Dr. Rajani P.K" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/p-k-rajani.webp"/></div>
 <h3 class="faculty-name">Dr. Rajani P.K</h3>
 <div class="faculty-designation">R-4: Board of Innovation, Incubation and Enterprise (IIC Coordinator)</div>
 </article>
 </div>
 <div class="col">
 <article class="faculty-card h-100">
-<div class="faculty-avatar-wrap"><img alt="Mrs. A. V. Bhamare" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/archana-bhamare.webp"/></div>
+<div class="faculty-avatar-wrap"><img alt="Mrs. A. V. Bhamare" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/archana-bhamare.webp"/></div>
 <h3 class="faculty-name">Mrs. A. V. Bhamare</h3>
 <div class="faculty-designation">R &amp; D Workshops / FDP / STTP organized &amp; Attended</div>
 </article>
@@ -115,7 +115,7 @@ $sidebarSection  = 'research';
 <div class="col">
 <article class="glance-card h-100">
 <div class="glance-media-box glance-media-contain">
-<img alt="One Week BTP Mela" class="glance-img img-zoomable" data-lightbox-caption="One Week BTP Mela" data-lightbox-src="assets/images/btp-mela-2025.webp" decoding="async" loading="lazy" src="assets/images/btp-mela-2025.webp"/>
+<img alt="One Week BTP Mela" class="glance-img img-zoomable" data-lightbox-caption="One Week BTP Mela" data-lightbox-src="assets/images/research/research-innovation/btp-mela-2025.webp" decoding="async" loading="lazy" src="assets/images/research/research-innovation/btp-mela-2025.webp"/>
 </div>
 <div class="glance-content">
 <h3 class="glance-title">One Week BTP Mela</h3>
@@ -126,7 +126,7 @@ $sidebarSection  = 'research';
 <div class="col">
 <article class="glance-card h-100">
 <div class="glance-media-box glance-media-contain">
-<img alt="Awareness about Product Development" class="glance-img img-zoomable" data-lightbox-caption="Awareness about Product Development" data-lightbox-src="assets/images/research-innovation/awareness-about-product-development.webp" decoding="async" loading="lazy" src="assets/images/research-innovation/awareness-about-product-development.webp"/>
+<img alt="Awareness about Product Development" class="glance-img img-zoomable" data-lightbox-caption="Awareness about Product Development" data-lightbox-src="assets/images/research/research-innovation/awareness-about-product-development.webp" decoding="async" loading="lazy" src="assets/images/research/research-innovation/awareness-about-product-development.webp"/>
 </div>
 <div class="glance-content">
 <h3 class="glance-title">Awareness about Product Development</h3>
@@ -137,7 +137,7 @@ $sidebarSection  = 'research';
 <div class="col">
 <article class="glance-card h-100">
 <div class="glance-media-box glance-media-contain">
-<img alt="CEP Project Competition" class="glance-img img-zoomable" data-lightbox-caption="CEP Project Competition" data-lightbox-src="assets/images/research-innovation/cep-project-competition.webp" decoding="async" loading="lazy" src="assets/images/research-innovation/cep-project-competition.webp"/>
+<img alt="CEP Project Competition" class="glance-img img-zoomable" data-lightbox-caption="CEP Project Competition" data-lightbox-src="assets/images/research/research-innovation/cep-project-competition.webp" decoding="async" loading="lazy" src="assets/images/research/research-innovation/cep-project-competition.webp"/>
 </div>
 <div class="glance-content">
 <h3 class="glance-title">CEP Project Competition</h3>
@@ -148,7 +148,7 @@ $sidebarSection  = 'research';
 <div class="col">
 <article class="glance-card h-100">
 <div class="glance-media-box glance-media-contain">
-<img alt="Abhiyantrix 2025" class="glance-img img-zoomable" data-lightbox-caption="Abhiyantrix 2025" data-lightbox-src="assets/images/research-innovation/abhiyantrix-2025.webp" decoding="async" loading="lazy" src="assets/images/research-innovation/abhiyantrix-2025.webp"/>
+<img alt="Abhiyantrix 2025" class="glance-img img-zoomable" data-lightbox-caption="Abhiyantrix 2025" data-lightbox-src="assets/images/research/research-innovation/abhiyantrix-2025.webp" decoding="async" loading="lazy" src="assets/images/research/research-innovation/abhiyantrix-2025.webp"/>
 </div>
 <div class="glance-content">
 <h3 class="glance-title">Abhiyantrix 2025</h3>

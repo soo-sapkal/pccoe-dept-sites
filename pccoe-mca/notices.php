@@ -39,7 +39,7 @@ $ogUrl = 'https://mca.pccoepune.com/notices.php';
           <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1" id="noticesGrid">
 
             <div class="col">
-              <a class="pdf-card h-100" href="assets/pdf/List-of-MCA-Toppers-24-25.PDF" target="_blank" rel="noopener noreferrer" data-notice-item>
+              <a class="pdf-card h-100" href="assets/pdf/shared/spotlight/List-of-MCA-Toppers-24-25.PDF" target="_blank" rel="noopener noreferrer" data-notice-item>
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -51,7 +51,7 @@ $ogUrl = 'https://mca.pccoepune.com/notices.php';
             </div>
             
             <div class="col">
-              <a class="pdf-card h-100" href="assets/pdf/notices/vjnt-sbc-obc-scholarship.pdf" target="_blank" rel="noopener noreferrer" data-notice-item>
+              <a class="pdf-card h-100" href="assets/pdf/student-corner/notices/vjnt-sbc-obc-scholarship.pdf" target="_blank" rel="noopener noreferrer" data-notice-item>
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -63,7 +63,7 @@ $ogUrl = 'https://mca.pccoepune.com/notices.php';
             </div>
 
             <div class="col">
-              <a class="pdf-card h-100" href="assets/pdf/notices/OPAC%20%28Online%20Public%20Access%20Catalogue%29.pdf" target="_blank" rel="noopener noreferrer" data-notice-item>
+              <a class="pdf-card h-100" href="assets/pdf/student-corner/notices/OPAC%20%28Online%20Public%20Access%20Catalogue%29.pdf" target="_blank" rel="noopener noreferrer" data-notice-item>
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -75,7 +75,7 @@ $ogUrl = 'https://mca.pccoepune.com/notices.php';
             </div>
 
             <div class="col">
-              <a class="pdf-card h-100" href="assets/pdf/notices/Dr.Panjabrao%20Deshmukh%20Vastigruh%20Nirvah%20Bhatta%20Yojna%20-Notice.pdf" target="_blank" rel="noopener noreferrer" data-notice-item>
+              <a class="pdf-card h-100" href="assets/pdf/student-corner/notices/Dr.Panjabrao%20Deshmukh%20Vastigruh%20Nirvah%20Bhatta%20Yojna%20-Notice.pdf" target="_blank" rel="noopener noreferrer" data-notice-item>
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -87,7 +87,7 @@ $ogUrl = 'https://mca.pccoepune.com/notices.php';
             </div>
 
             <div class="col">
-              <a class="pdf-card h-100" href="assets/pdf/notices/minority-scholarship.pdf" target="_blank" rel="noopener noreferrer" data-notice-item>
+              <a class="pdf-card h-100" href="assets/pdf/student-corner/notices/minority-scholarship.pdf" target="_blank" rel="noopener noreferrer" data-notice-item>
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -99,7 +99,7 @@ $ogUrl = 'https://mca.pccoepune.com/notices.php';
             </div>
 
             <div class="col">
-              <a class="pdf-card h-100" href="assets/pdf/notices/caste-validity.pdf" target="_blank" rel="noopener noreferrer" data-notice-item>
+              <a class="pdf-card h-100" href="assets/pdf/student-corner/notices/caste-validity.pdf" target="_blank" rel="noopener noreferrer" data-notice-item>
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -111,7 +111,7 @@ $ogUrl = 'https://mca.pccoepune.com/notices.php';
             </div>
 
             <div class="col">
-              <a class="pdf-card h-100" href="assets/pdf/notices/ews-ebc-open-scholarship.pdf" target="_blank" rel="noopener noreferrer" data-notice-item>
+              <a class="pdf-card h-100" href="assets/pdf/student-corner/notices/ews-ebc-open-scholarship.pdf" target="_blank" rel="noopener noreferrer" data-notice-item>
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -123,7 +123,7 @@ $ogUrl = 'https://mca.pccoepune.com/notices.php';
             </div>
 
             <div class="col">
-              <a class="pdf-card h-100" href="assets/pdf/notices/Notice%20-%20Commencement%20of%20Academic%20Session%20%28A.Y.%202024-25%20Sem%20-%20II%29.PDF" target="_blank" rel="noopener noreferrer" data-notice-item>
+              <a class="pdf-card h-100" href="assets/pdf/student-corner/notices/Notice%20-%20Commencement%20of%20Academic%20Session%20%28A.Y.%202024-25%20Sem%20-%20II%29.PDF" target="_blank" rel="noopener noreferrer" data-notice-item>
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">

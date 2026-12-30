@@ -30,7 +30,7 @@ $sidebarSection  = 'phd';
   <div class="col-lg-4">
     <article class="faculty-card">
       <div class="faculty-avatar-wrap">
-        <img alt="Dr. Dipti Khurge" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/drkhurge.webp"/>
+        <img alt="Dr. Dipti Khurge" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/drkhurge.webp"/>
       </div>
       <span class="badge bg-warning text-dark fw-bold mb-2">Ph.D. Coordinator</span>
       <h3 class="faculty-name h5">Dr. Dipti Khurge</h3>

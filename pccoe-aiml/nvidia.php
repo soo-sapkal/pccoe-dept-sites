@@ -78,7 +78,7 @@ $pageKeywords = 'NVIDIA AI DL Embedded Lab, Jetson Nano PCCOE, NVIDIA DLI certif
               ['IMG_0146.webp', 'NVIDIA AI/DL Lab View 8'],
             ];
             foreach ($nvGallery as [$file, $cap]):
-              $src = 'assets/images/Industry%20Interaction/NVIDIA/' . rawurlencode($file);
+              $src = 'assets/images/industry-interaction/industry-associations/nvidia/' . rawurlencode($file);
             ?>
             <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
@@ -110,32 +110,32 @@ $pageKeywords = 'NVIDIA AI DL Embedded Lab, Jetson Nano PCCOE, NVIDIA DLI certif
                 <tr>
                   <td class="fw-semibold text-navy-dark">Soham Narsale</td>
                   <td>
-                    <div><a href="assets/images/Industry%20Interaction/NVIDIA/NVIDIA%20Certifications/SohamNarsale_Getting%20Started%20with%20AI%20on%20Jetson%20Nano.pdf" target="_blank" rel="noopener noreferrer">1. Getting Started with AI on Jetson Nano</a></div>
-                    <div class="mt-1"><a href="assets/images/Industry%20Interaction/NVIDIA/NVIDIA%20Certifications/Building%20Video%20AI%20Applications%20on%20Jetson%20Nano.pdf" target="_blank" rel="noopener noreferrer">2. Building Video AI Applications at the Edge on Jetson Nano</a></div>
+                    <div><a href="assets/pdf/industry-interaction/industry-associations/nvidia/certifications/SohamNarsale_Getting%20Started%20with%20AI%20on%20Jetson%20Nano.pdf" target="_blank" rel="noopener noreferrer">1. Getting Started with AI on Jetson Nano</a></div>
+                    <div class="mt-1"><a href="assets/pdf/industry-interaction/industry-associations/nvidia/certifications/Building%20Video%20AI%20Applications%20on%20Jetson%20Nano.pdf" target="_blank" rel="noopener noreferrer">2. Building Video AI Applications at the Edge on Jetson Nano</a></div>
                   </td>
                   <td class="text-nowrap">22 July 2023</td>
                 </tr>
                 <tr>
                   <td class="fw-semibold text-navy-dark">Sana Sampson</td>
                   <td>
-                    <div><a href="assets/images/Industry%20Interaction/NVIDIA/NVIDIA%20Certifications/SanaSampson_Getting_Started_with_AI_on_Jetson_Nano.pdf" target="_blank" rel="noopener noreferrer">1. Getting Started with AI on Jetson Nano</a></div>
-                    <div class="mt-1"><a href="assets/images/Industry%20Interaction/NVIDIA/NVIDIA%20Certifications/SanaSampson_Building_Video_Applications_with_Jetson.pdf" target="_blank" rel="noopener noreferrer">2. Building Video AI Applications at the Edge on Jetson Nano</a></div>
+                    <div><a href="assets/pdf/industry-interaction/industry-associations/nvidia/certifications/SanaSampson_Getting_Started_with_AI_on_Jetson_Nano.pdf" target="_blank" rel="noopener noreferrer">1. Getting Started with AI on Jetson Nano</a></div>
+                    <div class="mt-1"><a href="assets/pdf/industry-interaction/industry-associations/nvidia/certifications/SanaSampson_Building_Video_Applications_with_Jetson.pdf" target="_blank" rel="noopener noreferrer">2. Building Video AI Applications at the Edge on Jetson Nano</a></div>
                   </td>
                   <td class="text-nowrap">22 July 2023</td>
                 </tr>
                 <tr>
                   <td class="fw-semibold text-navy-dark">Ashirwad Kankaria</td>
                   <td>
-                    <div><a href="assets/images/Industry%20Interaction/NVIDIA/NVIDIA%20Certifications/Aashirwad_Nvidia-1.pdf" target="_blank" rel="noopener noreferrer">1. Getting Started with AI on Jetson Nano</a></div>
-                    <div class="mt-1"><a href="assets/images/Industry%20Interaction/NVIDIA/NVIDIA%20Certifications/Aashirwad_Nvidia-2.pdf" target="_blank" rel="noopener noreferrer">2. Building Video AI Applications at the Edge on Jetson Nano</a></div>
+                    <div><a href="assets/pdf/industry-interaction/industry-associations/nvidia/certifications/Aashirwad_Nvidia-1.pdf" target="_blank" rel="noopener noreferrer">1. Getting Started with AI on Jetson Nano</a></div>
+                    <div class="mt-1"><a href="assets/pdf/industry-interaction/industry-associations/nvidia/certifications/Aashirwad_Nvidia-2.pdf" target="_blank" rel="noopener noreferrer">2. Building Video AI Applications at the Edge on Jetson Nano</a></div>
                   </td>
                   <td class="text-nowrap">22 July 2023</td>
                 </tr>
                 <tr>
                   <td class="fw-semibold text-navy-dark">Sayali Jadhao</td>
                   <td>
-                    <div><a href="assets/images/Industry%20Interaction/NVIDIA/NVIDIA%20Certifications/SayaliJadho_jetson%20nano%20getting%20started%20with%20ai.pdf" target="_blank" rel="noopener noreferrer">1. Getting Started with AI on Jetson Nano</a></div>
-                    <div class="mt-1"><a href="assets/images/Industry%20Interaction/NVIDIA/NVIDIA%20Certifications/SayaliJadho_building%20video%20ai.pdf" target="_blank" rel="noopener noreferrer">2. Building Video AI Applications at the Edge on Jetson Nano</a></div>
+                    <div><a href="assets/pdf/industry-interaction/industry-associations/nvidia/certifications/SayaliJadho_jetson%20nano%20getting%20started%20with%20ai.pdf" target="_blank" rel="noopener noreferrer">1. Getting Started with AI on Jetson Nano</a></div>
+                    <div class="mt-1"><a href="assets/pdf/industry-interaction/industry-associations/nvidia/certifications/SayaliJadho_building%20video%20ai.pdf" target="_blank" rel="noopener noreferrer">2. Building Video AI Applications at the Edge on Jetson Nano</a></div>
                   </td>
                   <td class="text-nowrap">22 July 2023</td>
                 </tr>
@@ -147,18 +147,18 @@ $pageKeywords = 'NVIDIA AI DL Embedded Lab, Jetson Nano PCCOE, NVIDIA DLI certif
             <div class="col-md-6">
               <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-                <img src="assets/images/Industry%20Interaction/NVIDIA/NVIDIA%20Certifications/Screenshot_20231011_113014.webp"
+                <img src="assets/images/industry-interaction/industry-associations/nvidia/Screenshot_20231011_113014.webp"
                   alt="NVIDIA DLI Certificate"
-                  data-lightbox-src="assets/images/Industry%20Interaction/NVIDIA/NVIDIA%20Certifications/Screenshot_20231011_113014.webp">
+                  data-lightbox-src="assets/images/industry-interaction/industry-associations/nvidia/Screenshot_20231011_113014.webp">
               </figure>
             </div>
             </div>
             <div class="col-md-6">
               <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-                <img src="assets/images/Industry%20Interaction/NVIDIA/NVIDIA%20Certifications/Screenshot_20231012_074140.webp"
+                <img src="assets/images/industry-interaction/industry-associations/nvidia/Screenshot_20231012_074140.webp"
                   alt="NVIDIA DLI Certificate"
-                  data-lightbox-src="assets/images/Industry%20Interaction/NVIDIA/NVIDIA%20Certifications/Screenshot_20231012_074140.webp">
+                  data-lightbox-src="assets/images/industry-interaction/industry-associations/nvidia/Screenshot_20231012_074140.webp">
               </figure>
             </div>
             </div>
@@ -187,8 +187,8 @@ $pageKeywords = 'NVIDIA AI DL Embedded Lab, Jetson Nano PCCOE, NVIDIA DLI certif
             <div class="col-lg-5">
               <div class="col">
               <figure class="aiml-gallery-card mb-0 h-100 mb-0">
-                <img src="assets/images/Industry%20Interaction/NVIDIA/IMG_0836.webp" alt="NVIDIA Jetson Nano Kits Lab"
-                  data-lightbox-src="assets/images/Industry%20Interaction/NVIDIA/IMG_0836.webp"
+                <img src="assets/images/industry-interaction/industry-associations/nvidia/IMG_0836.webp" alt="NVIDIA Jetson Nano Kits Lab"
+                  data-lightbox-src="assets/images/industry-interaction/industry-associations/nvidia/IMG_0836.webp"
                   data-lightbox-caption="NVIDIA Jetson Nano Developer Kits">
               </figure>
             </div>
@@ -214,15 +214,15 @@ $pageKeywords = 'NVIDIA AI DL Embedded Lab, Jetson Nano PCCOE, NVIDIA DLI certif
                   <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
                     <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-                      <img src="assets/images/Industry%20Interaction/NVIDIA/IMG_0881.webp" alt="ADAS Project 1"
-                        data-lightbox-src="assets/images/Industry%20Interaction/NVIDIA/IMG_0881.webp"
+                      <img src="assets/images/industry-interaction/industry-associations/nvidia/IMG_0881.webp" alt="ADAS Project 1"
+                        data-lightbox-src="assets/images/industry-interaction/industry-associations/nvidia/IMG_0881.webp"
                         data-lightbox-caption="Advanced Safety Assistance System For Autonomous Vehicles - Photo 1">
                     </figure>
             </div>
                     <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-                      <img src="assets/images/Industry%20Interaction/NVIDIA/IMG_0845.webp" alt="ADAS Project 2"
-                        data-lightbox-src="assets/images/Industry%20Interaction/NVIDIA/IMG_0845.webp"
+                      <img src="assets/images/industry-interaction/industry-associations/nvidia/IMG_0845.webp" alt="ADAS Project 2"
+                        data-lightbox-src="assets/images/industry-interaction/industry-associations/nvidia/IMG_0845.webp"
                         data-lightbox-caption="Advanced Safety Assistance System For Autonomous Vehicles - Photo 2">
                     </figure>
             </div>
@@ -250,15 +250,15 @@ $pageKeywords = 'NVIDIA AI DL Embedded Lab, Jetson Nano PCCOE, NVIDIA DLI certif
                   <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
                     <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-                      <img src="assets/images/Industry%20Interaction/NVIDIA/IMG_0881.webp" alt="ParSight Project 1"
-                        data-lightbox-src="assets/images/Industry%20Interaction/NVIDIA/IMG_0881.webp"
+                      <img src="assets/images/industry-interaction/industry-associations/nvidia/IMG_0881.webp" alt="ParSight Project 1"
+                        data-lightbox-src="assets/images/industry-interaction/industry-associations/nvidia/IMG_0881.webp"
                         data-lightbox-caption="ParSight Jetson Implementation - Photo 1">
                     </figure>
             </div>
                     <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-                      <img src="assets/images/Industry%20Interaction/NVIDIA/IMG_0845.webp" alt="ParSight Project 2"
-                        data-lightbox-src="assets/images/Industry%20Interaction/NVIDIA/IMG_0845.webp"
+                      <img src="assets/images/industry-interaction/industry-associations/nvidia/IMG_0845.webp" alt="ParSight Project 2"
+                        data-lightbox-src="assets/images/industry-interaction/industry-associations/nvidia/IMG_0845.webp"
                         data-lightbox-caption="ParSight Jetson Implementation - Photo 2">
                     </figure>
             </div>
@@ -286,8 +286,8 @@ $pageKeywords = 'NVIDIA AI DL Embedded Lab, Jetson Nano PCCOE, NVIDIA DLI certif
                   <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
                     <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-                      <img src="assets/images/Industry%20Interaction/NVIDIA/IMG_0839.webp" alt="Store Navigation Project"
-                        data-lightbox-src="assets/images/Industry%20Interaction/NVIDIA/IMG_0839.webp"
+                      <img src="assets/images/industry-interaction/industry-associations/nvidia/IMG_0839.webp" alt="Store Navigation Project"
+                        data-lightbox-src="assets/images/industry-interaction/industry-associations/nvidia/IMG_0839.webp"
                         data-lightbox-caption="Store Navigation Application using Voice Assistant">
                     </figure>
             </div>

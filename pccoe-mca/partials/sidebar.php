@@ -14,17 +14,17 @@ $sidePage = basename($_SERVER['SCRIPT_NAME']);
       <a href="https://www.pceterp.in" target="_blank" rel="noopener noreferrer">Faculty Login</a>
       <a href="https://learner.pceterp.in" target="_blank" rel="noopener noreferrer">Student Login</a>
       -->
-      <a href="assets/pdf/academics-download/MCA-R%26R%202023.pdf" target="_blank"
+      <a href="assets/pdf/shared/sidebar/MCA-R%26R%202023.pdf" target="_blank"
         rel="noopener noreferrer" class="important-link-item">
         <span>MCA Rules &amp; Regulations (2023-24)</span>
         <i class="fa-solid fa-file-pdf text-danger" aria-hidden="true"></i>
       </a>
-      <a href="assets/pdf/academics-download/MCA_RR_2024_V2_29_July_2024.pdf" target="_blank"
+      <a href="assets/pdf/shared/sidebar/MCA_RR_2024_V2_29_July_2024.pdf" target="_blank"
         rel="noopener noreferrer" class="important-link-item">
         <span>MCA Rules &amp; Regulations (2024-25)</span>
         <i class="fa-solid fa-file-pdf text-danger" aria-hidden="true"></i>
       </a>
-      <a href="assets/images/fymca-timetable-2025-26.webp" target="_blank"
+      <a href="assets/images/shared/sidebar/fymca-timetable-2025-26.webp" target="_blank"
         rel="noopener noreferrer" class="important-link-item">
         <span>Time Table for 2025-2026</span>
         <i class="fa-solid fa-calendar-days" aria-hidden="true"></i>
@@ -34,7 +34,7 @@ $sidePage = basename($_SERVER['SCRIPT_NAME']);
         <span>Downloads</span>
         <i class="fa-solid fa-download" aria-hidden="true"></i>
       </a>
-      <a href="assets/pdf/MCA%20Brochure%202023-24.pdf" target="_blank"
+      <a href="assets/pdf/shared/sidebar/MCA%20Brochure%202023-24.pdf" target="_blank"
         rel="noopener noreferrer" class="important-link-item">
         <span>Department Brochure (2023-24)</span>
         <i class="fa-solid fa-file-pdf text-danger" aria-hidden="true"></i>
@@ -56,7 +56,7 @@ $sidePage = basename($_SERVER['SCRIPT_NAME']);
     <div class="d-flex flex-column gap-3 p-3">
       <div class="pb-2 border-bottom">
         <div class="badge bg-info-subtle text-primary text-uppercase mb-1"><i class="fa-regular fa-clock"></i> Academic Results</div>
-        <a href="assets/pdf/List-of-MCA-Toppers-24-25.PDF" target="_blank"
+        <a href="assets/pdf/shared/spotlight/List-of-MCA-Toppers-24-25.PDF" target="_blank"
           rel="noopener noreferrer" class="notice-link">Congratulations to FYMCA and SYMCA MCA TOPPERS (2024-25)</a>
       </div>
       <div class="pb-2 border-bottom">
@@ -85,7 +85,7 @@ $sideItems = [
     ['Academics Home', 'academics.php'],
     ['Gynotsav - 2025', 'gynotsav-2025.php'],
     ['Academics Administration', 'academics-administration.php'],
-    ['Project/MOOC/Seminar Calendar', 'assets/pdf/mooc-seminar-project-calender.pdf', true],
+    ['Project/MOOC/Seminar Calendar', 'assets/pdf/shared/academic-activities/mooc-seminar-project-calender.pdf', true],
     ['Activities', 'academics-activities.php'],
     ['Results', [
         ['2023-25', 'academics-res1.php'],
@@ -97,7 +97,7 @@ $sideItems = [
         ['SYMCA Calendar', 'symca-calendar.php'],
     ]],
     ['NEP Projection', 'academics-nep.php'],
-    ['Time Table', 'assets/images/fymca-timetable-2025-26.webp', true],
+    ['Time Table', 'assets/images/shared/sidebar/fymca-timetable-2025-26.webp', true],
 ];
 ?>
 <?php

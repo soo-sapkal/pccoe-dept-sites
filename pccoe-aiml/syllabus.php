@@ -59,7 +59,7 @@ $pageKeywords = 'B.Tech AI ML syllabus, PCCOE CSE AIML syllabus, SY B.Tech sylla
           <!-- Preserved commented-out legacy syllabus cards & script from source syllabus:
           - B.Tech Second Year-Syllabus: https://aiml.pccoepune.com/assets/docs/Syllabus/SY-B.Tech-CSE-(AI-ML).pdf
           - B.Tech Second Year Syllabus (Regulations 2023): https://aiml.pccoepune.com/assets/docs/Syllabus/SY%20BTech%20NEP%20Final%20272024%20(2).pdf
-          - B.Tech Third Year-Syllabus: https://aiml.pccoepune.com/assets/docs/Syllabus/TY-B.Tech-CSE(AI-ML).pdf
+          - B.Tech Third Year-Syllabus: https://aiml.pccoepune.com/assets/pdf/academics/syllabus/TY-B.Tech-CSE%28AI-ML%29.pdf
           - B.Tech Third Year Syllabus Revised (Regulations 2021): https://aiml.pccoepune.com/assets/docs/Syllabus/TY%20Syllabus%203-7-24.pdf
           - B.Tech Final Year Syllabus (Regulations 2021): https://aiml.pccoepune.com/assets/docs/Syllabus/Final%20Year%20BTech%203-7-24.pdf
           - Commented Engineer's Day activity block: Team AIMSA "AI tools used in the industry and Chandrayan - 3" on 15th Sept 2023 (https://aiml.pccoepune.com/assets/images/Students%20Activities/Ai%20tools/1.jpg, 2.jpg).
@@ -75,39 +75,39 @@ $pageKeywords = 'B.Tech AI ML syllabus, PCCOE CSE AIML syllabus, SY B.Tech sylla
       {
         range: "2021-25",
         syllabi: {
-          SY: { text: "Syllabus 2022-23", link: "assets/docs/Syllabus/SY_BTech_AIML_Syllabus_2022.pdf" },
-          TY: { text: "Syllabus 2023-24", link: "assets/docs/Syllabus/TY-B.Tech-CSE%28AI-ML%29.pdf" },
-          finalYear: { text: "Syllabus 2024-25 (Regulations 2021)", link: "assets/docs/Syllabus/UG-CSE%28AI%26ML%29-BTech-24-25.pdf" }
+          SY: { text: "Syllabus 2022-23", link: "assets/pdf/academics/syllabus/SY_BTech_AIML_Syllabus_2022.pdf" },
+          TY: { text: "Syllabus 2023-24", link: "assets/pdf/academics/syllabus/TY-B.Tech-CSE%28AI-ML%29.pdf" },
+          finalYear: { text: "Syllabus 2024-25 (Regulations 2021)", link: "assets/pdf/academics/syllabus/UG-CSE%28AI%26ML%29-BTech-24-25.pdf" }
         }
       },
       {
         range: "2022-26",
         syllabi: {
-          SY: { text: "Syllabus 2023-24 (Minor Updates)", link: "assets/docs/Syllabus/SY_Btech_minor_Updates%20%281%29.pdf" },
-          TY: { text: "Syllabus 2024-25 (Regulations 2021)", link: "assets/docs/Syllabus/UG-CSE%28AI%26ML%29-TY-24-25.pdf" },
+          SY: { text: "Syllabus 2023-24 (Minor Updates)", link: "assets/pdf/academics/syllabus/SY_Btech_minor_Updates%20%281%29.pdf" },
+          TY: { text: "Syllabus 2024-25 (Regulations 2021)", link: "assets/pdf/academics/syllabus/UG-CSE%28AI%26ML%29-TY-24-25.pdf" },
           finalYear: { text: "-", link: "#" }
         }
       },
       {
         range: "2023-27",
         syllabi: {
-          SY: { text: "Syllabus 2024-25 (Regulations 2023)", link: "assets/docs/Syllabus/SY-BTech-2024-25-Syllabus.pdf" },
-          TY: { text: "Syllabus 2025-26 (Regulations 2023)", link: "assets/docs/Syllabus/TY-BTech-2025-26-syllabus.pdf" },
-          finalYear: { text: "Syllabus 2026-27 (Regulations 2023)", link: "assets/docs/Syllabus/finalyear-syllabus-2026-27-regulations-2023.pdf" }
+          SY: { text: "Syllabus 2024-25 (Regulations 2023)", link: "assets/pdf/academics/syllabus/SY-BTech-2024-25-Syllabus.pdf" },
+          TY: { text: "Syllabus 2025-26 (Regulations 2023)", link: "assets/pdf/academics/syllabus/TY-BTech-2025-26-syllabus.pdf" },
+          finalYear: { text: "Syllabus 2026-27 (Regulations 2023)", link: "assets/pdf/academics/syllabus/finalyear-syllabus-2026-27-regulations-2023.pdf" }
         }
       },
       {
         range: "2024-28",
         syllabi: {
-          SY: { text: "Syllabus 2025-26 (Regulations 2023)", link: "assets/docs/Syllabus/syllabus-2025-26-regulations-2023.pdf" },
-          TY: { text: "Syllabus 2026-27 (Regulations 2023)", link: "assets/docs/Syllabus/ty-syllabus-2026-27-regulations-2023.pdf" },
+          SY: { text: "Syllabus 2025-26 (Regulations 2023)", link: "assets/pdf/academics/syllabus/syllabus-2025-26-regulations-2023.pdf" },
+          TY: { text: "Syllabus 2026-27 (Regulations 2023)", link: "assets/pdf/academics/syllabus/ty-syllabus-2026-27-regulations-2023.pdf" },
           finalYear: { text: "-", link: "#" }
         }
       },
       {
         range: "2025-29",
         syllabi: {
-          SY: { text: "Syllabus 2026-27 (Regulations 2023)", link: "assets/docs/Syllabus/sy-syllabus-2026-27-regulations-2023.pdf" },
+          SY: { text: "Syllabus 2026-27 (Regulations 2023)", link: "assets/pdf/academics/syllabus/sy-syllabus-2026-27-regulations-2023.pdf" },
           TY: { text: "-", link: "#" },
           finalYear: { text: "-", link: "#" }
         }

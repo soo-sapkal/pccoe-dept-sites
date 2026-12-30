@@ -111,7 +111,7 @@ $sidebarSection  = 'research';
 <article class="glance-card h-100">
 <div class="glance-media-box">
 <span class="glance-badge-tag">30/06/2025 – 05/07/2025</span>
-<img alt="STTP: Advancing Autonomous Mobility (ADAS)" class="glance-img img-zoomable" data-lightbox-caption="STTP: Advancing Autonomous Mobility (ADAS)" data-lightbox-src="assets/images/adas-sttp-2025.webp" decoding="async" loading="lazy" src="assets/images/adas-sttp-2025.webp"/>
+<img alt="STTP: Advancing Autonomous Mobility (ADAS)" class="glance-img img-zoomable" data-lightbox-caption="STTP: Advancing Autonomous Mobility (ADAS)" data-lightbox-src="assets/images/research/workshops/adas-sttp-2025.webp" decoding="async" loading="lazy" src="assets/images/research/workshops/adas-sttp-2025.webp"/>
 </div>
 <div class="glance-content">
 <h3 class="glance-title">STTP: Advancing Autonomous Mobility (ADAS)</h3>
@@ -123,7 +123,7 @@ $sidebarSection  = 'research';
 <article class="glance-card h-100">
 <div class="glance-media-box">
 <span class="glance-badge-tag">14–19 July 2025</span>
-<img alt="STTP: Edge AI Workflow Design" class="glance-img img-zoomable" data-lightbox-caption="STTP: Edge AI Workflow Design" data-lightbox-src="assets/images/workshops/event-edgeai-2025.webp" decoding="async" loading="lazy" src="assets/images/workshops/event-edgeai-2025.webp"/>
+<img alt="STTP: Edge AI Workflow Design" class="glance-img img-zoomable" data-lightbox-caption="STTP: Edge AI Workflow Design" data-lightbox-src="assets/images/research/workshops/event-edgeai-2025.webp" decoding="async" loading="lazy" src="assets/images/research/workshops/event-edgeai-2025.webp"/>
 </div>
 <div class="glance-content">
 <h3 class="glance-title">STTP: Edge AI Workflow Design</h3>
@@ -135,7 +135,7 @@ $sidebarSection  = 'research';
 <article class="glance-card h-100">
 <div class="glance-media-box">
 <span class="glance-badge-tag">22/07/2024 – 27/07/2024</span>
-<img alt="STTP: Edge AI Workflow Design" class="glance-img img-zoomable" data-lightbox-caption="STTP: Edge AI Workflow Design" data-lightbox-src="assets/images/edge-ai-workflow-sttp-2024.webp" decoding="async" loading="lazy" src="assets/images/edge-ai-workflow-sttp-2024.webp"/>
+<img alt="STTP: Edge AI Workflow Design" class="glance-img img-zoomable" data-lightbox-caption="STTP: Edge AI Workflow Design" data-lightbox-src="assets/images/research/workshops/edge-ai-workflow-sttp-2024.webp" decoding="async" loading="lazy" src="assets/images/research/workshops/edge-ai-workflow-sttp-2024.webp"/>
 </div>
 <div class="glance-content">
 <h3 class="glance-title">STTP: Edge AI Workflow Design</h3>
@@ -147,7 +147,7 @@ $sidebarSection  = 'research';
 <article class="glance-card h-100">
 <div class="glance-media-box">
 <span class="glance-badge-tag">13/11/2024</span>
-<img alt="CEP Project Competition — “Community Connect”" class="glance-img img-zoomable" data-lightbox-caption="CEP Project Competition — “Community Connect”" data-lightbox-src="assets/images/community-connect-cep-2024.webp" decoding="async" loading="lazy" src="assets/images/community-connect-cep-2024.webp"/>
+<img alt="CEP Project Competition — “Community Connect”" class="glance-img img-zoomable" data-lightbox-caption="CEP Project Competition — “Community Connect”" data-lightbox-src="assets/images/research/workshops/community-connect-cep-2024.webp" decoding="async" loading="lazy" src="assets/images/research/workshops/community-connect-cep-2024.webp"/>
 </div>
 <div class="glance-content">
 <h3 class="glance-title">CEP Project Competition — “Community Connect”</h3>
@@ -159,7 +159,7 @@ $sidebarSection  = 'research';
 <article class="glance-card h-100">
 <div class="glance-media-box">
 <span class="glance-badge-tag">06/02/2024</span>
-<img alt="Session: Emotional Intelligence at Workplace" class="glance-img img-zoomable" data-lightbox-caption="Session: Emotional Intelligence at Workplace" data-lightbox-src="assets/images/emotional-intelligence-workplace-2024.webp" decoding="async" loading="lazy" src="assets/images/emotional-intelligence-workplace-2024.webp"/>
+<img alt="Session: Emotional Intelligence at Workplace" class="glance-img img-zoomable" data-lightbox-caption="Session: Emotional Intelligence at Workplace" data-lightbox-src="assets/images/research/workshops/emotional-intelligence-workplace-2024.webp" decoding="async" loading="lazy" src="assets/images/research/workshops/emotional-intelligence-workplace-2024.webp"/>
 </div>
 <div class="glance-content">
 <h3 class="glance-title">Session: Emotional Intelligence at Workplace</h3>
@@ -171,7 +171,7 @@ $sidebarSection  = 'research';
 <article class="glance-card h-100">
 <div class="glance-media-box">
 <span class="glance-badge-tag">15/01/2024 – 20/01/2024</span>
-<img alt="ATAL FDP: Emerging Trends in Semiconductors" class="glance-img img-zoomable" data-lightbox-caption="ATAL FDP: Emerging Trends in Semiconductors" data-lightbox-src="assets/images/atal-fdp-semiconductors-2024.webp" decoding="async" loading="lazy" src="assets/images/atal-fdp-semiconductors-2024.webp"/>
+<img alt="ATAL FDP: Emerging Trends in Semiconductors" class="glance-img img-zoomable" data-lightbox-caption="ATAL FDP: Emerging Trends in Semiconductors" data-lightbox-src="assets/images/research/workshops/atal-fdp-semiconductors-2024.webp" decoding="async" loading="lazy" src="assets/images/research/workshops/atal-fdp-semiconductors-2024.webp"/>
 </div>
 <div class="glance-content">
 <h3 class="glance-title">ATAL FDP: Emerging Trends in Semiconductors</h3>

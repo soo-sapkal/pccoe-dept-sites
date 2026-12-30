@@ -69,7 +69,7 @@ $pageKeywords = 'Quantiphi PCCOE, AI-ML Skill Enhancement Program, NLP co-teachi
                     ['students.webp', 'Students at Quantiphi Session'],
                   ];
                   foreach ($qSlides as $idx => [$file, $cap]):
-                    $src = 'assets/images/Industry%20Interaction/Quantiphi/' . $file;
+                    $src = 'assets/images/industry-interaction/industry-associations/quantiphi/' . $file;
                   ?>
                   <div class="carousel-item<?= $idx === 0 ? ' active' : '' ?>">
                     <img src="<?= $src ?>" class="d-block w-100" alt="<?= $cap ?>" style="height: 300px; object-fit: cover;"
@@ -155,15 +155,15 @@ $pageKeywords = 'Quantiphi PCCOE, AI-ML Skill Enhancement Program, NLP co-teachi
           <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3 mb-4">
             <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-              <img src="assets/images/Industry%20Interaction/Quantiphi/students.webp" alt="Co-Teaching Program Event Photo 1"
-                data-lightbox-src="assets/images/Industry%20Interaction/Quantiphi/students.webp"
+              <img src="assets/images/industry-interaction/industry-associations/quantiphi/students.webp" alt="Co-Teaching Program Event Photo 1"
+                data-lightbox-src="assets/images/industry-interaction/industry-associations/quantiphi/students.webp"
                 data-lightbox-caption="Quantiphi Co-Teaching Program - Photo 1">
             </figure>
             </div>
             <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-              <img src="assets/images/Industry%20Interaction/Quantiphi/talk.webp" alt="Co-Teaching Program Event Photo 2"
-                data-lightbox-src="assets/images/Industry%20Interaction/Quantiphi/talk.webp"
+              <img src="assets/images/industry-interaction/industry-associations/quantiphi/talk.webp" alt="Co-Teaching Program Event Photo 2"
+                data-lightbox-src="assets/images/industry-interaction/industry-associations/quantiphi/talk.webp"
                 data-lightbox-caption="Quantiphi Co-Teaching Program - Photo 2">
             </figure>
             </div>

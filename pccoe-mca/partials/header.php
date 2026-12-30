@@ -76,7 +76,7 @@ $mcaIsActive = static function (array $pages) use ($mcaCurrentPage): bool {
       <div class="brand-logo-left">
         <a href="http://www.pccoepune.com/" target="_blank" rel="noopener noreferrer" class="logo-link"
           title="PCCOE Official Portal">
-          <img src="assets/images/pccoe-logo.webp" alt="PCCOE LOGO" class="main-logo-img" width="300" height="300">
+          <img src="assets/images/shared/branding/pccoe-logo.webp" alt="PCCOE LOGO" class="main-logo-img" width="300" height="300">
         </a>
       </div>
 
@@ -117,7 +117,7 @@ $mcaIsActive = static function (array $pages) use ($mcaCurrentPage): bool {
       <div class="brand-logo-right">
         <a href="http://pcet.org.in/" class="logo-link" title="PCET Trust Portal" target="_blank"
           rel="noopener noreferrer">
-          <img src="assets/images/pcet-trust-logo.webp" alt="PCET TRUST LOGO"
+          <img src="assets/images/shared/branding/pcet-trust-logo.webp" alt="PCET TRUST LOGO"
             class="trust-logo-img" width="300" height="300">
         </a>
       </div>

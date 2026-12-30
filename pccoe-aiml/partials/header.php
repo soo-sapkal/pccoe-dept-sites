@@ -68,7 +68,7 @@
       <div class="brand-logo-left">
         <a href="http://www.pccoepune.com/" target="_blank" rel="noopener noreferrer" class="logo-link"
           title="PCCOE Pune">
-          <img src="assets/banner_img/pccoe-logo.webp" alt="PCCOE Logo" class="main-logo-img" width="300" height="300">
+          <img src="assets/images/shared/branding/pccoe-logo.webp" alt="PCCOE Logo" class="main-logo-img" width="300" height="300">
         </a>
       </div>
 
@@ -113,7 +113,7 @@
       <div class="brand-logo-right">
         <a href="http://pcet.org.in/" class="logo-link" title="PCET Trust Portal" target="_blank"
           rel="noopener noreferrer">
-          <img src="assets/banner_img/pcet-trust-logo.webp" alt="PCET Trust Logo" class="trust-logo-img" width="300" height="300">
+          <img src="assets/images/shared/branding/pcet-trust-logo.webp" alt="PCET Trust Logo" class="trust-logo-img" width="300" height="300">
         </a>
       </div>
 

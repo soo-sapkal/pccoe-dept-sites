@@ -58,7 +58,7 @@ $pageKeywords = 'industry training, full stack development, salesforce cloud tra
             </div>
             <div class="col-md-4 text-center">
               <img alt="Full Stack Logo" class="img-fluid rounded border shadow-sm"
-                src="assets/images/Teaching%20Learning/full-stack-logo.webp">
+                src="assets/images/industry-interaction/industry-training/full-stack-logo.webp">
             </div>
           </div>
 
@@ -85,28 +85,28 @@ $pageKeywords = 'industry training, full stack development, salesforce cloud tra
 
           <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
             <div class="aiml-gallery-card"
-              data-lightbox-src="assets/images/Teaching%20Learning/full-stack-week-1.webp"
+              data-lightbox-src="assets/images/industry-interaction/industry-training/full-stack-week-1.webp"
               data-lightbox-caption="Full Stack Development Summer Training - Week 1">
               <div class="aiml-gallery-thumb">
-                <img src="assets/images/Teaching%20Learning/full-stack-week-1.webp" alt="Week 1" loading="lazy">
+                <img src="assets/images/industry-interaction/industry-training/full-stack-week-1.webp" alt="Week 1" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
               <div class="aiml-gallery-caption text-center">Week 1 Highlights</div>
             </div>
             <div class="aiml-gallery-card"
-              data-lightbox-src="assets/images/Teaching%20Learning/full-stack-week-2.webp"
+              data-lightbox-src="assets/images/industry-interaction/industry-training/full-stack-week-2.webp"
               data-lightbox-caption="Full Stack Development Summer Training - Week 2">
               <div class="aiml-gallery-thumb">
-                <img src="assets/images/Teaching%20Learning/full-stack-week-2.webp" alt="Week 2" loading="lazy">
+                <img src="assets/images/industry-interaction/industry-training/full-stack-week-2.webp" alt="Week 2" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
               <div class="aiml-gallery-caption text-center">Week 2 Highlights</div>
             </div>
             <div class="aiml-gallery-card"
-              data-lightbox-src="assets/images/Teaching%20Learning/full-stack-week-3.webp"
+              data-lightbox-src="assets/images/industry-interaction/industry-training/full-stack-week-3.webp"
               data-lightbox-caption="Full Stack Development Summer Training - Week 3">
               <div class="aiml-gallery-thumb">
-                <img src="assets/images/Teaching%20Learning/full-stack-week-3.webp" alt="Week 3" loading="lazy">
+                <img src="assets/images/industry-interaction/industry-training/full-stack-week-3.webp" alt="Week 3" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
               <div class="aiml-gallery-caption text-center">Week 3 Highlights</div>
@@ -137,9 +137,9 @@ $pageKeywords = 'industry training, full stack development, salesforce cloud tra
             </div>
             <div class="col-md-4 text-center">
               <div class="p-3 bg-white border rounded shadow-sm d-inline-flex flex-column align-items-center gap-2">
-                <img src="assets/images/faculty/rajesh-lomte.webp" alt="Mr. Rajesh Lomte"
+                <img src="assets/images/shared/faculty/rajesh-lomte.webp" alt="Mr. Rajesh Lomte"
                   class="rounded" style="max-height: 180px; object-fit: contain;">
-                <img src="assets/images/Industry%20Training/salesforce-certified-badge.webp"
+                <img src="assets/images/industry-interaction/industry-training/salesforce-certified-badge.webp"
                   alt="Salesforce Certified Badge" style="max-height: 55px; object-fit: contain;">
                 <!-- <div class="profile-name">Mr. Rajesh Lomte</div> -->
               </div>
@@ -156,17 +156,17 @@ $pageKeywords = 'industry training, full stack development, salesforce cloud tra
           <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
             <div class="aiml-gallery-card">
               <div class="aiml-gallery-thumb p-3 bg-white d-flex align-items-center justify-content-center">
-                <img class="object-fit-contain" src="assets/images/Industry%20Training/salesforce-marketing-cloud.webp" alt="Salesforce Marketing Cloud" loading="lazy">
+                <img class="object-fit-contain" src="assets/images/industry-interaction/industry-training/salesforce-marketing-cloud.webp" alt="Salesforce Marketing Cloud" loading="lazy">
               </div>
             </div>
             <div class="aiml-gallery-card">
               <div class="aiml-gallery-thumb p-3 bg-white d-flex align-items-center justify-content-center">
-                <img class="object-fit-contain" src="assets/images/Industry%20Training/salesforce-sales-cloud.webp" alt="Salesforce Sales Cloud" loading="lazy">
+                <img class="object-fit-contain" src="assets/images/industry-interaction/industry-training/salesforce-sales-cloud.webp" alt="Salesforce Sales Cloud" loading="lazy">
               </div>
             </div>
             <div class="aiml-gallery-card">
               <div class="aiml-gallery-thumb p-3 bg-white d-flex align-items-center justify-content-center">
-                <img class="object-fit-contain" src="assets/images/Industry%20Training/salesforce-service-cloud.webp" alt="Salesforce Service Cloud" loading="lazy">
+                <img class="object-fit-contain" src="assets/images/industry-interaction/industry-training/salesforce-service-cloud.webp" alt="Salesforce Service Cloud" loading="lazy">
               </div>
             </div>
           </div>
@@ -175,7 +175,7 @@ $pageKeywords = 'industry training, full stack development, salesforce cloud tra
           - Co-teaching for two Elective courses of TYBTech - Natural Language Processing and Cloud Computing
           - 50-50% model of teaching - total 48 hrs by Quantiphi Experts
           - Quantiphi certification at the end of semester
-          - Images: https://aiml.pccoepune.com/assets/images/Industry%20Interaction/Quantiphi/talk.jpg, students.jpg
+          - Images: https://aiml.pccoepune.com/assets/images/_unreferenced/variants/industry-interaction/industry-associations/quantiphi/talk.jpg, students.jpg
           -->
         </section>
 

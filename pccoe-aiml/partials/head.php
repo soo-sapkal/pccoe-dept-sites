@@ -51,9 +51,9 @@ $canonicalPage = basename($_SERVER['SCRIPT_NAME']);
 
 <?php endif; ?>
   <!-- Favicons -->
-  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/fav/apple-icon-180x180.webp">
-  <link rel="icon" type="image/webp" sizes="32x32" href="assets/images/fav/favicon-32x32.webp">
-  <link rel="icon" type="image/webp" sizes="16x16" href="assets/images/fav/favicon-16x16.webp">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/shared/branding/apple-icon-180x180.webp">
+  <link rel="icon" type="image/webp" sizes="32x32" href="assets/images/shared/branding/favicon-32x32.webp">
+  <link rel="icon" type="image/webp" sizes="16x16" href="assets/images/shared/branding/favicon-16x16.webp">
 
   <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">

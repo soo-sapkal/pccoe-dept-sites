@@ -31,7 +31,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="senior associate">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Dr. A. B. Patil" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/ajit-b-patil-profile.webp"/>
+<img alt="Dr. A. B. Patil" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/ajit-b-patil-profile.webp"/>
 </div>
 <h3 class="faculty-name">Dr. A. B. Patil</h3>
 <div class="faculty-designation">Associate Dean III - Industry and Institute Interaction &amp; HoD E&amp;TC, Associate Professor</div>
@@ -53,7 +53,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="senior">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Dr. N. B. Chopade" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/n-b-chopade.webp"/>
+<img alt="Dr. N. B. Chopade" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/people/faculty-profile/n-b-chopade.webp"/>
 </div>
 <h3 class="faculty-name">Dr. N. B. Chopade</h3>
 <div class="faculty-designation">Deputy Director &amp; Dean Administration &amp; Professor</div>
@@ -75,7 +75,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="senior">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Dr. S. U. Bhandari" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/s-u-bhandari.webp"/>
+<img alt="Dr. S. U. Bhandari" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/s-u-bhandari.webp"/>
 </div>
 <h3 class="faculty-name">Dr. S. U. Bhandari</h3>
 <div class="faculty-designation">Dean Faculty Development and Welfare (FDW) &amp; Professor</div>
@@ -97,7 +97,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="senior">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Dr. M. T. Kolte" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/m-t-kolte.webp"/>
+<img alt="Dr. M. T. Kolte" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/people/faculty-profile/m-t-kolte.webp"/>
 </div>
 <h3 class="faculty-name">Dr. M. T. Kolte</h3>
 <div class="faculty-designation">Dean Library and Learning Resource Development &amp; Professor</div>
@@ -119,7 +119,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="senior">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Dr. S. L. Tade" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/s-l-tade.webp"/>
+<img alt="Dr. S. L. Tade" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/s-l-tade.webp"/>
 </div>
 <h3 class="faculty-name">Dr. S. L. Tade</h3>
 <div class="faculty-designation">Controller of Examinations &amp; Professor</div>
@@ -141,7 +141,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="senior associate">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Dr. A. R. Suryawanshi" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/a-r-suryawanshi.webp"/>
+<img alt="Dr. A. R. Suryawanshi" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/people/faculty-profile/a-r-suryawanshi.webp"/>
 </div>
 <h3 class="faculty-name">Dr. A. R. Suryawanshi</h3>
 <div class="faculty-designation">Associate Dean of Higher Education and Competitive Exam Cell (विजिगीषा) &amp; Associate Professor</div>
@@ -163,7 +163,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="senior associate">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Dr. V. K. Harpale" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/varsha-k-harpale.webp"/>
+<img alt="Dr. V. K. Harpale" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/varsha-k-harpale.webp"/>
 </div>
 <h3 class="faculty-name">Dr. V. K. Harpale</h3>
 <div class="faculty-designation">Dean QA &amp; Associate Professor</div>
@@ -185,7 +185,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="senior associate">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Dr. P. K. Rajani" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/p-k-rajani.webp"/>
+<img alt="Dr. P. K. Rajani" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/p-k-rajani.webp"/>
 </div>
 <h3 class="faculty-name">Dr. P. K. Rajani</h3>
 <div class="faculty-designation">Dean Innovation and Entrepreneurship (IEN) &amp; Associate Professor</div>
@@ -207,7 +207,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="senior associate">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Dr. Varsha S Bendre" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/varsha-s-bendre.webp"/>
+<img alt="Dr. Varsha S Bendre" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/people/faculty-profile/varsha-s-bendre.webp"/>
 </div>
 <h3 class="faculty-name">Dr. Varsha S Bendre</h3>
 <div class="faculty-designation">Associate Dean Academics - II &amp; Associate Professor</div>
@@ -229,7 +229,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="senior associate">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Dr. D. S. Khurge" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/drkhurge.webp"/>
+<img alt="Dr. D. S. Khurge" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/drkhurge.webp"/>
 </div>
 <h3 class="faculty-name">Dr. D. S. Khurge</h3>
 <div class="faculty-designation">Associate Dean R &amp; D - I &amp; Associate Professor</div>
@@ -251,7 +251,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="assistant">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Dr. Suwarna Shete" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/suwarna-shete.webp"/>
+<img alt="Dr. Suwarna Shete" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/people/faculty-profile/suwarna-shete.webp"/>
 </div>
 <h3 class="faculty-name">Dr. Suwarna Shete</h3>
 <div class="faculty-designation">Assistant Professor</div>
@@ -273,7 +273,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="assistant">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Dr. A. S. Pawar" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/a-s-pawar.webp"/>
+<img alt="Dr. A. S. Pawar" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/a-s-pawar.webp"/>
 </div>
 <h3 class="faculty-name">Dr. A. S. Pawar</h3>
 <div class="faculty-designation">Assistant Professor</div>
@@ -295,7 +295,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="assistant">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Dr. P. A. Jog" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/p-a-jog.webp"/>
+<img alt="Dr. P. A. Jog" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/people/faculty-profile/p-a-jog.webp"/>
 </div>
 <h3 class="faculty-name">Dr. P. A. Jog</h3>
 <div class="faculty-designation">Assistant Professor</div>
@@ -317,7 +317,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="assistant">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Dr. A. A. Shrivastav" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/a-a-shrivastav.webp"/>
+<img alt="Dr. A. A. Shrivastav" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/people/faculty-profile/a-a-shrivastav.webp"/>
 </div>
 <h3 class="faculty-name">Dr. A. A. Shrivastav</h3>
 <div class="faculty-designation">Assistant Professor</div>
@@ -339,7 +339,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="assistant">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Dr. Swati P. Jagtap" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/swati-p-jagtap.webp"/>
+<img alt="Dr. Swati P. Jagtap" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/swati-p-jagtap.webp"/>
 </div>
 <h3 class="faculty-name">Dr. Swati P. Jagtap</h3>
 <div class="faculty-designation">Assistant Professor</div>
@@ -361,7 +361,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="assistant">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Dr. P. R. Sonawane" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/faculty-profile/pramodsir2023.webp"/>
+<img alt="Dr. P. R. Sonawane" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/people/faculty-profile/pramodsir2023.webp"/>
 </div>
 <h3 class="faculty-name">Dr. P. R. Sonawane</h3>
 <div class="faculty-designation">Assistant Professor</div>
@@ -383,7 +383,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="assistant">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Dr. A. S. Shinde" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/ashwini-s-shinde.webp"/>
+<img alt="Dr. A. S. Shinde" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/ashwini-s-shinde.webp"/>
 </div>
 <h3 class="faculty-name">Dr. A. S. Shinde</h3>
 <div class="faculty-designation">Assistant Professor</div>
@@ -405,7 +405,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="assistant">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Dr. S. D. Nagarale" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/s-d-nagarale.webp"/>
+<img alt="Dr. S. D. Nagarale" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/s-d-nagarale.webp"/>
 </div>
 <h3 class="faculty-name">Dr. S. D. Nagarale</h3>
 <div class="faculty-designation">Assistant Professor</div>
@@ -427,7 +427,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="assistant">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Dr. K. B. Kotangale" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/k-b-kotangale.webp"/>
+<img alt="Dr. K. B. Kotangale" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/people/faculty-profile/k-b-kotangale.webp"/>
 </div>
 <h3 class="faculty-name">Dr. K. B. Kotangale</h3>
 <div class="faculty-designation">Assistant Professor</div>
@@ -449,7 +449,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="assistant">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Dr. M. M. Narkhede" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/m-m-narkhede.webp"/>
+<img alt="Dr. M. M. Narkhede" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/people/faculty-profile/m-m-narkhede.webp"/>
 </div>
 <h3 class="faculty-name">Dr. M. M. Narkhede</h3>
 <div class="faculty-designation">Assistant Professor</div>
@@ -471,7 +471,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="assistant">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Dr. S. V. Patil" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/swati-patil.webp"/>
+<img alt="Dr. S. V. Patil" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/swati-patil.webp"/>
 </div>
 <h3 class="faculty-name">Dr. S. V. Patil</h3>
 <div class="faculty-designation">Assistant Professor</div>
@@ -493,7 +493,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="senior">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Dr. G. R. Rahate" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/g-r-rahate.webp"/>
+<img alt="Dr. G. R. Rahate" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/people/faculty-profile/g-r-rahate.webp"/>
 </div>
 <h3 class="faculty-name">Dr. G. R. Rahate</h3>
 <div class="faculty-designation">Associate Dean Administration - II &amp; Assistant Professor</div>
@@ -515,7 +515,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="senior">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Dr. U. R. Shirode" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/u-r-shirode.webp"/>
+<img alt="Dr. U. R. Shirode" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/u-r-shirode.webp"/>
 </div>
 <h3 class="faculty-name">Dr. U. R. Shirode</h3>
 <div class="faculty-designation">Associate Dean R &amp; D - I &amp;Assistant Professor</div>
@@ -537,7 +537,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="assistant">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Dr. P. V. Sontakke" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/p-v-sontakke.webp"/>
+<img alt="Dr. P. V. Sontakke" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/people/faculty-profile/p-v-sontakke.webp"/>
 </div>
 <h3 class="faculty-name">Dr. P. V. Sontakke</h3>
 <div class="faculty-designation">Assistant Professor</div>
@@ -559,7 +559,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="assistant">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Dr. S. A. Patil" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/s-a-patil.webp"/>
+<img alt="Dr. S. A. Patil" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/people/faculty-profile/s-a-patil.webp"/>
 </div>
 <h3 class="faculty-name">Dr. S. A. Patil</h3>
 <div class="faculty-designation">Assistant Professor</div>
@@ -581,7 +581,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="assistant">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Dr. Rashmi Vishal Patil" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/rashmi-vishal-patil.webp"/>
+<img alt="Dr. Rashmi Vishal Patil" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/people/faculty-profile/rashmi-vishal-patil.webp"/>
 </div>
 <h3 class="faculty-name">Dr. Rashmi Vishal Patil</h3>
 <div class="faculty-designation">Assistant Professor</div>
@@ -603,7 +603,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="assistant">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Dr. Prasad N. Maldhure" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/prasad-n-maldhure.webp"/>
+<img alt="Dr. Prasad N. Maldhure" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/people/faculty-profile/prasad-n-maldhure.webp"/>
 </div>
 <h3 class="faculty-name">Dr. Prasad N. Maldhure</h3>
 <div class="faculty-designation">Assistant Professor</div>
@@ -625,7 +625,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="senior">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Dr. A. S. Gaadhe" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/a-s-gaadhe.webp"/>
+<img alt="Dr. A. S. Gaadhe" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/a-s-gaadhe.webp"/>
 </div>
 <h3 class="faculty-name">Dr. A. S. Gaadhe</h3>
 <div class="faculty-designation">Associate Dean IIED - II &amp; Assistant Professor</div>
@@ -647,7 +647,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="assistant">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Mrs. V. A. Kulkarni" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/v-a-kulkarni.webp"/>
+<img alt="Mrs. V. A. Kulkarni" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/people/faculty-profile/v-a-kulkarni.webp"/>
 </div>
 <h3 class="faculty-name">Mrs. V. A. Kulkarni</h3>
 <div class="faculty-designation">Assistant Professor</div>
@@ -669,7 +669,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="assistant">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Mrs. S. U. Deoghare" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/s-u-deoghare.webp"/>
+<img alt="Mrs. S. U. Deoghare" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/s-u-deoghare.webp"/>
 </div>
 <h3 class="faculty-name">Mrs. S. U. Deoghare</h3>
 <div class="faculty-designation">Assistant Professor</div>
@@ -691,7 +691,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="assistant">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Mrs. S. P. Kadam" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/s-p-kadam.webp"/>
+<img alt="Mrs. S. P. Kadam" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/s-p-kadam.webp"/>
 </div>
 <h3 class="faculty-name">Mrs. S. P. Kadam</h3>
 <div class="faculty-designation">Assistant Professor</div>
@@ -713,7 +713,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="assistant">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Mrs. S. M. Dhavale" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/s-m-dhavale.webp"/>
+<img alt="Mrs. S. M. Dhavale" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/people/faculty-profile/s-m-dhavale.webp"/>
 </div>
 <h3 class="faculty-name">Mrs. S. M. Dhavale</h3>
 <div class="faculty-designation">Assistant Professor</div>
@@ -735,7 +735,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="assistant">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Dr. M. S. Bhandarkar" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/m-s-bhandarkar.webp"/>
+<img alt="Dr. M. S. Bhandarkar" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/m-s-bhandarkar.webp"/>
 </div>
 <h3 class="faculty-name">Dr. M. S. Bhandarkar</h3>
 <div class="faculty-designation">Assistant Professor</div>
@@ -757,7 +757,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="assistant">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Mrs. S. Y. Sawant" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/sonali-sawant.webp"/>
+<img alt="Mrs. S. Y. Sawant" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/sonali-sawant.webp"/>
 </div>
 <h3 class="faculty-name">Mrs. S. Y. Sawant</h3>
 <div class="faculty-designation">Assistant Professor</div>
@@ -779,7 +779,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="assistant">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Mr. S. S. Ayane" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/faculty-profile/swapnil-ayane.webp"/>
+<img alt="Mr. S. S. Ayane" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/people/faculty-profile/swapnil-ayane.webp"/>
 </div>
 <h3 class="faculty-name">Mr. S. S. Ayane</h3>
 <div class="faculty-designation">Assistant Professor</div>
@@ -801,7 +801,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="assistant">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Mrs. A. V. Bhamare" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/archana-bhamare.webp"/>
+<img alt="Mrs. A. V. Bhamare" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/archana-bhamare.webp"/>
 </div>
 <h3 class="faculty-name">Mrs. A. V. Bhamare</h3>
 <div class="faculty-designation">Assistant Professor</div>
@@ -823,7 +823,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="assistant">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Dr. Sonal I. Shirke" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/sonal-i-shirke.webp"/>
+<img alt="Dr. Sonal I. Shirke" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/people/faculty-profile/sonal-i-shirke.webp"/>
 </div>
 <h3 class="faculty-name">Dr. Sonal I. Shirke</h3>
 <div class="faculty-designation">Assistant Professor</div>
@@ -845,7 +845,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="assistant">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Mrs. Vaishali Nilesh Patil" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/vaishali-nilesh-patil.webp"/>
+<img alt="Mrs. Vaishali Nilesh Patil" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/people/faculty-profile/vaishali-nilesh-patil.webp"/>
 </div>
 <h3 class="faculty-name">Mrs. Vaishali Nilesh Patil</h3>
 <div class="faculty-designation">Assistant Professor</div>
@@ -867,7 +867,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="assistant">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Mrs. Kalpana S. Patil" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/kalpana-s-patil.webp"/>
+<img alt="Mrs. Kalpana S. Patil" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/kalpana-s-patil.webp"/>
 </div>
 <h3 class="faculty-name">Mrs. Kalpana S. Patil</h3>
 <div class="faculty-designation">Assistant Professor</div>
@@ -889,7 +889,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="assistant">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Mrs. Isha Vyas" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/isha-vyas.webp"/>
+<img alt="Mrs. Isha Vyas" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/people/faculty-profile/isha-vyas.webp"/>
 </div>
 <h3 class="faculty-name">Mrs. Isha Vyas</h3>
 <div class="faculty-designation">Assistant Professor</div>
@@ -911,7 +911,7 @@ $sidebarSection  = 'people';
 <div class="col faculty-filter-item" data-category="assistant">
 <article class="faculty-card h-100">
 <div class="faculty-avatar-wrap">
-<img alt="Ms. Vaishnavi Pujari" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/vaishnavi-pujari-profile.webp"/>
+<img alt="Ms. Vaishnavi Pujari" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/people/faculty-profile/vaishnavi-pujari-profile.webp"/>
 </div>
 <h3 class="faculty-name">Ms. Vaishnavi Pujari</h3>
 <div class="faculty-designation">Assistant Professor</div>

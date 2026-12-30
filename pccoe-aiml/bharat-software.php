@@ -104,9 +104,9 @@ $pageKeywords = 'Bharat Software Solution, PCCOE AI ML MoU, student internships,
 
           <h3 class="h5 fw-bold mb-3 text-navy-dark">Glimpses of MoU Signing</h3>
           <figure class="aiml-gallery-card mx-auto mb-4 mw-680">
-            <img src="assets/images/Industry%20Interaction/bharat-soft/mou-signing.webp"
+            <img src="assets/images/industry-interaction/industry-associations/bharat-software/mou-signing.webp"
               alt="Glimpses of MoU signing with Bharat Software Solution"
-              data-lightbox-src="assets/images/Industry%20Interaction/bharat-soft/mou-signing.webp"
+              data-lightbox-src="assets/images/industry-interaction/industry-associations/bharat-software/mou-signing.webp"
               data-lightbox-caption="MoU Signing with Bharat Software Solution">
             <figcaption>Glimpses of MoU Signing with Bharat Software Solution</figcaption>
           </figure>

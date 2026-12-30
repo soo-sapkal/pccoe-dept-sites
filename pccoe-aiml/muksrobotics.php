@@ -64,10 +64,10 @@ $pageKeywords = 'Muks Robotics AI, AI Robotics Lab PCCOE, robotics internships, 
                 aria-label="Muks Robotics Collaboration Photos">
                 <div class="carousel-inner">
                   <div class="carousel-item active ratio ratio-16x9">
-                    <img src="assets/images/Industry%20Interaction/muksrobotics/1.webp" class="d-block w-100 h-100 object-fit-cover" alt="Muks Robotics Collaboration 1" data-lightbox-src="assets/images/Industry%20Interaction/muksrobotics/1.webp" data-lightbox-caption="Muks Robotics AI Pvt Ltd Collaboration (1/2)">
+                    <img src="assets/images/industry-interaction/industry-associations/muksrobotics/1.webp" class="d-block w-100 h-100 object-fit-cover" alt="Muks Robotics Collaboration 1" data-lightbox-src="assets/images/industry-interaction/industry-associations/muksrobotics/1.webp" data-lightbox-caption="Muks Robotics AI Pvt Ltd Collaboration (1/2)">
                   </div>
                   <div class="carousel-item ratio ratio-16x9">
-                    <img src="assets/images/Industry%20Interaction/muksrobotics/2.webp" class="d-block w-100 h-100 object-fit-cover" alt="Muks Robotics Collaboration 2" data-lightbox-src="assets/images/Industry%20Interaction/muksrobotics/2.webp" data-lightbox-caption="Muks Robotics AI Pvt Ltd Collaboration (2/2)">
+                    <img src="assets/images/industry-interaction/industry-associations/muksrobotics/2.webp" class="d-block w-100 h-100 object-fit-cover" alt="Muks Robotics Collaboration 2" data-lightbox-src="assets/images/industry-interaction/industry-associations/muksrobotics/2.webp" data-lightbox-caption="Muks Robotics AI Pvt Ltd Collaboration (2/2)">
                   </div>
                 </div>
                 <button class="carousel-control-prev" type="button" data-bs-target="#muksCarousel" data-bs-slide="prev">
@@ -90,7 +90,7 @@ $pageKeywords = 'Muks Robotics AI, AI Robotics Lab PCCOE, robotics internships, 
             </h2>
           </div>
           <div class="d-flex flex-wrap align-items-center gap-4 mb-4 p-3 rounded border bg-light">
-            <img src="assets/images/Industry%20Interaction/muksrobotics/6.webp" alt="Muks Robotics Logo" style="width: 140px; height: auto;">
+            <img src="assets/images/industry-interaction/industry-associations/muksrobotics/6.webp" alt="Muks Robotics Logo" style="width: 140px; height: auto;">
             <ul class="mb-0 ps-3">
               <li>Real time industry projects</li>
               <li>Sponsorship &ndash; Hardware equipment and components</li>
@@ -102,27 +102,27 @@ $pageKeywords = 'Muks Robotics AI, AI Robotics Lab PCCOE, robotics internships, 
           <div class="row g-4 mb-4">
             <div class="col-12">
               <figure class="aiml-gallery-card mw-680 mx-auto">
-                <img src="assets/images/Industry%20Interaction/muksrobotics/3.webp" alt="Inauguration Function 27th August 2024"
+                <img src="assets/images/industry-interaction/industry-associations/muksrobotics/3.webp" alt="Inauguration Function 27th August 2024"
                   class="mh-420 object-fit-contain"
-                  data-lightbox-src="assets/images/Industry%20Interaction/muksrobotics/3.webp"
+                  data-lightbox-src="assets/images/industry-interaction/industry-associations/muksrobotics/3.webp"
                   data-lightbox-caption="Inauguration Function with Muks Robotics (27th August 2024)">
                 <figcaption>Inauguration Function (27th Aug 2024)</figcaption>
               </figure>
             </div>
             <div class="col-12">
               <figure class="aiml-gallery-card mw-680 mx-auto">
-                <img src="assets/images/Industry%20Interaction/muksrobotics/4.webp" alt="Hardware awarded by Muks Robotics"
+                <img src="assets/images/industry-interaction/industry-associations/muksrobotics/4.webp" alt="Hardware awarded by Muks Robotics"
                   class="mh-420 object-fit-contain"
-                  data-lightbox-src="assets/images/Industry%20Interaction/muksrobotics/4.webp"
+                  data-lightbox-src="assets/images/industry-interaction/industry-associations/muksrobotics/4.webp"
                   data-lightbox-caption="Hardware awarded by Muks Robotics (Rs 51,224/-)">
                 <figcaption>Hardware Awarded by Muks (Rs 51,224/-)</figcaption>
               </figure>
             </div>
             <div class="col-12">
               <figure class="aiml-gallery-card mw-680 mx-auto">
-                <img src="assets/images/Industry%20Interaction/muksrobotics/5.webp" alt="Our interns with Muks Team"
+                <img src="assets/images/industry-interaction/industry-associations/muksrobotics/5.webp" alt="Our interns with Muks Team"
                   class="mh-420 object-fit-contain"
-                  data-lightbox-src="assets/images/Industry%20Interaction/muksrobotics/5.webp"
+                  data-lightbox-src="assets/images/industry-interaction/industry-associations/muksrobotics/5.webp"
                   data-lightbox-caption="Our Interns with Muks Robotics Team">
                 <figcaption>Our Interns with Muks Team</figcaption>
               </figure>

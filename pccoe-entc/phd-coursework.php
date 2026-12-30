@@ -29,7 +29,7 @@ $sidebarSection  = 'phd';
 <p class="text-secondary mb-4">Access and download the essential documents for the Ph.D. Research Coursework below:</p>
 <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1">
   <div class="col">
-              <a aria-label="Open PDF: Academic Calendar of Course Work" class="pdf-card h-100 pdf-download-card pdf-compact-card" href="assets/pdf/Academic_calendar_coursework.pdf" rel="noopener noreferrer" target="_blank">
+              <a aria-label="Open PDF: Academic Calendar of Course Work" class="pdf-card h-100 pdf-download-card pdf-compact-card" href="assets/pdf/academics/phd/coursework/Academic_calendar_coursework.pdf" rel="noopener noreferrer" target="_blank">
     <div class="pdf-card-left">
       <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div>
       <div class="pdf-info">
@@ -40,7 +40,7 @@ $sidebarSection  = 'phd';
   </a>
             </div>
   <div class="col">
-              <a aria-label="Open PDF: Lecture Plan for Research Course work" class="pdf-card h-100 pdf-download-card pdf-compact-card" href="assets/pdf/Lecture%20plan%20RM.pdf" rel="noopener noreferrer" target="_blank">
+              <a aria-label="Open PDF: Lecture Plan for Research Course work" class="pdf-card h-100 pdf-download-card pdf-compact-card" href="assets/pdf/academics/phd/coursework/Lecture%20plan%20RM.pdf" rel="noopener noreferrer" target="_blank">
     <div class="pdf-card-left">
       <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div>
       <div class="pdf-info">

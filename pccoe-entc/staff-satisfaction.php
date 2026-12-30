@@ -27,7 +27,7 @@ $sidebarSection  = 'people';
 <h2 class="content-card-title"><i class="fa-solid fa-chart-pie"></i> Staff Satisfaction Index 2024-25</h2>
 </div>
 <div class="text-center p-3 bg-light rounded-3 border">
-<img alt="Staff Satisfaction Index 2024-25" class="img-fluid rounded shadow-sm img-zoomable" data-lightbox-caption="Staff Satisfaction Index 2024-25" data-lightbox-src="assets/images/staff-satisfaction-index-2024-25.webp" decoding="async" loading="lazy" src="assets/images/staff-satisfaction-index-2024-25.webp"/>
+<img alt="Staff Satisfaction Index 2024-25" class="img-fluid rounded shadow-sm img-zoomable" data-lightbox-caption="Staff Satisfaction Index 2024-25" data-lightbox-src="assets/images/people/staff-satisfaction/staff-satisfaction-index-2024-25.webp" decoding="async" loading="lazy" src="assets/images/people/staff-satisfaction/staff-satisfaction-index-2024-25.webp"/>
 </div>
 </section>
 </main>

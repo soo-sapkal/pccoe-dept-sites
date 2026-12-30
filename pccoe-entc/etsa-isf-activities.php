@@ -193,10 +193,10 @@ $renderIsfPhotos = static function (array $photos): void {
 <div class="mb-4 pb-4 border-bottom">
   <h3 class="h5 fw-bold mb-2 text-primary">Induction of ETSA, ISF, IEEE SPS Student Chapter (31 August 2024)</h3>
   <?php $renderIsfPhotos([
-      ['src' => 'assets/images/etsa/etsa-induction-yogiraj-deokar-2024.webp', 'caption' => 'Induction: Address by Mr. Yogiraj Deokar'],
-      ['src' => 'assets/images/etsa/etsa-induction-felicitation-2024.webp', 'caption' => 'Induction: Felicitation'],
-      ['src' => 'assets/images/etsa-isf-activities/induction-of-etsa-3.webp', 'caption' => 'Induction: Oath Ceremony'],
-      ['src' => 'assets/images/etsa-isf-activities/induction-of-etsa-4.webp', 'caption' => 'New Office Bearers'],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/etsa-induction-yogiraj-deokar-2024.webp', 'caption' => 'Induction: Address by Mr. Yogiraj Deokar'],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/etsa-induction-felicitation-2024.webp', 'caption' => 'Induction: Felicitation'],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/induction-of-etsa-3.webp', 'caption' => 'Induction: Oath Ceremony'],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/induction-of-etsa-4.webp', 'caption' => 'New Office Bearers'],
   ]); ?>
 </div>
 
@@ -209,14 +209,14 @@ $renderIsfPhotos = static function (array $photos): void {
     <li>Raw and Unfiltered – An electrifying talent showcases where students displayed their hidden talents, including singing, dancing, magic, comedy, poetry, beatboxing and more.</li>
   </ul>
   <?php $renderIsfPhotos([
-      ['src' => 'assets/images/etsa-isf-activities/nexus-2025-1.webp', 'caption' => 'Nexus-2025 Inauguration'],
-      ['src' => 'assets/images/etsa-isf-activities/nexus-2025-2.webp', 'caption' => 'Nexus-2025 Events'],
-      ['src' => 'assets/images/etsa-isf-activities/nexus-2025-3.webp', 'caption' => 'RotorX - Two-days Drone Workshop'],
-      ['src' => 'assets/images/etsa-isf-activities/nexus-2025-4.webp', 'caption' => '12-Hours Hardware Hackathon'],
-      ['src' => 'assets/images/etsa-isf-activities/nexus-2025-5.webp', 'caption' => "Guest Speaker's Address"],
-      ['src' => 'assets/images/etsa-isf-activities/nexus-2025-6.webp', 'caption' => "HOD's Address"],
-      ['src' => 'assets/images/etsa-isf-activities/nexus-2025-7.webp', 'caption' => '12-Hours Hackathon Winners'],
-      ['src' => 'assets/images/etsa-isf-activities/nexus-2025-8.webp', 'caption' => 'Nexus-2025 Valedictory Ceremony'],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/nexus-2025-1.webp', 'caption' => 'Nexus-2025 Inauguration'],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/nexus-2025-2.webp', 'caption' => 'Nexus-2025 Events'],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/nexus-2025-3.webp', 'caption' => 'RotorX - Two-days Drone Workshop'],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/nexus-2025-4.webp', 'caption' => '12-Hours Hardware Hackathon'],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/nexus-2025-5.webp', 'caption' => "Guest Speaker's Address"],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/nexus-2025-6.webp', 'caption' => "HOD's Address"],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/nexus-2025-7.webp', 'caption' => '12-Hours Hackathon Winners'],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/nexus-2025-8.webp', 'caption' => 'Nexus-2025 Valedictory Ceremony'],
   ]); ?>
 </div>
 
@@ -224,10 +224,10 @@ $renderIsfPhotos = static function (array $photos): void {
   <h3 class="h5 fw-bold mb-2 text-primary">Euphoria 2025: Farewell for Batch 24-25 (18th April 2025)</h3>
   <p class="small text-secondary mb-3">In Euphoria 2025, Mr. Tejas Bhonde and Mr. Tushar Sadanad Alande grabbed the Best Outgoing student Award of 24_25 batch of E&amp;TC Department.</p>
   <?php $renderIsfPhotos([
-      ['src' => 'assets/images/etsa-isf-activities/euphoria-2025-1.webp', 'caption' => 'Euphoria 2025: Lamp Lighting'],
-      ['src' => 'assets/images/etsa-isf-activities/euphoria-2025-2.webp', 'caption' => 'Euphoria 2025: Farewell Performance'],
-      ['src' => 'assets/images/etsa-isf-activities/euphoria-2025-3.webp', 'caption' => 'Winners of Abhiyantrix-2025'],
-      ['src' => 'assets/images/etsa-isf-activities/euphoria-2025-4.webp', 'caption' => 'Best Student of the Year Award'],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/euphoria-2025-1.webp', 'caption' => 'Euphoria 2025: Lamp Lighting'],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/euphoria-2025-2.webp', 'caption' => 'Euphoria 2025: Farewell Performance'],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/euphoria-2025-3.webp', 'caption' => 'Winners of Abhiyantrix-2025'],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/euphoria-2025-4.webp', 'caption' => 'Best Student of the Year Award'],
   ]); ?>
 </div>
 </div>
@@ -365,8 +365,8 @@ $renderIsfPhotos = static function (array $photos): void {
   <h3 class="h5 fw-bold mb-2 text-primary">ETSA-ISF-IEEE-SPS Induction Program (13th September 2023)</h3>
   <p class="small text-secondary mb-3">ETSA-ISF-IEEE-SPS Induction, Address by Mr. Sahil Hemnani, Full stack Software Developer &amp; machine learning enthusiasts (13th September 2023)</p>
   <?php $renderIsfPhotos([
-      ['src' => 'assets/images/etsa-isf-activities/sps-induction-1.webp', 'caption' => 'ETSA-ISF-IEEE-SPS Induction (13 Sep 2023)'],
-      ['src' => 'assets/images/etsa/etsa-induction-sahil-hemnani-2023.webp', 'caption' => 'Address by Mr. Sahil Hemnani'],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/sps-induction-1.webp', 'caption' => 'ETSA-ISF-IEEE-SPS Induction (13 Sep 2023)'],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/etsa-induction-sahil-hemnani-2023.webp', 'caption' => 'Address by Mr. Sahil Hemnani'],
   ]); ?>
 </div>
 
@@ -374,18 +374,18 @@ $renderIsfPhotos = static function (array $photos): void {
   <h3 class="h5 fw-bold mb-2 text-primary">Insights into Jetson Xavier Nx and its Applications (22nd August 2023)</h3>
   <p class="small text-secondary mb-3">Session on “Insights into Jetson Xavier Nx and its Applications by Mr. Aditya Yadav, Software Development Engineer at Josh Software(12th August 2023)</p>
   <?php $renderIsfPhotos([
-      ['src' => 'assets/images/etsa/josh-software-jetson-xavier-nx-2023.webp', 'caption' => 'Insights into Jetson Xavier Nx - Josh Software'],
-      ['src' => 'assets/images/etsa/josh-software-aditya-yadav-2023.webp', 'caption' => 'Mr. Aditya Yadav Session'],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/josh-software-jetson-xavier-nx-2023.webp', 'caption' => 'Insights into Jetson Xavier Nx - Josh Software'],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/josh-software-aditya-yadav-2023.webp', 'caption' => 'Mr. Aditya Yadav Session'],
   ]); ?>
 </div>
 
 <div class="mb-4 pb-4 border-bottom">
   <h3 class="h5 fw-bold mb-2 text-primary">Two Day’s Technical Symposium FestX 3.0: Poster Competition on Embedded AI (18th-19th January 2024)</h3>
   <?php $renderIsfPhotos([
-      ['src' => 'assets/images/etsa/festx-embedded-ai-first-prize-2024.webp', 'caption' => 'FestX 3.0: 1st Prize Winning Poster'],
-      ['src' => 'assets/images/etsa/festx-embedded-ai-second-prize-2024.webp', 'caption' => 'FestX 3.0: 2nd Prize Winning Poster'],
-      ['src' => 'assets/images/etsa/festx-embedded-ai-third-prize-2024.webp', 'caption' => 'FestX 3.0: 3rd Prize Winning Poster'],
-      ['src' => 'assets/images/etsa-isf-activities/technical-symposium-festx-3-4.webp', 'caption' => 'Embedded AI Poster Competition'],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/festx-embedded-ai-first-prize-2024.webp', 'caption' => 'FestX 3.0: 1st Prize Winning Poster'],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/festx-embedded-ai-second-prize-2024.webp', 'caption' => 'FestX 3.0: 2nd Prize Winning Poster'],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/festx-embedded-ai-third-prize-2024.webp', 'caption' => 'FestX 3.0: 3rd Prize Winning Poster'],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/technical-symposium-festx-3-4.webp', 'caption' => 'Embedded AI Poster Competition'],
   ]); ?>
 </div>
 
@@ -393,10 +393,10 @@ $renderIsfPhotos = static function (array $photos): void {
   <h3 class="h5 fw-bold mb-2 text-primary">Deep Learning Model Deployment on Raspberry Pi (20th January 2024)</h3>
   <p class="small text-secondary mb-3">Online session on Demonstration on Deep Learning Model Deployment on Raspberry Pi by Mr. Kunal Khandelwal, Application Engineer MathWorks, DesignTech Systems Pvt. Ltd. (14th October 2023)</p>
   <?php $renderIsfPhotos([
-      ['src' => 'assets/images/etsa/raspberry-pi-deep-learning-2023-01.webp', 'caption' => 'DL Model Deployment on Raspberry Pi (1)'],
-      ['src' => 'assets/images/etsa/raspberry-pi-deep-learning-2023-02.webp', 'caption' => 'DL Model Deployment on Raspberry Pi (2)'],
-      ['src' => 'assets/images/etsa/raspberry-pi-deep-learning-2023-03.webp', 'caption' => 'DL Model Deployment on Raspberry Pi (3)'],
-      ['src' => 'assets/images/etsa/raspberry-pi-deep-learning-2023-04.webp', 'caption' => 'DL Model Deployment on Raspberry Pi (4)'],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/raspberry-pi-deep-learning-2023-01.webp', 'caption' => 'DL Model Deployment on Raspberry Pi (1)'],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/raspberry-pi-deep-learning-2023-02.webp', 'caption' => 'DL Model Deployment on Raspberry Pi (2)'],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/raspberry-pi-deep-learning-2023-03.webp', 'caption' => 'DL Model Deployment on Raspberry Pi (3)'],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/raspberry-pi-deep-learning-2023-04.webp', 'caption' => 'DL Model Deployment on Raspberry Pi (4)'],
   ]); ?>
 </div>
 </div>
@@ -642,15 +642,15 @@ $renderIsfPhotos = static function (array $photos): void {
   <h3 class="h5 fw-bold mb-2 text-primary">1. ETSA Induction Program &amp; ISF Membership Drive (20th August 2022)</h3>
   <p class="small text-secondary mb-3">1. ETSA Induction Program, ISF Membership Drive followed by address by Dr.D.G.Bhalke (20th August 2022)</p>
   <?php $renderIsfPhotos([
-      ['src' => 'assets/images/etsa-isf-activities/induction-program-1.webp', 'caption' => 'ETSA Induction & ISF Membership Drive (2022)'],
-      ['src' => 'assets/images/etsa-isf-activities/induction-program-2.webp', 'caption' => 'Address by Dr. D.G. Bhalke'],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/induction-program-1.webp', 'caption' => 'ETSA Induction & ISF Membership Drive (2022)'],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/induction-program-2.webp', 'caption' => 'Address by Dr. D.G. Bhalke'],
   ]); ?>
 </div>
 
 <div class="mb-4 pb-4 border-bottom">
   <h3 class="h5 fw-bold mb-2 text-primary">2. Teachers Day Celebration (08th Sept, 2022)</h3>
   <?php $renderIsfPhotos([
-      ['src' => 'assets/images/etsa-isf-activities/teachers-day-celebration.webp', 'caption' => 'Teachers Day Celebration (08 Sep 2022)'],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/teachers-day-celebration.webp', 'caption' => 'Teachers Day Celebration (08 Sep 2022)'],
   ]); ?>
 </div>
 
@@ -658,8 +658,8 @@ $renderIsfPhotos = static function (array $photos): void {
   <h3 class="h5 fw-bold mb-2 text-primary">3. Engineer’s Day Celebration (14th and 15th September 2022)</h3>
   <p class="small text-secondary mb-3">3. Engineer’s Day Celebration (14th and 15th September 2022) Organised online quiz (kahoot) competition, E-poster/ poster presentation competition, Hacker rank(online), Project Prototype/Idea etc. These competitions conducted on On 16th September 2022 ETSA-ISF organised the Prize distribution ceremony followed by guest lecture delivered by Mr. Sunil Kharate, Seagate pvt Ltd.</p>
   <?php $renderIsfPhotos([
-      ['src' => 'assets/images/etsa-isf-activities/engineers-day-celebration-1.webp', 'caption' => "Engineer's Day Celebration (14-15 Sep 2022)"],
-      ['src' => 'assets/images/etsa-isf-activities/engineers-day-celebration-2.webp', 'caption' => "Engineer's Day Prize Distribution"],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/engineers-day-celebration-1.webp', 'caption' => "Engineer's Day Celebration (14-15 Sep 2022)"],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/engineers-day-celebration-2.webp', 'caption' => "Engineer's Day Prize Distribution"],
   ]); ?>
 </div>
 
@@ -915,12 +915,12 @@ $renderIsfPhotos = static function (array $photos): void {
 </tbody>
 </table></div>
   <?php $renderIsfPhotos([
-      ['src' => 'assets/images/etsa-isf-activities/abhiyantrix-23-1.webp', 'caption' => "Abhiyantrix'23 Glimpses (1)"],
-      ['src' => 'assets/images/etsa-isf-activities/abhiyantrix-23-2.webp', 'caption' => "Abhiyantrix'23 Glimpses (2)"],
-      ['src' => 'assets/images/etsa-isf-activities/abhiyantrix-23-3.webp', 'caption' => "Abhiyantrix'23 Glimpses (3)"],
-      ['src' => 'assets/images/etsa-isf-activities/abhiyantrix-23-4.webp', 'caption' => "Abhiyantrix'23 Glimpses (4)"],
-      ['src' => 'assets/images/etsa-isf-activities/abhiyantrix-23-5.webp', 'caption' => "Abhiyantrix'23 Glimpses (5)"],
-      ['src' => 'assets/images/etsa-isf-activities/abhiyantrix-23-6.webp', 'caption' => "Abhiyantrix'23 Glimpses (6)"],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/abhiyantrix-23-1.webp', 'caption' => "Abhiyantrix'23 Glimpses (1)"],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/abhiyantrix-23-2.webp', 'caption' => "Abhiyantrix'23 Glimpses (2)"],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/abhiyantrix-23-3.webp', 'caption' => "Abhiyantrix'23 Glimpses (3)"],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/abhiyantrix-23-4.webp', 'caption' => "Abhiyantrix'23 Glimpses (4)"],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/abhiyantrix-23-5.webp', 'caption' => "Abhiyantrix'23 Glimpses (5)"],
+      ['src' => 'assets/images/student-corner/etsa-isf-activities/abhiyantrix-23-6.webp', 'caption' => "Abhiyantrix'23 Glimpses (6)"],
   ]); ?>
 </div>
 </div>

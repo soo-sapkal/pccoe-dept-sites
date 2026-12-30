@@ -36,7 +36,7 @@ $sidebarSection = 'portal';
               <a
                             aria-label="Open PDF: Academic calendar for AY 2025-26 Semester 1"
                             class="pdf-card h-100 pdf-download-card pdf-compact-card dl-filter-row"
-                            href="assets/pdf/acad-calender-sem1-2025-26.pdf" rel="noopener noreferrer" target="_blank">
+                            href="assets/pdf/downloads/acad-calender-sem1-2025-26.pdf" rel="noopener noreferrer" target="_blank">
                             <div class="pdf-card-left">
                                 <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div>
                                 <div class="pdf-info"><span class="pdf-title">Academic calendar for AY 2025-26 Semester
@@ -47,7 +47,7 @@ $sidebarSection = 'portal';
             </div><div class="col">
               <a aria-label="Open PDF: Academic calendar for AY 2025-26"
                             class="pdf-card h-100 pdf-download-card pdf-compact-card dl-filter-row"
-                            href="assets/pdf/acad-calender-year-2025-26.pdf" rel="noopener noreferrer" target="_blank">
+                            href="assets/pdf/downloads/acad-calender-year-2025-26.pdf" rel="noopener noreferrer" target="_blank">
                             <div class="pdf-card-left">
                                 <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div>
                                 <div class="pdf-info"><span class="pdf-title">Academic calendar for AY
@@ -58,7 +58,7 @@ $sidebarSection = 'portal';
             </div><div class="col">
               <a aria-label="Open PDF: Academic calendar for AY 2024-25 Sem 2"
                             class="pdf-card h-100 pdf-download-card pdf-compact-card dl-filter-row"
-                            href="assets/pdf/Academic-calendar-2024-25-sem2.pdf" rel="noopener noreferrer"
+                            href="assets/pdf/downloads/Academic-calendar-2024-25-sem2.pdf" rel="noopener noreferrer"
                             target="_blank">
                             <div class="pdf-card-left">
                                 <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div>
@@ -70,7 +70,7 @@ $sidebarSection = 'portal';
             </div><div class="col">
               <a aria-label="Open PDF: Academic calendar for AY 2024-25 Sem 1"
                             class="pdf-card h-100 pdf-download-card pdf-compact-card dl-filter-row"
-                            href="assets/pdf/Academic-calendar-2024-25-sem1.pdf" rel="noopener noreferrer"
+                            href="assets/pdf/downloads/Academic-calendar-2024-25-sem1.pdf" rel="noopener noreferrer"
                             target="_blank">
                             <div class="pdf-card-left">
                                 <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div>
@@ -82,7 +82,7 @@ $sidebarSection = 'portal';
             </div><div class="col">
               <a aria-label="Open PDF: Academic calendar for AY 2023-24"
                             class="pdf-card h-100 pdf-download-card pdf-compact-card dl-filter-row"
-                            href="assets/pdf/Academic%20calendar%20for%20AY%202023-24.pdf" rel="noopener noreferrer"
+                            href="assets/pdf/downloads/Academic%20calendar%20for%20AY%202023-24.pdf" rel="noopener noreferrer"
                             target="_blank">
                             <div class="pdf-card-left">
                                 <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div>
@@ -95,7 +95,7 @@ $sidebarSection = 'portal';
               <a
                             aria-label="Open PDF: Academic Calendar for Third Year B.Tech (A.Y. 2022-23, Semester-II)"
                             class="pdf-card h-100 pdf-download-card pdf-compact-card dl-filter-row"
-                            href="assets/pdf/Academic%20Calendar%20for%20Third%20Year%20B.Tech%20%28Academic%20Year%202022-23%29Semester-II%281%29.pdf"
+                            href="assets/pdf/downloads/Academic%20Calendar%20for%20Third%20Year%20B.Tech%20%28Academic%20Year%202022-23%29Semester-II%281%29.pdf"
                             rel="noopener noreferrer" target="_blank">
                             <div class="pdf-card-left">
                                 <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div>
@@ -108,7 +108,7 @@ $sidebarSection = 'portal';
               <a
                             aria-label="Open PDF: Academic calendar for Second Year B.Tech (Academic Year 2023-24) Semester-I"
                             class="pdf-card h-100 pdf-download-card pdf-compact-card dl-filter-row"
-                            href="assets/pdf/Academic%20calendar%20for%20Second%20Year%20B.Tech%20%28Academic%20Year%202023-24%29%20Semester-I.pdf"
+                            href="assets/pdf/downloads/Academic%20calendar%20for%20Second%20Year%20B.Tech%20%28Academic%20Year%202023-24%29%20Semester-I.pdf"
                             rel="noopener noreferrer" target="_blank">
                             <div class="pdf-card-left">
                                 <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div>
@@ -120,7 +120,7 @@ $sidebarSection = 'portal';
             </div><div class="col">
               <a aria-label="Open PDF: Academic Calendar SY BTech (2022-23) Sem-I"
                             class="pdf-card h-100 pdf-download-card pdf-compact-card dl-filter-row"
-                            href="assets/pdf/AC-SY-BTech-2022-23-Sem-I.pdf" rel="noopener noreferrer" target="_blank">
+                            href="assets/pdf/downloads/AC-SY-BTech-2022-23-Sem-I.pdf" rel="noopener noreferrer" target="_blank">
                             <div class="pdf-card-left">
                                 <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div>
                                 <div class="pdf-info"><span class="pdf-title">Academic Calendar SY BTech (2022-23)
@@ -131,7 +131,7 @@ $sidebarSection = 'portal';
             </div><div class="col">
               <a aria-label="Open PDF: Academic Calendar TY Btech (2022-23) Sem-I"
                             class="pdf-card h-100 pdf-download-card pdf-compact-card dl-filter-row"
-                            href="assets/pdf/Academic%20Calendar%20TY%20Btech%20%282022-23%29%20Sem-I.pdf"
+                            href="assets/pdf/downloads/Academic%20Calendar%20TY%20Btech%20%282022-23%29%20Sem-I.pdf"
                             rel="noopener noreferrer" target="_blank">
                             <div class="pdf-card-left">
                                 <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div>
@@ -143,7 +143,7 @@ $sidebarSection = 'portal';
             </div><div class="col">
               <a aria-label="Open PDF: Academic Calendar B.E (2022-23) Sem-I"
                             class="pdf-card h-100 pdf-download-card pdf-compact-card dl-filter-row"
-                            href="assets/pdf/Academic%20Calendar%20B.E%20%282022-23%29%20Sem-I.pdf"
+                            href="assets/pdf/downloads/Academic%20Calendar%20B.E%20%282022-23%29%20Sem-I.pdf"
                             rel="noopener noreferrer" target="_blank">
                             <div class="pdf-card-left">
                                 <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div>
@@ -155,7 +155,7 @@ $sidebarSection = 'portal';
             </div><div class="col">
               <a aria-label="Open PDF: Ph.D. Course Work Scheme"
                             class="pdf-card h-100 pdf-download-card pdf-compact-card dl-filter-row"
-                            href="assets/pdf/phD%20Course%20Work%20Scheme.pdf" rel="noopener noreferrer"
+                            href="assets/pdf/downloads/phD%20Course%20Work%20Scheme.pdf" rel="noopener noreferrer"
                             target="_blank">
                             <div class="pdf-card-left">
                                 <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div>
@@ -166,7 +166,7 @@ $sidebarSection = 'portal';
             </div><div class="col">
               <a aria-label="Open PDF: Ph.D. Course work under Faculty of Engineering"
                             class="pdf-card h-100 pdf-download-card pdf-compact-card dl-filter-row"
-                            href="assets/pdf/Ph.D.%20Course%20work%20under%20Faculty%20of%20Engineering.pdf"
+                            href="assets/pdf/downloads/Ph.D.%20Course%20work%20under%20Faculty%20of%20Engineering.pdf"
                             rel="noopener noreferrer" target="_blank">
                             <div class="pdf-card-left">
                                 <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div>
@@ -182,7 +182,7 @@ $sidebarSection = 'portal';
                             <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1"><div class="col">
               <a aria-label="Open PDF: E&amp;Tc Report 2024-25"
                                     class="pdf-card h-100 pdf-download-card pdf-compact-card dl-filter-row"
-                                    href="assets/pdf/Annual_Report_2024-2025.pdf" rel="noopener noreferrer"
+                                    href="assets/pdf/downloads/Annual_Report_2024-2025.pdf" rel="noopener noreferrer"
                                     target="_blank">
                                     <div class="pdf-card-left">
                                         <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i>
@@ -195,7 +195,7 @@ $sidebarSection = 'portal';
             </div><div class="col">
               <a aria-label="Open PDF: E&amp;Tc Report 2023-24"
                                     class="pdf-card h-100 pdf-download-card pdf-compact-card dl-filter-row"
-                                    href="assets/pdf/Annual_Report_2023-2024.pdf" rel="noopener noreferrer"
+                                    href="assets/pdf/downloads/Annual_Report_2023-2024.pdf" rel="noopener noreferrer"
                                     target="_blank">
                                     <div class="pdf-card-left">
                                         <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i>
@@ -208,7 +208,7 @@ $sidebarSection = 'portal';
             </div><div class="col">
               <a aria-label="Open PDF: E&amp;Tc Report 2022-23"
                                     class="pdf-card h-100 pdf-download-card pdf-compact-card dl-filter-row"
-                                    href="assets/pdf/Annual_Report_2022-2023.pdf" rel="noopener noreferrer"
+                                    href="assets/pdf/downloads/Annual_Report_2022-2023.pdf" rel="noopener noreferrer"
                                     target="_blank">
                                     <div class="pdf-card-left">
                                         <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i>
@@ -221,7 +221,7 @@ $sidebarSection = 'portal';
             </div><div class="col">
               <a aria-label="Open PDF: E&amp;Tc Report 2021-22"
                                     class="pdf-card h-100 pdf-download-card pdf-compact-card dl-filter-row"
-                                    href="assets/pdf/Annual_Report_2021-2022.pdf" rel="noopener noreferrer"
+                                    href="assets/pdf/downloads/Annual_Report_2021-2022.pdf" rel="noopener noreferrer"
                                     target="_blank">
                                     <div class="pdf-card-left">
                                         <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i>
@@ -238,7 +238,7 @@ $sidebarSection = 'portal';
                             <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1"><div class="col">
               <a aria-label="Open PDF: ETSA Connect 2025-26 - Vol 1"
                                     class="pdf-card h-100 pdf-download-card pdf-compact-card dl-filter-row"
-                                    href="assets/pdf/ETSA%20Connect%202025-26%20Vol%201.pdf" rel="noopener noreferrer"
+                                    href="assets/pdf/downloads/ETSA%20Connect%202025-26%20Vol%201.pdf" rel="noopener noreferrer"
                                     target="_blank">
                                     <div class="pdf-card-left">
                                         <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i>
@@ -251,7 +251,7 @@ $sidebarSection = 'portal';
             </div><div class="col">
               <a aria-label="Open PDF: ETSA Connect 2024-25 - Vol 1"
                                     class="pdf-card h-100 pdf-download-card pdf-compact-card dl-filter-row"
-                                    href="assets/pdf/ETSA%20Connect%202024-25%20Vol%201.pdf" rel="noopener noreferrer"
+                                    href="assets/pdf/downloads/ETSA%20Connect%202024-25%20Vol%201.pdf" rel="noopener noreferrer"
                                     target="_blank">
                                     <div class="pdf-card-left">
                                         <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i>
@@ -264,7 +264,7 @@ $sidebarSection = 'portal';
             </div><div class="col">
               <a aria-label="Open PDF: ETSA Connect 2024-25 - Vol 2"
                                     class="pdf-card h-100 pdf-download-card pdf-compact-card dl-filter-row"
-                                    href="assets/pdf/ETSA%20Connect%202024-25%20Vol%202.pdf" rel="noopener noreferrer"
+                                    href="assets/pdf/downloads/ETSA%20Connect%202024-25%20Vol%202.pdf" rel="noopener noreferrer"
                                     target="_blank">
                                     <div class="pdf-card-left">
                                         <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i>
@@ -277,7 +277,7 @@ $sidebarSection = 'portal';
             </div><div class="col">
               <a aria-label="Open PDF: ETSA Connect 2023-24"
                                     class="pdf-card h-100 pdf-download-card pdf-compact-card dl-filter-row"
-                                    href="assets/pdf/ETSA%20Connect%202023-24.pdf" rel="noopener noreferrer"
+                                    href="assets/pdf/downloads/ETSA%20Connect%202023-24.pdf" rel="noopener noreferrer"
                                     target="_blank">
                                     <div class="pdf-card-left">
                                         <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i>
@@ -289,7 +289,7 @@ $sidebarSection = 'portal';
             </div><div class="col">
               <a aria-label="Open PDF: ETSA Connect 2022-23"
                                     class="pdf-card h-100 pdf-download-card pdf-compact-card dl-filter-row"
-                                    href="assets/pdf/ETSA%20Connect%202022-23.pdf" rel="noopener noreferrer"
+                                    href="assets/pdf/downloads/ETSA%20Connect%202022-23.pdf" rel="noopener noreferrer"
                                     target="_blank">
                                     <div class="pdf-card-left">
                                         <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i>
@@ -301,7 +301,7 @@ $sidebarSection = 'portal';
             </div><div class="col">
               <a aria-label="Open PDF: ETSA Connect 2021-22"
                                     class="pdf-card h-100 pdf-download-card pdf-compact-card dl-filter-row"
-                                    href="assets/pdf/ETSA%20Connect%202021-22.pdf" rel="noopener noreferrer"
+                                    href="assets/pdf/downloads/ETSA%20Connect%202021-22.pdf" rel="noopener noreferrer"
                                     target="_blank">
                                     <div class="pdf-card-left">
                                         <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i>

@@ -41,57 +41,57 @@ $ogUrl = 'https://mca.pccoepune.com/academics-activities.php';
           </div>
           <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
             <div class="col">
-              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/data-science-workshop-2026-01.webp" data-lightbox-caption="Introduction to Data Science · Photo 1">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/academics/activities/data-science-workshop-2026-01.webp" data-lightbox-caption="Introduction to Data Science · Photo 1">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/data-science-workshop-2026-01.webp" alt="Introduction to Data Science · Photo 1" loading="lazy">
+                <img src="assets/images/academics/activities/data-science-workshop-2026-01.webp" alt="Introduction to Data Science · Photo 1" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
             </div>
             <div class="col">
-              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/data-science-workshop-2026-02.webp" data-lightbox-caption="Introduction to Data Science · Photo 2">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/academics/activities/data-science-workshop-2026-02.webp" data-lightbox-caption="Introduction to Data Science · Photo 2">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/data-science-workshop-2026-02.webp" alt="Introduction to Data Science · Photo 2" loading="lazy">
+                <img src="assets/images/academics/activities/data-science-workshop-2026-02.webp" alt="Introduction to Data Science · Photo 2" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
             </div>
             <div class="col">
-              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/data-science-workshop-2026-03.webp" data-lightbox-caption="Introduction to Data Science · Photo 3">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/academics/activities/data-science-workshop-2026-03.webp" data-lightbox-caption="Introduction to Data Science · Photo 3">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/data-science-workshop-2026-03.webp" alt="Introduction to Data Science · Photo 3" loading="lazy">
+                <img src="assets/images/academics/activities/data-science-workshop-2026-03.webp" alt="Introduction to Data Science · Photo 3" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
             </div>
             <div class="col">
-              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/data-science-workshop-2026-04.webp" data-lightbox-caption="Introduction to Data Science · Photo 4">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/academics/activities/data-science-workshop-2026-04.webp" data-lightbox-caption="Introduction to Data Science · Photo 4">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/data-science-workshop-2026-04.webp" alt="Introduction to Data Science · Photo 4" loading="lazy">
+                <img src="assets/images/academics/activities/data-science-workshop-2026-04.webp" alt="Introduction to Data Science · Photo 4" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
             </div>
             <div class="col">
-              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/project-management-expert-session-2025-03.webp" data-lightbox-caption="Project Management · Photo 1">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/academics/activities/project-management-expert-session-2025-03.webp" data-lightbox-caption="Project Management · Photo 1">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/project-management-expert-session-2025-03.webp" alt="Project Management · Photo 1" loading="lazy">
+                <img src="assets/images/academics/activities/project-management-expert-session-2025-03.webp" alt="Project Management · Photo 1" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
             </div>
             <div class="col">
-              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/project-management-expert-session-2025-02.webp" data-lightbox-caption="Project Management · Photo 2">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/academics/activities/project-management-expert-session-2025-02.webp" data-lightbox-caption="Project Management · Photo 2">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/project-management-expert-session-2025-02.webp" alt="Project Management · Photo 2" loading="lazy">
+                <img src="assets/images/academics/activities/project-management-expert-session-2025-02.webp" alt="Project Management · Photo 2" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>
             </div>
             <div class="col">
-              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/project-management-expert-session-2025-01.webp" data-lightbox-caption="Project Management · Photo 3">
+              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/academics/activities/project-management-expert-session-2025-01.webp" data-lightbox-caption="Project Management · Photo 3">
               <div class="mca-gallery-thumb">
-                <img src="assets/images/project-management-expert-session-2025-01.webp" alt="Project Management · Photo 3" loading="lazy">
+                <img src="assets/images/academics/activities/project-management-expert-session-2025-01.webp" alt="Project Management · Photo 3" loading="lazy">
                 <span class="mca-gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
               </div>
             </figure>

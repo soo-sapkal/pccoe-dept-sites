@@ -9,7 +9,7 @@
 
         <div class="ticker-item">
           <span class="ticker-tag">Toppers 2024-25</span>
-          <a href="assets/pdf/List-of-MCA-Toppers-24-25.PDF" target="_blank"
+          <a href="assets/pdf/shared/spotlight/List-of-MCA-Toppers-24-25.PDF" target="_blank"
             rel="noopener noreferrer">
             <strong>Congratulations to FYMCA and SYMCA MCA TOPPERS (2024-25)</strong> &rarr;
           </a>
@@ -17,7 +17,7 @@
 
         <div class="ticker-item">
           <span class="ticker-tag">Achievers</span>
-          <a href="assets/images/spotlight-mca-toppers.webp" target="_blank" rel="noopener noreferrer">
+          <a href="assets/images/shared/spotlight/spotlight-mca-toppers.webp" target="_blank" rel="noopener noreferrer">
             <strong>Congratulations to PCCOE MCA TOPPERS</strong> &rarr;
           </a>
         </div>
@@ -34,7 +34,7 @@
         <!-- Smooth Infinite Loop Duplicate -->
         <div class="ticker-item" aria-hidden="true">
           <span class="ticker-tag">Toppers 2024-25</span>
-          <a href="assets/pdf/List-of-MCA-Toppers-24-25.PDF" target="_blank"
+          <a href="assets/pdf/shared/spotlight/List-of-MCA-Toppers-24-25.PDF" target="_blank"
             rel="noopener noreferrer" tabindex="-1">
             <strong>Congratulations to FYMCA and SYMCA MCA TOPPERS (2024-25)</strong> &rarr;
           </a>
@@ -42,7 +42,7 @@
 
         <div class="ticker-item" aria-hidden="true">
           <span class="ticker-tag">Achievers</span>
-          <a href="assets/images/spotlight-mca-toppers.webp" target="_blank" rel="noopener noreferrer"
+          <a href="assets/images/shared/spotlight/spotlight-mca-toppers.webp" target="_blank" rel="noopener noreferrer"
             tabindex="-1">
             <strong>Congratulations to PCCOE MCA TOPPERS</strong> &rarr;
           </a>

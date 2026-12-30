@@ -30,7 +30,7 @@ $sidebarSection  = 'student';
 <div class="p-4 rounded-3 border bg-light mt-3">
 <div class="row g-4 align-items-center">
 <div class="col-md-3 text-center">
-<div class="faculty-avatar-wrap mx-auto"><img alt="Dr. Ashwini S. Shinde" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/ashwini-s-shinde.webp"/></div>
+<div class="faculty-avatar-wrap mx-auto"><img alt="Dr. Ashwini S. Shinde" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/ashwini-s-shinde.webp"/></div>
 <h3 class="faculty-name mt-2 mb-0">Dr. Ashwini S. Shinde</h3>
 <small class="fw-bold text-gold-dark">SDW Coordinator</small>
 </div>
@@ -66,42 +66,42 @@ $sidebarSection  = 'student';
 <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-3 g-3 mb-4">
 <div class="col">
 <article class="faculty-card h-100">
-<div class="faculty-avatar-wrap"><img alt="Dr. Ashwini S. Shinde" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/ashwini-s-shinde.webp"/></div>
+<div class="faculty-avatar-wrap"><img alt="Dr. Ashwini S. Shinde" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/ashwini-s-shinde.webp"/></div>
 <h3 class="faculty-name">Dr. Ashwini S. Shinde</h3>
 <div class="faculty-designation">Student Welfare &amp; Professional Chapter</div>
 </article>
 </div>
 <div class="col">
 <article class="faculty-card h-100">
-<div class="faculty-avatar-wrap"><img alt="Dr. Swati Patil" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/swati-patil.webp"/></div>
+<div class="faculty-avatar-wrap"><img alt="Dr. Swati Patil" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/swati-patil.webp"/></div>
 <h3 class="faculty-name">Dr. Swati Patil</h3>
 <div class="faculty-designation">ETSA &amp; ISR</div>
 </article>
 </div>
 <div class="col">
 <article class="faculty-card h-100">
-<div class="faculty-avatar-wrap"><img alt="Mrs. Sonali Sawant" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/sonali-sawant.webp"/></div>
+<div class="faculty-avatar-wrap"><img alt="Mrs. Sonali Sawant" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/sonali-sawant.webp"/></div>
 <h3 class="faculty-name">Mrs. Sonali Sawant</h3>
 <div class="faculty-designation">HSC</div>
 </article>
 </div>
 <div class="col">
 <article class="faculty-card h-100">
-<div class="faculty-avatar-wrap"><img alt="Mrs. Archana Bhamare" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/archana-bhamare.webp"/></div>
+<div class="faculty-avatar-wrap"><img alt="Mrs. Archana Bhamare" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/archana-bhamare.webp"/></div>
 <h3 class="faculty-name">Mrs. Archana Bhamare</h3>
 <div class="faculty-designation">Art Circle</div>
 </article>
 </div>
 <div class="col">
 <article class="faculty-card h-100">
-<div class="faculty-avatar-wrap"><img alt="Mrs. Kalpana Patil" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/kalpana-s-patil.webp"/></div>
+<div class="faculty-avatar-wrap"><img alt="Mrs. Kalpana Patil" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/kalpana-s-patil.webp"/></div>
 <h3 class="faculty-name">Mrs. Kalpana Patil</h3>
 <div class="faculty-designation">NSS</div>
 </article>
 </div>
 <div class="col">
 <article class="faculty-card h-100">
-<div class="faculty-avatar-wrap"><img alt="Dr. S. D. Nagrale" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/s-d-nagarale.webp"/></div>
+<div class="faculty-avatar-wrap"><img alt="Dr. S. D. Nagrale" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/s-d-nagarale.webp"/></div>
 <h3 class="faculty-name">Dr. S. D. Nagrale</h3>
 <div class="faculty-designation">Sports</div>
 </article>
@@ -118,28 +118,28 @@ $sidebarSection  = 'student';
 <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-4 g-3">
 <div class="col">
 <article class="faculty-card h-100">
-<div class="faculty-avatar-wrap"><img alt="Dr. Kishor Kinage" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/kishor-kinage.webp"/></div>
+<div class="faculty-avatar-wrap"><img alt="Dr. Kishor Kinage" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/student-corner/student-development-welfare/kishor-kinage.webp"/></div>
 <h3 class="faculty-name">Dr. Kishor Kinage</h3>
 <div class="faculty-designation">SDW Advisor</div>
 </article>
 </div>
 <div class="col">
 <article class="faculty-card h-100">
-<div class="faculty-avatar-wrap"><img alt="Dr. S. L. Tade" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/s-l-tade.webp"/></div>
+<div class="faculty-avatar-wrap"><img alt="Dr. S. L. Tade" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/s-l-tade.webp"/></div>
 <h3 class="faculty-name">Dr. S. L. Tade</h3>
 <div class="faculty-designation">SDW Advisor</div>
 </article>
 </div>
 <div class="col">
 <article class="faculty-card h-100">
-<div class="faculty-avatar-wrap"><img alt="Dr. V. K. Harpale" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/varsha-k-harpale.webp"/></div>
+<div class="faculty-avatar-wrap"><img alt="Dr. V. K. Harpale" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/varsha-k-harpale.webp"/></div>
 <h3 class="faculty-name">Dr. V. K. Harpale</h3>
 <div class="faculty-designation">SDW Advisor</div>
 </article>
 </div>
 <div class="col">
 <article class="faculty-card h-100">
-<div class="faculty-avatar-wrap"><img alt="Dr. Ashwini S. Shinde" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/ashwini-s-shinde.webp"/></div>
+<div class="faculty-avatar-wrap"><img alt="Dr. Ashwini S. Shinde" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/shared/faculty/ashwini-s-shinde.webp"/></div>
 <h3 class="faculty-name">Dr. Ashwini S. Shinde</h3>
 <div class="faculty-designation">SDW Advisor</div>
 </article>

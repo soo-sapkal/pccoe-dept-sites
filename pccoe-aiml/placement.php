@@ -64,7 +64,7 @@ $pageKeywords = 'AI ML placements, PCCOE placement statistics, computer science 
             <div class="col-sm-6">
               <article class="faculty-card profile-card h-100 text-center">
                 <div class="profile-photo-wrap">
-                  <img class="profile-photo" src="assets/images/placement/manthan-vijay-barhate.webp"
+                  <img class="profile-photo" src="assets/images/industry-interaction/placement/manthan-vijay-barhate.webp"
                     alt="BARHATE MANTHAN VIJAY">
                 </div>
                 <h4 class="faculty-card-name">BARHATE MANTHAN VIJAY</h4>
@@ -74,7 +74,7 @@ $pageKeywords = 'AI ML placements, PCCOE placement statistics, computer science 
             <div class="col-sm-6">
               <article class="faculty-card profile-card h-100 text-center">
                 <div class="profile-photo-wrap">
-                  <img class="profile-photo" src="assets/images/placement/sanika-sunil-bhalge.webp"
+                  <img class="profile-photo" src="assets/images/industry-interaction/placement/sanika-sunil-bhalge.webp"
                     alt="BHALGE SANIKA SUNIL">
                 </div>
                 <h4 class="faculty-card-name">BHALGE SANIKA SUNIL</h4>
@@ -134,10 +134,10 @@ $pageKeywords = 'AI ML placements, PCCOE placement statistics, computer science 
           </div>
 
           <div class="aiml-gallery-card mb-4"
-            data-lightbox-src="assets/images/Industry%20Interaction/placement/batch-2025-placements-pccoe-aiml.webp"
+            data-lightbox-src="assets/images/industry-interaction/placement/batch-2025-placements-pccoe-aiml.webp"
             data-lightbox-caption="Batch 2025 Placements - PCCOE CSE (AI &amp; ML)">
             <div class="p-3 bg-white text-center">
-              <img src="assets/images/Industry%20Interaction/placement/batch-2025-placements-pccoe-aiml.webp"
+              <img src="assets/images/industry-interaction/placement/batch-2025-placements-pccoe-aiml.webp"
                 alt="Batch 2025 Placements Banner" class="img-fluid rounded mx-auto">
             </div>
             <div class="aiml-gallery-caption d-flex justify-content-between align-items-center">

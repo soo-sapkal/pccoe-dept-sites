@@ -38,7 +38,7 @@ $sidebarSection  = 'about';
 </div>
 </div>
 <div class="col-lg-5">
-<img alt="About E&amp;TC Department" class="img-fluid rounded-3 shadow-sm border" decoding="async" loading="lazy" src="assets/images/about/new2.webp"/>
+<img alt="About E&amp;TC Department" class="img-fluid rounded-3 shadow-sm border" decoding="async" loading="lazy" src="assets/images/about-us/about/new2.webp"/>
 </div>
 </div>
 </section>

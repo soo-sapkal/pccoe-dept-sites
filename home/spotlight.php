@@ -8,25 +8,25 @@
       <div class="spotlight-marquee">
         <div class="ticker-item">
           <span class="ticker-tag urgent">CONFERENCE</span>
-          <a href="../pccoe-entc/assets/images/abhiyantrix-2026.webp" target="_blank" rel="noopener noreferrer">
+          <a href="../pccoe-entc/assets/images/shared/spotlight/abhiyantrix-2026.webp" target="_blank" rel="noopener noreferrer">
             <strong>Fourth Student-Led Conference - Abhiyantrix 2026 - For the students, by the students</strong> &rarr;
           </a>
         </div>
         <div class="ticker-item">
           <span class="ticker-tag">IEEE YP GRANT</span>
-          <a href="../pccoe-entc/assets/images/ieee-young-professionals-tinyml-funding-2026.webp" target="_blank" rel="noopener noreferrer">
+          <a href="../pccoe-entc/assets/images/shared/spotlight/ieee-young-professionals-tinyml-funding-2026.webp" target="_blank" rel="noopener noreferrer">
             <strong>PCCOE IEEE SPS Student Branch Chapter received 250$ funding from IEEE YP for Young Professionals in the Making</strong> &rarr;
           </a>
         </div>
         <div class="ticker-item">
           <span class="ticker-tag">STTP</span>
-          <a href="../pccoe-entc/assets/images/adas-sttp-announcement-2025.webp" target="_blank" rel="noopener noreferrer">
+          <a href="../pccoe-entc/assets/images/shared/spotlight/adas-sttp-announcement-2025.webp" target="_blank" rel="noopener noreferrer">
             <strong>Online STTP on Advancing Autonomous Mobility through ADAS (June 30 - July 04, 2025)</strong> &rarr;
           </a>
         </div>
         <div class="ticker-item">
           <span class="ticker-tag urgent">TECHFEST</span>
-          <a href="../pccoe-entc/assets/pdf/Abhiyantrix25%20Invitation.pdf" target="_blank" rel="noopener noreferrer">
+          <a href="../pccoe-entc/assets/pdf/shared/spotlight/Abhiyantrix25%20Invitation.pdf" target="_blank" rel="noopener noreferrer">
             <strong>E&amp;TC Department TechFest - Nexus 2025</strong> &rarr;
           </a>
         </div>
@@ -38,13 +38,13 @@
         </div>
         <div class="ticker-item">
           <span class="ticker-tag">NPTEL</span>
-          <a href="../pccoe-entc/assets/images/nptel-elite-medals-2023.webp" target="_blank" rel="noopener noreferrer">
+          <a href="../pccoe-entc/assets/images/shared/spotlight/nptel-elite-medals-2023.webp" target="_blank" rel="noopener noreferrer">
             <strong>7 Students Scored Elite / Elite + Silver Medal in NPTEL MOOC Courses</strong> &rarr;
           </a>
         </div>
         <div class="ticker-item">
           <span class="ticker-tag urgent">PATENTS</span>
-          <a href="../pccoe-entc/assets/pdf/Letter%20of%20Appreciation-for%20Australian%20Innovation%20patents%20Grant%20certificate.pdf" target="_blank" rel="noopener noreferrer">
+          <a href="../pccoe-entc/assets/pdf/shared/spotlight/Letter%20of%20Appreciation-for%20Australian%20Innovation%20patents%20Grant%20certificate.pdf" target="_blank" rel="noopener noreferrer">
             <strong>E&amp;TC Department Granted 3 Australian International Patents</strong> &rarr;
           </a>
         </div>

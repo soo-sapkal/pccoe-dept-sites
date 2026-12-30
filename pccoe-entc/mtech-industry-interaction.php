@@ -27,13 +27,13 @@ $sidebarSection  = 'mtech';
 </div>
 <div class="row g-4">
   <div class="col-md-6">
-    <div class="gallery-card" data-lightbox-caption="Shubham Gujar" data-lightbox-src="assets/images/mtech/shubham-gujar.webp">
-      <img alt="Shubham Gujar" class="img-fluid w-100 rounded border shadow-sm img-zoomable" decoding="async" loading="lazy" src="assets/images/mtech/shubham-gujar.webp"/>
+    <div class="gallery-card" data-lightbox-caption="Shubham Gujar" data-lightbox-src="assets/images/academics/mtech/industry-interaction/shubham-gujar.webp">
+      <img alt="Shubham Gujar" class="img-fluid w-100 rounded border shadow-sm img-zoomable" decoding="async" loading="lazy" src="assets/images/academics/mtech/industry-interaction/shubham-gujar.webp"/>
     </div>
   </div>
   <div class="col-md-6">
-    <div class="gallery-card" data-lightbox-caption="Tushar Ramesh Shekokar" data-lightbox-src="assets/images/mtech/tushar-ramesh-shekokar.webp">
-      <img alt="Tushar Ramesh Shekokar" class="img-fluid w-100 rounded border shadow-sm img-zoomable" decoding="async" loading="lazy" src="assets/images/mtech/tushar-ramesh-shekokar.webp"/>
+    <div class="gallery-card" data-lightbox-caption="Tushar Ramesh Shekokar" data-lightbox-src="assets/images/academics/mtech/industry-interaction/tushar-ramesh-shekokar.webp">
+      <img alt="Tushar Ramesh Shekokar" class="img-fluid w-100 rounded border shadow-sm img-zoomable" decoding="async" loading="lazy" src="assets/images/academics/mtech/industry-interaction/tushar-ramesh-shekokar.webp"/>
     </div>
   </div>
 </div>

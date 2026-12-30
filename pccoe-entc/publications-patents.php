@@ -56,7 +56,7 @@ $sidebarSection  = 'research';
 <div class="col-md-6">
 <div class="p-3 rounded-3 border bg-light d-flex align-items-center justify-content-between">
 <div><h4 class="h6 fw-bold mb-0 text-primary">Publication Summary</h4></div>
-<a class="glance-btn" href="assets/pdf/List-Publications-ENTC.pdf" rel="noopener" target="_blank"><i class="fa-solid fa-file-pdf"></i> Click here to see details</a>
+<a class="glance-btn" href="assets/pdf/research/publications-patents/List-Publications-ENTC.pdf" rel="noopener" target="_blank"><i class="fa-solid fa-file-pdf"></i> Click here to see details</a>
 </div>
 </div>
 <div class="col-md-6">

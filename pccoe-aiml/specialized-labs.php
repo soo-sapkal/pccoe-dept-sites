@@ -55,22 +55,22 @@ $pageKeywords = 'artificial intelligence laboratory, data science lab, embedded 
             </div>
             <div class="carousel-inner">
               <div class="carousel-item active">
-                <img src="assets/images/lab/specialized-lab-facilities-01.webp" alt="Specialized Laboratory Facility 1">
+                <img src="assets/images/research/specialized-labs/specialized-lab-facilities-01.webp" alt="Specialized Laboratory Facility 1">
               </div>
               <div class="carousel-item">
-                <img src="assets/images/lab/specialized-lab-facilities-02.webp" alt="Specialized Laboratory Facility 2">
+                <img src="assets/images/research/specialized-labs/specialized-lab-facilities-02.webp" alt="Specialized Laboratory Facility 2">
               </div>
               <div class="carousel-item">
-                <img src="assets/images/lab/specialized-lab-facilities-03.webp" alt="Specialized Laboratory Facility 3">
+                <img src="assets/images/research/specialized-labs/specialized-lab-facilities-03.webp" alt="Specialized Laboratory Facility 3">
               </div>
               <div class="carousel-item">
-                <img src="assets/images/lab/specialized-lab-facilities-04.webp" alt="Specialized Laboratory Facility 4">
+                <img src="assets/images/research/specialized-labs/specialized-lab-facilities-04.webp" alt="Specialized Laboratory Facility 4">
               </div>
               <div class="carousel-item">
-                <img src="assets/images/lab/specialized-lab-facilities-05.webp" alt="Specialized Laboratory Facility 5">
+                <img src="assets/images/research/specialized-labs/specialized-lab-facilities-05.webp" alt="Specialized Laboratory Facility 5">
               </div>
               <div class="carousel-item">
-                <img src="assets/images/lab/specialized-lab-facilities-06.webp" alt="Specialized Laboratory Facility 6">
+                <img src="assets/images/research/specialized-labs/specialized-lab-facilities-06.webp" alt="Specialized Laboratory Facility 6">
               </div>
             </div>
             <button class="carousel-control-prev" type="button" data-bs-target="#labsCarousel" data-bs-slide="prev">
@@ -95,7 +95,7 @@ $pageKeywords = 'artificial intelligence laboratory, data science lab, embedded 
           <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
             <div class="aiml-gallery-card">
               <div class="aiml-gallery-thumb">
-                <img src="assets/images/Research/Specialized%20Labs/artificial-intelligence-lab.webp"
+                <img src="assets/images/research/specialized-labs/artificial-intelligence-lab.webp"
                   alt="Artificial Intelligence Laboratory" loading="lazy">
               </div>
               <div class="aiml-gallery-caption text-center">Artificial Intelligence Laboratory</div>
@@ -103,7 +103,7 @@ $pageKeywords = 'artificial intelligence laboratory, data science lab, embedded 
 
             <div class="aiml-gallery-card">
               <div class="aiml-gallery-thumb">
-                <img src="assets/images/Research/Specialized%20Labs/programming-lab.webp"
+                <img src="assets/images/research/specialized-labs/programming-lab.webp"
                   alt="Programming Laboratory" loading="lazy">
               </div>
               <div class="aiml-gallery-caption text-center">Programming Laboratory</div>
@@ -111,7 +111,7 @@ $pageKeywords = 'artificial intelligence laboratory, data science lab, embedded 
 
             <div class="aiml-gallery-card">
               <div class="aiml-gallery-thumb">
-                <img src="assets/images/Research/Specialized%20Labs/embedded-ai-lab.webp"
+                <img src="assets/images/research/specialized-labs/embedded-ai-lab.webp"
                   alt="Embedded AI Laboratory" loading="lazy">
               </div>
               <div class="aiml-gallery-caption text-center">Embedded Al Laboratory</div>
@@ -119,7 +119,7 @@ $pageKeywords = 'artificial intelligence laboratory, data science lab, embedded 
 
             <div class="aiml-gallery-card">
               <div class="aiml-gallery-thumb">
-                <img src="assets/images/Research/Specialized%20Labs/data-science-lab.webp"
+                <img src="assets/images/research/specialized-labs/data-science-lab.webp"
                   alt="Data Science Laboratory" loading="lazy">
               </div>
               <div class="aiml-gallery-caption text-center">Data Science Laboratory</div>
@@ -127,7 +127,7 @@ $pageKeywords = 'artificial intelligence laboratory, data science lab, embedded 
 
             <div class="aiml-gallery-card">
               <div class="aiml-gallery-thumb">
-                <img src="assets/images/Research/Specialized%20Labs/algorithms-lab.webp"
+                <img src="assets/images/research/specialized-labs/algorithms-lab.webp"
                   alt="Algorithm Laboratory" loading="lazy">
               </div>
               <div class="aiml-gallery-caption text-center">Algorithm Laboratory</div>

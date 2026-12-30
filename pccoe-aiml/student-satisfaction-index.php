@@ -40,11 +40,11 @@ $pageKeywords = 'Student Satisfaction Index, SSI PCCOE, AI & ML student feedback
               <i class="fa-solid fa-chart-bar" aria-hidden="true"></i> Student Satisfaction Index 2025-26
             </h2>
           </div>
-          <div class="aiml-gallery-card" data-lightbox-src="assets/images/student%20satisfaction%20report/students-satisfaction-index-2025-26-sem-i.webp"
+          <div class="aiml-gallery-card" data-lightbox-src="assets/images/student-satisfaction-index/students-satisfaction-index-2025-26-sem-i.webp"
             data-lightbox-caption="Student Satisfaction Index 2025-26 (Sem-I)">
             <div class="p-3 bg-white text-center">
               <img class="ssi-chart img-fluid mx-auto"
-                src="assets/images/student%20satisfaction%20report/students-satisfaction-index-2025-26-sem-i.webp"
+                src="assets/images/student-satisfaction-index/students-satisfaction-index-2025-26-sem-i.webp"
                 alt="Student Satisfaction Index 2025-26 Sem-I Report">
             </div>
             <div class="aiml-gallery-caption d-flex justify-content-between align-items-center">
@@ -62,22 +62,22 @@ $pageKeywords = 'Student Satisfaction Index, SSI PCCOE, AI & ML student feedback
           </div>
           <div class="row g-4">
             <div class="col-md-6">
-              <div class="aiml-gallery-card h-100" data-lightbox-src="assets/images/student%20satisfaction%20report/students-satisfaction-index-2024-25-sem-i.webp"
+              <div class="aiml-gallery-card h-100" data-lightbox-src="assets/images/student-satisfaction-index/students-satisfaction-index-2024-25-sem-i.webp"
                 data-lightbox-caption="Student Satisfaction Index 2024-25 (Sem-I)">
                 <div class="p-3 bg-white text-center">
                   <img class="ssi-chart img-fluid mx-auto"
-                    src="assets/images/student%20satisfaction%20report/students-satisfaction-index-2024-25-sem-i.webp"
+                    src="assets/images/student-satisfaction-index/students-satisfaction-index-2024-25-sem-i.webp"
                     alt="Student Satisfaction Index 2024-25 Sem-I Report">
                 </div>
                 <div class="aiml-gallery-caption">Student Satisfaction Index 2024-25 (Sem-I)</div>
               </div>
             </div>
             <div class="col-md-6">
-              <div class="aiml-gallery-card h-100" data-lightbox-src="assets/images/student%20satisfaction%20report/students-satisfaction-index-2024-25-sem-ii.webp"
+              <div class="aiml-gallery-card h-100" data-lightbox-src="assets/images/student-satisfaction-index/students-satisfaction-index-2024-25-sem-ii.webp"
                 data-lightbox-caption="Student Satisfaction Index 2024-25 (Sem-II)">
                 <div class="p-3 bg-white text-center">
                   <img class="ssi-chart img-fluid mx-auto"
-                    src="assets/images/student%20satisfaction%20report/students-satisfaction-index-2024-25-sem-ii.webp"
+                    src="assets/images/student-satisfaction-index/students-satisfaction-index-2024-25-sem-ii.webp"
                     alt="Student Satisfaction Index 2024-25 Sem-II Report">
                 </div>
                 <div class="aiml-gallery-caption">Student Satisfaction Index 2024-25 (Sem-II)</div>

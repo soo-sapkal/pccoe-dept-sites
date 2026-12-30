@@ -53,7 +53,7 @@ $pageKeywords = 'AAAI student chapter, AI ML PCCOE Pune, artificial intelligence
             <div class="col-md-4 col-sm-6">
               <article class="faculty-card profile-card text-center h-100">
                 <div class="profile-photo-wrap">
-                  <img class="profile-photo" src="assets/images/faculty/j-s-kulkarni.webp" alt="Dr. Jyoti Kulkarni">
+                  <img class="profile-photo" src="assets/images/shared/faculty/j-s-kulkarni.webp" alt="Dr. Jyoti Kulkarni">
                 </div>
                 <h3 class="faculty-card-name">Dr. Jyoti Kulkarni</h3>
                 <p class="faculty-card-desig mb-0">AAAI Student Chapter Faculty Advisor</p>
@@ -62,7 +62,7 @@ $pageKeywords = 'AAAI student chapter, AI ML PCCOE Pune, artificial intelligence
             <div class="col-md-4 col-sm-6">
               <article class="faculty-card profile-card text-center h-100">
                 <div class="profile-photo-wrap">
-                  <img class="profile-photo" src="assets/images/AIMSA-26/muskan-thakur-2026-27.webp" alt="Muskan Thakur">
+                  <img class="profile-photo" src="assets/images/student-corner/aaai-student-chapter/muskan-thakur-2026-27.webp" alt="Muskan Thakur">
                 </div>
                 <h3 class="faculty-card-name">Muskan Thakur</h3>
                 <p class="faculty-card-desig mb-0">President (AAAI)</p>
@@ -71,7 +71,7 @@ $pageKeywords = 'AAAI student chapter, AI ML PCCOE Pune, artificial intelligence
             <div class="col-md-4 col-sm-6">
               <article class="faculty-card profile-card text-center h-100">
                 <div class="profile-photo-wrap">
-                  <img class="profile-photo" src="assets/images/AIMSA-26/shruti-jahagirdar-2026-27.webp" alt="Shruti Jahagirdar">
+                  <img class="profile-photo" src="assets/images/student-corner/shared/student-groups/team-2026/shruti-jahagirdar-2026-27.webp" alt="Shruti Jahagirdar">
                 </div>
                 <h3 class="faculty-card-name">Shruti Jahagirdar</h3>
                 <p class="faculty-card-desig mb-0">Vice- President (AAAI)</p>
@@ -117,7 +117,7 @@ $pageKeywords = 'AAAI student chapter, AI ML PCCOE Pune, artificial intelligence
                     <div class="col-md-4 col-sm-6">
                       <article class="faculty-card profile-card text-center h-100">
                         <div class="profile-photo-wrap">
-                          <img class="profile-photo" src="assets/images/AIMSA-26/muskan-thakur-2026-27.webp" alt="Muskan Thakur">
+                          <img class="profile-photo" src="assets/images/student-corner/aaai-student-chapter/muskan-thakur-2026-27.webp" alt="Muskan Thakur">
                         </div>
                         <h4 class="faculty-card-name">Muskan Thakur</h4>
                         <p class="faculty-card-desig mb-0">President (AAAI)</p>
@@ -126,7 +126,7 @@ $pageKeywords = 'AAAI student chapter, AI ML PCCOE Pune, artificial intelligence
                     <div class="col-md-4 col-sm-6">
                       <article class="faculty-card profile-card text-center h-100">
                         <div class="profile-photo-wrap">
-                          <img class="profile-photo" src="assets/images/AIMSA-26/shruti-jahagirdar-2026-27.webp" alt="Shruti Jahagirdar">
+                          <img class="profile-photo" src="assets/images/student-corner/shared/student-groups/team-2026/shruti-jahagirdar-2026-27.webp" alt="Shruti Jahagirdar">
                         </div>
                         <h4 class="faculty-card-name">Shruti Jahagirdar</h4>
                         <p class="faculty-card-desig mb-0">Vice- President (AAAI)</p>
@@ -135,7 +135,7 @@ $pageKeywords = 'AAAI student chapter, AI ML PCCOE Pune, artificial intelligence
                     <div class="col-md-4 col-sm-6">
                       <article class="faculty-card profile-card text-center h-100">
                         <div class="profile-photo-wrap">
-                          <img class="profile-photo" src="assets/images/AIMSA-26/meet-shah-2026-27.webp" alt="Meet Shah">
+                          <img class="profile-photo" src="assets/images/student-corner/shared/student-groups/team-2026/meet-shah-2026-27.webp" alt="Meet Shah">
                         </div>
                         <h4 class="faculty-card-name">Meet Shah</h4>
                         <p class="faculty-card-desig mb-0">Secretary</p>
@@ -168,36 +168,36 @@ $pageKeywords = 'AAAI student chapter, AI ML PCCOE Pune, artificial intelligence
           <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3 mb-3">
             <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-              <img src="assets/images/aaa/artimas-prompt-relay-2026-01.webp" alt="AAAI Artimas Prompt Relay Photo 1"
-                data-lightbox-src="assets/images/aaa/artimas-prompt-relay-2026-01.webp"
+              <img src="assets/images/student-corner/aaai-student-chapter/artimas-prompt-relay-2026-01.webp" alt="AAAI Artimas Prompt Relay Photo 1"
+                data-lightbox-src="assets/images/student-corner/aaai-student-chapter/artimas-prompt-relay-2026-01.webp"
                 data-lightbox-caption="AAAI Artimas Prompt Relay - 23th and 24th January 2026">
             </figure>
             </div>
             <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-              <img src="assets/images/aaa/artimas-prompt-relay-2026-02.webp" alt="AAAI Artimas Prompt Relay Photo 2"
-                data-lightbox-src="assets/images/aaa/artimas-prompt-relay-2026-02.webp"
+              <img src="assets/images/student-corner/aaai-student-chapter/artimas-prompt-relay-2026-02.webp" alt="AAAI Artimas Prompt Relay Photo 2"
+                data-lightbox-src="assets/images/student-corner/aaai-student-chapter/artimas-prompt-relay-2026-02.webp"
                 data-lightbox-caption="AAAI Artimas Prompt Relay - 23th and 24th January 2026">
             </figure>
             </div>
             <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-              <img src="assets/images/aaa/artimas-prompt-relay-2026-03.webp" alt="AAAI Artimas Prompt Relay Photo 3"
-                data-lightbox-src="assets/images/aaa/artimas-prompt-relay-2026-03.webp"
+              <img src="assets/images/student-corner/aaai-student-chapter/artimas-prompt-relay-2026-03.webp" alt="AAAI Artimas Prompt Relay Photo 3"
+                data-lightbox-src="assets/images/student-corner/aaai-student-chapter/artimas-prompt-relay-2026-03.webp"
                 data-lightbox-caption="AAAI Artimas Prompt Relay - 23th and 24th January 2026">
             </figure>
             </div>
             <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-              <img src="assets/images/aaa/artimas-prompt-relay-2026-04.webp" alt="AAAI Artimas Prompt Relay Photo 4"
-                data-lightbox-src="assets/images/aaa/artimas-prompt-relay-2026-04.webp"
+              <img src="assets/images/student-corner/aaai-student-chapter/artimas-prompt-relay-2026-04.webp" alt="AAAI Artimas Prompt Relay Photo 4"
+                data-lightbox-src="assets/images/student-corner/aaai-student-chapter/artimas-prompt-relay-2026-04.webp"
                 data-lightbox-caption="AAAI Artimas Prompt Relay - 23th and 24th January 2026">
             </figure>
             </div>
             <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-              <img src="assets/images/aaa/artimas-prompt-relay-2026-05.webp" alt="AAAI Artimas Prompt Relay Photo 5"
-                data-lightbox-src="assets/images/aaa/artimas-prompt-relay-2026-05.webp"
+              <img src="assets/images/student-corner/aaai-student-chapter/artimas-prompt-relay-2026-05.webp" alt="AAAI Artimas Prompt Relay Photo 5"
+                data-lightbox-src="assets/images/student-corner/aaai-student-chapter/artimas-prompt-relay-2026-05.webp"
                 data-lightbox-caption="AAAI Artimas Prompt Relay - 23th and 24th January 2026">
             </figure>
             </div>
@@ -227,29 +227,29 @@ $pageKeywords = 'AAAI student chapter, AI ML PCCOE Pune, artificial intelligence
           <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3 mb-3">
             <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-              <img src="assets/images/aaa/young-researchers-conference-2025-01.webp" alt="Young Researchers Conference Photo 1"
-                data-lightbox-src="assets/images/aaa/young-researchers-conference-2025-01.webp"
+              <img src="assets/images/student-corner/aaai-student-chapter/young-researchers-conference-2025-01.webp" alt="Young Researchers Conference Photo 1"
+                data-lightbox-src="assets/images/student-corner/aaai-student-chapter/young-researchers-conference-2025-01.webp"
                 data-lightbox-caption="Young Researchers' Conference - 29th and 30th September 2025">
             </figure>
             </div>
             <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-              <img src="assets/images/aaa/young-researchers-conference-2025-02.webp" alt="Young Researchers Conference Photo 2"
-                data-lightbox-src="assets/images/aaa/young-researchers-conference-2025-02.webp"
+              <img src="assets/images/student-corner/aaai-student-chapter/young-researchers-conference-2025-02.webp" alt="Young Researchers Conference Photo 2"
+                data-lightbox-src="assets/images/student-corner/aaai-student-chapter/young-researchers-conference-2025-02.webp"
                 data-lightbox-caption="Young Researchers' Conference - 29th and 30th September 2025">
             </figure>
             </div>
             <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-              <img src="assets/images/aaa/young-researchers-conference-2025-03.webp" alt="Young Researchers Conference Photo 3"
-                data-lightbox-src="assets/images/aaa/young-researchers-conference-2025-03.webp"
+              <img src="assets/images/student-corner/aaai-student-chapter/young-researchers-conference-2025-03.webp" alt="Young Researchers Conference Photo 3"
+                data-lightbox-src="assets/images/student-corner/aaai-student-chapter/young-researchers-conference-2025-03.webp"
                 data-lightbox-caption="Young Researchers' Conference - 29th and 30th September 2025">
             </figure>
             </div>
             <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-              <img src="assets/images/aaa/young-researchers-conference-2025-04.webp" alt="Young Researchers Conference Photo 4"
-                data-lightbox-src="assets/images/aaa/young-researchers-conference-2025-04.webp"
+              <img src="assets/images/student-corner/aaai-student-chapter/young-researchers-conference-2025-04.webp" alt="Young Researchers Conference Photo 4"
+                data-lightbox-src="assets/images/student-corner/aaai-student-chapter/young-researchers-conference-2025-04.webp"
                 data-lightbox-caption="Young Researchers' Conference - 29th and 30th September 2025">
             </figure>
             </div>
@@ -279,15 +279,15 @@ $pageKeywords = 'AAAI student chapter, AI ML PCCOE Pune, artificial intelligence
           <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3 mb-3">
             <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-              <img src="assets/images/aaa/aaai-induction-2025.webp" alt="AAAI Student Chapter Induction Photo 1"
-                data-lightbox-src="assets/images/aaa/aaai-induction-2025.webp"
+              <img src="assets/images/student-corner/aaai-student-chapter/aaai-induction-2025.webp" alt="AAAI Student Chapter Induction Photo 1"
+                data-lightbox-src="assets/images/student-corner/aaai-student-chapter/aaai-induction-2025.webp"
                 data-lightbox-caption="AAAI Student Chapter Induction - 29th July 2025">
             </figure>
             </div>
             <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-              <img src="assets/images/aaa/aaai-induction-2025.webp" alt="AAAI Student Chapter Induction Photo 2"
-                data-lightbox-src="assets/images/aaa/aaai-induction-2025.webp"
+              <img src="assets/images/student-corner/aaai-student-chapter/aaai-induction-2025.webp" alt="AAAI Student Chapter Induction Photo 2"
+                data-lightbox-src="assets/images/student-corner/aaai-student-chapter/aaai-induction-2025.webp"
                 data-lightbox-caption="AAAI Student Chapter Induction - 29th July 2025">
             </figure>
             </div>
@@ -317,8 +317,8 @@ $pageKeywords = 'AAAI student chapter, AI ML PCCOE Pune, artificial intelligence
           <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3 mb-3">
             <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-              <img src="assets/images/aaa/aaai-tech-talk-2025.webp" alt="AAAI Tech Talk Series 1"
-                data-lightbox-src="assets/images/aaa/aaai-tech-talk-2025.webp"
+              <img src="assets/images/student-corner/aaai-student-chapter/aaai-tech-talk-2025.webp" alt="AAAI Tech Talk Series 1"
+                data-lightbox-src="assets/images/student-corner/aaai-student-chapter/aaai-tech-talk-2025.webp"
                 data-lightbox-caption="AAAI Tech Talk Series 1 - 28th February 2025">
             </figure>
             </div>

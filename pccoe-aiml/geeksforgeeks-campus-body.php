@@ -46,7 +46,7 @@ $pageKeywords = 'GeeksforGeeks PCCOE, student chapter, coding culture, hackathon
 
           <!-- Preserved commented banner block from source gfg:
           <div>
-            <img class="" src="assets/images/GeeksforGeeks/geeksforgeeks-campus-body-logo.webp" align="center" alt=""/>
+            <img class="" src="assets/images/student-corner/geeksforgeeks-campus-body/geeksforgeeks-campus-body-logo.webp" align="center" alt=""/>
           </div>
           -->
 
@@ -86,7 +86,7 @@ $pageKeywords = 'GeeksforGeeks PCCOE, student chapter, coding culture, hackathon
             <div class="col-lg-4 text-center">
               <div class="col">
               <figure class="aiml-gallery-card m-0 h-100 mb-0">
-                <img src="assets/images/GeeksforGeeks/geeksforgeeks-campus-body-logo.webp"
+                <img src="assets/images/student-corner/geeksforgeeks-campus-body/geeksforgeeks-campus-body-logo.webp"
                   alt="GeeksforGeeks Campus Body Logo">
                 <figcaption>GeeksforGeeks Campus Body</figcaption>
               </figure>
@@ -97,7 +97,7 @@ $pageKeywords = 'GeeksforGeeks PCCOE, student chapter, coding culture, hackathon
           <!-- Preserved commented contact block from source gfg:
           <div class="flex flex-col mx-3 items-center">
             <div class="h-full border border-gray-200 rounded-lg shadow-md flex p-4 sm:flex-col flex-col items-center sm:justify-start justify-center text-center sm:text-left" data-aos="zoom-in">
-              <img alt="team" class="flex-shrink-0 rounded-lg w-48 h-48 object-contain object-center sm:mb-0 mb-4" src="assets/images/pallavi-v-dhade.webp">
+              <img alt="team" class="flex-shrink-0 rounded-lg w-48 h-48 object-contain object-center sm:mb-0 mb-4" src="assets/images/shared/faculty/pallavi-v-dhade.webp">
               <div class="flex-grow sm:pl-8">
                 <h2 class="title-font font-medium text-lg text-gray-900">Mrs. Pallavi V. Dhade</h2>
                 <p><strong>Contact No:</strong> 9850777104</p>
@@ -111,7 +111,7 @@ $pageKeywords = 'GeeksforGeeks PCCOE, student chapter, coding culture, hackathon
             <div class="col-md-4 col-sm-6">
               <article class="faculty-card profile-card text-center h-100">
                 <div class="profile-photo-wrap">
-                  <img class="profile-photo" src="assets/images/pallavi-v-dhade.webp" alt="Prof Pallavi Dhade">
+                  <img class="profile-photo" src="assets/images/shared/faculty/pallavi-v-dhade.webp" alt="Prof Pallavi Dhade">
                 </div>
                 <h3 class="faculty-card-name">Prof Pallavi Dhade</h3>
                 <p class="faculty-card-desig mb-0">Faculty Coordinator</p>
@@ -120,7 +120,7 @@ $pageKeywords = 'GeeksforGeeks PCCOE, student chapter, coding culture, hackathon
             <div class="col-md-4 col-sm-6">
               <article class="faculty-card profile-card text-center h-100">
                 <div class="profile-photo-wrap">
-                  <img class="profile-photo" src="assets/images/AIMSA-26/saish-walavalkar-2026-27.webp" alt="Saish Walavalkar">
+                  <img class="profile-photo" src="assets/images/student-corner/geeksforgeeks-campus-body/team-2026/saish-walavalkar-2026-27.webp" alt="Saish Walavalkar">
                 </div>
                 <h3 class="faculty-card-name">Saish Walavalkar</h3>
                 <p class="faculty-card-desig mb-0">President (GFG Campus Body-PCCOE)</p>
@@ -129,7 +129,7 @@ $pageKeywords = 'GeeksforGeeks PCCOE, student chapter, coding culture, hackathon
             <div class="col-md-4 col-sm-6">
               <article class="faculty-card profile-card text-center h-100">
                 <div class="profile-photo-wrap">
-                  <img class="profile-photo" src="assets/images/AIMSA-26/harsh-lal-2026-27.webp" alt="Harsh Lal">
+                  <img class="profile-photo" src="assets/images/student-corner/geeksforgeeks-campus-body/team-2026/harsh-lal-2026-27.webp" alt="Harsh Lal">
                 </div>
                 <h3 class="faculty-card-name">Harsh Lal</h3>
                 <p class="faculty-card-desig mb-0">President (GFG Campus Body- PCCOE)</p>
@@ -193,9 +193,9 @@ $pageKeywords = 'GeeksforGeeks PCCOE, student chapter, coding culture, hackathon
                 <div class="accordion-body">
                   <div class="row g-3 justify-content-center" id="gfg-grid-24"></div>
                   <!-- Preserved commented blocks from source gfg 2024-25:
-                  <img src="assets/images/atharva-joshi.webp" alt="Atharva Joshi" /> President
-                  <img src="assets/images/parth-singhal.webp" alt="Parth Singhal" /> Vice President
-                  <img src="assets/images/AiMSA/harshad-gholve.webp" alt="Siddesh Pohare" /> Marketing and Publicity Head
+                  <img src="assets/images/student-corner/aimsa/atharva-joshi.webp" alt="Atharva Joshi" /> President
+                  <img src="assets/images/student-corner/aimsa/parth-singhal.webp" alt="Parth Singhal" /> Vice President
+                  <img src="assets/images/student-corner/aimsa/harshad-gholve.webp" alt="Siddesh Pohare" /> Marketing and Publicity Head
                   -->
                 </div>
               </div>
@@ -233,15 +233,15 @@ $pageKeywords = 'GeeksforGeeks PCCOE, student chapter, coding culture, hackathon
           <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
             <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-              <img src="assets/images/AiMSA/ARTIMAS%202025/gfg-connectwise-marketing-campaign-01.webp" alt="GFG ConnectWise Marketing Campaign Photo 1"
-                data-lightbox-src="assets/images/AiMSA/ARTIMAS%202025/gfg-connectwise-marketing-campaign-01.webp"
+              <img src="assets/images/student-corner/geeksforgeeks-campus-body/gfg-connectwise-marketing-campaign-01.webp" alt="GFG ConnectWise Marketing Campaign Photo 1"
+                data-lightbox-src="assets/images/student-corner/geeksforgeeks-campus-body/gfg-connectwise-marketing-campaign-01.webp"
                 data-lightbox-caption="Marketing Campaign for GeeksforGeeks ConnectWise Platform">
             </figure>
             </div>
             <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-              <img src="assets/images/AiMSA/ARTIMAS%202025/gfg-connectwise-marketing-campaign-02.webp" alt="GFG ConnectWise Marketing Campaign Photo 2"
-                data-lightbox-src="assets/images/AiMSA/ARTIMAS%202025/gfg-connectwise-marketing-campaign-02.webp"
+              <img src="assets/images/student-corner/geeksforgeeks-campus-body/gfg-connectwise-marketing-campaign-02.webp" alt="GFG ConnectWise Marketing Campaign Photo 2"
+                data-lightbox-src="assets/images/student-corner/geeksforgeeks-campus-body/gfg-connectwise-marketing-campaign-02.webp"
                 data-lightbox-caption="Marketing Campaign for GeeksforGeeks ConnectWise Platform">
             </figure>
             </div>
@@ -261,22 +261,22 @@ $pageKeywords = 'GeeksforGeeks PCCOE, student chapter, coding culture, hackathon
           <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
             <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-              <img src="assets/images/AiMSA/ARTIMAS%202025/gfg-web-development-bootcamp-01.webp" alt="Web Development Bootcamp Photo 1"
-                data-lightbox-src="assets/images/AiMSA/ARTIMAS%202025/gfg-web-development-bootcamp-01.webp"
+              <img src="assets/images/student-corner/geeksforgeeks-campus-body/gfg-web-development-bootcamp-01.webp" alt="Web Development Bootcamp Photo 1"
+                data-lightbox-src="assets/images/student-corner/geeksforgeeks-campus-body/gfg-web-development-bootcamp-01.webp"
                 data-lightbox-caption="Web Development Bootcamp">
             </figure>
             </div>
             <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-              <img src="assets/images/AiMSA/ARTIMAS%202025/gfg-web-development-bootcamp-02.webp" alt="Web Development Bootcamp Photo 2"
-                data-lightbox-src="assets/images/AiMSA/ARTIMAS%202025/gfg-web-development-bootcamp-02.webp"
+              <img src="assets/images/student-corner/geeksforgeeks-campus-body/gfg-web-development-bootcamp-02.webp" alt="Web Development Bootcamp Photo 2"
+                data-lightbox-src="assets/images/student-corner/geeksforgeeks-campus-body/gfg-web-development-bootcamp-02.webp"
                 data-lightbox-caption="Web Development Bootcamp">
             </figure>
             </div>
             <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-              <img src="assets/images/AiMSA/ARTIMAS%202025/gfg-web-development-bootcamp-03.webp" alt="Web Development Bootcamp Photo 3"
-                data-lightbox-src="assets/images/AiMSA/ARTIMAS%202025/gfg-web-development-bootcamp-03.webp"
+              <img src="assets/images/student-corner/geeksforgeeks-campus-body/gfg-web-development-bootcamp-03.webp" alt="Web Development Bootcamp Photo 3"
+                data-lightbox-src="assets/images/student-corner/geeksforgeeks-campus-body/gfg-web-development-bootcamp-03.webp"
                 data-lightbox-caption="Web Development Bootcamp">
             </figure>
             </div>
@@ -296,29 +296,29 @@ $pageKeywords = 'GeeksforGeeks PCCOE, student chapter, coding culture, hackathon
           <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
             <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-              <img src="assets/images/AiMSA/ARTIMAS%202025/artimas-2026-01.webp" alt="Hack Matrix 4.0 Photo 1"
-                data-lightbox-src="assets/images/AiMSA/ARTIMAS%202025/artimas-2026-01.webp"
+              <img src="assets/images/student-corner/geeksforgeeks-campus-body/artimas-2026-01.webp" alt="Hack Matrix 4.0 Photo 1"
+                data-lightbox-src="assets/images/student-corner/geeksforgeeks-campus-body/artimas-2026-01.webp"
                 data-lightbox-caption="Hack Matrix 4.0 - ARTIMAS 2026">
             </figure>
             </div>
             <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-              <img src="assets/images/AiMSA/ARTIMAS%202025/artimas-2026-02.webp" alt="Hack Matrix 4.0 Photo 2"
-                data-lightbox-src="assets/images/AiMSA/ARTIMAS%202025/artimas-2026-02.webp"
+              <img src="assets/images/student-corner/geeksforgeeks-campus-body/artimas-2026-02.webp" alt="Hack Matrix 4.0 Photo 2"
+                data-lightbox-src="assets/images/student-corner/geeksforgeeks-campus-body/artimas-2026-02.webp"
                 data-lightbox-caption="Hack Matrix 4.0 - ARTIMAS 2026">
             </figure>
             </div>
             <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-              <img src="assets/images/AiMSA/ARTIMAS%202025/artimas-2026-03.webp" alt="Hack Matrix 4.0 Photo 3"
-                data-lightbox-src="assets/images/AiMSA/ARTIMAS%202025/artimas-2026-03.webp"
+              <img src="assets/images/student-corner/geeksforgeeks-campus-body/artimas-2026-03.webp" alt="Hack Matrix 4.0 Photo 3"
+                data-lightbox-src="assets/images/student-corner/geeksforgeeks-campus-body/artimas-2026-03.webp"
                 data-lightbox-caption="Hack Matrix 4.0 - ARTIMAS 2026">
             </figure>
             </div>
             <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-              <img src="assets/images/AiMSA/ARTIMAS%202025/artimas-2026-04.webp" alt="Hack Matrix 4.0 Photo 4"
-                data-lightbox-src="assets/images/AiMSA/ARTIMAS%202025/artimas-2026-04.webp"
+              <img src="assets/images/student-corner/geeksforgeeks-campus-body/artimas-2026-04.webp" alt="Hack Matrix 4.0 Photo 4"
+                data-lightbox-src="assets/images/student-corner/geeksforgeeks-campus-body/artimas-2026-04.webp"
                 data-lightbox-caption="Hack Matrix 4.0 - ARTIMAS 2026">
             </figure>
             </div>
@@ -340,15 +340,15 @@ $pageKeywords = 'GeeksforGeeks PCCOE, student chapter, coding culture, hackathon
           <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
             <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-              <img src="assets/images/AiMSA/ARTIMAS%202024/artimas-sandeep-jain-2024-01.webp" alt="Mr. Sandeep Jain Session Photo 1"
-                data-lightbox-src="assets/images/AiMSA/ARTIMAS%202024/artimas-sandeep-jain-2024-01.webp"
+              <img src="assets/images/student-corner/shared/student-groups/artimas-sandeep-jain-2024-01.webp" alt="Mr. Sandeep Jain Session Photo 1"
+                data-lightbox-src="assets/images/student-corner/shared/student-groups/artimas-sandeep-jain-2024-01.webp"
                 data-lightbox-caption="Session by Mr. Sandeep Jain - Founder &amp; CEO GFG">
             </figure>
             </div>
             <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-              <img src="assets/images/AiMSA/ARTIMAS%202024/artimas-sandeep-jain-2024-02.webp" alt="Mr. Sandeep Jain Session Photo 2"
-                data-lightbox-src="assets/images/AiMSA/ARTIMAS%202024/artimas-sandeep-jain-2024-02.webp"
+              <img src="assets/images/student-corner/shared/student-groups/artimas-sandeep-jain-2024-02.webp" alt="Mr. Sandeep Jain Session Photo 2"
+                data-lightbox-src="assets/images/student-corner/shared/student-groups/artimas-sandeep-jain-2024-02.webp"
                 data-lightbox-caption="Session by Mr. Sandeep Jain - Founder &amp; CEO GFG">
             </figure>
             </div>
@@ -372,15 +372,15 @@ $pageKeywords = 'GeeksforGeeks PCCOE, student chapter, coding culture, hackathon
           <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3 mb-4">
             <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-              <img src="assets/images/Students%20Activities/gfg%20induction/geeksforgeeks-induction-2023-01.webp" alt="GeeksforGeeks Induction Photo 1"
-                data-lightbox-src="assets/images/Students%20Activities/gfg%20induction/geeksforgeeks-induction-2023-01.webp"
+              <img src="assets/images/student-corner/geeksforgeeks-campus-body/geeksforgeeks-induction-2023-01.webp" alt="GeeksforGeeks Induction Photo 1"
+                data-lightbox-src="assets/images/student-corner/geeksforgeeks-campus-body/geeksforgeeks-induction-2023-01.webp"
                 data-lightbox-caption="GeeksforGeeks Chapter Induction - 5th September 2023">
             </figure>
             </div>
             <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-              <img src="assets/images/Students%20Activities/gfg%20induction/geeksforgeeks-induction-2023-02.webp" alt="GeeksforGeeks Induction Photo 2"
-                data-lightbox-src="assets/images/Students%20Activities/gfg%20induction/geeksforgeeks-induction-2023-02.webp"
+              <img src="assets/images/student-corner/geeksforgeeks-campus-body/geeksforgeeks-induction-2023-02.webp" alt="GeeksforGeeks Induction Photo 2"
+                data-lightbox-src="assets/images/student-corner/geeksforgeeks-campus-body/geeksforgeeks-induction-2023-02.webp"
                 data-lightbox-caption="GeeksforGeeks Chapter Induction - 5th September 2023">
             </figure>
             </div>
@@ -400,23 +400,23 @@ $pageKeywords = 'GeeksforGeeks PCCOE, student chapter, coding culture, hackathon
                   <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3 mb-3">
                     <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-                      <img src="assets/images/Students%20Activities/gfg%20induction/importance-of-coding-2023-01.webp" alt="Session Importance of Coding Photo 1"
-                        data-lightbox-src="assets/images/Students%20Activities/gfg%20induction/importance-of-coding-2023-01.webp"
+                      <img src="assets/images/student-corner/geeksforgeeks-campus-body/importance-of-coding-2023-01.webp" alt="Session Importance of Coding Photo 1"
+                        data-lightbox-src="assets/images/student-corner/geeksforgeeks-campus-body/importance-of-coding-2023-01.webp"
                         data-lightbox-caption="Session - Importance of Coding by Mr. Ronald Mascarenhas">
                     </figure>
             </div>
                     <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
-                      <img src="assets/images/Students%20Activities/gfg%20induction/importance-of-coding-2023-02.webp" alt="Session Importance of Coding Photo 2"
-                        data-lightbox-src="assets/images/Students%20Activities/gfg%20induction/importance-of-coding-2023-02.webp"
+                      <img src="assets/images/student-corner/geeksforgeeks-campus-body/importance-of-coding-2023-02.webp" alt="Session Importance of Coding Photo 2"
+                        data-lightbox-src="assets/images/student-corner/geeksforgeeks-campus-body/importance-of-coding-2023-02.webp"
                         data-lightbox-caption="Session - Importance of Coding by Mr. Ronald Mascarenhas">
                     </figure>
             </div>
                   </div>
                   <!-- Preserved commented photography workshop images from source gfg:
-                  <img src="assets/images/Students%20Activities/Photography-Cell-Workshop/pixel-perfect-photography-workshop-2023-03.webp" alt="" />
-                  <img src="assets/images/Students%20Activities/Photography-Cell-Workshop/pixel-perfect-photography-workshop-2023-04.webp" alt="" />
-                  <img src="assets/images/Students%20Activities/Photography-Cell-Workshop/pixel-perfect-photography-workshop-2023-05.webp" alt="" />
+                  <img src="assets/images/student-corner/student-activities/photography-cell-workshop/pixel-perfect-photography-workshop-2023-03.webp" alt="" />
+                  <img src="assets/images/student-corner/student-activities/photography-cell-workshop/pixel-perfect-photography-workshop-2023-04.webp" alt="" />
+                  <img src="assets/images/student-corner/student-activities/photography-cell-workshop/pixel-perfect-photography-workshop-2023-05.webp" alt="" />
                   -->
                   <p class="mb-0 text-justify">
                     Guest Session on <b>"Importance of coding "</b> at the <b>GeeksforGeeks chapter Induction</b>
@@ -440,67 +440,67 @@ $pageKeywords = 'GeeksforGeeks PCCOE, student chapter, coding culture, hackathon
       const BASE = "assets/images/";
       const DATA = {
         "gfg-grid-26": [
-          ["Saish Walavalkar", "President (GFG Campus Body-PCCOE)", "AIMSA-26/saish-walavalkar-2026-27.webp"],
-          ["Harsh Lal", "President (GFG Campus Body- PCCOE)", "AIMSA-26/harsh-lal-2026-27.webp"],
-          ["Nirbhay Sanjay Gajabi", "Technical Head", "AIMSA-26/nirbhay-sanjay-gajabi-2026-27.webp"],
-          ["Meet Ramjiyani", "Technical Head", "AIMSA-26/meet-ramjiyani-2026-27.webp"],
-          ["Shamal Dighole", "Event Head", "AIMSA-26/shamal-dighole-2026-27.webp"],
-          ["Anuska Misra", "Design Head", "AIMSA-26/anuska-misra-2026-27.webp"],
-          ["Parth Bendre", "Marketing & Sponsorship Head", "AIMSA-26/parth-bendre-2026-27.webp"],
-          ["Ved Dhapodkar", "Social Media & Photography Head", "AIMSA-26/ved-dhapodkar-2026-27.webp"]
+          ["Saish Walavalkar", "President (GFG Campus Body-PCCOE)", "student-corner/geeksforgeeks-campus-body/team-2026/saish-walavalkar-2026-27.webp"],
+          ["Harsh Lal", "President (GFG Campus Body- PCCOE)", "student-corner/geeksforgeeks-campus-body/team-2026/harsh-lal-2026-27.webp"],
+          ["Nirbhay Sanjay Gajabi", "Technical Head", "student-corner/geeksforgeeks-campus-body/team-2026/nirbhay-sanjay-gajabi-2026-27.webp"],
+          ["Meet Ramjiyani", "Technical Head", "student-corner/geeksforgeeks-campus-body/team-2026/meet-ramjiyani-2026-27.webp"],
+          ["Shamal Dighole", "Event Head", "student-corner/shared/student-groups/team-2026/shamal-dighole-2026-27.webp"],
+          ["Anuska Misra", "Design Head", "student-corner/shared/student-groups/team-2026/anuska-misra-2026-27.webp"],
+          ["Parth Bendre", "Marketing & Sponsorship Head", "student-corner/shared/student-groups/team-2026/parth-bendre-2026-27.webp"],
+          ["Ved Dhapodkar", "Social Media & Photography Head", "student-corner/shared/student-groups/team-2026/ved-dhapodkar-2026-27.webp"]
         ],
         "gfg-grid-25": [
-          ["Anuj Chandak", "Campus Mantri", "AIMSA-25/anuj-chandak-2025-26.webp"],
-          ["Prithviraj More", "President", "AIMSA-25/prithviraj-more-2025-26.webp"],
-          ["Anuj Chandak", "Vice-President", "AIMSA-25/anuj-chandak-2025-26.webp"],
-          ["Digvijay Bhadgale", "Event Head", "AIMSA-25/digvijay-bhadgale-2025-26.webp"],
-          ["Adinna Thaware", "Design Head", "AIMSA-25/adinna-thaware-2025-26.webp"],
-          ["Siddhika Pujari", "Marketing and Sponsorship Head", "AIMSA-25/siddhika-pujari-2025-26.webp"],
-          ["Ananya Rajankar", "Social Media Head", "AIMSA-25/ananya-rajankar-2025-26.webp"],
-          ["Parth Kathane", "Event Head", "AIMSA-25/parth-kathane-2025-26.webp"]
+          ["Anuj Chandak", "Campus Mantri", "student-corner/shared/student-groups/team-2025/anuj-chandak-2025-26.webp"],
+          ["Prithviraj More", "President", "student-corner/shared/student-groups/team-2025/prithviraj-more-2025-26.webp"],
+          ["Anuj Chandak", "Vice-President", "student-corner/shared/student-groups/team-2025/anuj-chandak-2025-26.webp"],
+          ["Digvijay Bhadgale", "Event Head", "student-corner/shared/student-groups/team-2025/digvijay-bhadgale-2025-26.webp"],
+          ["Adinna Thaware", "Design Head", "student-corner/shared/student-groups/team-2025/adinna-thaware-2025-26.webp"],
+          ["Siddhika Pujari", "Marketing and Sponsorship Head", "student-corner/shared/student-groups/team-2025/siddhika-pujari-2025-26.webp"],
+          ["Ananya Rajankar", "Social Media Head", "student-corner/shared/student-groups/team-2025/ananya-rajankar-2025-26.webp"],
+          ["Parth Kathane", "Event Head", "student-corner/shared/student-groups/team-2025/parth-kathane-2025-26.webp"]
         ],
         "gfg-grid-24": [
-          ["Pratham Mali", "President", "AIMSA-24/pratham-mali-2024-25.webp"],
-          ["Sagar Karatagi", "Vice President", "AIMSA-24/soham-mhatre-2024-25.webp"],
-          ["Soham Mhatre", "Secretary", "AIMSA-24/soham-mhatre-2024-25.webp"],
-          ["Felina Mathew", "Secretary", "AIMSA-24/felina-mathew-2024-25.webp"],
-          ["Tejas Ubale", "Treasurer", "AIMSA-24/tejas-ubale-2024-25.webp"],
-          ["Namish Arora", "Treasurer", "AIMSA-24/namish-arora-2024-25.webp"],
-          ["Harshal Mali", "Technical Head", "AIMSA-24/harshal-mali-2024-25.webp"],
-          ["Atharva Kamtalwar", "Technical Head", "AIMSA-24/atharva-kamtalwar-2024-25.webp"],
-          ["Rutuj Dhongade", "Technical Head", "AIMSA-24/rutuj-dhongade-2024-25.webp"],
-          ["Anushka Patil", "Technical Head", "AIMSA-24/anushka-patil-2024-25.webp"],
-          ["Khelesh Patil", "Events Head", "AIMSA-24/khelesh-patil-2024-25.webp"],
-          ["Saniya Thigale", "Events Head", "AIMSA-24/saniya-thigale-2024-25.webp"],
-          ["Pragati Hinge", "Design head", "AIMSA-24/pragati-hinge-2024-25.webp"],
-          ["Tejashree Chougule", "Design head", "AIMSA-24/tejashree-chougule-2024-25.webp"],
-          ["Arya Singh", "Social Media Head", "AIMSA-24/arya-singh-2024-25.webp"],
-          ["Harsh Vahal", "Social Media Head", "AIMSA-24/harsh-vahal-2024-25.webp"],
-          ["Supriya Baride", "Social Media Head", "AIMSA-24/supriya-baride-2024-25.webp"],
-          ["Swetank Raut", "Social Media and Photography Head", "AIMSA-24/swetank-raut-2024-25.webp"],
-          ["Bhavesh Pagare", "Photography Head", "AIMSA-24/bhavesh-pagare-2024-25.webp"],
-          ["Yukta Joshi", "Marketing and Publicity Head", "AIMSA-24/yukta-joshi-2024-25.webp"],
-          ["Sushant Kabra", "Marketing and Publicity Head", "AIMSA-24/sushant-kabra-2024-25.webp"],
-          ["Siddhesh Pohare", "Marketing and Publicity Head", "AIMSA-24/siddhesh-pohare-2024-25.webp"],
-          ["Pranav Jagtap", "Marketing and Sponsorship Head", "AIMSA-24/pranav-jagtap-2024-25.webp"],
-          ["Nishka Salunkhe", "Membership Chairperson", "AIMSA-24/nishka-salunkhe-2024-25.webp"],
-          ["Parth Chitale", "Membership Chairperson", "AIMSA-24/parth-chitale-2024-25.webp"]
+          ["Pratham Mali", "President", "student-corner/shared/student-groups/team-2024/pratham-mali-2024-25.webp"],
+          ["Sagar Karatagi", "Vice President", "student-corner/shared/student-groups/team-2024/soham-mhatre-2024-25.webp"],
+          ["Soham Mhatre", "Secretary", "student-corner/shared/student-groups/team-2024/soham-mhatre-2024-25.webp"],
+          ["Felina Mathew", "Secretary", "student-corner/shared/student-groups/team-2024/felina-mathew-2024-25.webp"],
+          ["Tejas Ubale", "Treasurer", "student-corner/shared/student-groups/team-2024/tejas-ubale-2024-25.webp"],
+          ["Namish Arora", "Treasurer", "student-corner/shared/student-groups/team-2024/namish-arora-2024-25.webp"],
+          ["Harshal Mali", "Technical Head", "student-corner/shared/student-groups/team-2024/harshal-mali-2024-25.webp"],
+          ["Atharva Kamtalwar", "Technical Head", "student-corner/shared/student-groups/team-2024/atharva-kamtalwar-2024-25.webp"],
+          ["Rutuj Dhongade", "Technical Head", "student-corner/shared/student-groups/team-2024/rutuj-dhongade-2024-25.webp"],
+          ["Anushka Patil", "Technical Head", "student-corner/shared/student-groups/team-2024/anushka-patil-2024-25.webp"],
+          ["Khelesh Patil", "Events Head", "student-corner/shared/student-groups/team-2024/khelesh-patil-2024-25.webp"],
+          ["Saniya Thigale", "Events Head", "student-corner/shared/student-groups/team-2024/saniya-thigale-2024-25.webp"],
+          ["Pragati Hinge", "Design head", "student-corner/shared/student-groups/team-2024/pragati-hinge-2024-25.webp"],
+          ["Tejashree Chougule", "Design head", "student-corner/shared/student-groups/team-2024/tejashree-chougule-2024-25.webp"],
+          ["Arya Singh", "Social Media Head", "student-corner/shared/student-groups/team-2024/arya-singh-2024-25.webp"],
+          ["Harsh Vahal", "Social Media Head", "student-corner/shared/student-groups/team-2024/harsh-vahal-2024-25.webp"],
+          ["Supriya Baride", "Social Media Head", "student-corner/shared/student-groups/team-2024/supriya-baride-2024-25.webp"],
+          ["Swetank Raut", "Social Media and Photography Head", "student-corner/shared/student-groups/team-2024/swetank-raut-2024-25.webp"],
+          ["Bhavesh Pagare", "Photography Head", "student-corner/shared/student-groups/team-2024/bhavesh-pagare-2024-25.webp"],
+          ["Yukta Joshi", "Marketing and Publicity Head", "student-corner/shared/student-groups/team-2024/yukta-joshi-2024-25.webp"],
+          ["Sushant Kabra", "Marketing and Publicity Head", "student-corner/shared/student-groups/team-2024/sushant-kabra-2024-25.webp"],
+          ["Siddhesh Pohare", "Marketing and Publicity Head", "student-corner/shared/student-groups/team-2024/siddhesh-pohare-2024-25.webp"],
+          ["Pranav Jagtap", "Marketing and Sponsorship Head", "student-corner/shared/student-groups/team-2024/pranav-jagtap-2024-25.webp"],
+          ["Nishka Salunkhe", "Membership Chairperson", "student-corner/shared/student-groups/team-2024/nishka-salunkhe-2024-25.webp"],
+          ["Parth Chitale", "Membership Chairperson", "student-corner/shared/student-groups/team-2024/parth-chitale-2024-25.webp"]
         ],
         "gfg-grid-22": [
-          ["Gautam Bhagat", "President", "GeeksforGeeks/gautam-bhagat.webp"],
-          ["Atharv Powalkar", "Vice President", "GeeksforGeeks/atharv-powalkar.webp"],
-          ["Pranav Kale", "Technical Head", "GeeksforGeeks/pranav-kale.webp"],
-          ["Yash Sonar", "Co-Technical Head", "GeeksforGeeks/yash-sonar.webp"],
-          ["Piyush Agarwal", "Events Head", "GeeksforGeeks/piyush-agarwal.webp"],
-          ["Koustubh Kulkarni", "Co-Events Head", "GeeksforGeeks/koustubh-kulkarni.webp"],
-          ["Atharva Galne", "Design and Branding Head", "GeeksforGeeks/atharva-galne.webp"],
-          ["Sayali Jadhao", "Co-Design Head", "GeeksforGeeks/sayali-jadhao.webp"],
-          ["Sonali Mankare", "Marketing Head", "GeeksforGeeks/sonali-mankare.webp"],
-          ["Utkarsh Patil", "Co-Marketing Head", "GeeksforGeeks/utkarsh-patil.webp"],
-          ["Santrupti Golhar", "Social Media Head", "GeeksforGeeks/santrupti-golhar.webp"],
-          ["Vaishnavi Chopade", "Co-Social Media Head", "GeeksforGeeks/vaishnavi-chopade.webp"],
-          ["Siddhesh Varude", "Public Relations and Outreach", "GeeksforGeeks/siddhesh-varude.webp"],
-          ["Aparna Hatte", "Co-Public Relations and Outreach", "GeeksforGeeks/aparna-hatte.webp"]
+          ["Gautam Bhagat", "President", "student-corner/geeksforgeeks-campus-body/gautam-bhagat.webp"],
+          ["Atharv Powalkar", "Vice President", "student-corner/geeksforgeeks-campus-body/atharv-powalkar.webp"],
+          ["Pranav Kale", "Technical Head", "student-corner/geeksforgeeks-campus-body/pranav-kale.webp"],
+          ["Yash Sonar", "Co-Technical Head", "student-corner/geeksforgeeks-campus-body/yash-sonar.webp"],
+          ["Piyush Agarwal", "Events Head", "student-corner/geeksforgeeks-campus-body/piyush-agarwal.webp"],
+          ["Koustubh Kulkarni", "Co-Events Head", "student-corner/geeksforgeeks-campus-body/koustubh-kulkarni.webp"],
+          ["Atharva Galne", "Design and Branding Head", "student-corner/geeksforgeeks-campus-body/atharva-galne.webp"],
+          ["Sayali Jadhao", "Co-Design Head", "student-corner/geeksforgeeks-campus-body/sayali-jadhao.webp"],
+          ["Sonali Mankare", "Marketing Head", "student-corner/geeksforgeeks-campus-body/sonali-mankare.webp"],
+          ["Utkarsh Patil", "Co-Marketing Head", "student-corner/geeksforgeeks-campus-body/utkarsh-patil.webp"],
+          ["Santrupti Golhar", "Social Media Head", "student-corner/geeksforgeeks-campus-body/santrupti-golhar.webp"],
+          ["Vaishnavi Chopade", "Co-Social Media Head", "student-corner/geeksforgeeks-campus-body/vaishnavi-chopade.webp"],
+          ["Siddhesh Varude", "Public Relations and Outreach", "student-corner/geeksforgeeks-campus-body/siddhesh-varude.webp"],
+          ["Aparna Hatte", "Co-Public Relations and Outreach", "student-corner/geeksforgeeks-campus-body/aparna-hatte.webp"]
         ]
       };
       Object.entries(DATA).forEach(([id, items]) => {

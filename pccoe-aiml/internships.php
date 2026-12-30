@@ -45,7 +45,7 @@ $pageKeywords = 'AI ML internships, industry training, placement statistics, PCC
           </div>
 
           <!-- Preserved commented-out Coordinator profile card from source internship:
-          Dr. Sonal Gore | Academic Coordinator | Internship Co-Ordinator | Email: sonal.gore@pccoepune.org | Contact: 83800 95194 | Image: https://aiml.pccoepune.com/assets/images/sonal-gore.jpg
+          Dr. Sonal Gore | Academic Coordinator | Internship Co-Ordinator | Email: sonal.gore@pccoepune.org | Contact: 83800 95194 | Image: https://aiml.pccoepune.com/assets/images/_unreferenced/variants/industry-interaction/iii-coordinator/sonal-gore.jpg
           -->
 
           <p class="text-justify">
@@ -60,7 +60,7 @@ $pageKeywords = 'AI ML internships, industry training, placement statistics, PCC
               <i class="fa-solid fa-file-pdf text-danger me-2"></i> INTERNSHIP GUIDELINES :
             </div>
             <a target="_blank" rel="noopener"
-              href="assets/docs/Internships/Internship%20Guidelines.pdf"
+              href="assets/pdf/industry-interaction/internships/Internship%20Guidelines.pdf"
               class="btn btn-primary btn-sm">
               <i class="fa-solid fa-download me-1"></i> Click Here
             </a>
@@ -86,13 +86,13 @@ $pageKeywords = 'AI ML internships, industry training, placement statistics, PCC
                             <i class="fa-solid fa-file-pdf text-danger fs-4"></i>
                             <h5 class="h6 fw-bold mb-0 text-navy-dark">
                               <a target="_blank" rel="noopener"
-                                href="assets/docs/Internships/Int_1_Permission%20Letter%20for%20Internship.pdf"
+                                href="assets/pdf/industry-interaction/internships/Int_1_Permission%20Letter%20for%20Internship.pdf"
                                 class="text-reset text-decoration-none">Permission Letter for Internship</a>
                             </h5>
                           </div>
                         </div>
                         <a target="_blank" rel="noopener"
-                          href="assets/docs/Internships/Int_1_Permission%20Letter%20for%20Internship.pdf"
+                          href="assets/pdf/industry-interaction/internships/Int_1_Permission%20Letter%20for%20Internship.pdf"
                           class="pccoe-pill-pdf pdf-pill-btn align-self-start">
                           <i class="fa-solid fa-file-pdf"></i> Click Here
                         </a>
@@ -105,13 +105,13 @@ $pageKeywords = 'AI ML internships, industry training, placement statistics, PCC
                             <i class="fa-solid fa-file-pdf text-danger fs-4"></i>
                             <h5 class="h6 fw-bold mb-0 text-navy-dark">
                               <a target="_blank" rel="noopener"
-                                href="assets/docs/Internships/Int_2_Parent%20Consent%20Form%20for%20%20Internship.pdf"
+                                href="assets/pdf/industry-interaction/internships/Int_2_Parent%20Consent%20Form%20for%20%20Internship.pdf"
                                 class="text-reset text-decoration-none">Parent Consent Form for Internship</a>
                             </h5>
                           </div>
                         </div>
                         <a target="_blank" rel="noopener"
-                          href="assets/docs/Internships/Int_2_Parent%20Consent%20Form%20for%20%20Internship.pdf"
+                          href="assets/pdf/industry-interaction/internships/Int_2_Parent%20Consent%20Form%20for%20%20Internship.pdf"
                           class="pccoe-pill-pdf pdf-pill-btn align-self-start">
                           <i class="fa-solid fa-file-pdf"></i> Click Here
                         </a>
@@ -261,7 +261,7 @@ $pageKeywords = 'AI ML internships, industry training, placement statistics, PCC
           <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
             <div class="col">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/internships/shriniwas-kulkarni.webp" alt="Shriniwas Kulkarni" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/industry-interaction/internships/shriniwas-kulkarni.webp" alt="Shriniwas Kulkarni" loading="lazy"></div>
                 <h3 class="faculty-card-name">Shriniwas Kulkarni</h3>
                 <p class="faculty-card-desig mb-1">Ansys Inc.</p>
                 <span class="aiml-year-badge">Stipend : &#8377;40,000 Rs. per month</span>
@@ -269,7 +269,7 @@ $pageKeywords = 'AI ML internships, industry training, placement statistics, PCC
             </div>
             <div class="col">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/internships/manthan-barhate.webp" alt="Manthan Barhate" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/industry-interaction/internships/manthan-barhate.webp" alt="Manthan Barhate" loading="lazy"></div>
                 <h3 class="faculty-card-name">Manthan Barhate</h3>
                 <p class="faculty-card-desig mb-1">SAS R&amp;D</p>
                 <span class="aiml-year-badge">Stipend : &#8377;25,000 Rs. per month</span>
@@ -277,7 +277,7 @@ $pageKeywords = 'AI ML internships, industry training, placement statistics, PCC
             </div>
             <div class="col">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/internships/shravani-deshpande.webp" alt="Shravani Deshpande" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/industry-interaction/internships/shravani-deshpande.webp" alt="Shravani Deshpande" loading="lazy"></div>
                 <h3 class="faculty-card-name">Shravani Deshpande</h3>
                 <p class="faculty-card-desig mb-1">Connectwise</p>
                 <span class="aiml-year-badge">Stipend : &#8377;25,000 Rs. per month</span>
@@ -297,7 +297,7 @@ $pageKeywords = 'AI ML internships, industry training, placement statistics, PCC
           <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
             <div class="col">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/internships/santrupti-golhar.webp" alt="Santrupti Golhar" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/industry-interaction/internships/santrupti-golhar.webp" alt="Santrupti Golhar" loading="lazy"></div>
                 <h3 class="faculty-card-name">Santrupti Golhar</h3>
                 <p class="faculty-card-desig mb-1">Syngenta India Private Limited</p>
                 <span class="aiml-year-badge">Stipend : &#8377;30,000 per month</span>
@@ -305,7 +305,7 @@ $pageKeywords = 'AI ML internships, industry training, placement statistics, PCC
             </div>
             <div class="col">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/internships/sambhav-patil.webp" alt="Sambhav Patil" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/industry-interaction/internships/sambhav-patil.webp" alt="Sambhav Patil" loading="lazy"></div>
                 <h3 class="faculty-card-name">Sambhav Patil</h3>
                 <p class="faculty-card-desig mb-1">Connectwise</p>
                 <span class="aiml-year-badge">Stipend : &#8377;25,000 per month</span>
@@ -313,7 +313,7 @@ $pageKeywords = 'AI ML internships, industry training, placement statistics, PCC
             </div>
             <div class="col">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/internships/parth-halwane.webp" alt="Parth Halwane" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/industry-interaction/internships/parth-halwane.webp" alt="Parth Halwane" loading="lazy"></div>
                 <h3 class="faculty-card-name">Parth Halwane</h3>
                 <p class="faculty-card-desig mb-1">PTC Software</p>
                 <span class="aiml-year-badge">Stipend : &#8377;22,000 per month</span>
@@ -321,7 +321,7 @@ $pageKeywords = 'AI ML internships, industry training, placement statistics, PCC
             </div>
             <div class="col">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/internships/rushikesh-biradar.webp" alt="Rushikesh Biradar" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/industry-interaction/internships/rushikesh-biradar.webp" alt="Rushikesh Biradar" loading="lazy"></div>
                 <h3 class="faculty-card-name">Rushikesh Biradar</h3>
                 <p class="faculty-card-desig mb-1">PTC Software</p>
                 <span class="aiml-year-badge">Stipend : &#8377;22,000 per month</span>
@@ -329,7 +329,7 @@ $pageKeywords = 'AI ML internships, industry training, placement statistics, PCC
             </div>
             <div class="col">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/internships/shailesh-kaliya.webp" alt="Shailesh Kaliya" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/industry-interaction/internships/shailesh-kaliya.webp" alt="Shailesh Kaliya" loading="lazy"></div>
                 <h3 class="faculty-card-name">Shailesh Kaliya</h3>
                 <p class="faculty-card-desig mb-1">PTC Software</p>
                 <span class="aiml-year-badge">Stipend : &#8377;22,000 per month</span>
@@ -337,7 +337,7 @@ $pageKeywords = 'AI ML internships, industry training, placement statistics, PCC
             </div>
             <div class="col">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/internships/minal-azad.webp" alt="Minal Azad" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/industry-interaction/internships/minal-azad.webp" alt="Minal Azad" loading="lazy"></div>
                 <h3 class="faculty-card-name">Minal Azad</h3>
                 <p class="faculty-card-desig mb-1">Cummins India</p>
                 <span class="aiml-year-badge">Stipend : &#8377;20,000 per month</span>
@@ -345,7 +345,7 @@ $pageKeywords = 'AI ML internships, industry training, placement statistics, PCC
             </div>
             <div class="col">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/internships/koustubh-kulkarni.webp" alt="Koustubh Kulkarni" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/industry-interaction/internships/koustubh-kulkarni.webp" alt="Koustubh Kulkarni" loading="lazy"></div>
                 <h3 class="faculty-card-name">Koustubh Kulkarni</h3>
                 <p class="faculty-card-desig mb-1">Commvault Systems.</p>
                 <span class="aiml-year-badge">Stipend : &#8377;50,000 per month</span>

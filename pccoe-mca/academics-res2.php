@@ -81,7 +81,7 @@ $ogUrl = 'https://mca.pccoepune.com/academics-res2.php';
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-chart-column"></i> Batch Performance</h2>
           </div>
-          <a href="assets/images/mca-results-2022-24.webp" target="_blank" rel="noopener noreferrer"><img class="img-fluid rounded border d-block mx-auto" src="assets/images/mca-results-2022-24.webp" alt="Batch 2022-24 results"></a>
+          <a href="assets/images/academics/results/2022-24/mca-results-2022-24.webp" target="_blank" rel="noopener noreferrer"><img class="img-fluid rounded border d-block mx-auto" src="assets/images/academics/results/2022-24/mca-results-2022-24.webp" alt="Batch 2022-24 results"></a>
         </section>
 
       </article>

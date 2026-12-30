@@ -48,7 +48,7 @@ $pageKeywords = 'industry collaborations, NVIDIA partnership, Quantiphi analytic
             <div class="col">
               <div class="faculty-card profile-card h-100 d-flex flex-column text-start p-0 overflow-hidden">
                 <a href="dolphinlabs.php" class="d-flex align-items-center justify-content-center p-3 bg-white border-bottom h-200">
-                  <img src="assets/images/Industry%20Interaction/dolphin-labs-logo.webp" alt="Dolphin Labs Pvt Ltd, Pune" class="img-fluid mh-170 object-fit-contain" loading="lazy">
+                  <img src="assets/images/industry-interaction/industry-associations/dolphin-labs-logo.webp" alt="Dolphin Labs Pvt Ltd, Pune" class="img-fluid mh-170 object-fit-contain" loading="lazy">
                 </a>
                 <div class="p-3 d-flex flex-column flex-grow-1">
                   <h3 class="faculty-card-name text-start mb-2">
@@ -72,7 +72,7 @@ $pageKeywords = 'industry collaborations, NVIDIA partnership, Quantiphi analytic
             <div class="col">
               <div class="faculty-card profile-card h-100 d-flex flex-column text-start p-0 overflow-hidden">
                 <a href="hematite.php" class="d-flex align-items-center justify-content-center p-3 bg-white border-bottom h-200">
-                  <img src="assets/images/Industry%20Interaction/hematite-infotech-logo.webp" alt="Hematite Infotech Pvt. Ltd., Pune" class="img-fluid mh-170 object-fit-contain" loading="lazy">
+                  <img src="assets/images/industry-interaction/industry-associations/hematite-infotech-logo.webp" alt="Hematite Infotech Pvt. Ltd., Pune" class="img-fluid mh-170 object-fit-contain" loading="lazy">
                 </a>
                 <div class="p-3 d-flex flex-column flex-grow-1">
                   <h3 class="faculty-card-name text-start mb-2">
@@ -95,7 +95,7 @@ $pageKeywords = 'industry collaborations, NVIDIA partnership, Quantiphi analytic
             <div class="col">
               <div class="faculty-card profile-card h-100 d-flex flex-column text-start p-0 overflow-hidden">
                 <a href="switch.php" class="d-flex align-items-center justify-content-center p-3 bg-white border-bottom h-200">
-                  <img src="assets/images/Industry%20Interaction/switch-climate-tech-logo.webp" alt="Switch Climate Tech Private Limited Logo" class="img-fluid mh-170 object-fit-contain" loading="lazy">
+                  <img src="assets/images/industry-interaction/industry-associations/switch-climate-tech-logo.webp" alt="Switch Climate Tech Private Limited Logo" class="img-fluid mh-170 object-fit-contain" loading="lazy">
                 </a>
                 <div class="p-3 d-flex flex-column flex-grow-1">
                   <h3 class="faculty-card-name text-start mb-2">
@@ -118,7 +118,7 @@ $pageKeywords = 'industry collaborations, NVIDIA partnership, Quantiphi analytic
             <div class="col">
               <div class="faculty-card profile-card h-100 d-flex flex-column text-start p-0 overflow-hidden">
                 <a href="adyra.php" class="d-flex align-items-center justify-content-center p-3 bg-white border-bottom h-200">
-                  <img src="assets/images/Industry%20Interaction/adyra-esg-logo.webp" alt="Adyra ESG Technologies Logo" class="img-fluid mh-170 object-fit-contain" loading="lazy">
+                  <img src="assets/images/industry-interaction/industry-associations/adyra-esg-logo.webp" alt="Adyra ESG Technologies Logo" class="img-fluid mh-170 object-fit-contain" loading="lazy">
                 </a>
                 <div class="p-3 d-flex flex-column flex-grow-1">
                   <h3 class="faculty-card-name text-start mb-2">
@@ -141,7 +141,7 @@ $pageKeywords = 'industry collaborations, NVIDIA partnership, Quantiphi analytic
             <div class="col">
               <div class="faculty-card profile-card h-100 d-flex flex-column text-start p-0 overflow-hidden">
                 <a href="quantiphi.php" class="d-flex align-items-center justify-content-center p-3 bg-white border-bottom h-200">
-                  <img src="assets/images/Industry%20Interaction/quantiphi-logo.webp" alt="Quantiphi Analytics Solution Private Limited" class="img-fluid mh-170 object-fit-contain" loading="lazy">
+                  <img src="assets/images/industry-interaction/industry-associations/quantiphi-logo.webp" alt="Quantiphi Analytics Solution Private Limited" class="img-fluid mh-170 object-fit-contain" loading="lazy">
                 </a>
                 <div class="p-3 d-flex flex-column flex-grow-1">
                   <h3 class="faculty-card-name text-start mb-2">
@@ -163,7 +163,7 @@ $pageKeywords = 'industry collaborations, NVIDIA partnership, Quantiphi analytic
             <div class="col">
               <div class="faculty-card profile-card h-100 d-flex flex-column text-start p-0 overflow-hidden">
                 <a href="nvidia.php" class="d-flex align-items-center justify-content-center p-3 bg-white border-bottom h-200">
-                  <img src="assets/images/Industry%20Interaction/nvidia-logo.webp" alt="NVIDIA Graphics Pvt. Limited" class="img-fluid mh-170 object-fit-contain" loading="lazy">
+                  <img src="assets/images/industry-interaction/industry-associations/nvidia-logo.webp" alt="NVIDIA Graphics Pvt. Limited" class="img-fluid mh-170 object-fit-contain" loading="lazy">
                 </a>
                 <div class="p-3 d-flex flex-column flex-grow-1">
                   <h3 class="faculty-card-name text-start mb-2">
@@ -185,7 +185,7 @@ $pageKeywords = 'industry collaborations, NVIDIA partnership, Quantiphi analytic
             <div class="col">
               <div class="faculty-card profile-card h-100 d-flex flex-column text-start p-0 overflow-hidden">
                 <a href="muksrobotics.php" class="d-flex align-items-center justify-content-center p-3 bg-white border-bottom h-200">
-                  <img src="assets/images/Industry%20Interaction/muks-robotics-logo.webp" alt="Muks Robotics" class="img-fluid mh-170 object-fit-contain" loading="lazy">
+                  <img src="assets/images/industry-interaction/industry-associations/muks-robotics-logo.webp" alt="Muks Robotics" class="img-fluid mh-170 object-fit-contain" loading="lazy">
                 </a>
                 <div class="p-3 d-flex flex-column flex-grow-1">
                   <h3 class="faculty-card-name text-start mb-2">
@@ -207,7 +207,7 @@ $pageKeywords = 'industry collaborations, NVIDIA partnership, Quantiphi analytic
             <div class="col">
               <div class="faculty-card profile-card h-100 d-flex flex-column text-start p-0 overflow-hidden">
                 <a href="industry-expert.php" class="d-flex align-items-center justify-content-center p-3 bg-white border-bottom h-200">
-                  <img src="assets/images/Industry%20Interaction/industry-expert-session.webp" alt="Industry Expert Session" class="img-fluid mh-170 object-fit-contain" loading="lazy">
+                  <img src="assets/images/industry-interaction/industry-associations/industry-expert-session.webp" alt="Industry Expert Session" class="img-fluid mh-170 object-fit-contain" loading="lazy">
                 </a>
                 <div class="p-3 d-flex flex-column flex-grow-1">
                   <h3 class="faculty-card-name text-start mb-2">
@@ -229,7 +229,7 @@ $pageKeywords = 'industry collaborations, NVIDIA partnership, Quantiphi analytic
             <div class="col">
               <div class="faculty-card profile-card h-100 d-flex flex-column text-start p-0 overflow-hidden">
                 <a href="bharat-software.php" class="d-flex align-items-center justify-content-center p-3 bg-white border-bottom h-200">
-                  <img src="assets/images/Industry%20Interaction/bharat-software-solution-logo.webp" alt="Bharat Software Solution" class="img-fluid mh-170 object-fit-contain" loading="lazy">
+                  <img src="assets/images/industry-interaction/industry-associations/bharat-software-solution-logo.webp" alt="Bharat Software Solution" class="img-fluid mh-170 object-fit-contain" loading="lazy">
                 </a>
                 <div class="p-3 d-flex flex-column flex-grow-1">
                   <h3 class="faculty-card-name text-start mb-2">

@@ -123,7 +123,7 @@ $ogUrl = 'https://mca.pccoepune.com/about-mca.php';
           <div class="hod-profile-layout mb-0">
             <article class="coordinator-profile-card text-center">
               <div class="profile-photo-wrap">
-                <img src="assets/images/faculty-anjana-arakerimath.webp" alt="Dr. Anjana Arakerimath"
+                <img src="assets/images/shared/faculty/faculty-anjana-arakerimath.webp" alt="Dr. Anjana Arakerimath"
                   class="profile-photo" loading="lazy" decoding="async">
               </div>
               <h3 class="h5 fw-bold mb-1 text-navy-dark">Dr. Anjana Arakerimath</h3>

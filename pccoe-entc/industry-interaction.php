@@ -233,7 +233,7 @@ $sidebarSection  = 'portal';
 <h2 class="content-card-title"><i class="fa-solid fa-chart-column"></i> Average Package (E&amp;TC) In Lakhs per annum</h2>
 </div>
 <div class="text-center">
-<img alt="Average Package (E&amp;TC) In Lakhs per annum" class="img-fluid rounded-3 border shadow-sm img-zoomable" data-lightbox-caption="Average Package (E&amp;TC) In Lakhs per annum" data-lightbox-src="assets/images/industry-placement-statistics.webp" decoding="async" loading="lazy" src="assets/images/industry-placement-statistics.webp"/>
+<img alt="Average Package (E&amp;TC) In Lakhs per annum" class="img-fluid rounded-3 border shadow-sm img-zoomable" data-lightbox-caption="Average Package (E&amp;TC) In Lakhs per annum" data-lightbox-src="assets/images/industry-interaction/overview/industry-placement-statistics.webp" decoding="async" loading="lazy" src="assets/images/industry-interaction/overview/industry-placement-statistics.webp"/>
 </div>
 </section>
 </main>

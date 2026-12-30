@@ -48,7 +48,7 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
 
             <div class="col bos-member-card-item">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/anuradha-thakare.webp" alt="Prof. Dr. Anuradha Thakare" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/shared/multiple-pages/anuradha-thakare.webp" alt="Prof. Dr. Anuradha Thakare" loading="lazy"></div>
                 <h3 class="faculty-card-name">Prof. Dr. Anuradha Thakare</h3>
                 <span class="aiml-year-badge mb-2">BoS Chairman</span>
                 <p class="faculty-card-desig">Professor &amp; Head, CSE(AI&amp;ML), PCCOE Pune.</p>
@@ -57,7 +57,7 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
 
             <div class="col bos-member-card-item">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/BOS/parikshit-mahalle.webp" alt="Prof. Dr. Parikshit Mahalle" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/about-us/board-of-studies/parikshit-mahalle.webp" alt="Prof. Dr. Parikshit Mahalle" loading="lazy"></div>
                 <h3 class="faculty-card-name">Prof. Dr. Parikshit Mahalle</h3>
                 <span class="aiml-year-badge mb-2">BoS Member - VC Nominee</span>
                 <p class="faculty-card-desig">Professor &amp; Dean(R&amp;D), Vishwakarma Institute of Information Technology, Pune</p>
@@ -66,7 +66,7 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
 
             <div class="col bos-member-card-item">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/BOS/jibi-abraham.webp" alt="Prof. Dr. Jibi Abraham" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/about-us/board-of-studies/jibi-abraham.webp" alt="Prof. Dr. Jibi Abraham" loading="lazy"></div>
                 <h3 class="faculty-card-name">Prof. Dr. Jibi Abraham</h3>
                 <span class="aiml-year-badge mb-2">BoS Member - Academia</span>
                 <p class="faculty-card-desig">Professor, Department of Computer IT COEP Technological University, Pune</p>
@@ -75,7 +75,7 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
 
             <div class="col bos-member-card-item">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/BOS/mangesh-bedekar.webp" alt="Prof. Dr. Mangesh Bedekar" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/about-us/board-of-studies/mangesh-bedekar.webp" alt="Prof. Dr. Mangesh Bedekar" loading="lazy"></div>
                 <h3 class="faculty-card-name">Prof. Dr. Mangesh Bedekar</h3>
                 <span class="aiml-year-badge mb-2">BoS Member - Academia</span>
                 <p class="faculty-card-desig">Professor &amp; Dean School of CS&amp;E MIT-WPU, Pune</p>
@@ -84,7 +84,7 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
 
             <div class="col bos-member-card-item">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/BOS/avinash-jadhav.webp" alt="Mr. Avinash Jadhav" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/about-us/board-of-studies/avinash-jadhav.webp" alt="Mr. Avinash Jadhav" loading="lazy"></div>
                 <h3 class="faculty-card-name">Mr. Avinash Jadhav</h3>
                 <span class="aiml-year-badge mb-2">BoS Member - Alumnus</span>
                 <p class="faculty-card-desig">Founder &amp; Director Mindlabz Software Solutions Pvt. Ltd.</p>
@@ -93,7 +93,7 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
 
             <div class="col bos-member-card-item">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/BOS/ajay-deshpande.webp" alt="Mr. Ajay Deshpande" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/about-us/board-of-studies/ajay-deshpande.webp" alt="Mr. Ajay Deshpande" loading="lazy"></div>
                 <h3 class="faculty-card-name">Mr. Ajay Deshpande</h3>
                 <span class="aiml-year-badge mb-2">BoS Member - Industry</span>
                 <p class="faculty-card-desig">Senior Director, Icertis Solutions, Pune</p>
@@ -102,7 +102,7 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
 
             <div class="col bos-member-card-item">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/BOS/hemant-selmokar.webp" alt="Mr. Hemant Selmokar" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/about-us/board-of-studies/hemant-selmokar.webp" alt="Mr. Hemant Selmokar" loading="lazy"></div>
                 <h3 class="faculty-card-name">Mr. Hemant Selmokar</h3>
                 <span class="aiml-year-badge mb-2">BoS Member - Industry</span>
                 <p class="faculty-card-desig">Group Project Manager Infosys, Pune</p>
@@ -111,7 +111,7 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
 
             <div class="col bos-member-card-item">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/BOS/manisha-mantri.webp" alt="Dr. Manisha Mantri" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/about-us/board-of-studies/manisha-mantri.webp" alt="Dr. Manisha Mantri" loading="lazy"></div>
                 <h3 class="faculty-card-name">Dr. Manisha Mantri</h3>
                 <span class="aiml-year-badge mb-2">BoS Member - Research</span>
                 <p class="faculty-card-desig">Joint Director, CDAC, Pune &mdash; Project Director &amp; Investigator of National Resource Centre for EHR Standards</p>
@@ -120,7 +120,7 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
 
             <div class="col bos-member-card-item">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/BOS/sachin-pawar.webp" alt="Mr. Sachin Pawar" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/about-us/board-of-studies/sachin-pawar.webp" alt="Mr. Sachin Pawar" loading="lazy"></div>
                 <h3 class="faculty-card-name">Mr. Sachin Pawar</h3>
                 <span class="aiml-year-badge mb-2">BoS Member - Research</span>
                 <p class="faculty-card-desig">Scientist, TCS Research, Pune</p>
@@ -129,7 +129,7 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
 
             <div class="col bos-member-card-item">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/BOS/sonal-gore.webp" alt="Dr. Sonal Gore" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/about-us/board-of-studies/sonal-gore.webp" alt="Dr. Sonal Gore" loading="lazy"></div>
                 <h3 class="faculty-card-name">Dr. Sonal Gore</h3>
                 <span class="aiml-year-badge mb-2">BoS Member &amp; Subject Head</span>
                 <p class="faculty-card-desig">Associate Professor CSE(AI&amp;ML), PCCOE Pune</p>
@@ -138,7 +138,7 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
 
             <div class="col bos-member-card-item">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/faculty/j-s-kulkarni.webp" alt="Dr. J. S. Kulkarni" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/shared/faculty/j-s-kulkarni.webp" alt="Dr. J. S. Kulkarni" loading="lazy"></div>
                 <h3 class="faculty-card-name">Dr. J. S. Kulkarni</h3>
                 <span class="aiml-year-badge mb-2">BoS Member &amp; Subject Head</span>
                 <p class="faculty-card-desig">Associate Professor CSE(AI&amp;ML), PCCOE Pune</p>
@@ -147,7 +147,7 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
 
             <div class="col bos-member-card-item">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/BOS/shailaja-pede-board-of-studies.webp" alt="Prof. Shailaja Pede" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/about-us/board-of-studies/shailaja-pede-board-of-studies.webp" alt="Prof. Shailaja Pede" loading="lazy"></div>
                 <h3 class="faculty-card-name">Prof. Shailaja Pede</h3>
                 <span class="aiml-year-badge mb-2">BoS Member &amp; Subject Head</span>
                 <p class="faculty-card-desig">Assistant Professor CSE(AI&amp;ML), PCCOE Pune</p>
@@ -156,7 +156,7 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
 
             <div class="col bos-member-card-item">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/BOS/pallavi-dhade-board-of-studies.webp" alt="Prof. Pallavi Dhade" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/about-us/board-of-studies/pallavi-dhade-board-of-studies.webp" alt="Prof. Pallavi Dhade" loading="lazy"></div>
                 <h3 class="faculty-card-name">Prof. Pallavi Dhade</h3>
                 <span class="aiml-year-badge mb-2">BoS Member &amp; Subject Head</span>
                 <p class="faculty-card-desig">Assistant Professor CSE(AI&amp;ML), PCCOE Pune</p>
@@ -165,7 +165,7 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
 
             <div class="col bos-member-card-item">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/BOS/santwana-gudadhe-board-of-studies.webp" alt="Prof. Santwana Gudadhe" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/about-us/board-of-studies/santwana-gudadhe-board-of-studies.webp" alt="Prof. Santwana Gudadhe" loading="lazy"></div>
                 <h3 class="faculty-card-name">Prof. Santwana Gudadhe</h3>
                 <span class="aiml-year-badge mb-2">BoS Member &amp; Subject Head</span>
                 <p class="faculty-card-desig">Assistant Professor CSE(AI&amp;ML), PCCOE Pune</p>
@@ -174,7 +174,7 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
 
             <div class="col bos-member-card-item">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/faculty/puja-pohakar.webp" alt="Mrs Puja Pohakar" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/shared/faculty/puja-pohakar.webp" alt="Mrs Puja Pohakar" loading="lazy"></div>
                 <h3 class="faculty-card-name">Mrs Puja Pohakar</h3>
                 <span class="aiml-year-badge mb-2">BoS Member &amp; Subject Head</span>
                 <p class="faculty-card-desig">Assistant Professor CSE(AI&amp;ML), PCCOE Pune</p>
@@ -183,7 +183,7 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
 
             <div class="col bos-member-card-item">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/faculty/rajesh-lomte.webp" alt="Mr. Rajesh Lomte" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/shared/faculty/rajesh-lomte.webp" alt="Mr. Rajesh Lomte" loading="lazy"></div>
                 <h3 class="faculty-card-name">Mr. Rajesh Lomte</h3>
                 <span class="aiml-year-badge mb-2">BoS Member &amp; Subject Head</span>
                 <p class="faculty-card-desig">Assistant Professor CSE(AI&amp;ML), PCCOE Pune</p>
@@ -192,7 +192,7 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
 
             <div class="col bos-member-card-item">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/faculty/suvarna-bhatsangave.webp" alt="Mrs. Suvarna Bhatsangave" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/shared/faculty/suvarna-bhatsangave.webp" alt="Mrs. Suvarna Bhatsangave" loading="lazy"></div>
                 <h3 class="faculty-card-name">Mrs. Suvarna Bhatsangave</h3>
                 <span class="aiml-year-badge mb-2">BoS Member &amp; Subject Head</span>
                 <p class="faculty-card-desig">Assistant Professor CSE(AI&amp;ML), PCCOE Pune</p>
@@ -201,7 +201,7 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
 
             <div class="col bos-member-card-item">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/faculty/pranita-s-chaudhary.webp" alt="Ms. Pranita S. Chaudhary" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/shared/faculty/pranita-s-chaudhary.webp" alt="Ms. Pranita S. Chaudhary" loading="lazy"></div>
                 <h3 class="faculty-card-name">Ms. Pranita S. Chaudhary</h3>
                 <span class="aiml-year-badge mb-2">BoS Member &amp; Subject Head</span>
                 <p class="faculty-card-desig">Assistant Professor CSE(AI&amp;ML), PCCOE Pune</p>
@@ -210,7 +210,7 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
 
             <div class="col bos-member-card-item">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/faculty/ashwini-deshpande.webp" alt="Mrs. Ashwini Deshpande" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/shared/faculty/ashwini-deshpande.webp" alt="Mrs. Ashwini Deshpande" loading="lazy"></div>
                 <h3 class="faculty-card-name">Mrs. Ashwini Deshpande</h3>
                 <span class="aiml-year-badge mb-2">BoS Member &amp; Subject Head</span>
                 <p class="faculty-card-desig">Assistant Professor CSE(AI&amp;ML), PCCOE Pune</p>
@@ -219,7 +219,7 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
 
             <div class="col bos-member-card-item">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/faculty/pradnya-g-narkhede.webp" alt="Mrs. Pradnya G. Narkhede" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/shared/faculty/pradnya-g-narkhede.webp" alt="Mrs. Pradnya G. Narkhede" loading="lazy"></div>
                 <h3 class="faculty-card-name">Mrs. Pradnya G. Narkhede</h3>
                 <span class="aiml-year-badge mb-2">BoS Member &amp; Subject Head</span>
                 <p class="faculty-card-desig">Assistant Professor CSE(AI&amp;ML), PCCOE Pune</p>
@@ -228,7 +228,7 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
 
             <div class="col bos-member-card-item">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/faculty/madhuri-pagale.webp" alt="Dr. Madhuri Pagale" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/shared/faculty/madhuri-pagale.webp" alt="Dr. Madhuri Pagale" loading="lazy"></div>
                 <h3 class="faculty-card-name">Dr. Madhuri Pagale</h3>
                 <span class="aiml-year-badge mb-2">BoS Member &amp; Subject Head</span>
                 <p class="faculty-card-desig">Assistant Professor CSE(AI&amp;ML), PCCOE Pune</p>
@@ -237,7 +237,7 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
 
             <div class="col bos-member-card-item">
               <article class="faculty-card profile-card h-100 text-center">
-                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/faculty/sarika-milind-bartakke.webp" alt="Mrs. Sarika Milind Bartakke" loading="lazy"></div>
+                <div class="profile-photo-wrap"><img class="profile-photo" src="assets/images/shared/faculty/sarika-milind-bartakke.webp" alt="Mrs. Sarika Milind Bartakke" loading="lazy"></div>
                 <h3 class="faculty-card-name">Mrs. Sarika Milind Bartakke</h3>
                 <span class="aiml-year-badge mb-2">BoS Member &amp; Subject Head</span>
                 <p class="faculty-card-desig">Assistant Professor CSE(AI&amp;ML), PCCOE Pune</p>
@@ -268,7 +268,7 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
 
           <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1">
             <div class="col">
-              <a class="pdf-card h-100" target="_blank" rel="noopener noreferrer" href="assets/docs/BOS/BoS-MoM-AI%26ML-26-may-2025.pdf">
+              <a class="pdf-card h-100" target="_blank" rel="noopener noreferrer" href="assets/pdf/about-us/board-of-studies/BoS-MoM-AI%26ML-26-may-2025.pdf">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -280,7 +280,7 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
             </div>
 
             <div class="col">
-              <a class="pdf-card h-100" target="_blank" rel="noopener noreferrer" href="assets/docs/BOS/BoS-MoM-AI%26ML-30-novenber-2024.pdf">
+              <a class="pdf-card h-100" target="_blank" rel="noopener noreferrer" href="assets/pdf/about-us/board-of-studies/BoS-MoM-AI%26ML-30-novenber-2024.pdf">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -292,7 +292,7 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
             </div>
 
             <div class="col">
-              <a class="pdf-card h-100" target="_blank" rel="noopener noreferrer" href="assets/docs/BOS/BoS-MoM-AI%26ML-7-may-2024.pdf">
+              <a class="pdf-card h-100" target="_blank" rel="noopener noreferrer" href="assets/pdf/about-us/board-of-studies/BoS-MoM-AI%26ML-7-may-2024.pdf">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -304,7 +304,7 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
             </div>
 
             <div class="col">
-              <a class="pdf-card h-100" target="_blank" rel="noopener noreferrer" href="assets/docs/BOS/BoS-MoM-AI%26ML-23-may-2023.pdf">
+              <a class="pdf-card h-100" target="_blank" rel="noopener noreferrer" href="assets/pdf/about-us/board-of-studies/BoS-MoM-AI%26ML-23-may-2023.pdf">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -316,7 +316,7 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
             </div>
 
             <div class="col">
-              <a class="pdf-card h-100" target="_blank" rel="noopener noreferrer" href="assets/docs/BOS/BoS-MoM-AI%26ML%20%281%29.pdf">
+              <a class="pdf-card h-100" target="_blank" rel="noopener noreferrer" href="assets/pdf/about-us/board-of-studies/BoS-MoM-AI%26ML%20%281%29.pdf">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -331,7 +331,7 @@ $pageKeywords = 'Board of Studies, BoS CSE AIML, PCCOE Pune, AI ML curriculum, a
           <!-- Preserved commented-out MoM PDFs from source BOS:
           - https://aiml.pccoepune.com/assets/docs/BOS/_MoM_BoS_3_23rd_May_23.docx%20(3).pdf (Minutes of Meeting Dt. 23 May 2023)
           - https://aiml.pccoepune.com/assets/docs/BOS/MoM_BoS2_7thFeb.docx%20(1).pdf (Minutes of Meeting Dt. 7 Feb 2023)
-          - https://aiml.pccoepune.com/assets/docs/BOS/BoS-MoM-AI&ML%20(1).pdf (Minutes of Meeting Dt. 14 June 2022)
+          - https://aiml.pccoepune.com/assets/pdf/about-us/board-of-studies/BoS-MoM-AI%26ML%20%281%29.pdf (Minutes of Meeting Dt. 14 June 2022)
           -->
         </section>
 

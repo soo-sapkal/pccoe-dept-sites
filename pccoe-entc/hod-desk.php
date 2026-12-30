@@ -27,7 +27,7 @@ $sidebarSection  = 'about';
 <div class="col-lg-4">
 <article class="faculty-card">
 <div class="faculty-avatar-wrap" style="width: 160px; height: 160px;">
-<img alt="Dr. Ajit Patil" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/teachers/ajit-patil-hod-desk.webp"/>
+<img alt="Dr. Ajit Patil" class="faculty-avatar-img" decoding="async" loading="lazy" src="assets/images/about-us/hod-desk/ajit-patil-hod-desk.webp"/>
 </div>
 <h2 class="faculty-name">Dr. Ajit Patil</h2>
 <div class="faculty-designation">Head of Department (E&amp;TC)</div>

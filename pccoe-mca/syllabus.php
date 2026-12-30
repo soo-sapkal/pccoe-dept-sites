@@ -43,7 +43,7 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
           <div class="tab-content mb-4">
             <div class="tab-pane fade show active" id="syl-2026-2028" role="tabpanel"><div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1">
             <div class="col">
-              <a class="pdf-card h-100" href="assets/pdf/syllabus/FYMCA_Syllabus_2026-2027-%28Regulations-2026%29.pdf" target="_blank" rel="noopener noreferrer">
+              <a class="pdf-card h-100" href="assets/pdf/student-corner/syllabus/FYMCA_Syllabus_2026-2027-%28Regulations-2026%29.pdf" target="_blank" rel="noopener noreferrer">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -54,7 +54,7 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
             </a>
             </div></div></div><div class="tab-pane fade" id="syl-2025-2027" role="tabpanel"><div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1">
             <div class="col">
-              <a class="pdf-card h-100" href="assets/pdf/syllabus/FYMCA%20Syllabus%20%28V1.0%29%20for%202024-2025%20%28Cycle-3%202024-2025%20Pattern%29.pdf" target="_blank" rel="noopener noreferrer">
+              <a class="pdf-card h-100" href="assets/pdf/student-corner/syllabus/FYMCA%20Syllabus%20%28V1.0%29%20for%202024-2025%20%28Cycle-3%202024-2025%20Pattern%29.pdf" target="_blank" rel="noopener noreferrer">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -66,7 +66,7 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
             </div>
 
             <div class="col">
-              <a class="pdf-card h-100" href="assets/pdf/syllabus/SYMCA_Syllabus_2026-2027_%28Regulations-2024%29.pdf" target="_blank" rel="noopener noreferrer">
+              <a class="pdf-card h-100" href="assets/pdf/student-corner/syllabus/SYMCA_Syllabus_2026-2027_%28Regulations-2024%29.pdf" target="_blank" rel="noopener noreferrer">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -77,7 +77,7 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
             </a>
             </div></div></div><div class="tab-pane fade" id="syl-2024-2026" role="tabpanel"><div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1">
             <div class="col">
-              <a class="pdf-card h-100" href="assets/pdf/syllabus/FYMCA%20Syllabus%202024-2025%20%28Cycle-3%202024-2025%20Pattern%29.pdf" target="_blank" rel="noopener noreferrer">
+              <a class="pdf-card h-100" href="assets/pdf/student-corner/syllabus/FYMCA%20Syllabus%202024-2025%20%28Cycle-3%202024-2025%20Pattern%29.pdf" target="_blank" rel="noopener noreferrer">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -89,7 +89,7 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
             </div>
 
             <div class="col">
-              <a class="pdf-card h-100" href="assets/pdf/syllabus/SYMCA%20Syllabus%20for%202025-2026%20%28Cycle-3%20Regulation%202024%20Batch24-26%29.pdf" target="_blank" rel="noopener noreferrer">
+              <a class="pdf-card h-100" href="assets/pdf/student-corner/syllabus/SYMCA%20Syllabus%20for%202025-2026%20%28Cycle-3%20Regulation%202024%20Batch24-26%29.pdf" target="_blank" rel="noopener noreferrer">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -100,7 +100,7 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
             </a>
             </div></div></div><div class="tab-pane fade" id="syl-2023-2025" role="tabpanel"><div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1">
             <div class="col">
-              <a class="pdf-card h-100" href="assets/pdf/syllabus/FYMCA%20Syllabus%202023-2024%20%28Cycle-2%202023-2024%20Pattern%29.pdf" target="_blank" rel="noopener noreferrer">
+              <a class="pdf-card h-100" href="assets/pdf/student-corner/syllabus/FYMCA%20Syllabus%202023-2024%20%28Cycle-2%202023-2024%20Pattern%29.pdf" target="_blank" rel="noopener noreferrer">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -112,7 +112,7 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
             </div>
 
             <div class="col">
-              <a class="pdf-card h-100" href="assets/pdf/syllabus/SYMCA%20Syllabus%202024-2025%20%28Cycle-2%202023-2024%20Pattern%29.pdf" target="_blank" rel="noopener noreferrer">
+              <a class="pdf-card h-100" href="assets/pdf/student-corner/syllabus/SYMCA%20Syllabus%202024-2025%20%28Cycle-2%202023-2024%20Pattern%29.pdf" target="_blank" rel="noopener noreferrer">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -123,7 +123,7 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
             </a>
             </div></div></div><div class="tab-pane fade" id="syl-2022-2024" role="tabpanel"><div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1">
             <div class="col">
-              <a class="pdf-card h-100" href="assets/pdf/syllabus/FYMCA%20Syllabus%202022-2023.pdf" target="_blank" rel="noopener noreferrer">
+              <a class="pdf-card h-100" href="assets/pdf/student-corner/syllabus/FYMCA%20Syllabus%202022-2023.pdf" target="_blank" rel="noopener noreferrer">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -135,7 +135,7 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
             </div>
 
             <div class="col">
-              <a class="pdf-card h-100" href="assets/pdf/syllabus/SYMCA%20Syllabus%202023-2024.pdf" target="_blank" rel="noopener noreferrer">
+              <a class="pdf-card h-100" href="assets/pdf/student-corner/syllabus/SYMCA%20Syllabus%202023-2024.pdf" target="_blank" rel="noopener noreferrer">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -146,7 +146,7 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
             </a>
             </div></div></div><div class="tab-pane fade" id="syl-2021-2023" role="tabpanel"><div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1">
             <div class="col">
-              <a class="pdf-card h-100" href="assets/pdf/syllabus/FYMCA%20Syllabus%202021-2022.pdf" target="_blank" rel="noopener noreferrer">
+              <a class="pdf-card h-100" href="assets/pdf/student-corner/syllabus/FYMCA%20Syllabus%202021-2022.pdf" target="_blank" rel="noopener noreferrer">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -158,7 +158,7 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
             </div>
 
             <div class="col">
-              <a class="pdf-card h-100" href="assets/pdf/syllabus/SYMCA%20Syllabus%202022-2023.pdf" target="_blank" rel="noopener noreferrer">
+              <a class="pdf-card h-100" href="assets/pdf/student-corner/syllabus/SYMCA%20Syllabus%202022-2023.pdf" target="_blank" rel="noopener noreferrer">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">
@@ -169,7 +169,7 @@ $ogUrl = 'https://mca.pccoepune.com/syllabus.php';
             </a>
             </div></div></div><div class="tab-pane fade" id="syl-2020-2022" role="tabpanel"><div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1">
             <div class="col">
-              <a class="pdf-card h-100" href="assets/pdf/syllabus/FYMCA%20Syllabus%202020-2021.pdf" target="_blank" rel="noopener noreferrer">
+              <a class="pdf-card h-100" href="assets/pdf/student-corner/syllabus/FYMCA%20Syllabus%202020-2021.pdf" target="_blank" rel="noopener noreferrer">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                 <div class="pdf-info">

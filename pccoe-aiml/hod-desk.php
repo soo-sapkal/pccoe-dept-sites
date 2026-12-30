@@ -47,7 +47,7 @@ $pageKeywords = 'HOD AI & ML, Dr. Anuradha Thakare, PCCOE CSE AI ML, AI ML cours
 
             <article class="faculty-card profile-card text-center">
               <div class="profile-photo-wrap">
-                <img class="profile-photo" src="assets/images/faculty/anuradha-thakare-hod.webp"
+                <img class="profile-photo" src="assets/images/about-us/hod-desk/anuradha-thakare-hod.webp"
                   alt="Dr. Anuradha Thakare - Professor &amp; Head CSE (AI &amp; ML)">
               </div>
               <h3 class="faculty-card-name">Dr. Anuradha Thakare</h3>
