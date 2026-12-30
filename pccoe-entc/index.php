@@ -34,9 +34,10 @@ $sidebarSection  = 'home';
 <main class="main-content-stream" id="main-content" tabindex="-1">
 <!-- About & Highlights Split -->
 <section class="content-block-card">
+<div class="block-body">
 <div class="row g-4">
 <div class="col-lg-7 d-flex flex-column">
-<div class="block-header">
+<div class="block-header rounded border mb-3">
 <h2 class="block-header-title"><i class="fa-solid fa-building-columns"></i> Electronics &amp; Telecommunication Engineering</h2>
 </div>
 <p class="text-secondary mb-4 text-justify">
@@ -80,6 +81,7 @@ $sidebarSection  = 'home';
 </h3>
 <div class="highlights-feed-wrap">
 <div class="highlights-feed">
+<div class="highlights-feed-group">
 <a class="highlight-item" href="assets/images/abhiyantrix-2026.webp" rel="noopener" target="_blank">
 <div class="d-flex align-items-center justify-content-between gap-2"><span class="badge rounded-pill text-uppercase highlight-tag urgent">Conference 2026</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
 <div class="highlight-title">Fourth Student-Led Conference - Abhiyantrix 2026 - For the students, by the students.</div>
@@ -109,6 +111,38 @@ $sidebarSection  = 'home';
 <div class="highlight-title">Congratulations to E&amp;TC department for getting 3 Australian international patents granted.</div>
 </a>
 </div>
+<div class="highlights-feed-group" aria-hidden="true">
+<a class="highlight-item" tabindex="-1" href="assets/images/abhiyantrix-2026.webp" rel="noopener" target="_blank">
+<div class="d-flex align-items-center justify-content-between gap-2"><span class="badge rounded-pill text-uppercase highlight-tag urgent">Conference 2026</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
+<div class="highlight-title">Fourth Student-Led Conference - Abhiyantrix 2026 - For the students, by the students.</div>
+</a>
+<a class="highlight-item" tabindex="-1" href="assets/images/ieee-young-professionals-tinyml-funding-2026.webp" rel="noopener" target="_blank">
+<div class="d-flex align-items-center justify-content-between gap-2"><span class="badge rounded-pill text-uppercase highlight-tag">IEEE YP Grant • $250</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
+<div class="highlight-title">PCCOE IEEE SPS Student Branch Chapter got funding of 250$ from IEEE YP for Young Professionals in the Making.</div>
+</a>
+<a class="highlight-item" tabindex="-1" href="assets/images/adas-sttp-announcement-2025.webp" rel="noopener" target="_blank">
+<div class="d-flex align-items-center justify-content-between gap-2"><span class="badge rounded-pill text-uppercase highlight-tag">STTP • Jun-Jul 2025</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
+<div class="highlight-title">Online STTP on Advancing Autonomous Mobility through ADAS (June 30 - July 04, 2025).</div>
+</a>
+<a class="highlight-item" tabindex="-1" href="assets/pdf/Abhiyantrix25%20Invitation.pdf" rel="noopener" target="_blank">
+<div class="d-flex align-items-center justify-content-between gap-2"><span class="badge rounded-pill text-uppercase highlight-tag urgent">TechFest 2025</span><i class="fa-solid fa-file-pdf fa-xs text-danger"></i></div>
+<div class="highlight-title">E&amp;TC Department TechFest - Nexus 2025.</div>
+</a>
+<a class="highlight-item" tabindex="-1" href="https://etsaiete.github.io/FestX3.0/" rel="noopener" target="_blank">
+<div class="d-flex align-items-center justify-content-between gap-2"><span class="badge rounded-pill text-uppercase highlight-tag">Event • Jan 2024</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
+<div class="highlight-title">Event Announcement - FESTX 3.0 - 18, 19 January 2024. Reserve Your Spots Now.</div>
+</a>
+<a class="highlight-item" tabindex="-1" href="assets/images/nptel-elite-medals-2023.webp" rel="noopener" target="_blank">
+<div class="d-flex align-items-center justify-content-between gap-2"><span class="badge rounded-pill text-uppercase highlight-tag">NPTEL • 7 Medals</span><i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted"></i></div>
+<div class="highlight-title">7 Students Scored Elite, Elite + Silver Medal in NPTEL MOOC Courses (July - Oct 2023).</div>
+</a>
+<a class="highlight-item" tabindex="-1" href="assets/pdf/Letter%20of%20Appreciation-for%20Australian%20Innovation%20patents%20Grant%20certificate.pdf" rel="noopener" target="_blank">
+<div class="d-flex align-items-center justify-content-between gap-2"><span class="badge rounded-pill text-uppercase highlight-tag urgent">3 Australian Patents</span><i class="fa-solid fa-file-pdf fa-xs text-danger"></i></div>
+<div class="highlight-title">Congratulations to E&amp;TC department for getting 3 Australian international patents granted.</div>
+</a>
+</div>
+</div>
+</div>
 </div>
 </div>
 </div>
@@ -119,6 +153,7 @@ $sidebarSection  = 'home';
 <div class="block-header">
 <h2 class="block-header-title"><i class="fa-solid fa-gem"></i> Our Values</h2>
 </div>
+<div class="block-body">
 <div class="row row-cols-2 row-cols-md-5 g-3 text-center">
 <div class="col">
 <div class="p-3 rounded-3 border h-100 bg-light">
@@ -148,6 +183,7 @@ $sidebarSection  = 'home';
 <div class="p-3 rounded-3 border h-100 bg-light">
 <img alt="Top Placements" class="mb-2" decoding="async" height="56" loading="lazy" src="assets/images/values/placements.webp" width="56"/>
 <div class="fw-bold small text-primary">Top Placements</div>
+</div>
 </div>
 </div>
 </div>
@@ -192,11 +228,11 @@ $sidebarSection  = 'home';
 <div class="block-header">
 <h2 class="block-header-title"><i class="fa-solid fa-star"></i> Electronics Department at a Glance</h2>
 </div>
+<div class="block-body">
 <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4">
 <div class="col">
 <article class="glance-card h-100">
 <div class="glance-media-box">
-<span class="glance-badge-tag">Faculty Team</span>
 <img alt="Meet Our Team" class="glance-img" decoding="async" loading="lazy" src="assets/images/index/faculty.webp"/>
 </div>
 <div class="glance-content">
@@ -209,7 +245,6 @@ $sidebarSection  = 'home';
 <div class="col">
 <article class="glance-card h-100">
 <div class="glance-media-box">
-<span class="glance-badge-tag">ETSA &amp; Chapters</span>
 <img alt="Student Activities" class="glance-img" decoding="async" loading="lazy" src="assets/images/student-activities.webp"/>
 </div>
 <div class="glance-content">
@@ -222,7 +257,6 @@ $sidebarSection  = 'home';
 <div class="col">
 <article class="glance-card h-100">
 <div class="glance-media-box hod-glance-box">
-<span class="glance-badge-tag">HOD Desk</span>
 <img alt="From HOD's Desk" class="glance-img hod-portrait-mode" decoding="async" loading="lazy" src="assets/images/ajit-patil-homepage.webp"/>
 </div>
 <div class="glance-content">
@@ -235,7 +269,6 @@ $sidebarSection  = 'home';
 <div class="col">
 <article class="glance-card h-100">
 <div class="glance-media-box">
-<span class="glance-badge-tag">IEEE &amp; Scopus</span>
 <img alt="Research" class="glance-img" decoding="async" loading="lazy" src="assets/images/department-research.webp"/>
 </div>
 <div class="glance-content">
@@ -248,7 +281,6 @@ $sidebarSection  = 'home';
 <div class="col">
 <article class="glance-card h-100">
 <div class="glance-media-box">
-<span class="glance-badge-tag">Global Wins</span>
 <img alt="Student Achievements" class="glance-img" decoding="async" loading="lazy" src="assets/images/student-achievements.webp"/>
 </div>
 <div class="glance-content">
@@ -259,12 +291,14 @@ $sidebarSection  = 'home';
 </article>
 </div>
 </div>
+</div>
 </section>
 <!-- Element 04: Testimonials Carousel -->
 <section class="content-block-card">
 <div class="block-header">
 <h2 class="block-header-title"><i class="fa-solid fa-comments"></i> What They Say — Student Testimonials</h2>
 </div>
+<div class="block-body">
 <div class="testimonials-wrapper">
 <div class="testimonial-track-container">
 <div class="testimonial-track">
@@ -290,6 +324,7 @@ $sidebarSection  = 'home';
 <p class="testi-quote">"I am very grateful to study at PCCOE, one of the esteemed colleges of Maharashtra. I gained great opportunities to build both academic and co-curricular skills. It has been an amazing learning experience."</p>
 <div class="testi-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
 </article>
+</div>
 </div>
 </div>
 </div>

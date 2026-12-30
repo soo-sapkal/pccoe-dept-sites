@@ -148,10 +148,8 @@ $pageKeywords = 'NVIDIA AI DL Embedded Lab, Jetson Nano PCCOE, NVIDIA DLI certif
               <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
                 <img src="assets/images/Industry%20Interaction/NVIDIA/NVIDIA%20Certifications/Screenshot_20231011_113014.webp"
-                  alt="Sample NVIDIA DLI Certificate 1"
-                  data-lightbox-src="assets/images/Industry%20Interaction/NVIDIA/NVIDIA%20Certifications/Screenshot_20231011_113014.webp"
-                  data-lightbox-caption="NVIDIA DLI Certificate Sample 1">
-                <figcaption>Sample Certificate 1</figcaption>
+                  alt="NVIDIA DLI Certificate"
+                  data-lightbox-src="assets/images/Industry%20Interaction/NVIDIA/NVIDIA%20Certifications/Screenshot_20231011_113014.webp">
               </figure>
             </div>
             </div>
@@ -159,10 +157,8 @@ $pageKeywords = 'NVIDIA AI DL Embedded Lab, Jetson Nano PCCOE, NVIDIA DLI certif
               <div class="col">
               <figure class="aiml-gallery-card h-100 mb-0">
                 <img src="assets/images/Industry%20Interaction/NVIDIA/NVIDIA%20Certifications/Screenshot_20231012_074140.webp"
-                  alt="Sample NVIDIA DLI Certificate 2"
-                  data-lightbox-src="assets/images/Industry%20Interaction/NVIDIA/NVIDIA%20Certifications/Screenshot_20231012_074140.webp"
-                  data-lightbox-caption="NVIDIA DLI Certificate Sample 2">
-                <figcaption>Sample Certificate 2</figcaption>
+                  alt="NVIDIA DLI Certificate"
+                  data-lightbox-src="assets/images/Industry%20Interaction/NVIDIA/NVIDIA%20Certifications/Screenshot_20231012_074140.webp">
               </figure>
             </div>
             </div>

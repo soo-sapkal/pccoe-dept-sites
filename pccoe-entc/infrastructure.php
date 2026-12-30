@@ -295,10 +295,10 @@ $sidebarSection  = 'about';
 </div>
 <h3 class="h5 fw-bold mb-2 text-primary">E-Journals</h3>
 <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-4 g-2">
-<div class="col"><div class="ejournal-card"><i class="fa-solid fa-database"></i><div><div class="fw-bold small text-primary">IEL / IEEE</div><small class="text-muted">Subscribed E-Journal</small></div></div></div>
-<div class="col"><div class="ejournal-card"><i class="fa-solid fa-book-journal-whills"></i><div><div class="fw-bold small text-primary">ASME</div><small class="text-muted">Subscribed E-Journal</small></div></div></div>
-<div class="col"><div class="ejournal-card"><i class="fa-solid fa-flask"></i><div><div class="fw-bold small text-primary">ELSEVIER (Science Direct)</div><small class="text-muted">Subscribed E-Journal</small></div></div></div>
-<div class="col"><div class="ejournal-card"><i class="fa-solid fa-building-columns"></i><div><div class="fw-bold small text-primary">ASCE</div><small class="text-muted">Subscribed E-Journal</small></div></div></div>
+<div class="col"><div class="ejournal-card"><div><div class="fw-bold small text-primary">IEL / IEEE</div><small class="text-muted">Subscribed E-Journal</small></div></div></div>
+<div class="col"><div class="ejournal-card"><div><div class="fw-bold small text-primary">ASME</div><small class="text-muted">Subscribed E-Journal</small></div></div></div>
+<div class="col"><div class="ejournal-card"><div><div class="fw-bold small text-primary">ELSEVIER (Science Direct)</div><small class="text-muted">Subscribed E-Journal</small></div></div></div>
+<div class="col"><div class="ejournal-card"><div><div class="fw-bold small text-primary">ASCE</div><small class="text-muted">Subscribed E-Journal</small></div></div></div>
 </div>
 </section>
 </main>

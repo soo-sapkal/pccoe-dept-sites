@@ -59,6 +59,18 @@ product of "<strong>Automatic Sanitary Napkin Vending Machine</strong>”
 </tbody>
 </table>
 </div>
+<div class="row g-3 mt-3">
+<div class="col-md-6">
+<div class="gallery-card" data-lightbox-caption="Contactless Hand Sanitizer Dispenser — Mr. Ujwal Shirode &amp; Mr. Ajay Gadhe" data-lightbox-src="assets/images/achievements/faculty-appreciation-shirode-gaadhe.webp">
+<img alt="Faculty Appreciation — Mr. Ujwal Shirode and Mr. Ajay Gadhe" class="gallery-thumb object-fit-contain bg-light" decoding="async" loading="lazy" src="assets/images/achievements/faculty-appreciation-shirode-gaadhe.webp"/>
+</div>
+</div>
+<div class="col-md-6">
+<div class="gallery-card" data-lightbox-caption="SIM ElectroConnect — Mrs. S. I. Shirke" data-lightbox-src="assets/images/achievements/faculty-appreciation-sonal-shirke.webp">
+<img alt="Faculty Appreciation — Mrs. S. I. Shirke" class="gallery-thumb object-fit-contain bg-light" decoding="async" loading="lazy" src="assets/images/achievements/faculty-appreciation-sonal-shirke.webp"/>
+</div>
+</div>
+</div>
 </section>
 <section class="content-card">
 <div class="content-card-header">
@@ -71,6 +83,13 @@ product of "<strong>Automatic Sanitary Napkin Vending Machine</strong>”
 <tr><td>1</td><td>Dr. Sheetal Bhandari</td><td>Selected for AICTE-UKIERI Technical Leadership Development Program to be conducted by Dudley College, UK for Level 5 certification of Chartered Management Institute (CMI).<br/>Selected as Subject Matter Expert for SLA-Student Learning Assessment Program organized by AICTE-Stanford University.</td></tr>
 </tbody>
 </table>
+</div>
+<div class="row g-3 mt-3">
+<div class="col-md-6">
+<div class="gallery-card" data-lightbox-caption="Dr. Sheetal U. Bhandari — Special Recognition" data-lightbox-src="assets/images/achievements/faculty-appreciation-s-u-bhandari.webp">
+<img alt="Dr. Sheetal U. Bhandari Special Recognition" class="gallery-thumb object-fit-contain bg-light" decoding="async" loading="lazy" src="assets/images/achievements/faculty-appreciation-s-u-bhandari.webp"/>
+</div>
+</div>
 </div>
 </section>
 <section class="content-card">
@@ -89,6 +108,18 @@ product of "<strong>Automatic Sanitary Napkin Vending Machine</strong>”
 <tr><td>6</td><td>Dr. J. S. Kulkarni</td><td>Savitribai Phule Pune University, Pune</td><td>10th December 2021</td></tr>
 </tbody>
 </table>
+</div>
+<div class="row g-3 mt-3">
+<div class="col-md-6">
+<div class="gallery-card" data-lightbox-caption="Dr. V. K. Harpale — Ph.D. Awarded" data-lightbox-src="assets/images/achievements/faculty-appreciation-varsha-harpale.webp">
+<img alt="Dr. V. K. Harpale Ph.D. Awarded" class="gallery-thumb object-fit-contain bg-light" decoding="async" loading="lazy" src="assets/images/achievements/faculty-appreciation-varsha-harpale.webp"/>
+</div>
+</div>
+<div class="col-md-6">
+<div class="gallery-card" data-lightbox-caption="Dr. V. S. Bendre — Ph.D. Awarded" data-lightbox-src="assets/images/achievements/faculty-appreciation-varsha-bendre.webp">
+<img alt="Dr. V. S. Bendre Ph.D. Awarded" class="gallery-thumb object-fit-contain bg-light" decoding="async" loading="lazy" src="assets/images/achievements/faculty-appreciation-varsha-bendre.webp"/>
+</div>
+</div>
 </div>
 </section>
 <section class="content-card">
@@ -211,47 +242,18 @@ Impaired</td>
 </tbody>
 </table>
 </div>
-</section>
-<section class="content-card">
-<div class="content-card-header">
-<h2 class="content-card-title"><i class="fa-solid fa-images"></i> Recognition &amp; Award Gallery</h2>
-</div>
-<div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
-<div class="col">
-<div class="gallery-card" data-lightbox-caption="Faculty Achievement Recognition" data-lightbox-src="assets/images/achievements/faculty-appreciation-shirode-gaadhe.webp">
-<img alt="Faculty Achievement" class="gallery-thumb object-fit-contain bg-light" decoding="async" loading="lazy" src="assets/images/achievements/faculty-appreciation-shirode-gaadhe.webp"/>
+<div class="row g-3 mt-3">
+<div class="col-md-6">
+<div class="gallery-card" data-lightbox-caption="Dr. K. S. Kinage — Book Published" data-lightbox-src="assets/images/achievements/faculty-appreciation-kishor-kinage.webp">
+<img alt="Dr. K. S. Kinage Book Published" class="gallery-thumb object-fit-contain bg-light" decoding="async" loading="lazy" src="assets/images/achievements/faculty-appreciation-kishor-kinage.webp"/>
 </div>
 </div>
-<div class="col">
-<div class="gallery-card" data-lightbox-caption="Faculty Achievement Recognition" data-lightbox-src="assets/images/achievements/faculty-appreciation-sonal-shirke.webp">
-<img alt="Faculty Achievement" class="gallery-thumb object-fit-contain bg-light" decoding="async" loading="lazy" src="assets/images/achievements/faculty-appreciation-sonal-shirke.webp"/>
+<div class="col-md-6">
+<div class="gallery-card" data-lightbox-caption="Dr. Varsha K. Harpale — Book Published" data-lightbox-src="assets/images/achievements/faculty-appreciation-varsha-harpale-collage.webp">
+<img alt="Dr. Varsha K. Harpale Book Published" class="gallery-thumb object-fit-contain bg-light" decoding="async" loading="lazy" src="assets/images/achievements/faculty-appreciation-varsha-harpale-collage.webp"/>
 </div>
 </div>
-<div class="col">
-<div class="gallery-card" data-lightbox-caption="Faculty Achievement Recognition" data-lightbox-src="assets/images/achievements/faculty-appreciation-s-u-bhandari.webp">
-<img alt="Faculty Achievement" class="gallery-thumb object-fit-contain bg-light" decoding="async" loading="lazy" src="assets/images/achievements/faculty-appreciation-s-u-bhandari.webp"/>
 </div>
-</div>
-<div class="col">
-<div class="gallery-card" data-lightbox-caption="Faculty Achievement Recognition" data-lightbox-src="assets/images/achievements/faculty-appreciation-varsha-harpale.webp">
-<img alt="Faculty Achievement" class="gallery-thumb object-fit-contain bg-light" decoding="async" loading="lazy" src="assets/images/achievements/faculty-appreciation-varsha-harpale.webp"/>
-</div>
-</div>
-<div class="col">
-<div class="gallery-card" data-lightbox-caption="Faculty Achievement Recognition" data-lightbox-src="assets/images/achievements/faculty-appreciation-varsha-bendre.webp">
-<img alt="Faculty Achievement" class="gallery-thumb object-fit-contain bg-light" decoding="async" loading="lazy" src="assets/images/achievements/faculty-appreciation-varsha-bendre.webp"/>
-</div>
-</div>
-<div class="col">
-<div class="gallery-card" data-lightbox-caption="Faculty Achievement Recognition" data-lightbox-src="assets/images/achievements/faculty-appreciation-kishor-kinage.webp">
-<img alt="Faculty Achievement" class="gallery-thumb object-fit-contain bg-light" decoding="async" loading="lazy" src="assets/images/achievements/faculty-appreciation-kishor-kinage.webp"/>
-</div>
-</div>
-<div class="col">
-<div class="gallery-card" data-lightbox-caption="Faculty Achievement Recognition" data-lightbox-src="assets/images/achievements/faculty-appreciation-varsha-harpale-collage.webp">
-<img alt="Faculty Achievement" class="gallery-thumb object-fit-contain bg-light" decoding="async" loading="lazy" src="assets/images/achievements/faculty-appreciation-varsha-harpale-collage.webp"/>
-</div>
-</div></div>
 </section>
 </main>
 </div>

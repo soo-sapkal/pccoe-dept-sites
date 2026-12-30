@@ -39,25 +39,25 @@ $sidebarSection  = 'academics';
 <tbody>
 <tr>
 <td>2020-24</td>
-<td><a href="assets/pdf/SY%20B.Tech%202021-22.pdf" rel="noopener" target="_blank">Syllabus 2021-22</a></td>
-<td><a href="assets/pdf/TY%20B.Tech%202022-23.pdf" rel="noopener" target="_blank">Syllabus 2022-23</a></td>
-<td><a href="assets/pdf/BTech-ETC-23-24.pdf" rel="noopener" target="_blank">Syllabus 2023-24</a></td>
+<td><a class="text-decoration-none" href="assets/pdf/SY%20B.Tech%202021-22.pdf" rel="noopener" target="_blank"><i aria-hidden="true" class="fa-solid fa-file-pdf text-danger me-1"></i>Syllabus 2021-22</a></td>
+<td><a class="text-decoration-none" href="assets/pdf/TY%20B.Tech%202022-23.pdf" rel="noopener" target="_blank"><i aria-hidden="true" class="fa-solid fa-file-pdf text-danger me-1"></i>Syllabus 2022-23</a></td>
+<td><a class="text-decoration-none" href="assets/pdf/BTech-ETC-23-24.pdf" rel="noopener" target="_blank"><i aria-hidden="true" class="fa-solid fa-file-pdf text-danger me-1"></i>Syllabus 2023-24</a></td>
 </tr>
 <tr>
 <td>2021-25</td>
-<td><a href="assets/pdf/SY%20B.Tech%202022-23.pdf" rel="noopener" target="_blank">Syllabus 2022-23</a></td>
-<td><a href="assets/pdf/TY-ETC-23-24.pdf" rel="noopener" target="_blank">Syllabus 2023-24</a></td>
-<td><a href="assets/pdf/UG-ETC-B.Tech.-2024-25.pdf" rel="noopener" target="_blank">Syllabus 2024-25 (Regulations 2020)</a></td>
+<td><a class="text-decoration-none" href="assets/pdf/SY%20B.Tech%202022-23.pdf" rel="noopener" target="_blank"><i aria-hidden="true" class="fa-solid fa-file-pdf text-danger me-1"></i>Syllabus 2022-23</a></td>
+<td><a class="text-decoration-none" href="assets/pdf/TY-ETC-23-24.pdf" rel="noopener" target="_blank"><i aria-hidden="true" class="fa-solid fa-file-pdf text-danger me-1"></i>Syllabus 2023-24</a></td>
+<td><a class="text-decoration-none" href="assets/pdf/UG-ETC-B.Tech.-2024-25.pdf" rel="noopener" target="_blank"><i aria-hidden="true" class="fa-solid fa-file-pdf text-danger me-1"></i>Syllabus 2024-25 (Regulations 2020)</a></td>
 </tr>
 <tr>
 <td>2022-26</td>
-<td><a href="assets/pdf/SY-ETC-23-24.pdf" rel="noopener" target="_blank">Syllabus 2023-24</a></td>
-<td><a href="assets/pdf/UG-ETC-TY-2024-25.pdf" rel="noopener" target="_blank">Syllabus 2024-25</a></td>
+<td><a class="text-decoration-none" href="assets/pdf/SY-ETC-23-24.pdf" rel="noopener" target="_blank"><i aria-hidden="true" class="fa-solid fa-file-pdf text-danger me-1"></i>Syllabus 2023-24</a></td>
+<td><a class="text-decoration-none" href="assets/pdf/UG-ETC-TY-2024-25.pdf" rel="noopener" target="_blank"><i aria-hidden="true" class="fa-solid fa-file-pdf text-danger me-1"></i>Syllabus 2024-25</a></td>
 <td>—</td>
 </tr>
 <tr>
 <td>2023-27</td>
-<td><a href="assets/pdf/UG-ETC-SY-2024-25.pdf" rel="noopener" target="_blank">Syllabus 2024-25 (Regulations 2023)</a></td>
+<td><a class="text-decoration-none" href="assets/pdf/UG-ETC-SY-2024-25.pdf" rel="noopener" target="_blank"><i aria-hidden="true" class="fa-solid fa-file-pdf text-danger me-1"></i>Syllabus 2024-25 (Regulations 2023)</a></td>
 <td>—</td>
 <td>—</td>
 </tr>
@@ -66,22 +66,22 @@ $sidebarSection  = 'academics';
 </div>
 <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1 mt-3">
 <div class="col">
-              <a href="assets/pdf/SY2526.pdf" class="pdf-card h-100 pdf-download-card pdf-compact-card" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Syllabus SY B. Tech 2025-26</a>
+              <a class="pdf-card h-100 pdf-download-card pdf-compact-card" href="assets/pdf/SY2526.pdf" rel="noopener" target="_blank"><div class="pdf-card-left"><div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><span class="pdf-title">Syllabus SY B. Tech 2025-26</span></div></div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true" class="fa-solid fa-arrow-down"></i></span></a>
             </div>
 <div class="col">
-              <a href="assets/pdf/TY2526.pdf" class="pdf-card h-100 pdf-download-card pdf-compact-card" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Syllabus TY B. Tech 2025-26</a>
+              <a class="pdf-card h-100 pdf-download-card pdf-compact-card" href="assets/pdf/TY2526.pdf" rel="noopener" target="_blank"><div class="pdf-card-left"><div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><span class="pdf-title">Syllabus TY B. Tech 2025-26</span></div></div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true" class="fa-solid fa-arrow-down"></i></span></a>
             </div>
 <div class="col">
-              <a href="assets/pdf/BTECH2526.pdf" class="pdf-card h-100 pdf-download-card pdf-compact-card" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Syllabus Final Year B. Tech 2025-26</a>
+              <a class="pdf-card h-100 pdf-download-card pdf-compact-card" href="assets/pdf/BTECH2526.pdf" rel="noopener" target="_blank"><div class="pdf-card-left"><div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><span class="pdf-title">Syllabus Final Year B. Tech 2025-26</span></div></div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true" class="fa-solid fa-arrow-down"></i></span></a>
             </div>
 <div class="col">
-              <a href="assets/pdf/UG-E%26TC-SY-2026-27.pdf" class="pdf-card h-100 pdf-download-card pdf-compact-card" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Syllabus SY B. Tech 2026-27</a>
+              <a class="pdf-card h-100 pdf-download-card pdf-compact-card" href="assets/pdf/UG-E%26TC-SY-2026-27.pdf" rel="noopener" target="_blank"><div class="pdf-card-left"><div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><span class="pdf-title">Syllabus SY B. Tech 2026-27</span></div></div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true" class="fa-solid fa-arrow-down"></i></span></a>
             </div>
 <div class="col">
-              <a href="assets/pdf/UG-E%26TC-TY-2026-27.pdf" class="pdf-card h-100 pdf-download-card pdf-compact-card" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Syllabus TY B. Tech 2026-27</a>
+              <a class="pdf-card h-100 pdf-download-card pdf-compact-card" href="assets/pdf/UG-E%26TC-TY-2026-27.pdf" rel="noopener" target="_blank"><div class="pdf-card-left"><div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><span class="pdf-title">Syllabus TY B. Tech 2026-27</span></div></div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true" class="fa-solid fa-arrow-down"></i></span></a>
             </div>
 <div class="col">
-              <a href="assets/pdf/UG-E%26TC-Final-Year-2026-27.pdf" class="pdf-card h-100 pdf-download-card pdf-compact-card" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Syllabus Final Year B. Tech 2026-27</a>
+              <a class="pdf-card h-100 pdf-download-card pdf-compact-card" href="assets/pdf/UG-E%26TC-Final-Year-2026-27.pdf" rel="noopener" target="_blank"><div class="pdf-card-left"><div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><span class="pdf-title">Syllabus Final Year B. Tech 2026-27</span></div></div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true" class="fa-solid fa-arrow-down"></i></span></a>
             </div>
 </div>
 </section>
@@ -89,7 +89,7 @@ $sidebarSection  = 'academics';
 <div class="col-lg-6">
 <section class="content-card h-100">
 <div class="content-card-header"><h2 class="content-card-title"><i class="fa-solid fa-award"></i> Honors B.Tech E&amp;TC</h2></div>
-<div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1"><div class="col">
+<div class="row row-cols-1 g-3 mt-1"><div class="col">
               <a aria-label="Open PDF: Honors in Data Informatics (Effective from AY 2026-27)" class="pdf-card h-100 pdf-download-card pdf-compact-card" href="assets/pdf/2026_Honors_Data_Informatics_E_TC.pdf" rel="noopener noreferrer" target="_blank"><div class="pdf-card-left"><div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><span class="pdf-title">Honors in Data Informatics (Effective from AY 2026-27)</span></div></div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true" class="fa-solid fa-arrow-down"></i></span></a>
             </div><div class="col">
               <a aria-label="Open PDF: Honors in Semiconductor Technology (Effective from AY 2026-27)" class="pdf-card h-100 pdf-download-card pdf-compact-card" href="assets/pdf/2026_Honors_Semiconductor_Technology_E_TC.pdf" rel="noopener noreferrer" target="_blank"><div class="pdf-card-left"><div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><span class="pdf-title">Honors in Semiconductor Technology (Effective from AY 2026-27)</span></div></div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true" class="fa-solid fa-arrow-down"></i></span></a>
@@ -115,7 +115,7 @@ $sidebarSection  = 'academics';
 <div class="col-lg-6">
 <section class="content-card mb-4">
 <div class="content-card-header"><h2 class="content-card-title"><i class="fa-solid fa-layer-group"></i> Minors B.Tech E&amp;TC</h2></div>
-<div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1"><div class="col">
+<div class="row row-cols-1 g-3 mt-1"><div class="col">
               <a aria-label="Open PDF: Minors in Robotics (Effective from AY 2026-27)" class="pdf-card h-100 pdf-download-card pdf-compact-card" href="assets/pdf/2026_Minors_Robotics-Comp-IT-Civil.pdf" rel="noopener noreferrer" target="_blank"><div class="pdf-card-left"><div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><span class="pdf-title">Minors in Robotics (Effective from AY 2026-27)</span></div></div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true" class="fa-solid fa-arrow-down"></i></span></a>
             </div><div class="col">
               <a aria-label="Open PDF: Minors in Internet of Things (IoT) (Effective from AY 2026-27)" class="pdf-card h-100 pdf-download-card pdf-compact-card" href="assets/pdf/2026_Minors_Internet_of_Things_Mech-Civil%28Offered-by-E_TC-Engg%29.pdf" rel="noopener noreferrer" target="_blank"><div class="pdf-card-left"><div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><span class="pdf-title">Minors in Internet of Things (IoT) (Effective from AY 2026-27)</span></div></div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true" class="fa-solid fa-arrow-down"></i></span></a>
@@ -127,7 +127,7 @@ $sidebarSection  = 'academics';
 </section>
 <section class="content-card mb-4">
 <div class="content-card-header"><h2 class="content-card-title"><i class="fa-solid fa-graduation-cap"></i> M.Tech E&amp;TC Syllabus</h2></div>
-<div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1"><div class="col">
+<div class="row row-cols-1 g-3 mt-1"><div class="col">
               <a aria-label="Open PDF: M. Tech. (VLSI and Embedded System) (Regulations 2026)" class="pdf-card h-100 pdf-download-card pdf-compact-card" href="assets/pdf/MTech_VLSI_ES_2026.pdf" rel="noopener noreferrer" target="_blank"><div class="pdf-card-left"><div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><span class="pdf-title">M. Tech. (VLSI and Embedded System) (Regulations 2026)</span></div></div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true" class="fa-solid fa-arrow-down"></i></span></a>
             </div><div class="col">
               <a aria-label="Open PDF: PG E&amp;TC Syllabus (Regulations 2024)" class="pdf-card h-100 pdf-download-card pdf-compact-card" href="assets/pdf/PG-E%26TC-2024-25.pdf" rel="noopener noreferrer" target="_blank"><div class="pdf-card-left"><div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><span class="pdf-title">PG E&amp;TC Syllabus (Regulations 2024)</span></div></div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true" class="fa-solid fa-arrow-down"></i></span></a>
@@ -137,7 +137,7 @@ $sidebarSection  = 'academics';
 </section>
 <section class="content-card">
 <div class="content-card-header"><h2 class="content-card-title"><i class="fa-solid fa-door-open"></i> NEP 2020 Policy</h2></div>
-<div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1"><div class="col">
+<div class="row row-cols-1 g-3 mt-1"><div class="col">
               <a aria-label="Open PDF: UG Exit Policy (NEP 2020)" class="pdf-card h-100 pdf-download-card pdf-compact-card" href="assets/pdf/UG-Exit-Policy-NEP-2020.pdf" rel="noopener noreferrer" target="_blank"><div class="pdf-card-left"><div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><span class="pdf-title">UG Exit Policy (NEP 2020)</span></div></div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true" class="fa-solid fa-arrow-down"></i></span></a>
             </div></div>
 </section>

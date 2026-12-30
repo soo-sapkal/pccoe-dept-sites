@@ -31,12 +31,6 @@ $sidebarSection = 'student';
           <div class="content-card-header">
             <h2 class="content-card-title"></i> E&amp;TC - Student Achievements</h2>
           </div>
-          <div class="faculty-search-bar">
-            <div class="faculty-search-box"><i aria-hidden="true" class="fa-solid fa-magnifying-glass"></i><input
-                class="faculty-search-input" data-filter-input="#achTable tbody tr"
-                placeholder="Search competitions, teams, awards..." type="text" /><button aria-label="Clear search"
-                class="faculty-search-clear" type="button"><i class="fa-solid fa-xmark"></i></button></div>
-          </div>
           <div class="bos-table-wrap table-responsive mb-4">
             <table class="bos-table" id="achTable">
 <thead>

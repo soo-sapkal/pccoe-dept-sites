@@ -36,42 +36,6 @@ $pageKeywords = 'PCCOE faculty, AI & ML faculty, machine learning researchers, d
 
       <article id="article-start" tabindex="-1" class="col-lg-9 col-md-8 page-article">
 
-        <!-- Impact Metrics Row -->
-        <div class="row row-cols-2 row-cols-md-4 g-3 mb-4">
-          <div class="col">
-            <div class="card shadow-sm border-0 h-100 p-3 text-center d-flex flex-column align-items-center justify-content-center"
-              style="background: linear-gradient(135deg, #f0f8ff 0%, #ffffff 100%); border-left: 4px solid var(--pccoe-navy) !important;">
-              <i class="fa-solid fa-chalkboard-user fs-3 text-primary mb-2"></i>
-              <h3 class="fw-bold mb-0 text-primary">20</h3>
-              <span class="text-muted small text-uppercase fw-semibold">Faculty Mentors</span>
-            </div>
-          </div>
-          <div class="col">
-            <div class="card shadow-sm border-0 h-100 p-3 text-center d-flex flex-column align-items-center justify-content-center"
-              style="background: linear-gradient(135deg, #fef3c7 0%, #ffffff 100%); border-left: 4px solid var(--pccoe-gold-primary) !important;">
-              <i class="fa-solid fa-graduation-cap fs-3 mb-2 text-gold-dark"></i>
-              <h3 class="fw-bold mb-0 text-gold-dark">7</h3>
-              <span class="text-muted small text-uppercase fw-semibold">Ph.D. Doctorates</span>
-            </div>
-          </div>
-          <div class="col">
-            <div class="card shadow-sm border-0 h-100 p-3 text-center d-flex flex-column align-items-center justify-content-center"
-              style="background: linear-gradient(135deg, #e0f2fe 0%, #ffffff 100%); border-left: 4px solid var(--pccoe-navy-royal) !important;">
-              <i class="fa-solid fa-book-journal-whills fs-3 text-info mb-2"></i>
-              <h3 class="fw-bold mb-0" style="color: var(--pccoe-navy-royal);">245+</h3>
-              <span class="text-muted small text-uppercase fw-semibold">Scopus Papers</span>
-            </div>
-          </div>
-          <div class="col">
-            <div class="card shadow-sm border-0 h-100 p-3 text-center d-flex flex-column align-items-center justify-content-center"
-              style="background: linear-gradient(135deg, #f1f5f9 0%, #ffffff 100%); border-left: 4px solid #64748b !important;">
-              <i class="fa-solid fa-quote-right fs-3 text-secondary mb-2"></i>
-              <h3 class="fw-bold mb-0 text-secondary">425+</h3>
-              <span class="text-muted small text-uppercase fw-semibold">Scholar Papers</span>
-            </div>
-          </div>
-        </div>
-
         <!-- Faculty Profile Main Card -->
         <div class="card shadow-sm border-0 mb-4 overflow-hidden">
           <h6 class="card-header bg-info text-white text-uppercase py-3 px-4 m-0 d-flex align-items-center justify-content-between">
@@ -180,7 +144,7 @@ $pageKeywords = 'PCCOE faculty, AI & ML faculty, machine learning researchers, d
             <div class="faculty-card-qual">${f.qualification}</div>
             <div class="faculty-card-exp"><i class="fa-solid fa-briefcase"></i> ${f.experience}</div>
             <div class="faculty-card-domains">
-              ${f.aoi ? f.aoi.split(',').slice(0, 3).map(tag => `<span class="faculty-domain-tag">${tag.trim()}</span>`).join('') : ''}
+              ${f.aoi ? f.aoi.split(',').map(tag => `<span class="faculty-domain-tag">${tag.trim()}</span>`).join('') : ''}
             </div>
             <div class="faculty-card-actions">
               ${emailAction}

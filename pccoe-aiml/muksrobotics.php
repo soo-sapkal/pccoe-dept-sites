@@ -99,26 +99,29 @@ $pageKeywords = 'Muks Robotics AI, AI Robotics Lab PCCOE, robotics internships, 
             </ul>
           </div>
 
-          <div class="row g-3 mb-4">
-            <div class="col-md-4">
-              <figure class="aiml-gallery-card h-100">
+          <div class="row g-4 mb-4">
+            <div class="col-12">
+              <figure class="aiml-gallery-card mw-680 mx-auto">
                 <img src="assets/images/Industry%20Interaction/muksrobotics/3.webp" alt="Inauguration Function 27th August 2024"
+                  class="mh-420 object-fit-contain"
                   data-lightbox-src="assets/images/Industry%20Interaction/muksrobotics/3.webp"
                   data-lightbox-caption="Inauguration Function with Muks Robotics (27th August 2024)">
                 <figcaption>Inauguration Function (27th Aug 2024)</figcaption>
               </figure>
             </div>
-            <div class="col-md-4">
-              <figure class="aiml-gallery-card h-100">
+            <div class="col-12">
+              <figure class="aiml-gallery-card mw-680 mx-auto">
                 <img src="assets/images/Industry%20Interaction/muksrobotics/4.webp" alt="Hardware awarded by Muks Robotics"
+                  class="mh-420 object-fit-contain"
                   data-lightbox-src="assets/images/Industry%20Interaction/muksrobotics/4.webp"
                   data-lightbox-caption="Hardware awarded by Muks Robotics (Rs 51,224/-)">
                 <figcaption>Hardware Awarded by Muks (Rs 51,224/-)</figcaption>
               </figure>
             </div>
-            <div class="col-md-4">
-              <figure class="aiml-gallery-card h-100">
+            <div class="col-12">
+              <figure class="aiml-gallery-card mw-680 mx-auto">
                 <img src="assets/images/Industry%20Interaction/muksrobotics/5.webp" alt="Our interns with Muks Team"
+                  class="mh-420 object-fit-contain"
                   data-lightbox-src="assets/images/Industry%20Interaction/muksrobotics/5.webp"
                   data-lightbox-caption="Our Interns with Muks Robotics Team">
                 <figcaption>Our Interns with Muks Team</figcaption>

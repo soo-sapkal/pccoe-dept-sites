@@ -116,31 +116,61 @@ $sideEscape = static function ($value) {
   <h6 class="card-header bg-info text-white text-uppercase py-3 px-3 m-0 d-flex align-items-center gap-2">
     <i class="fa-solid fa-link text-warning" aria-hidden="true"></i> <b>Important Links</b>
   </h6>
-  <div class="important-links-feed">
-    <a href="https://www.aicte.gov.in/schemes" target="_blank" rel="noopener noreferrer" class="important-link-item">
-      <span>AICTE Funding Scheme</span>
-      <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-    </a>
-    <a href="http://www.unipune.ac.in/" target="_blank" rel="noopener noreferrer" class="important-link-item">
-      <span>Savitribai Phule Pune University</span>
-      <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-    </a>
-    <a href="http://www.pccoepune.com/" target="_blank" rel="noopener noreferrer" class="important-link-item">
-      <span>Pimpri Chinchwad College Of Engineering</span>
-      <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-    </a>
-    <a href="https://www.aicte-india.org/" target="_blank" rel="noopener noreferrer" class="important-link-item">
-      <span>All India Council for Technical Education</span>
-      <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-    </a>
-    <a href="https://pcu.edu.in/" target="_blank" rel="noopener noreferrer" class="important-link-item">
-      <span>Pimpri Chinchwad University</span>
-      <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-    </a>
-    <a href="https://dst.gov.in/" target="_blank" rel="noopener noreferrer" class="important-link-item">
-      <span>Department of Science and Technology</span>
-      <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-    </a>
+  <div class="vertical-marquee-viewport important-links-scroll-box p-2" aria-label="Important Links Feed">
+    <div class="vertical-marquee-track">
+      <div class="important-links-feed vertical-marquee-group p-0">
+        <a href="https://www.aicte.gov.in/schemes" target="_blank" rel="noopener noreferrer" class="important-link-item">
+          <span>AICTE Funding Scheme</span>
+          <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+        </a>
+        <a href="http://www.unipune.ac.in/" target="_blank" rel="noopener noreferrer" class="important-link-item">
+          <span>Savitribai Phule Pune University</span>
+          <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+        </a>
+        <a href="http://www.pccoepune.com/" target="_blank" rel="noopener noreferrer" class="important-link-item">
+          <span>Pimpri Chinchwad College Of Engineering</span>
+          <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+        </a>
+        <a href="https://www.aicte-india.org/" target="_blank" rel="noopener noreferrer" class="important-link-item">
+          <span>All India Council for Technical Education</span>
+          <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+        </a>
+        <a href="https://pcu.edu.in/" target="_blank" rel="noopener noreferrer" class="important-link-item">
+          <span>Pimpri Chinchwad University</span>
+          <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+        </a>
+        <a href="https://dst.gov.in/" target="_blank" rel="noopener noreferrer" class="important-link-item">
+          <span>Department of Science and Technology</span>
+          <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+        </a>
+      </div>
+      <div class="important-links-feed vertical-marquee-group p-0" aria-hidden="true">
+        <a href="https://www.aicte.gov.in/schemes" target="_blank" rel="noopener noreferrer" tabindex="-1" class="important-link-item">
+          <span>AICTE Funding Scheme</span>
+          <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+        </a>
+        <a href="http://www.unipune.ac.in/" target="_blank" rel="noopener noreferrer" tabindex="-1" class="important-link-item">
+          <span>Savitribai Phule Pune University</span>
+          <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+        </a>
+        <a href="http://www.pccoepune.com/" target="_blank" rel="noopener noreferrer" tabindex="-1" class="important-link-item">
+          <span>Pimpri Chinchwad College Of Engineering</span>
+          <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+        </a>
+        <a href="https://www.aicte-india.org/" target="_blank" rel="noopener noreferrer" tabindex="-1" class="important-link-item">
+          <span>All India Council for Technical Education</span>
+          <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+        </a>
+        <a href="https://pcu.edu.in/" target="_blank" rel="noopener noreferrer" tabindex="-1" class="important-link-item">
+          <span>Pimpri Chinchwad University</span>
+          <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+        </a>
+        <a href="https://dst.gov.in/" target="_blank" rel="noopener noreferrer" tabindex="-1" class="important-link-item">
+          <span>Department of Science and Technology</span>
+          <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
   </div>
 </div>
 
@@ -149,9 +179,9 @@ $sideEscape = static function ($value) {
   <h6 class="card-header bg-info text-white text-uppercase py-3 px-3 m-0 d-flex align-items-center gap-2">
     <i class="fa-solid fa-video text-warning" aria-hidden="true"></i> <b>Video Section</b>
   </h6>
-  <div class="card-body p-3">
+  <div class="card-body p-2">
     <div class="aiml-video-item card border shadow-xs">
-      <div class="ratio ratio-drive-sidebar aiml-video-frame">
+      <div class="ratio ratio-16x9 aiml-video-frame">
         <iframe src="https://drive.google.com/file/d/1_IItQfIKuRyARV58DSNJiU2TV9LfFAt2/preview"
           title="ARTIMAS 2024" loading="lazy" allow="autoplay; encrypted-media; fullscreen"
           referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -165,7 +195,7 @@ $sideEscape = static function ($value) {
     </div>
 
     <div class="aiml-video-item card border shadow-xs">
-      <div class="ratio ratio-drive-sidebar aiml-video-frame">
+      <div class="ratio ratio-16x9 aiml-video-frame">
         <iframe src="https://drive.google.com/file/d/17Te-rBdNtFqrdw_ik_OVaphNV9ySGe3A/preview"
           title="ARTIMAS 2023" loading="lazy" allow="autoplay; encrypted-media; fullscreen"
           referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

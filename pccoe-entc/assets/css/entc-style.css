@@ -50,18 +50,48 @@
 .highlights-feed-wrap {
   flex: 1 1 auto;
   position: relative;
-  min-height: 190px;
+  height: 280px;
+  min-height: 220px;
+  overflow: hidden;
 }
 
 .highlights-feed {
-  position: absolute;
-  inset: 0;
+  display: flex;
+  flex-direction: column;
+  animation: entcHighlightsMarquee 22s linear infinite;
+}
+
+.highlights-feed-group {
   display: flex;
   flex-direction: column;
   gap: 10px;
-  overflow-y: auto;
-  padding-right: 4px;
-  scrollbar-width: thin;
+  padding-bottom: 10px;
+}
+
+.highlights-feed-wrap:hover .highlights-feed,
+.highlights-feed-wrap:focus-within .highlights-feed {
+  animation-play-state: paused;
+}
+
+@keyframes entcHighlightsMarquee {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .highlights-feed-wrap {
+    overflow-y: auto;
+  }
+  .highlights-feed {
+    animation: none;
+  }
+  .highlights-feed-group[aria-hidden="true"] {
+    display: none;
+  }
 }
 
 .highlight-item {
@@ -219,8 +249,24 @@
 
 /* --- Responsive (@media (max-width: 991.98px)) : [entc-new/01-highlights-action-cards.html] Highlights Feed & Action Callouts --- */
 @media (max-width: 991.98px) {
-  .highlights-feed-wrap { min-height: 0; }
-  .highlights-feed { position: static; max-height: 360px; }
+  .highlights-feed-wrap { min-height: 220px; height: 260px; }
+}
+
+/* --- Workshops Tables Column Proportions --- */
+.workshops-table th:nth-child(1),
+.workshops-table td:nth-child(1) {
+  width: 52px;
+  text-align: center;
+}
+
+.workshops-table th:nth-child(2),
+.workshops-table td:nth-child(2) {
+  width: 92px;
+  white-space: nowrap;
+}
+
+.workshops-table th:nth-child(3) {
+  max-width: 210px;
 }
 
 /* --- Responsive (@media (max-width: 1199.98px)) : [entc-new/01-highlights-action-cards.html] Highlights Feed & Action Callouts --- */

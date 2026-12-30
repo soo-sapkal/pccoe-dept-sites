@@ -26,7 +26,7 @@ $sidebarSection  = 'people';
 <div class="content-card-header">
 <h2 class="content-card-title"><i class="fa-solid fa-users-cog"></i> Admin &amp; Lab Support Team</h2>
 </div>
-<div class="faculty-toolbar-card"><div class="faculty-search-row"><div class="faculty-search-box"><i aria-hidden="true" class="fa-solid fa-magnifying-glass"></i><input class="faculty-search-input" data-filter-input=".staff-filter-item" placeholder="Search admin staff by name, role, qualification..." type="text"/><button aria-label="Clear search" class="faculty-search-clear" type="button"><i class="fa-solid fa-xmark"></i></button></div></div><div class="faculty-results-bar"><div class="faculty-count-text">Showing <strong data-visible-count="">14</strong> of <strong>14</strong> staff members</div><button class="reset-filters-btn" type="button"><i class="fa-solid fa-rotate-left"></i> Reset Filters</button></div></div>
+<div class="faculty-toolbar-card"><div class="faculty-search-row"><div class="faculty-search-box"><i aria-hidden="true" class="fa-solid fa-magnifying-glass"></i><input class="faculty-search-input" data-filter-input=".staff-filter-item" placeholder="Search admin staff by name, role, qualification..." type="text"/><button aria-label="Clear search" class="faculty-search-clear" type="button"><i class="fa-solid fa-xmark"></i></button></div></div><div class="faculty-results-bar justify-content-end"><button class="reset-filters-btn" type="button"><i class="fa-solid fa-rotate-left"></i> Reset Filters</button></div></div>
 <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4">
 <div class="col staff-filter-item">
 <article class="faculty-card h-100">

@@ -25,10 +25,6 @@ $sidebarSection  = 'student';
 <section class="content-card">
 <div class="content-card-header">
 <h2 class="content-card-title"><i class="fa-solid fa-chart-line"></i> Student Satisfaction Index Reports (2020 - 2026)</h2>
-<div class="accordion-toolbar mb-0">
-<button class="accordion-tool-btn" id="expandAllBtn" type="button"><i class="fa-solid fa-angles-down"></i> Expand All</button>
-<button class="accordion-tool-btn" id="collapseAllBtn" type="button"><i class="fa-solid fa-angles-up"></i> Collapse All</button>
-</div>
 </div>
 <div class="accordion" id="ssiAccordion">
 <div class="accordion-item">

@@ -2,877 +2,1161 @@
 <html lang="en">
 
 <head>
-    <meta charset="utf-8">
-    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="view-transition" content="same-origin">
 
-    <title>MCA Academics – Curriculum & Syllabus | PCCOE Pune</title>
+    <title>MCA Academics – Curriculum &amp; Syllabus | PCCOE Pune</title>
     <meta name="description"
-        content="Explore the MCA curriculum at PCCOE Pune — semester-wise syllabus, subjects, academic structure & learning outcomes for the programme.">
+        content="Explore academics at PCCOE MCA Pune — Academic Coordinator Prof. Suchita N. Borkar, outcome-based curriculum, calendars, results, and student training activities.">
     <meta name="keywords"
-        content="MCA curriculum PCCOE, MCA syllabus Pune, MCA semester structure, Master of Computer Applications subjects, MCA academic programme, PCCOE MCA course structure">
+        content="MCA Academics PCCOE, MCA Curriculum Pune, Suchita Borkar Academic Coordinator, PCCOE MCA Results">
+    <meta name="author" content="Pimpri Chinchwad College of Engineering - Department of MCA">
+    <meta name="theme-color" content="#035a91">
 
-    <meta charset="utf-8">
-    <meta content="width=device-width, initial-scale=1.0" name="viewport">
-
-
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mca.pccoepune.com/academics.php">
+    <meta property="og:title" content="MCA Academics – Curriculum &amp; Syllabus | PCCOE Pune">
+    <meta property="og:description"
+        content="Explore academics at PCCOE MCA Pune — Academic Coordinator Prof. Suchita N. Borkar, outcome-based curriculum, calendars, results, and student training activities.">
+    <meta property="og:image" content="https://mca.pccoepune.com/assets/images/pccoe-logo.png">
 
     <!-- Favicons -->
-    <link href="assets/img/favicon.png" rel="icon">
+    <link href="assets/images/favicon.webp" rel="icon">
 
-    <!-- Google Fonts -->
+    <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Roboto:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i"
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
         rel="stylesheet">
 
-
-    <!-- Font awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
-        integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ=="
+    <!-- Font Awesome 6 Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
 
-    <!-- Vendor CSS Files -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-F3w7mX95PdgyTmZZMECAngseQB83DfGTowi0iMjiWaeVhAn4FJkqJByhZMI3AhiU" crossorigin="anonymous">
+    <!-- Bootstrap 5.3.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
-    </script>
-    <!-- <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet"> -->
-    <link href="assets/vendor/icofont/icofont.min.css" rel="stylesheet">
-    <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
-    <link href="assets/vendor/owl.carousel/assets/owl.carousel.min.css" rel="stylesheet">
-    <link href="assets/vendor/venobox/venobox.css" rel="stylesheet">
-    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-
-    <!--Owl Carousel-->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
-        integrity="sha512-tS3S5qG0BlhnQROyJXvNjeEM4UpMXHrQfTGmbQ1gKmelCxlSEBUaxhRBj/EFTzpbP4RVSrpEikbmdJobCvhE3g=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"
-        integrity="sha512-sMXtMNL1zRzolHYKEujM2AqCLUR9F2C4/05cdbxjjLSRvMQIciEPCQZo++nk7go3BtSuK9kfa/s+a4f4i5pLkw=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
-
-    <!-- Template Main CSS File -->
-    <link href="assets/css/style.css" rel="stylesheet">
-    <link href="assets/css/ticker.css" rel="stylesheet">
-
-
-    <!-- Academics -->
-
-    <link rel="stylesheet" href="ism/css/my-slider.css" />
-    <script src="ism/js/ism-2.2.min.js"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/5.0.0/normalize.min.css">
-    <!-- <link rel="stylesheet" href="assets/css/table2style.css"> -->
-    <link rel="stylesheet" href="pccoehf/imp-pccoe-style.css">
-
-
-
-
-
-    <!-- Activities: as it is -->
-
-
-    <!-- contact us: as it is -->
-
-
-
-    <!-- portfolio-details: as it is  -->
-
-    <!-- rd:  -->
-
-    <!-- Start WOWSlider.com HEAD section -->
-    <link rel="stylesheet" type="text/css" href="engine1/style.css" />
-    <script type="text/javascript" src="engine1/jquery.js"></script>
-    <!-- End WOWSlider.com HEAD section -->
-
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/css/bootstrap.min.css"
-        integrity="sha384-r4NyP46KrjDleawBgD5tp8Y7UzmLA05oM1iAEQ17CSuDqnUK2+k9luXQOfXJCJ4I" crossorigin="anonymous" />
-
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- Site Shell, Reusable Elements & MCA Stylesheets -->
+    <link rel="stylesheet" href="assets/css/main.css?v=20261230a">
+    <link rel="stylesheet" href="assets/css/elements.css?v=20261230a">
+    <link rel="stylesheet" href="assets/css/mca-style.css?v=20261230a">
 
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-NCCK4V72EF"></script>
-    <script> window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments); } gtag('js', new Date()); gtag('config', 'G-NCCK4V72EF'); </script>
-    <style>
-        .text-justify {
-            text-align: justify;
-        }
-    </style>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-NCCK4V72EF');
+    </script>
+    <link rel="canonical" href="https://mca.pccoepune.com/academics.php">
+    <noscript>
+        <style>
+            .top-strip {
+                display: block;
+            }
 
+            @media (max-width: 768px) {
+                .top-strip :is(.top-strip-inner, .top-contact-info, .top-links) {
+                    flex-direction: column;
+                    align-items: flex-start;
+                    max-width: 100%;
+                }
 
+                .top-strip a {
+                    white-space: normal;
+                    overflow-wrap: anywhere;
+                }
+
+                .strip-divider {
+                    display: none;
+                }
+            }
+
+            .sidebar-wrapper :is(.sitemap-sublist, .sidebar-acc-menu) {
+                display: block;
+            }
+
+            .site-navigation .nav-links-wrapper {
+                position: static;
+                visibility: visible;
+                height: auto;
+                width: 100%;
+            }
+
+            .site-navigation .nav-container {
+                display: block;
+                height: auto;
+            }
+
+            .site-navigation .nav-list {
+                flex-direction: column;
+                align-items: stretch;
+                height: auto;
+            }
+
+            .site-navigation .nav-item {
+                display: block;
+                height: auto;
+            }
+
+            .site-navigation .nav-item .nav-dropdown {
+                display: block;
+                position: static;
+                visibility: visible;
+                opacity: 1;
+                pointer-events: auto;
+                transform: none;
+            }
+
+            .site-navigation {
+                position: static;
+                height: auto;
+            }
+
+            .mobile-menu-toggle,
+            .mobile-drawer-header {
+                display: none !important;
+            }
+
+            .spotlight-marquee {
+                animation: none;
+            }
+
+            .spotlight-ticker-viewport {
+                overflow-x: auto;
+            }
+        </style>
+    </noscript>
 </head>
 
-<body class="bg-white">
+<body>
 
+    <!-- ==========================================================================
+     1. TOP UTILITY STRIP (Direct Contact, Quick Links & Accessibility)
+     ========================================================================== -->
+    <a class="visually-hidden-focusable skip-to-content" href="#article-start">Skip to main content</a>
+    <header class="top-strip" role="region" aria-label="Top Contact and Admission Strip">
+        <div class="container">
+            <div class="top-strip-inner">
 
-    <!-- HEADER -->
-    <div class="wmh-top-strip">
-        <div class="wmh-mlr-90">
-            <div class="wmh-full">
-                <div class="wmh-wdt-50">
-                    <div class="wmh-plr-15">
-                        <img src="http://www.pccoepune.com/telephone_icon.png" class="eticon" width="15px"
-                            height="15px"> <a href="tel:+91-9960984347">+91 - 9960984347 </a> | <img
-                            src="http://www.pccoepune.com/email_icon.png" class="eticon" width="16px" height="16px"> <a
-                            href="mailto:pccoeadmin@gmail.com">pccoeadmin@gmail.com</a>
+                <!-- Contact Highlights & Social Links -->
+                <div class="top-contact-info">
+                    <div class="top-contact-item">
+                        <i class="fa-solid fa-phone-volume" aria-hidden="true"></i>
+                        <a href="tel:+919960984347" title="Call PCCOE Office">+91 - 9960984347</a>
+                    </div>
+                    <span class="strip-divider">|</span>
+                    <div class="top-contact-item">
+                        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                        <a href="mailto:pccoeadmin@gmail.com"
+                            title="Email PCCOE Administration">pccoeadmin@gmail.com</a>
                     </div>
                 </div>
-                <div class="wmh-wdt-50">
-                    <div class="wmh-plr-15">
-                        <div class="tright">
-                            <a class="button enq-btn blink border-0" style="font-size:14px;"
-                                href="https://forms.zohopublic.in/dmteampcco1/form/PCETForm/formperma/tYvqjs2MVyQV3phz1vyaomCABN2zsmOV12BKDcKD3ck"
-                                target="_blank">Admission Enquiry</a> | <span><a
-                                    href="http://www.pccoepune.com/nirf.php">NIRF</a></span> | <span><a
-                                    href="http://sig.pccoepune.com/" target="_blank">SIG</a></span> | <span><a
-                                    href="http://www.pccoepune.com/AlmaConnect.php" target="_blank">Alumni</a></span> |
-                            <span><a href="http://www.pccoepune.com/scholarship-details.php">Scholarships</a></span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="wmh-cleardiv"></div>
-        </div>
-    </div>
 
-    <div class="wmh-mlr-90">
-        <div class="wmh-full-wdt">
-
-            <div class="wmh-wdt-12">
-                <div class="wmh-plr-15 wmh-logo">
-                    <a href="http://www.pccoepune.com/"><img alt="PCCOE LOGO" class="wmh-img-rsp"
-                            src="assets/img/pccoe-logo-new.png"></a>
-                </div>
-            </div>
-
-            <div class="wmh-wdt-76">
-                <div class="wmh-plr-15">
-                    <div class="wmh_header1" align="center">PIMPRI CHINCHWAD EDUCATION TRUST's</div>
-                    <div class="wmh_header2" align="center">PIMPRI CHINCHWAD COLLEGE OF ENGINEERING</div>
-                    <div class="wmh_para">
-                        <i><span><strong>NBA</strong> Accredited</span> | <span><strong>NAAC</strong> Accredited with
-                                <strong>'A'</strong> Grade</span> | <span>An <strong>Autonomous</strong>
-                                Institute</span> | <span><strong>AICTE</strong> Approved</span>
-                            <!--| <span><strong>ISO 9001: 2015</strong> Certified</span> -->| <span>Permanently
-                                Affiliated to <strong>SPPU</strong>, Pune</span></i>
-                    </div>
-
-                    <div class="mt-3">
-                        <h2 class="text-center text-primary fw-bold"> <span>
-                                Master of Computer Application
-                            </span> </h2>
-                    </div>
-                </div>
-            </div>
-
-            <div class="wmh-wdt-12">
-                <div class="wmh-plr-15 wmh-logo">
-                    <img src="assets/img/pcet-trust-logo-new.png" class="wmh-img-rsp" alt="PCET TRUST LOGO">
-                </div>
-            </div>
-
-        </div>
-        <div class="wmh-cleardiv"></div>
-    </div>
-
-    <div class="pccoe-sm-bar d-flex flex-column mt-5 rounded-start" style="z-index: 100000000;">
-        <a href="https://www.facebook.com/pages/PCCOE/725095680876531" target="_blank" class="facebook"><img
-                src="pccoehf/img/pccoe_facebook_social_icon.png" class="img-responsive iconspin" width="30"
-                height="30"></a>
-        <a href="https://www.linkedin.com/company/pccoe-pune?trk=biz-companies-cym" target="_blank"
-            class="linkedin"><img src="pccoehf/img/pccoe_linkedin_social_icon.png" class="img-responsive iconspin"
-                width="30" height="30"></a>
-        <a href="https://twitter.com/pccoe_pune" target="_blank" class="twitter"><img
-                src="pccoehf/img/pccoe_twitter_social_icon.png" class="img-responsive iconspin" width="30"
-                height="30"></a>
-        <a href="https://www.instagram.com/pccoepune/" target="_blank" class="instagram"><img
-                src="pccoehf/img/pccoe_instagram_social_icon.png" class="img-responsive iconspin" width="30"
-                height="30"></a>
-        <a href="https://www.youtube.com/channel/UCQiPDETOiteTLmAvvPk1WjA" target="_blank" class="youtube"><img
-                src="pccoehf/img/pccoe_youtube_social_icon.png" class="img-responsive iconspin" width="30"
-                height="30"></a>
-    </div>
-
-
-    <!-- ======= Header ======= -->
-    <header id="header" class="fixed-top">
-        <div class="inner-nav  container-fluid d-flex align-items-center  justify-content-center nav py-2">
-            <div class="dept-details d-flex align-items-center justify-content-center">
-                <div class="dept-logo">
-
-                    <!-- <a href="index.php" class="logo"><img src="assets/img/logo.png" alt=""></a> -->
-                </div>
-
-
-            </div>
-
-            <nav class="nav-menu d-none d-lg-block">
-                <ul>
-                    <li><a href="index.php">Home</a></li>
-                    <li class="drop-down"><a href="#">About Us</a>
-                        <ul>
-                            <!-- <li><a href="#">About PCET</a></li> -->
-                            <!-- <li><a href="#">About PCCOE</a></li> -->
-                            <li><a href="about-mca.php" class="text-black">About MCA</a></li>
-                            <li><a href="vision-mission-peo.php">Vision Mission PEO</a></li>
-                            <!-- <li><a href="#">Faculty and Staff</a></li> -->
-                            <!-- <li><a href="#">Director's Message</a></li> -->
-                            <!-- <li><a href="hod-desk.php">HOD Desk</a></li> -->
-                            <li><a href="governance.php">Governance</a></li>
-                            <li><a href="our-staff.php">Faculty</a></li>
-                        </ul>
-                    </li>
-
-
-
-
-                    <li class="drop-down"><a href="academics.php">Academics</a>
-                        <ul>
-                            <!-- <li class="drop-down">
-                <a tabindex="-1" href="#">Syllabus</a>
-                <ul class="drop-down">
-                  <li><a href="assets/pdf/MCA-Autonomy-Structure-and-Syllabus-student-Website-version-01022021.pdf" download=true>First
-                      Year Syllabus</a></li>
-                  <li><a href="assets/pdf/SYMCA-Autonomy Structure 14082021.pdf" download>Second Year
-                      Syllabus</a></li>
-                </ul>
-              </li> -->
-
-                            <li>
-                                <a href="./academics.php">Academics at MCA</a>
-                            </li>
-
-                            <li>
-                                <a href="./learning-resources.php">Learning Resources</a>
-                            </li>
-                        </ul>
-                    </li>
-
-
-                    <li><a href="rd.php">Research</a>
-
-                    </li>
-                    <li class="drop-down"><a href="student-development.php">Student Corner</a>
-                        <ul>
-                            <li><a href="notices.php">Notices</a></li>
-                            <li><a href="pma.php">PMA Student Chapter</a></li>
-                            <li><a href="syllabus.php">Syllabus</a></li>
-                            <li><a href="event_calendar.php">Event Calendar</a></li>
-                        </ul>
-
-
-
-                    </li>
-
-                    <!-- <li><a href="rd.php">R&D</a></li> -->
-                    <li class="drop-down"><a href="pccoe-mca-training-and-placement.php">Placements</a>
-                        <ul>
-                            <li>
-                                <!-- <a href="/">Internships</a> -->
-                            </li>
-                            <li>
-                                <a href="./alumni-meet.php">Alumni</a>
-                            </li>
-                        </ul>
-                    </li>
-                    <!-- <li><a href="activities.php">Activities</a></li> -->
-                    <!-- <li><a href="achievements.php">Achievements</a></li> -->
-                    <li><a href="admission.php">Admission</a></li>
-                    <li><a href="contactus.php">Contact Us</a></li>
-                </ul>
-            </nav><!-- .nav-menu -->
-
-        </div>
-
-
-
-        <section class="ticker-container shadow-sm">
-
-            <div class="d-flex justify-content-center align-items-center  ticker " style="max-height:35px">
-                <div class=" text-white p-0 ticker">
-                    <!-- <span class="d-flex align-items-center pl-2 pr-2 font-weight-bold">Spotlight</span> -->
-                    <i class="fas fa-4x fa-caret-right text-primary"></i>
-                </div>
-                <marquee onmouseover="this.stop();" onmouseout="this.start();" class="ticker-scroll" behavior="scroll"
-                    direction="left" onmouseover="this.stop();" onmouseout="this.start();" scrollamount="10">
-                    <span class="notification me-2  mt-0 mb-0 text-primary fw-bold">
-                        <span class="dot "></span>
-                        <a class="text-success" href="assets/pdf/List-of-MCA-Toppers-24-25.PDF" target="_blank">
-                            Congratulations to FYMCA and SYMCA MCA TOPPERS (2024-25)
-                        </a>
-                        <span class="dot "></span>
-                        <a class="text-success" href="assets/img/Topper_Card.jpg" target="_blank">
-                            Congratulations to PCCOE MCA TOPPERS
-                        </a>
-                        <!--span class="dot "></span>
-            <a class="text-success" href="assets/pdf/Commencement of Academic Session of MCA A.Y.2024-25.pdf" target="_blank">
-                Commencement of SYMCA from 1 August 2024
-            </a-->
-                    </span>
-                </marquee>
-            </div>
-        </section>
-    </header><!-- End Header -->
-
-    <section id="hero" class="d-flex align-items-center">
-        <!DOCTYPE html>
-        <html lang="en">
-
-        <head>
-            <meta charset="UTF-8">
-            <meta http-equiv="X-UA-Compatible" content="IE=edge">
-            <meta name="viewport" content="width=device-width, initial-scale=1.0">
-            <title>Document</title>
-            <style>
-                /* Student Achievements styles */
-                /* .carousel {
-      max-height: 600px;
-      max-width: 700px;
-
-    } */
-                section {
-                    padding: 0;
-                }
-
-                .cards-wrapper {
-                    display: flex;
-                    justify-content: center;
-                }
-
-                .cards-wrapper img {
-                    width: 400px;
-                    height: 350px;
-                }
-
-                .carousel-inner {
-                    padding: 1em;
-                }
-
-                .carousel-control-prev,
-                .carousel-control-next {
-                    background-color: #e1e1e1;
-                    width: 5vh;
-                    height: 5vh;
-                    border-radius: 50%;
-                    top: 50%;
-                    transform: translateY(-50%);
-                }
-
-                .ed-photos {
-                    max-width: 500px;
-                    max-height: 500px;
-                }
-
-
-
-                /* ED photos styles */
-
-                .ed-photos {
-                    max-width: 500px;
-                    max-height: 500px;
-                }
-
-                .text-justify {
-                    text-align: justify !important;
-                }
-
-
-                #hero {
-                    background-image: none;
-                }
-
-                #herocarousel {
-                    position: relative;
-                    top: 8%;
-                    width: 100%;
-                }
-            </style>
-        </head>
-
-        <body>
-
-            <div id="herocarousel">
-
-                <div id="carouselExampleControls20" class="carousel slide shadow" data-ride="carousel">
-                    <div class="carousel-inner">
-                        <div class="carousel-item active">
-                            <div class="cards-wrapper">
-                                <div class="card">
-                                    <img src="assets/img/tnpactivities/1.jpg" class="card-img-top" alt="...">
-
-                                </div>
-                                <div class="card d-none d-md-block">
-                                    <img src="assets/img/tnpactivities/2.jpg" class="card-img-top" alt="...">
-
-                                </div>
-                                <div class="card d-none d-md-block">
-                                    <img src="assets/img/tnpactivities/3.jpg" class="card-img-top" alt="...">
-
-                                </div>
-                                <div class="card d-none d-md-block">
-                                    <img src="assets/img/tnpactivities/4.jpg" class="card-img-top" alt="...">
-
-                                </div>
-
-
-                            </div>
-                        </div>
-                        <div class="carousel-item">
-                            <div class="cards-wrapper">
-                                <div class="card">
-                                    <img src="assets/img/tnpactivities/5.jpg" class="card-img-top" alt="...">
-
-                                </div>
-                                <div class="card d-none d-md-block">
-                                    <img src="assets/img/tnpactivities/6.jpg" class="card-img-top" alt="...">
-
-                                </div>
-                                <div class="card d-none d-md-block">
-                                    <img src="assets/img/tnpactivities/7.jpg" class="card-img-top" alt="...">
-
-                                </div>
-                                <div class="card d-none d-md-block">
-                                    <img src="assets/img/tnpactivities/8.jpg" class="card-img-top" alt="...">
-
-                                </div>
-                            </div>
-                        </div>
-
-
-                        <div class="carousel-item">
-                            <div class="cards-wrapper">
-                                <div class="card">
-                                    <img src="assets/img/tnpactivities/9.jpg" class="card-img-top" alt="...">
-
-                                </div>
-                                <div class="card d-none d-md-block">
-                                    <img src="assets/img/tnpactivities/10.jpg" class="card-img-top" alt="...">
-
-                                </div>
-                                <div class="card d-none d-md-block">
-                                    <img src="assets/img/tnpactivities/11.jpg" class="card-img-top" alt="...">
-
-                                </div>
-                                <div class="card d-none d-md-block">
-                                    <img src="assets/img/tnpactivities/12.jpg" class="card-img-top" alt="...">
-
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="carousel-item">
-                            <div class="cards-wrapper">
-                                <div class="card">
-                                    <img src="assets/img/tnpactivities/13.jpg" class="card-img-top" alt="...">
-
-                                </div>
-                                <div class="card d-none d-md-block">
-                                    <img src="assets/img/tnpactivities/14.jpg" class="card-img-top" alt="...">
-
-                                </div>
-                                <div class="card d-none d-md-block">
-                                    <img src="assets/img/tnpactivities/15.jpg" class="card-img-top" alt="...">
-
-                                </div>
-                                <div class="card d-none d-md-block">
-                                    <img src="assets/img/tnpactivities/16.jpg" class="card-img-top" alt="...">
-
-                                </div>
-                            </div>
-                        </div>
-
-
-
-                    </div>
-                    <a class="carousel-control-prev" href="#carouselExampleControls20" role="button" data-slide="prev">
-                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                        <span class="sr-only">Previous</span>
+                <!-- Fast Institutional Links & Accessibility -->
+                <div class="top-links">
+                    <a class="top-enquiry-link"
+                        href="https://forms.zohopublic.in/dmteampcco1/form/PCETForm/formperma/tYvqjs2MVyQV3phz1vyaomCABN2zsmOV12BKDcKD3ck"
+                        target="_blank" rel="noopener noreferrer">
+                        <i class="fa-solid fa-bolt" aria-hidden="true"></i> Admission Enquiry
                     </a>
-                    <a class="carousel-control-next" href="#carouselExampleControls20" role="button" data-slide="next">
-                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                        <span class="sr-only">Next</span>
+                    <span class="strip-divider">|</span>
+                    <a class="top-nav-link" href="http://www.pccoepune.com/nirf.php" target="_blank"
+                        rel="noopener noreferrer">NIRF</a>
+                    <span class="strip-divider">|</span>
+                    <a class="top-nav-link" href="http://sig.pccoepune.com/" target="_blank"
+                        rel="noopener noreferrer">SIG</a>
+                    <span class="strip-divider">|</span>
+                    <a class="top-nav-link" href="http://www.pccoepune.com/AlmaConnect.php" target="_blank"
+                        rel="noopener noreferrer">Alumni</a>
+                    <span class="strip-divider">|</span>
+                    <a class="top-nav-link" href="http://www.pccoepune.com/scholarship-details.php" target="_blank"
+                        rel="noopener noreferrer">Scholarships</a>
+
+                    <!-- Accessibility Switchers -->
+                    <div class="access-tools" title="Accessibility Adjustments">
+                        <button type="button" class="access-btn" id="fontDecrease" title="Decrease Font Size"
+                            aria-label="Decrease Font Size">A-</button>
+                        <button type="button" class="access-btn" id="fontReset" title="Normal Font Size"
+                            aria-label="Normal Font Size">A</button>
+                        <button type="button" class="access-btn" id="fontIncrease" title="Increase Font Size"
+                            aria-label="Increase Font Size">A+</button>
+                        <button type="button" class="access-btn" id="contrastToggle" title="Toggle High Contrast"
+                            aria-label="Toggle High Contrast"><i class="fa-solid fa-circle-half-stroke"></i></button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- ==========================================================================
+     2. INSTITUTIONAL BRAND HEADER (Official PCCOE & MCA Identity)
+     ========================================================================== -->
+    <section class="brand-header" role="banner">
+        <div class="container">
+            <div class="brand-header-grid">
+
+                <!-- PCCOE Main Crest -->
+                <div class="brand-logo-left">
+                    <a href="http://www.pccoepune.com/" target="_blank" rel="noopener noreferrer" class="logo-link"
+                        title="PCCOE Official Portal">
+                        <img src="assets/images/pccoe-logo.webp" alt="PCCOE LOGO" class="main-logo-img" width="300"
+                            height="300">
                     </a>
                 </div>
 
+                <!-- Center Identity Text & Accreditation -->
+                <div class="brand-text-center">
+                    <div class="trust-title">PIMPRI CHINCHWAD EDUCATION TRUST's</div>
+                    <div class="college-name">PIMPRI CHINCHWAD COLLEGE OF ENGINEERING</div>
+                    <h2 class="dept-title-text">
+                        <span>DEPARTMENT OF <span class="dept-highlight-name">MASTER OF COMPUTER
+                                APPLICATION</span></span>
+                    </h2>
 
+                    <!-- Accreditation Ribbon -->
+                    <div class="accreditation-ribbon">
+                        <span class="accreditation-item">
+                            <strong>NBA</strong> Accredited
+                        </span>
+                        <span class="accreditation-sep">&bull;</span>
+                        <span class="accreditation-item">
+                            <strong>NAAC</strong> Accredited with <strong>'A'</strong> Grade
+                        </span>
+                        <span class="accreditation-sep">&bull;</span>
+                        <span class="accreditation-item">
+                            An <strong>Autonomous</strong> Institute
+                        </span>
+                        <span class="accreditation-sep">&bull;</span>
+                        <span class="accreditation-item">
+                            <strong>AICTE</strong> Approved
+                        </span>
+                        <!-- Preserved Commented Accreditation: <span><strong>ISO 9001: 2015</strong> Certified</span> -->
+                        <span class="accreditation-sep">&bull;</span>
+                        <span class="accreditation-item">
+                            Permanently Affiliated to <strong>SPPU</strong>, Pune
+                        </span>
+                    </div>
+                </div>
 
+                <!-- PCET Trust Logo -->
+                <div class="brand-logo-right">
+                    <a href="http://pcet.org.in/" class="logo-link" title="PCET Trust Portal" target="_blank"
+                        rel="noopener noreferrer">
+                        <img src="assets/images/pcet-trust-logo.webp" alt="PCET TRUST LOGO" class="trust-logo-img"
+                            width="300" height="300">
+                    </a>
+                </div>
 
             </div>
-        </body>
-
-        </html>
+        </div>
     </section>
 
+    <!-- ==========================================================================
+     3. PRIMARY STICKY NAVIGATION BAR (Exact MCA Sitemap)
+     ========================================================================== -->
+    <nav class="site-navigation" role="navigation" aria-label="Main Navigation">
+        <div class="container nav-container">
 
+            <!-- Mobile Quick Menu Strip in Header (visible <= 1199.98px) -->
+            <div class="mobile-quick-menu" aria-label="Quick Mobile Navigation">
+                <a href="index.php" class="mobile-quick-link">Home</a>
+                <a href="about-mca.php" class="mobile-quick-link">About Us</a>
+                <a href="faculty.php" class="mobile-quick-link">Faculty</a>
+                <a href="academics.php" class="mobile-quick-link">Academics</a>
+                <a href="research.php" class="mobile-quick-link">Research</a>
+                <a href="student-development.php" class="mobile-quick-link">Students</a>
+                <a href="pccoe-mca-training-and-placement.php" class="mobile-quick-link">Placement</a>
+                <a href="governance.php" class="mobile-quick-link">Governance</a>
+            </div>
 
+            <!-- Navigation Links -->
+            <div class="nav-links-wrapper" id="mobileNavDrawer">
+                <div class="mobile-drawer-header">
+                    <span class="mobile-drawer-title">
+                        MCA Department
+                    </span>
+                    <button type="button" class="mobile-drawer-close" aria-label="Close Navigation Menu">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+                <ul class="nav-list">
 
+                    <!-- HOME -->
+                    <li class="nav-item">
+                        <a href="index.php" class="nav-link-btn">
+                            <i class="fa-solid fa-house-chimney" aria-hidden="true"></i> Home
+                        </a>
+                    </li>
 
-    <h1 class="fs-1 mt-5 text-primary text-center">Academics at PCCOE MCA</h1>
-
-    <div class="row mt-5">
-
-        <div class="col-lg-2 p-3">
-            <div class="quick-links border-top border-left border-right p-2">
-                <ul class="list-group">
-                    <li class="list-group-item list-group-item-action">
-                        <a href="academics.php">Academics Home</a>
-                    </li>
-                    <li class="list-group-item list-group-item-action">
-                        <a href="gynotsav-2025.php">Gynotsav - 2025</a>
-                    </li>
-                    <li class="list-group-item list-group-item-action">
-                        <a href="academics-administration.php">Academics Administration</a>
-                    </li>
-                    <li class="list-group-item list-group-item-action">
-                        <a href="assets/pdf/mooc-seminar-project-calender.pdf" target="blank">Project/MOOC/Seminar
-                            Calendar</a>
-                    </li>
-                    <li class="list-group-item list-group-item-action">
-                        <a href="academics-activities.php">Activities</a>
-                    </li>
-                    <li class="list-group-item list-group-item-action" data-toggle="collapse" href="#result"
-                        role="button">
-                        <a href="/">Results</a>
-                    </li>
-                    <div class="collapse" id="result">
-                        <ul class="list-group">
-                            <li class="list-group-item list-group-item-action">
-                                <a href="academics-res1.php"
-                                    class="btn btn-outline-primary d-block m-auto w-100">2023-25</a>
-                            </li>
-                            <li class="list-group-item list-group-item-action">
-                                <a href="academics-res2.php"
-                                    class="btn btn-outline-primary d-block m-auto w-100">2022-24</a>
-                            </li>
-                            <li class="list-group-item list-group-item-action">
-                                <a href="academics-res3.php"
-                                    class="btn btn-outline-primary d-block m-auto w-100">2021-23</a>
-                            </li>
+                    <!-- ABOUT US -->
+                    <li class="nav-item">
+                        <a href="about-mca.php" class="nav-link-btn">
+                            About Us <i class="fa-solid fa-chevron-down dropdown-chevron" aria-hidden="true"></i>
+                        </a>
+                        <ul class="nav-dropdown">
+                            <li><a class="dropdown-item-link" href="about-mca.php"><i
+                                        class="fa-solid fa-angle-right"></i> About MCA</a></li>
+                            <li><a class="dropdown-item-link" href="vision-mission-peo.php"><i
+                                        class="fa-solid fa-angle-right"></i> Vision Mission PEO</a></li>
+                            <li><a class="dropdown-item-link" href="governance.php"><i
+                                        class="fa-solid fa-angle-right"></i> Governance</a></li>
+                            <li><a class="dropdown-item-link" href="faculty.php"><i class="fa-solid fa-angle-right"></i>
+                                    Faculty</a></li>
+                            <li><a class="dropdown-item-link" href="newsandmedia.php"><i
+                                        class="fa-solid fa-angle-right"></i> News &amp; Media</a></li>
+                            <li><a class="dropdown-item-link" href="infrastructure.php"><i
+                                        class="fa-solid fa-angle-right"></i> Infrastructure</a></li>
                         </ul>
-                    </div>
-                    <li class="list-group-item list-group-item-action" data-toggle="collapse" href="#event"
-                        role="button">
-                        <a href="/">Event</a>
                     </li>
 
-                    <div class="collapse" id="event">
-                        <ul class="list-group">
-                            <li class="list-group-item list-group-item-action">
-                                <a href="fymca-calendar.php" class="btn btn-outline-primary d-block m-auto w-100">FYMCA
-                                    Calendar</a>
-                            </li>
-                            <li class="list-group-item list-group-item-action">
-                                <a href="symca-calendar.php" class="btn btn-outline-primary d-block m-auto w-100">SYMCA
-                                    Calendar</a>
-                            </li>
-
+                    <!-- ACADEMICS -->
+                    <li class="nav-item active">
+                        <a href="academics.php" class="nav-link-btn active">
+                            Academics <i class="fa-solid fa-chevron-down dropdown-chevron" aria-hidden="true"></i>
+                        </a>
+                        <ul class="nav-dropdown">
+                            <li><a class="dropdown-item-link active" href="academics.php"><i
+                                        class="fa-solid fa-angle-right"></i> Academics at MCA</a></li>
+                            <li><a class="dropdown-item-link" href="learning-resources.php"><i
+                                        class="fa-solid fa-angle-right"></i> Learning Resources</a></li>
                         </ul>
-                    </div>
-
-
-                    <li class="list-group-item list-group-item-action">
-                        <a href="academics-nep.php">NEP Projection</a>
                     </li>
-                    <li class="list-group-item list-group-item-action">
-                        <a href="assets/img/timetable/FYMCA-Time-Table.jpeg" target="blank">Time Table</a>
+
+                    <!-- RESEARCH -->
+                    <li class="nav-item">
+                        <a href="research.php" class="nav-link-btn">Research</a>
                     </li>
+
+                    <!-- STUDENT CORNER -->
+                    <li class="nav-item">
+                        <a href="student-development.php" class="nav-link-btn">
+                            Student Corner <i class="fa-solid fa-chevron-down dropdown-chevron" aria-hidden="true"></i>
+                        </a>
+                        <ul class="nav-dropdown">
+                            <li><a class="dropdown-item-link" href="student-development.php"><i
+                                        class="fa-solid fa-angle-right"></i> Student Development</a></li>
+                            <li><a class="dropdown-item-link" href="achievements.php"><i
+                                        class="fa-solid fa-angle-right"></i> Achievements</a></li>
+                            <li><a class="dropdown-item-link" href="student-corner.php"><i
+                                        class="fa-solid fa-angle-right"></i> Time Tables &amp; Guides</a></li>
+                            <li><a class="dropdown-item-link" href="insperia.php"><i
+                                        class="fa-solid fa-angle-right"></i> Insperia 2017</a></li>
+                            <li><a class="dropdown-item-link" href="notices.php"><i class="fa-solid fa-angle-right"></i>
+                                    Notices</a></li>
+                            <li><a class="dropdown-item-link" href="pma-student-chapter.php"><i
+                                        class="fa-solid fa-angle-right"></i> PMA Student Chapter</a></li>
+                            <li><a class="dropdown-item-link" href="syllabus.php"><i
+                                        class="fa-solid fa-angle-right"></i> Syllabus</a></li>
+                            <li><a class="dropdown-item-link" href="event-calendar.php"><i
+                                        class="fa-solid fa-angle-right"></i> Event Calendar</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- PLACEMENTS -->
+                    <li class="nav-item">
+                        <a href="pccoe-mca-training-and-placement.php" class="nav-link-btn">
+                            Placements <i class="fa-solid fa-chevron-down dropdown-chevron" aria-hidden="true"></i>
+                        </a>
+                        <ul class="nav-dropdown">
+                            <li><a class="dropdown-item-link" href="pccoe-mca-training-and-placement.php"><i
+                                        class="fa-solid fa-angle-right"></i> Training &amp; Placement</a></li>
+                            <li><a class="dropdown-item-link" href="alumni.php"><i class="fa-solid fa-angle-right"></i>
+                                    Alumni</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- ADMISSION -->
+                    <li class="nav-item">
+                        <a href="admission.php" class="nav-link-btn">Admission</a>
+                    </li>
+
+                    <!-- CONTACT US -->
+                    <li class="nav-item">
+                        <a href="contact-us.php" class="nav-link-btn">Contact Us</a>
+                    </li>
+
                 </ul>
             </div>
-        </div>
 
-
-        <div class="col-lg-10 pt-1 ps-4 border-left mb-4">
-            <div id="philosophy" class="w-100 mx-auto px-md-2 mb-md-4" data-aos="zoom-out" data-aos-delay="100">
-
-                <div class="card shadow px-3">
-                    <div class="card-body fs-6  px-md-3">
-
-                        <div class="row">
-                            <div class="col-md-4 d-flex justify-content-center">
-
-                                <div class="card" style="width: 18rem;">
-                                    <div class="card-body">
-                                        <h5 class="card-title text-center">Academic Coordinator</h5>
-                                    </div>
-                                    <img src="assets/img/academic-coordinator.jpg"
-                                        class="card-img-top rounded w-75 m-auto border border-secondary" alt="...">
-                                    <div class="card-body text-center">
-                                        <h5 class="card-title text-center">Prof. Suchita N. Borkar</h5>
-                                        <p>
-                                            suchita.borkar@pccoepune.org
-
-                                        </p>
-                                        <div class="card-links text-center">
-                                            <a href="https://sites.google.com/pccoepune.org/suchita-nilesh-borkar/home"
-                                                class="btn btn-outline-primary" target="_blank">Website </a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-7  d-flex justify-content-center align-items-center">
-                                <div class="shadow-sm rounded-1 p-3">
-                                    <p class="text-dark text-justify">
-                                        Education is the most powerful weapon which you can use to change the world. It
-                                        is the
-                                        passport
-                                        to
-                                        the future, for tomorrow belongs to those who prepare for it. Academics are
-                                        important
-                                        because it
-                                        is
-                                        strongly linked to the positive outcomes we value.
-
-
-
-                                    </p>
-                                    <p class="text-dark text-justify">
-                                        Department of MCA helps in preparing you to jump in the industry as system
-                                        designers,
-                                        system
-                                        analysts, designers, programmers, and entrepreneur etc. The course, thus,
-                                        <b>focus at
-                                            imparting
-                                            inclusive knowledge with equal importance given to both theory and
-                                            practical. </b>
-                                    </p>
-
-                                    <p class="text-dark text-justify">
-                                        The curriculum for MCA is comprehensive and designed in a manner that prepares
-                                        you well
-                                        for
-                                        the
-                                        industry. The syllabus is designed in a manner that gives an in-depth knowledge
-                                        of the
-                                        subjects.
-                                        The
-                                        course gives a chance to specialize in different areas. Department promotes
-                                        Project base
-                                        and
-                                        Activity base learning. The students are encouraged to work on challenging
-                                        projects and
-                                        given
-                                        exposure to industry. The industrial training included in the course makes the
-                                        students
-                                        ready on
-                                        the
-                                        practical grounds for the industry. The goal is to provide value added quality
-                                        education
-                                        through
-                                        outcome based education
-                                    </p>
-                                </div>
-                            </div>
-                            <!-- <div class="col-3">
-                                <div class="important-notices border mt-4 text-primary fw-bold h-75">
-                                    <h5 class="text-center text-primary  mt-2">Notice Board</h5>
-                                    <marquee class="h-75" onmouseover="this.stop();" onmouseout="this.start();" behavior="scroll" direction="up" scrollamount="5">
-                                        <ul>
-                                            <li>
-                                                <a class="text-success" href="assets/img/Topper_Card.png" target="_blank">
-                                                    Congratulations to PCCOE MCA SPPU TOPPERS 
-                                                </a>
-                                            </li>
-                                            
-                                        </ul>
-                                    </marquee>
-                                </div>
-                            </div> -->
-                        </div>
-                    </div>
-                </div>
+            <!-- Quick Nav Actions -->
+            <div class="nav-actions">
+                <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Open Navigation Menu"
+                    aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
             </div>
 
-
-
-
         </div>
-        <hr class="" style="border-top:1px solid gray;">
+    </nav>
 
+    <!-- Shared spotlight updates ticker -->
+    <div class="container spotlight-container">
+        <div class="spotlight-wrapper">
+            <div class="spotlight-badge">
+                <i class="fa-solid fa-bullhorn" aria-hidden="true"></i> Spotlight
+            </div>
+            <div class="spotlight-ticker-viewport">
+                <div class="spotlight-marquee">
 
-        <!-- FOOTER -->
+                    <div class="ticker-item">
+                        <span class="ticker-tag">Toppers 2024-25</span>
+                        <a href="assets/pdf/List-of-MCA-Toppers-24-25.PDF" target="_blank" rel="noopener noreferrer">
+                            <strong>Congratulations to FYMCA and SYMCA MCA TOPPERS (2024-25)</strong> &rarr;
+                        </a>
+                    </div>
 
-        <!-- ======= Footer ======= -->
-        <footer id="footer">
+                    <div class="ticker-item">
+                        <span class="ticker-tag">Achievers</span>
+                        <a href="assets/images/spotlight-mca-toppers.webp" target="_blank" rel="noopener noreferrer">
+                            <strong>Congratulations to PCCOE MCA TOPPERS</strong> &rarr;
+                        </a>
+                    </div>
 
-            <!--BY ME
-    <div class="footer-newsletter">
-      <div class="container">
-        <div class="row justify-content-center">
-          <div class="col-lg-6">
-            <h4>Join Our Newsletter</h4>
-            <p>Tamen quem nulla quae legam multos aute sint culpa legam noster magna</p>
-            <form action="" method="post">
-              <input type="email" name="email"><input type="submit" value="Subscribe">
-            </form>
-          </div>
+                    <!-- Preserved Commented Ticker Item:
+        <div class="ticker-item">
+          <span class="ticker-tag">Academic</span>
+          <a href="https://mca.pccoepune.com/assets/pdf/Commencement%20of%20Academic%20Session%20of%20MCA%20A.Y.2024-25.pdf" target="_blank" rel="noopener noreferrer">
+            Commencement of SYMCA from 1 August 2024
+          </a>
         </div>
-      </div>
-    </div> -->
+        -->
 
-            <div class="footer-top pt-4">
-                <div class="container-fluid">
-                    <div class="row d-flex align-items-start justify-content-around">
+                    <!-- Smooth Infinite Loop Duplicate -->
+                    <div class="ticker-item" aria-hidden="true">
+                        <span class="ticker-tag">Toppers 2024-25</span>
+                        <a href="assets/pdf/List-of-MCA-Toppers-24-25.PDF" target="_blank" rel="noopener noreferrer"
+                            tabindex="-1">
+                            <strong>Congratulations to FYMCA and SYMCA MCA TOPPERS (2024-25)</strong> &rarr;
+                        </a>
+                    </div>
 
-                        <!-- <div class="col-lg-3 col-md-6 footer-contact">
-            <h3>PCET's PCCOE</h3>
-            <p>
-              Sector No. 26 <br>
-              Nigdi, Pradhikaran<br>
-              Pune - 411 044.<br><br>
-              <strong>Phone:</strong> 020-27653168<br>
-              <strong>Email:</strong> mcadept@pccoepune.org<br>
-            </p>
-          </div> -->
+                    <div class="ticker-item" aria-hidden="true">
+                        <span class="ticker-tag">Achievers</span>
+                        <a href="assets/images/spotlight-mca-toppers.webp" target="_blank" rel="noopener noreferrer"
+                            tabindex="-1">
+                            <strong>Congratulations to PCCOE MCA TOPPERS</strong> &rarr;
+                        </a>
+                    </div>
 
-                        <div class="col-lg-4 col-md-4 footer-links">
-                            <h4 class="text-center">Useful Links</h4>
+                </div>
+            </div>
+        </div>
+    </div>
 
-                            <div class="links-container d-flex align-items-center justify-content-center">
+    <!-- ========================================================================
+       PAGE HEADER BANNER (Breadcrumb & Title)
+       ======================================================================== -->
+    <section class="page-header-banner" aria-label="Page Title &amp; Hierarchy">
+        <div class="container">
+            <nav class="breadcrumbs-nav" aria-label="Breadcrumb">
+                <a href="index.php"><i class="fa-solid fa-house-chimney"></i> Home</a>
+                <span class="breadcrumb-sep">/</span>
+                <span>Academics</span>
+                <span class="breadcrumb-sep">/</span>
+                <span class="breadcrumb-current">Academics at MCA</span>
+            </nav>
+            <h1 class="page-title">Academics at PCCOE MCA</h1>
+            <p class="page-subtitle">Comprehensive outcome-based education balancing computing theory, practical
+                training, industry projects, and holistic growth.</p>
+        </div>
+    </section>
 
-                                <ul>
-                                    <li><i class="bx bx-chevron-right"></i> <a href="index.php">Home</a></li>
-                                    <li><i class="bx bx-chevron-right"></i> <a href="about-mca.php">About us</a></li>
-                                    <li><i class="bx bx-chevron-right"></i> <a href="academics.php">Academics</a></li>
-                                    <li><i class="bx bx-chevron-right"></i> <a href="rd.php">Research & Development</a>
-                                    </li>
-                                    <li><i class="bx bx-chevron-right"></i> <a
-                                            href="pccoe-mca-training-and-placement.php">Training & Placement</a></li>
-
-                                </ul>
-
-                                <ul class="ml-2">
-                                    <li><i class="bx bx-chevron-right"></i> <a href="student-corner.php">Student
-                                            Corner</a></li>
-                                    <li><i class="bx bx-chevron-right"></i> <a href="student-development.php">Student
-                                            Development</a></li>
-                                    <li><i class="bx bx-chevron-right"></i> <a href="achievements.php">Achievements</a>
-                                    </li>
-                                    <li><i class="bx bx-chevron-right"></i> <a href="admission.php">Admission</a></li>
-                                    <li><i class="bx bx-chevron-right"></i> <a
-                                            href="infrastructure.php">Infrastructure</a></li>
-                                </ul>
-                            </div>
+    <main class="container py-4" id="main-content">
+        <div class="row g-4">
+            <aside class="col-lg-3 sidebar-wrapper" aria-label="MCA navigation">
+                <div class="sitemap-sidebar-card" id="department-links">
+                    <div class="sidebar-header"><i class="fa-solid fa-compass" aria-hidden="true"></i> Academics</div>
+                    <nav class="sitemap-accordion" aria-label="Academics">
+                        <div class="sitemap-group">
+                            <a class="sitemap-direct-link" href="academics.php" aria-current="page">
+                                <span class="sitemap-group-label">
+                                    <i class="fa-solid fa-house me-1" aria-hidden="true"></i>
+                                    Academics Home </span>
+                                <i class="fa-solid fa-chevron-right fa-xs" aria-hidden="true"></i>
+                            </a>
                         </div>
-                        <div class="col-lg-4 col-md-4 footer-links">
-                            <h4 class="text-center">Important Links</h4>
-
-                            <div class="links-container d-flex align-items-center justify-content-center">
-
-                                <ul>
-                                    <li><i class="bx bx-chevron-right"></i> <a href="http://www.pccoepune.com"
-                                            target="_blank">PCCOE</a></li>
-                                    <li><i class="bx bx-chevron-right"></i> <a href="http://pcet.org.in"
-                                            target="_blank">PCET</a></li>
-                                    <li><i class="bx bx-chevron-right"></i> <a href="http://www.unipune.ac.in"
-                                            target="_blank">SPPU</a></li>
-                                    <li><i class="bx bx-chevron-right"></i> <a href="https://www.aicte-india.org"
-                                            target="_blank">AICTE</a></li>
-                                    <li><i class="bx bx-chevron-right"></i> <a
-                                            href="http://www.dtemaharashtra.gov.in/index.html" target="_blank">DTE</a>
-                                    </li>
-
-                                </ul>
-                            </div>
+                        <div class="sitemap-group">
+                            <a class="sitemap-direct-link" href="gynotsav-2025.php">
+                                <span class="sitemap-group-label">
+                                    <i class="fa-solid fa-award me-1" aria-hidden="true"></i>
+                                    Gynotsav - 2025 </span>
+                                <i class="fa-solid fa-chevron-right fa-xs" aria-hidden="true"></i>
+                            </a>
                         </div>
-                        <div
-                            class="col-lg-4 col-md-4 footer-links row d-flex align-items-center justify-content-center">
-                            <div class="col-lg-6">
+                        <div class="sitemap-group">
+                            <a class="sitemap-direct-link" href="academics-administration.php">
+                                <span class="sitemap-group-label">
+                                    <i class="fa-solid fa-building-columns me-1" aria-hidden="true"></i>
+                                    Academics Administration </span>
+                                <i class="fa-solid fa-chevron-right fa-xs" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                        <div class="sitemap-group">
+                            <a class="sitemap-direct-link" href="assets/pdf/mooc-seminar-project-calender.pdf"
+                                target="_blank" rel="noopener noreferrer">
+                                <span class="sitemap-group-label">
+                                    <i class="fa-solid fa-file-lines me-1" aria-hidden="true"></i>
+                                    Project/MOOC/Seminar Calendar </span>
+                                <i class="fa-solid fa-chevron-right fa-xs" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                        <div class="sitemap-group">
+                            <a class="sitemap-direct-link" href="academics-activities.php">
+                                <span class="sitemap-group-label">
+                                    <i class="fa-solid fa-users me-1" aria-hidden="true"></i>
+                                    Activities </span>
+                                <i class="fa-solid fa-chevron-right fa-xs" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                        <div class="sitemap-group">
+                            <button type="button" class="sitemap-group-btn" aria-expanded="false"
+                                aria-controls="side-group-5">
+                                <span class="sitemap-group-label">
+                                    <i class="fa-solid fa-chart-column me-1" aria-hidden="true"></i>
+                                    Results </span>
+                                <i class="fa-solid fa-chevron-down sitemap-chevron" aria-hidden="true"></i>
+                            </button>
+                            <ul class="sitemap-sublist" id="side-group-5">
+                                <li class="sidebar-nav-item">
+                                    <a class="sitemap-sublink" href="academics-res1.php">
+                                        <i class="fa-solid fa-angle-right" aria-hidden="true"></i> 2023-25 </a>
+                                </li>
+                                <li class="sidebar-nav-item">
+                                    <a class="sitemap-sublink" href="academics-res2.php">
+                                        <i class="fa-solid fa-angle-right" aria-hidden="true"></i> 2022-24 </a>
+                                </li>
+                                <li class="sidebar-nav-item">
+                                    <a class="sitemap-sublink" href="academics-res3.php">
+                                        <i class="fa-solid fa-angle-right" aria-hidden="true"></i> 2021-23 </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="sitemap-group">
+                            <button type="button" class="sitemap-group-btn" aria-expanded="false"
+                                aria-controls="side-group-6">
+                                <span class="sitemap-group-label">
+                                    <i class="fa-solid fa-calendar me-1" aria-hidden="true"></i>
+                                    Event </span>
+                                <i class="fa-solid fa-chevron-down sitemap-chevron" aria-hidden="true"></i>
+                            </button>
+                            <ul class="sitemap-sublist" id="side-group-6">
+                                <li class="sidebar-nav-item">
+                                    <a class="sitemap-sublink" href="fymca-calendar.php">
+                                        <i class="fa-solid fa-angle-right" aria-hidden="true"></i> FYMCA Calendar </a>
+                                </li>
+                                <li class="sidebar-nav-item">
+                                    <a class="sitemap-sublink" href="symca-calendar.php">
+                                        <i class="fa-solid fa-angle-right" aria-hidden="true"></i> SYMCA Calendar </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="sitemap-group">
+                            <a class="sitemap-direct-link" href="academics-nep.php">
+                                <span class="sitemap-group-label">
+                                    <i class="fa-solid fa-book me-1" aria-hidden="true"></i>
+                                    NEP Projection </span>
+                                <i class="fa-solid fa-chevron-right fa-xs" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                        <div class="sitemap-group">
+                            <a class="sitemap-direct-link" href="assets/images/fymca-timetable-2025-26.webp"
+                                target="_blank" rel="noopener noreferrer">
+                                <span class="sitemap-group-label">
+                                    <i class="fa-solid fa-clock me-1" aria-hidden="true"></i>
+                                    Time Table </span>
+                                <i class="fa-solid fa-chevron-right fa-xs" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </nav>
+                </div>
+            </aside>
+            <article id="article-start" tabindex="-1" class="col-lg-9 col-md-8 page-article">
 
-                                <h4 class="text-center">Reach out to us:</h4>
-                                <p class="text-center">Follow us, share your thoughts and suggestions.</p>
-                                <div class="social-links mt-3 text-center">
-                                    <a href="#" class="facebook"><i class="bx bxl-facebook"></i></a>
-                                    <a href="#" class="instagram"><i class="bx bxl-instagram"></i></a>
-                                    <a href="#" class="linkedin"><i class="bx bxl-linkedin"></i></a>
+                <!-- Academic Coordinator & Philosophy -->
+                <section class="content-card" id="philosophy">
+                    <div class="content-card-header">
+                        <h2 class="content-card-title"><i class="fa-solid fa-graduation-cap"></i> Academics at PCCOE MCA
+                        </h2>
+                    </div>
+                    <div class="row g-4 align-items-center">
+                        <div class="col-md-4 text-center">
+                            <div class="p-3 rounded-3 border bg-light">
+                                <div class="small fw-bold text-uppercase mb-2 text-primary">Academic Coordinator</div>
+                                <img src="assets/images/academic-coordinator-suchita-borkar.webp"
+                                    alt="Prof. Suchita N. Borkar" class="img-fluid rounded-3 shadow-sm mx-auto mb-3"
+                                    style="max-height: 220px; object-fit: cover;">
+                                <h3 class="h5 fw-bold mb-1 text-navy-dark">Prof. Suchita N. Borkar</h3>
+                                <div class="small text-muted mb-3">
+                                    <a href="mailto:suchita.borkar@pccoepune.org">suchita.borkar@pccoepune.org</a>
                                 </div>
+                                <a href="https://sites.google.com/pccoepune.org/suchita-nilesh-borkar/home"
+                                    target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm">
+                                    <i class="fa-solid fa-globe"></i> Website
+                                </a>
                             </div>
-                            <div class="col-lg-6 text-center">
-                                <h6 class="text-center">Visitors</h6>
-                                <!-- hitwebcounter Code START -->
-                                <img src="https://hitwebcounter.com/counter/counter.php?page=7913467&style=0025&nbdigits=6&type=ip&initCount=0"
-                                    title="Free Counter" Alt="web counter" border="0" /></a>
-
-
-
-
-
-                            </div>
-
+                        </div>
+                        <div class="col-md-8 profile-message">
+                            <p>
+                                Education is the most powerful weapon which you can use to change the world. It is the
+                                passport to the future, for tomorrow belongs to those who prepare for it. Academics are
+                                important because it is strongly linked to the positive outcomes we value.
+                            </p>
+                            <p>
+                                Department of MCA helps in preparing you to jump in the industry as system designers,
+                                system analysts, designers, programmers, and entrepreneur etc. The course, thus,
+                                <strong>focus at imparting inclusive knowledge with equal importance given to both
+                                    theory and practical.</strong>
+                            </p>
+                            <p class="mb-0">
+                                The curriculum for MCA is comprehensive and designed in a manner that prepares you well
+                                for the industry. The syllabus is designed in a manner that gives an in-depth knowledge
+                                of the subjects. The course gives a chance to specialize in different areas. Department
+                                promotes Project base and Activity base learning. The students are encouraged to work on
+                                challenging projects and given exposure to industry. The industrial training included in
+                                the course makes the students ready on the practical grounds for the industry. The goal
+                                is to provide value added quality education through outcome based education.
+                            </p>
                         </div>
                     </div>
+                </section>
+
+                <!-- Academic Sub-Portals & Documents -->
+                <section class="content-card" id="academic-links">
+                    <div class="content-card-header">
+                        <h2 class="content-card-title"><i class="fa-solid fa-folder-open"></i> Academic Portals,
+                            Calendars &amp; Results</h2>
+                    </div>
+                    <div class="row g-2">
+
+                        <div class="col-sm-6 col-lg-4">
+                            <a href="academics.php" class="important-link-item h-100">
+                                <span><i class="fa-solid fa-house me-2"></i>Academics Home</span>
+                                <i class="fa-solid fa-angle-right"></i>
+                            </a>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-4">
+                            <a href="gynotsav-2025.php" class="important-link-item h-100">
+                                <span><i class="fa-solid fa-award me-2"></i>Gynotsav - 2025</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-4">
+                            <a href="academics-administration.php" class="important-link-item h-100">
+                                <span><i class="fa-solid fa-user-gear me-2"></i>Academics Administration</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-4">
+                            <a href="assets/pdf/mooc-seminar-project-calender.pdf" target='_blank'
+                                rel='noopener noreferrer' class="important-link-item h-100">
+                                <span><i class="fa-solid fa-file-pdf text-danger me-2"></i>Project / MOOC / Seminar
+                                    Calendar (PDF)</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-4">
+                            <a href="academics-activities.php" class="important-link-item h-100">
+                                <span><i class="fa-solid fa-calendar-check me-2"></i>Activities</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-4">
+                            <a href="academics-res1.php" class="important-link-item h-100">
+                                <span><i class="fa-solid fa-chart-column me-2"></i>Results (2024-26 &amp;
+                                    2023-25)</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-4">
+                            <a href="academics-res2.php" class="important-link-item h-100">
+                                <span><i class="fa-solid fa-chart-column me-2"></i>Results (2022-24)</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-4">
+                            <a href="academics-res3.php" class="important-link-item h-100">
+                                <span><i class="fa-solid fa-chart-column me-2"></i>Results (2021-23)</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-4">
+                            <a href="fymca-calendar.php" class="important-link-item h-100">
+                                <span><i class="fa-solid fa-calendar me-2"></i>FYMCA Calendar</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-4">
+                            <a href="symca-calendar.php" class="important-link-item h-100">
+                                <span><i class="fa-solid fa-calendar me-2"></i>SYMCA Calendar</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+
+
+
+                        <div class="col-sm-6 col-lg-4">
+                            <a href="academics-nep.php" class="important-link-item h-100">
+                                <span><i class="fa-solid fa-diagram-project me-2"></i>NEP Projection</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-4">
+                            <a href="assets/images/fymca-timetable-2025-26.webp" target='_blank'
+                                rel='noopener noreferrer' class="important-link-item h-100">
+                                <span><i class="fa-solid fa-table me-2"></i>Time Table (FYMCA)</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-4">
+                            <a href="assets/pdf/SYMCA%20Time%20Table%202024-2025%20Sem%20I.pdf" target="_blank"
+                                rel="noopener noreferrer" class="important-link-item h-100">
+                                <span><i class="fa-solid fa-table me-2"></i>SYMCA Time Table (2024–25)</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-4">
+                            <a href="learning-resources.php" class="important-link-item h-100">
+                                <span><i class="fa-solid fa-video me-2"></i>Learning Resources</span>
+                                <i class="fa-solid fa-angle-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Preserved Commented Notice Board from source academics.php:
+          Congratulations to PCCOE MCA SPPU TOPPERS | https://mca.pccoepune.com/assets/img/Topper_Card.png
+          -->
+                </section>
+
+                <!-- Academic & Departmental Activity Gallery -->
+                <section class="content-card" id="academic-gallery">
+                    <div class="content-card-header">
+                        <h2 class="content-card-title"><i class="fa-solid fa-images"></i> Academic &amp; Training
+                            Glimpses</h2>
+                    </div>
+                    <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+
+                        <div class="col">
+                            <figure class="mca-gallery-card mb-0 h-100 mb-0"
+                                data-lightbox-src="assets/images/industry-visit-2020-01.webp"
+                                data-lightbox-caption="Academics &amp; Student Activities Photo 1">
+                                <div class="mca-gallery-thumb">
+                                    <img src="assets/images/industry-visit-2020-01.webp"
+                                        alt="PCCOE MCA Academics Activity 1" loading="lazy">
+                                    <span class="mca-gallery-zoom"><i
+                                            class="fa-solid fa-magnifying-glass-plus"></i></span>
+                                </div>
+                            </figure>
+                        </div>
+
+                        <div class="col">
+                            <figure class="mca-gallery-card mb-0 h-100 mb-0"
+                                data-lightbox-src="assets/images/industry-visit-2020-02.webp"
+                                data-lightbox-caption="Academics &amp; Student Activities Photo 2">
+                                <div class="mca-gallery-thumb">
+                                    <img src="assets/images/industry-visit-2020-02.webp"
+                                        alt="PCCOE MCA Academics Activity 2" loading="lazy">
+                                    <span class="mca-gallery-zoom"><i
+                                            class="fa-solid fa-magnifying-glass-plus"></i></span>
+                                </div>
+                            </figure>
+                        </div>
+
+                        <div class="col">
+                            <figure class="mca-gallery-card mb-0 h-100 mb-0"
+                                data-lightbox-src="assets/images/industry-visit-2020-03.webp"
+                                data-lightbox-caption="Academics &amp; Student Activities Photo 3">
+                                <div class="mca-gallery-thumb">
+                                    <img src="assets/images/industry-visit-2020-03.webp"
+                                        alt="PCCOE MCA Academics Activity 3" loading="lazy">
+                                    <span class="mca-gallery-zoom"><i
+                                            class="fa-solid fa-magnifying-glass-plus"></i></span>
+                                </div>
+                            </figure>
+                        </div>
+
+                        <div class="col">
+                            <figure class="mca-gallery-card mb-0 h-100 mb-0"
+                                data-lightbox-src="assets/images/industry-visit-2020-04.webp"
+                                data-lightbox-caption="Academics &amp; Student Activities Photo 4">
+                                <div class="mca-gallery-thumb">
+                                    <img src="assets/images/industry-visit-2020-04.webp"
+                                        alt="PCCOE MCA Academics Activity 4" loading="lazy">
+                                    <span class="mca-gallery-zoom"><i
+                                            class="fa-solid fa-magnifying-glass-plus"></i></span>
+                                </div>
+                            </figure>
+                        </div>
+
+                        <div class="col">
+                            <figure class="mca-gallery-card mb-0 h-100 mb-0"
+                                data-lightbox-src="assets/images/mock-recruitment-drive-01.webp"
+                                data-lightbox-caption="Academics &amp; Student Activities Photo 5">
+                                <div class="mca-gallery-thumb">
+                                    <img src="assets/images/mock-recruitment-drive-01.webp"
+                                        alt="PCCOE MCA Academics Activity 5" loading="lazy">
+                                    <span class="mca-gallery-zoom"><i
+                                            class="fa-solid fa-magnifying-glass-plus"></i></span>
+                                </div>
+                            </figure>
+                        </div>
+
+                        <div class="col">
+                            <figure class="mca-gallery-card mb-0 h-100 mb-0"
+                                data-lightbox-src="assets/images/mock-recruitment-drive-02.webp"
+                                data-lightbox-caption="Academics &amp; Student Activities Photo 6">
+                                <div class="mca-gallery-thumb">
+                                    <img src="assets/images/mock-recruitment-drive-02.webp"
+                                        alt="PCCOE MCA Academics Activity 6" loading="lazy">
+                                    <span class="mca-gallery-zoom"><i
+                                            class="fa-solid fa-magnifying-glass-plus"></i></span>
+                                </div>
+                            </figure>
+                        </div>
+
+                        <div class="col">
+                            <figure class="mca-gallery-card mb-0 h-100 mb-0"
+                                data-lightbox-src="assets/images/mock-recruitment-drive-03.webp"
+                                data-lightbox-caption="Academics &amp; Student Activities Photo 7">
+                                <div class="mca-gallery-thumb">
+                                    <img src="assets/images/mock-recruitment-drive-03.webp"
+                                        alt="PCCOE MCA Academics Activity 7" loading="lazy">
+                                    <span class="mca-gallery-zoom"><i
+                                            class="fa-solid fa-magnifying-glass-plus"></i></span>
+                                </div>
+                            </figure>
+                        </div>
+
+                        <div class="col">
+                            <figure class="mca-gallery-card mb-0 h-100 mb-0"
+                                data-lightbox-src="assets/images/campus-recruitment-training-01.webp"
+                                data-lightbox-caption="Academics &amp; Student Activities Photo 8">
+                                <div class="mca-gallery-thumb">
+                                    <img src="assets/images/campus-recruitment-training-01.webp"
+                                        alt="PCCOE MCA Academics Activity 8" loading="lazy">
+                                    <span class="mca-gallery-zoom"><i
+                                            class="fa-solid fa-magnifying-glass-plus"></i></span>
+                                </div>
+                            </figure>
+                        </div>
+
+                        <div class="col">
+                            <figure class="mca-gallery-card mb-0 h-100 mb-0"
+                                data-lightbox-src="assets/images/campus-recruitment-training-02.webp"
+                                data-lightbox-caption="Academics &amp; Student Activities Photo 9">
+                                <div class="mca-gallery-thumb">
+                                    <img src="assets/images/campus-recruitment-training-02.webp"
+                                        alt="PCCOE MCA Academics Activity 9" loading="lazy">
+                                    <span class="mca-gallery-zoom"><i
+                                            class="fa-solid fa-magnifying-glass-plus"></i></span>
+                                </div>
+                            </figure>
+                        </div>
+
+                        <div class="col">
+                            <figure class="mca-gallery-card mb-0 h-100 mb-0"
+                                data-lightbox-src="assets/images/internet-of-things-workshop-01.webp"
+                                data-lightbox-caption="Academics &amp; Student Activities Photo 10">
+                                <div class="mca-gallery-thumb">
+                                    <img src="assets/images/internet-of-things-workshop-01.webp"
+                                        alt="PCCOE MCA Academics Activity 10" loading="lazy">
+                                    <span class="mca-gallery-zoom"><i
+                                            class="fa-solid fa-magnifying-glass-plus"></i></span>
+                                </div>
+                            </figure>
+                        </div>
+
+                        <div class="col">
+                            <figure class="mca-gallery-card mb-0 h-100 mb-0"
+                                data-lightbox-src="assets/images/internet-of-things-workshop-02.webp"
+                                data-lightbox-caption="Academics &amp; Student Activities Photo 11">
+                                <div class="mca-gallery-thumb">
+                                    <img src="assets/images/internet-of-things-workshop-02.webp"
+                                        alt="PCCOE MCA Academics Activity 11" loading="lazy">
+                                    <span class="mca-gallery-zoom"><i
+                                            class="fa-solid fa-magnifying-glass-plus"></i></span>
+                                </div>
+                            </figure>
+                        </div>
+
+                        <div class="col">
+                            <figure class="mca-gallery-card mb-0 h-100 mb-0"
+                                data-lightbox-src="assets/images/alumni-interaction-angular-js-01.webp"
+                                data-lightbox-caption="Academics &amp; Student Activities Photo 12">
+                                <div class="mca-gallery-thumb">
+                                    <img src="assets/images/alumni-interaction-angular-js-01.webp"
+                                        alt="PCCOE MCA Academics Activity 12" loading="lazy">
+                                    <span class="mca-gallery-zoom"><i
+                                            class="fa-solid fa-magnifying-glass-plus"></i></span>
+                                </div>
+                            </figure>
+                        </div>
+
+                        <div class="col">
+                            <figure class="mca-gallery-card mb-0 h-100 mb-0"
+                                data-lightbox-src="assets/images/alumni-interaction-angular-js-02.webp"
+                                data-lightbox-caption="Academics &amp; Student Activities Photo 13">
+                                <div class="mca-gallery-thumb">
+                                    <img src="assets/images/alumni-interaction-angular-js-02.webp"
+                                        alt="PCCOE MCA Academics Activity 13" loading="lazy">
+                                    <span class="mca-gallery-zoom"><i
+                                            class="fa-solid fa-magnifying-glass-plus"></i></span>
+                                </div>
+                            </figure>
+                        </div>
+
+                        <div class="col">
+                            <figure class="mca-gallery-card mb-0 h-100 mb-0"
+                                data-lightbox-src="assets/images/industry-visit-adlabs-imagica-01.webp"
+                                data-lightbox-caption="Academics &amp; Student Activities Photo 14">
+                                <div class="mca-gallery-thumb">
+                                    <img src="assets/images/industry-visit-adlabs-imagica-01.webp"
+                                        alt="PCCOE MCA Academics Activity 14" loading="lazy">
+                                    <span class="mca-gallery-zoom"><i
+                                            class="fa-solid fa-magnifying-glass-plus"></i></span>
+                                </div>
+                            </figure>
+                        </div>
+
+                        <div class="col">
+                            <figure class="mca-gallery-card mb-0 h-100 mb-0"
+                                data-lightbox-src="assets/images/industry-visit-adlabs-imagica-02.webp"
+                                data-lightbox-caption="Academics &amp; Student Activities Photo 15">
+                                <div class="mca-gallery-thumb">
+                                    <img src="assets/images/industry-visit-adlabs-imagica-02.webp"
+                                        alt="PCCOE MCA Academics Activity 15" loading="lazy">
+                                    <span class="mca-gallery-zoom"><i
+                                            class="fa-solid fa-magnifying-glass-plus"></i></span>
+                                </div>
+                            </figure>
+                        </div>
+
+                        <div class="col">
+                            <figure class="mca-gallery-card mb-0 h-100 mb-0"
+                                data-lightbox-src="assets/images/industrial-talk-sudhir-jadhav-02.webp"
+                                data-lightbox-caption="Academics &amp; Student Activities Photo 16">
+                                <div class="mca-gallery-thumb">
+                                    <img src="assets/images/industrial-talk-sudhir-jadhav-02.webp"
+                                        alt="PCCOE MCA Academics Activity 16" loading="lazy">
+                                    <span class="mca-gallery-zoom"><i
+                                            class="fa-solid fa-magnifying-glass-plus"></i></span>
+                                </div>
+                            </figure>
+                        </div>
+                    </div>
+                </section>
+
+            </article>
+        </div>
+    </main>
+
+
+    <!-- ==========================================================================
+     MASTER FOOTER (Mayur Reference 4-Column Structure + MCA Content)
+     ========================================================================== -->
+    <footer class="site-master-footer" role="contentinfo">
+        <div class="footer-main-body">
+            <div class="container">
+                <div class="row g-4 footer-columns-grid">
+
+                    <!-- Column 1: Direct Contacts & Visitor Counter -->
+                    <div class="col-12 col-lg-3 col-md-6 footer-col footer-col-contact">
+                        <div class="footer-location-title">
+                            <i class="fa-solid fa-address-book" aria-hidden="true"></i> GET IN TOUCH
+                        </div>
+                        <ul class="footer-contact-list">
+                            <li class="footer-contact-item">
+                                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                                <span>Sector No. 26, Pradhikaran, Nigdi, Pune - 411 044 (Near Akurdi Railway
+                                    Station)</span>
+                            </li>
+                            <li class="footer-contact-item">
+                                <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                                <a href="tel:02027653168">020-27653168</a>
+                            </li>
+                            <li class="footer-contact-item">
+                                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                                <a href="mailto:mcadept@pccoepune.org">mcadept@pccoepune.org</a>
+                            </li>
+                        </ul>
+                        <div class="footer-counter-wrap mt-3">
+                            <img src="https://hitwebcounter.com/counter/counter.php?page=7913467&style=0025&nbdigits=6&type=ip&initCount=0"
+                                alt="Visitors Counter" title="Free Counter" class="footer-counter-img" loading="lazy">
+                        </div>
+                    </div>
+
+                    <!-- Column 2: Important Links -->
+                    <div class="col-12 col-lg-3 col-md-6 footer-col">
+                        <ul class="footer-nav-menu">
+                            <li><a href="#" class="footer-menu-heading">Important Links</a></li>
+                            <li><a href="index.php">Home</a></li>
+                            <li><a href="about-mca.php">About MCA</a></li>
+                            <li><a href="academics.php">Academics</a></li>
+                            <li><a href="research.php">Research &amp; Development</a></li>
+                            <li><a href="pccoe-mca-training-and-placement.php">Training &amp; Placement</a></li>
+                            <li><a href="admission.php">Admission</a></li>
+                            <li><a href="contact-us.php">Contact Us</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 3: Quick Links -->
+                    <div class="col-12 col-lg-3 col-md-6 footer-col">
+                        <ul class="footer-nav-menu">
+                            <li><a href="#" class="footer-menu-heading">Quick Links</a></li>
+                            <li><a href="faculty.php">Faculty &amp; Staff</a></li>
+                            <li><a href="student-development.php">Student Development</a></li>
+                            <li><a href="student-corner.php">Student Corner</a></li>
+                            <li><a href="syllabus.php">Syllabus</a></li>
+                            <li><a href="notices.php">Notices</a></li>
+                            <li><a href="infrastructure.php">Infrastructure</a></li>
+                            <li><a href="http://www.pccoepune.com" target="_blank" rel="noopener noreferrer">PCCOE</a>
+                            </li>
+                            <li><a href="http://pcet.org.in" target="_blank" rel="noopener noreferrer">PCET</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 4: Location Map -->
+                    <div class="col-12 col-lg-3 col-md-6 footer-col footer-col-map">
+                        <div class="footer-location-title">
+                            <i class="fa-solid fa-location-dot" aria-hidden="true"></i> LOCATION
+                        </div>
+                        <div class="footer-map-container">
+                            <iframe
+                                src="https://maps.google.co.in/maps?f=q&amp;source=s_q&amp;hl=en&amp;geocode=&amp;q=Pimpri+Chinchwad+College+Of+Engineering,+Sector+No.+26,+Pimpri+Chinchwad,+Maharashtra&amp;aq=0&amp;oq=pccoe+pune&amp;sll=18.815427,76.775144&amp;sspn=12.002265,14.128418&amp;ie=UTF8&amp;hq=&amp;hnear=&amp;ll=18.658505,73.769374&amp;spn=0.006295,0.006295&amp;t=m&amp;iwloc=A&amp;output=embed"
+                                title="PCCOE Akurdi Campus Map Location" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                        <div class="d-flex gap-2 mt-2">
+                            <a href="https://www.facebook.com/pages/PCCOE/725095680876531" target="_blank"
+                                rel="noopener noreferrer" class="top-social-link" title="Facebook"
+                                aria-label="PCCOE Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="https://www.instagram.com/pccoepune/" target="_blank" rel="noopener noreferrer"
+                                class="top-social-link" title="Instagram" aria-label="PCCOE Instagram"><i
+                                    class="fa-brands fa-instagram"></i></a>
+                            <a href="https://www.linkedin.com/company/pccoe-pune?trk=biz-companies-cym" target="_blank"
+                                rel="noopener noreferrer" class="top-social-link" title="LinkedIn"
+                                aria-label="PCCOE LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="https://www.youtube.com/channel/UCQiPDETOiteTLmAvvPk1WjA" target="_blank"
+                                rel="noopener noreferrer" class="top-social-link" title="YouTube"
+                                aria-label="PCCOE YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        </div>
+                    </div>
+
                 </div>
 
-                <div class="wmh-footer">
-                    <div class="wmh-mlr-90">
-                        <div class="wmh-wdt-50">
-                            <div class="wmh-plr-15">
-                                <span align="left">Copyright @ 2026 Pimpri Chinchwad College of Engineering
-                                    <b>(PCCOE)</b></span>
-                            </div>
-                        </div>
-                        <div class="wmh-wdt-50">
-                            <div class="wmh-plr-15">
-                                <div class="tright">
-                                    <span>Designed & Developed by <a href="https://pcet.org.in/digital-marketing-team/"
-                                            target="_blank"><b>Digital Marketing Team, PCET</b></a></span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="wmh-cleardiv"></div>
-                    </div>
-                </div> <!-- <div class="container-fluid py-1 d-flex align-items-end  justify-content-center">
-      <div class="copyright">
-        <p class="m-0">
-          &copy; Copyright 2021, <strong><span>MCA Department, PCCOE</span></strong>. All Rights Reserved
-          
-        </p>
-        
-        
-      </div>
-      
-    </div> -->
+                <div class="footer-useful-links text-center">
+                    <p class="mb-0">
+                        <strong>Useful Links :</strong>
+                        <span><a href="http://www.unipune.ac.in" target="_blank"
+                                rel="noopener noreferrer">SPPU</a></span>
+                        <span aria-hidden="true">|</span>
+                        <span><a href="https://www.aicte-india.org" target="_blank"
+                                rel="noopener noreferrer">AICTE</a></span>
+                        <span aria-hidden="true">|</span>
+                        <span><a href="http://www.dtemaharashtra.gov.in/index.html" target="_blank"
+                                rel="noopener noreferrer">DTE</a></span>
+                        <span aria-hidden="true">|</span>
+                        <span><a href="http://www.ugc.ac.in" target="_blank" rel="noopener noreferrer">UGC</a></span>
+                        <span aria-hidden="true">|</span>
+                        <span><a href="https://mahaeschol.maharashtra.gov.in/MahaEschol/Scholarships" target="_blank"
+                                rel="noopener noreferrer">Samaj Kalyan Vibhag</a></span>
+                        <span aria-hidden="true">|</span>
+                        <span><a href="http://antiragging.in/site/affidavits_registration_form.aspx" target="_blank"
+                                rel="noopener noreferrer">Anti Ragging</a></span>
+                        <span aria-hidden="true">|</span>
+                        <span><a href="http://www.nbaind.org" target="_blank" rel="noopener noreferrer">NBA</a></span>
+                    </p>
+                </div>
+            </div>
+        </div>
 
+        <!-- Slim Dark Legal Bar -->
+        <div class="footer-bottom-strip">
+            <div class="container footer-bottom-inner">
+                <div>
+                    <span>Copyright &copy; 2026 Pimpri Chinchwad College of Engineering <strong>(PCCOE)</strong></span>
+                    <!-- Preserved Commented Copyright: Copyright 2021, MCA Department, PCCOE. All Rights Reserved -->
+                </div>
+                <div>
+                    <span>Designed &amp; Developed by <a href="https://pcet.org.in/digital-marketing-team/"
+                            target="_blank" rel="noopener noreferrer" class="team-badge-link">Digital Marketing Team,
+                            PCET</a></span>
+                </div>
+            </div>
+        </div>
+    </footer>
 
+    <!-- Sticky Right-Side Quick Access Bar -->
+    <aside class="pccoe-quick-access-bar" aria-label="Quick Access Bar">
+        <a href="https://www.facebook.com/pages/PCCOE/725095680876531" target="_blank" rel="noopener noreferrer"
+            class="quick-access-link facebook" title="Facebook" aria-label="PCCOE Facebook">
+            <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+        </a>
+        <a href="https://www.linkedin.com/company/pccoe-pune?trk=biz-companies-cym" target="_blank"
+            rel="noopener noreferrer" class="quick-access-link linkedin" title="LinkedIn" aria-label="PCCOE LinkedIn">
+            <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+        </a>
+        <a href="https://twitter.com/pccoe_pune" target="_blank" rel="noopener noreferrer"
+            class="quick-access-link twitter" title="X (Twitter)" aria-label="PCCOE Twitter">
+            <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+        </a>
+        <a href="https://www.instagram.com/pccoepune/" target="_blank" rel="noopener noreferrer"
+            class="quick-access-link instagram" title="Instagram" aria-label="PCCOE Instagram">
+            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+        </a>
+        <a href="https://www.youtube.com/channel/UCQiPDETOiteTLmAvvPk1WjA" target="_blank" rel="noopener noreferrer"
+            class="quick-access-link youtube" title="YouTube" aria-label="PCCOE YouTube">
+            <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+        </a>
+    </aside>
 
-        </footer><!-- End Footer -->
-        <div id="preloader"></div>
-        <a href="#" class="back-to-top"><i class="icofont-simple-up"></i></a>
+    <!-- Photo Lightbox Modal (#lightboxModal) -->
+    <div class="modal fade" id="lightboxModal" tabindex="-1" aria-labelledby="lightboxCaption" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered lightbox-dialog">
+            <div class="modal-content bg-dark text-white border-0 shadow-lg overflow-hidden">
+                <div class="modal-header border-secondary py-2 px-3">
+                    <h6 class="modal-title small fw-semibold text-truncate mb-0" id="lightboxCaption">PCCOE MCA Gallery
+                    </h6>
+                    <button type="button" class="btn-close btn-close-white flex-shrink-0" data-bs-dismiss="modal"
+                        aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-2 text-center bg-black">
+                    <img id="lightboxImage" alt="" class="img-fluid rounded mx-auto">
+                </div>
+            </div>
+        </div>
+    </div>
 
-        <!--Owl Carousel-->
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"
-            integrity="sha512-bPs7Ae6pVvhOSiIcyUClR7/q2OAsRiovw4vAkX+zJbw3ShAeeqezq50RIIcIURq7Oa20rW2n2q+fyXBNcU9lrw=="
-            crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"
-            integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ=="
-            crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <!-- Back to Top Button -->
+    <button type="button" class="back-to-top-btn" id="backToTop" title="Back to top" aria-label="Back to top">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
 
+    <!-- Bootstrap 5.3.3 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
 
-        <!-- Vendor JS Files -->
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.0.1/js/bootstrap.min.js"
-            integrity="sha512-EKWWs1ZcA2ZY9lbLISPz8aGR2+L7JVYqBAYTq5AXgBkSjRSuQEGqWx8R1zAX16KdXPaCjOCaKE8MCpU0wcHlHA=="
-            crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-
-        <script src="assets/vendor/jquery/jquery.min.js"></script>
-        <!-- <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script> -->
-        <script src="assets/vendor/jquery.easing/jquery.easing.min.js"></script>
-        <script src="assets/vendor/php-email-form/validate.js"></script>
-        <script src="assets/vendor/waypoints/jquery.waypoints.min.js"></script>
-        <script src="assets/vendor/counterup/counterup.min.js"></script>
-        <script src="assets/vendor/owl.carousel/owl.carousel.min.js"></script>
-        <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-        <script src="assets/vendor/venobox/venobox.min.js"></script>
-        <script src="assets/vendor/aos/aos.js"></script>
-
-
-        <!-- Template Main JS File 
--->
-        <script src="assets/js/main.js"></script>
-
-        <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
-            integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
-            crossorigin="anonymous"></script>
-        <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/js/bootstrap.min.js"
-            integrity="sha384-oesi62hOLfzrys4LxRF63OJCXdXDipiYWBnvTl9Y9/TRlw5xlKIEHpNyvvDShgf/"
-            crossorigin="anonymous"></script>
+    <!-- Portal Logic -->
+    <script src="assets/js/main.js?v=20261230a"></script>
 </body>
 
 </html>

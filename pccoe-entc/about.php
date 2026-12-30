@@ -41,14 +41,13 @@ $sidebarSection  = 'about';
 <img alt="About E&amp;TC Department" class="img-fluid rounded-3 shadow-sm border" decoding="async" loading="lazy" src="assets/images/about/new2.webp"/>
 </div>
 </div>
-</div>
 </section>
 <section class="content-card">
 <div class="content-card-header">
 <h2 class="content-card-title"><i class="fa-solid fa-circle-info"></i> Overview of Department</h2>
 </div>
 <div class="dab-table-wrap table-responsive">
-<table class="dab-table">
+<table class="table align-middle dab-table">
 <caption class="visually-hidden">Department Overview and Accreditation Details</caption>
 <thead class="visually-hidden"><tr><th scope="col">Attribute</th><th scope="col">Details</th></tr></thead>
 <tbody>
@@ -86,10 +85,6 @@ $sidebarSection  = 'about';
 <section class="content-card">
 <div class="content-card-header">
 <h2 class="content-card-title"><i class="fa-solid fa-bullseye"></i> Outcomes &amp; Objectives</h2>
-<div class="accordion-toolbar mb-0">
-<button class="accordion-tool-btn" id="expandAllBtn" type="button"><i class="fa-solid fa-angles-down"></i> Expand All</button>
-<button class="accordion-tool-btn" id="collapseAllBtn" type="button"><i class="fa-solid fa-angles-up"></i> Collapse All</button>
-</div>
 </div>
 <div class="accordion" id="aboutOutcomesAccordion">
 <div class="accordion-item">
@@ -130,7 +125,7 @@ $sidebarSection  = 'about';
 <h2 class="content-card-title"><i class="fa-solid fa-users-gear"></i> Academic Advisory Committee</h2>
 </div>
 <div class="dab-table-wrap table-responsive">
-<table class="dab-table"><caption class="visually-hidden">Academic Advisory Committee (Role, Member Details)</caption>
+<table class="table align-middle dab-table"><caption class="visually-hidden">Academic Advisory Committee (Role, Member Details)</caption>
 <thead><tr><th>Role</th><th>Member Details</th></tr></thead>
 <tbody>
 <tr><td><strong>Chairman</strong></td><td>Dr. G.N. Kulkarni (Director, PCCOE PUNE)</td></tr>

@@ -1,4 +1,222 @@
 /* ==========================================================================
    PCCOE CSE (AI & ML) — Department-Specific Styles (aiml-style.css)
-   Loaded after assets/css/common.css. Contains only aiml-new components.
+   Loaded after main.css and elements.css. Contains AIML-specific layout
+   adjustments so shared stylesheets stay untouched.
    ========================================================================== */
+
+/* 1. Homepage Hero Slider: preserve full image aspect without cropping */
+.broad-hero-section .hero-slider {
+  aspect-ratio: 16 / 7;
+  max-height: 540px;
+  min-height: 280px;
+}
+
+.broad-hero-section .broad-slide-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+@media (max-width: 767.98px) {
+  .broad-hero-section .hero-slider {
+    aspect-ratio: 16 / 10;
+    min-height: 230px;
+    max-height: 360px;
+  }
+}
+
+/* 2. Department at Glance: match HOD photo box height to logo box */
+.glance-media-box,
+.glance-media-box.hod-glance-box {
+  height: 165px;
+  min-height: 165px;
+}
+
+.glance-img.hod-portrait-mode {
+  max-height: 150px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+/* 3. Continuous Vertical Marquee (Important Links & News/Announcements) */
+.vertical-marquee-viewport {
+  position: relative;
+  overflow: hidden;
+}
+
+.important-links-scroll-box {
+  height: 270px;
+}
+
+.news-scroll-box {
+  height: 145px;
+}
+
+.news-scroll-box .vertical-marquee-group {
+  padding-bottom: 45px;
+}
+
+.vertical-marquee-track {
+  display: flex;
+  flex-direction: column;
+  animation: aimlVerticalMarquee 18s linear infinite;
+}
+
+.news-scroll-box .vertical-marquee-track {
+  animation-duration: 10s;
+}
+
+.vertical-marquee-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-bottom: 8px;
+}
+
+.vertical-marquee-viewport:hover .vertical-marquee-track,
+.vertical-marquee-viewport:focus-within .vertical-marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes aimlVerticalMarquee {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vertical-marquee-viewport {
+    overflow-y: auto;
+  }
+  .vertical-marquee-track {
+    animation: none;
+  }
+  .vertical-marquee-group[aria-hidden="true"] {
+    display: none;
+  }
+}
+
+/* 4. Sidebar & Page Video Embeds: match 16:9 Drive video ratio with zero letterboxing */
+.ratio-drive-sidebar {
+  --bs-aspect-ratio: 56.25%;
+  min-height: 0;
+}
+
+.aiml-video-frame,
+.course-video {
+  overflow: hidden;
+}
+
+.aiml-video-frame iframe,
+.course-video iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* 5. Faculty Profile Cards: larger circular avatar framed at face/top */
+.faculty-avatar-box {
+  width: 148px;
+  height: 148px;
+}
+
+.faculty-avatar-img {
+  object-fit: cover;
+  object-position: center 8%;
+}
+
+/* 6. Research & IPR Tables: explicit column widths so title gets maximum room */
+#patentsTable th:nth-child(1),
+#patentsTable td:nth-child(1) {
+  width: 52px;
+}
+
+#patentsTable th:nth-child(2),
+#patentsTable td:nth-child(2) {
+  width: 130px;
+}
+
+#patentsTable th:nth-child(3),
+#patentsTable td:nth-child(3) {
+  width: 24%;
+}
+
+#patentsTable th:nth-child(5),
+#patentsTable td:nth-child(5) {
+  width: 112px;
+}
+
+#copyrightsTable th:nth-child(1),
+#copyrightsTable td:nth-child(1) {
+  width: 52px;
+}
+
+#copyrightsTable th:nth-child(2),
+#copyrightsTable td:nth-child(2) {
+  width: 18%;
+}
+
+#copyrightsTable th:nth-child(4),
+#copyrightsTable td:nth-child(4) {
+  width: 88px;
+  white-space: nowrap;
+}
+
+#copyrightsTable th:nth-child(5),
+#copyrightsTable td:nth-child(5) {
+  width: 22%;
+}
+
+#consultancyTable th:nth-child(1),
+#consultancyTable td:nth-child(1) {
+  width: 86px;
+  white-space: nowrap;
+}
+
+#consultancyTable th:nth-child(4),
+#consultancyTable td:nth-child(4) {
+  width: 84px;
+  white-space: nowrap;
+}
+
+#consultancyTable th:nth-child(6),
+#consultancyTable td:nth-child(6) {
+  width: 84px;
+  white-space: nowrap;
+}
+
+#consultancyTable th:nth-child(2),
+#consultancyTable td:nth-child(2),
+#consultancyTable th:nth-child(5),
+#consultancyTable td:nth-child(5) {
+  width: 20%;
+}
+
+/* 7. Student Achievement Tables: compact readable font size */
+#ach2526Table,
+#ach2425Table,
+#achTyTable,
+#achSyTable {
+  font-size: 0.78rem;
+}
+
+#ach2526Table th,
+#ach2526Table td,
+#ach2425Table th,
+#ach2425Table td,
+#achTyTable th,
+#achTyTable td,
+#achSyTable th,
+#achSyTable td {
+  padding: 0.45rem 0.6rem;
+}
+
+/* 8. Student Achievement YouTube embed matches 4:3 source window */
+.ach-yt-embed {
+  max-width: 560px;
+}

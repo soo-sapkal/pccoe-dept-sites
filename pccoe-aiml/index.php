@@ -178,19 +178,19 @@ $ogImage = 'assets/images/Student%20Achievements/team-matru-seva-koita-health-a-
         </section>
 
         <!-- 3. NEWS & ANNOUNCEMENTS -->
-        <section class="content-block-card">
-          <div class="block-header">
-            <h3 class="block-header-title">
+        <section class="content-card">
+          <div class="content-card-header">
+            <h2 class="content-card-title">
               <i class="fa-solid fa-newspaper" aria-hidden="true"></i> NEWS &amp; ANNOUNCEMENTS
-            </h3>
+            </h2>
           </div>
-          <div class="block-body">
-            <div class="row g-3">
-              <div class="col-12">
+          <div class="vertical-marquee-viewport news-scroll-box" aria-label="Scrolling News and Announcements">
+            <div class="vertical-marquee-track">
+              <div class="vertical-marquee-group">
                 <div class="card border shadow-sm">
-                  <div class="card-body d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3 p-4">
+                  <div class="card-body d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3 p-3 p-md-4">
                     <div>
-                      <h5 class="card-title fw-bold mb-1 text-navy-dark">AICTE Funding Scheme</h5>
+                      <h3 class="h6 card-title fw-bold mb-1 text-navy-dark">AICTE Funding Scheme</h3>
                       <p class="small text-muted mb-0">Explore official funding schemes and research grants offered by the All India Council for Technical Education.</p>
                     </div>
                     <div class="flex-shrink-0">
@@ -201,14 +201,29 @@ $ogImage = 'assets/images/Student%20Achievements/team-matru-seva-koita-health-a-
                   </div>
                 </div>
               </div>
+              <div class="vertical-marquee-group" aria-hidden="true">
+                <div class="card border shadow-sm">
+                  <div class="card-body d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3 p-3 p-md-4">
+                    <div>
+                      <div class="h6 card-title fw-bold mb-1 text-navy-dark">AICTE Funding Scheme</div>
+                      <p class="small text-muted mb-0">Explore official funding schemes and research grants offered by the All India Council for Technical Education.</p>
+                    </div>
+                    <div class="flex-shrink-0">
+                      <a target="_blank" rel="noopener noreferrer" tabindex="-1" href="https://www.aicte.gov.in/schemes" class="btn btn-danger btn-sm">
+                        Click Here <i class="fa-solid fa-arrow-up-right-from-square ms-1"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
             </div>
-
-            <!-- Preserved commented-out legacy announcements from source code -->
-            <!--
-            Audit Course Session: AC5-1 Cyber Security(310259) has been selected as an audit course. Date - 9th October, 2021, Time - 3:00PM to 5:00PM, Speaker - Dr. Preetam Mukherjee.
-            CESA Induction 2021 and Engineer's Day Celebration on 15th September 2021.
-            -->
           </div>
+
+          <!-- Preserved commented-out legacy announcements from source code -->
+          <!--
+          Audit Course Session: AC5-1 Cyber Security(310259) has been selected as an audit course. Date - 9th October, 2021, Time - 3:00PM to 5:00PM, Speaker - Dr. Preetam Mukherjee.
+          CESA Induction 2021 and Engineer's Day Celebration on 15th September 2021.
+          -->
         </section>
 
       </main>

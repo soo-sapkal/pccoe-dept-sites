@@ -45,33 +45,21 @@ $pageKeywords = 'intellectual property rights, AI ML patents, PCCOE research, fa
           </div>
 
           <div class="row g-3">
-            <div class="col-md-4 col-sm-6">
+            <div class="col-md-6 col-sm-6">
               <div class="metric-card h-100">
                 <div class="metric-icon-box"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i></div>
                 <div>
                   <div class="metric-number">10</div>
                   <div class="metric-label">Total Patents Count till date</div>
-                  <div class="small text-muted mt-1">3 Granted &bull; 6 Published &bull; 1 Filed</div>
                 </div>
               </div>
             </div>
-            <div class="col-md-4 col-sm-6">
+            <div class="col-md-6 col-sm-6">
               <div class="metric-card accent-gold h-100">
                 <div class="metric-icon-box"><i class="fa-solid fa-copyright" aria-hidden="true"></i></div>
                 <div>
                   <div class="metric-number">11</div>
                   <div class="metric-label">Total Copyrights Count till date</div>
-                  <div class="small text-muted mt-1">Registered &amp; Filed Software / Literary</div>
-                </div>
-              </div>
-            </div>
-            <div class="col-md-4 col-12">
-              <div class="metric-card accent-sky h-100">
-                <div class="metric-icon-box"><i class="fa-solid fa-award" aria-hidden="true"></i></div>
-                <div>
-                  <div class="metric-number">21</div>
-                  <div class="metric-label">Combined IPR Portfolio</div>
-                  <div class="small text-muted mt-1">Faculty &amp; Student Innovations</div>
                 </div>
               </div>
             </div>

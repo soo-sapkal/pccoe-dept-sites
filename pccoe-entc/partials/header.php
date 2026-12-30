@@ -133,7 +133,7 @@ $activePage = $currentPage ?? current_page();
       <a href="faculty-profile.php" class="mobile-quick-link">Faculty</a>
       <a href="btech-entc.php" class="mobile-quick-link">Academics</a>
       <a href="research-innovation.php" class="mobile-quick-link">Research</a>
-      <a href="stactivities.php" class="mobile-quick-link">Students</a>
+      <a href="etsa-isf-activities.php" class="mobile-quick-link">Students</a>
       <a href="industry-interaction.php" class="mobile-quick-link">Industry</a>
       <a href="contact.php" class="mobile-quick-link">Contact</a>
     </div>

@@ -38,12 +38,6 @@ $sidebarSection = 'about';
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-users"></i> Composition of Board of Studies</h2>
           </div>
-          <div class="faculty-search-bar">
-            <div class="faculty-search-box"><i aria-hidden="true" class="fa-solid fa-magnifying-glass"></i><input
-                class="faculty-search-input" data-filter-input="#bosTable tbody tr"
-                placeholder="Search BOS members or category..." type="text" /><button aria-label="Clear search"
-                class="faculty-search-clear" type="button"><i class="fa-solid fa-xmark"></i></button></div>
-          </div>
           <div class="bos-table-wrap table-responsive">
             <table class="bos-table" id="bosTable">
               <thead>
@@ -261,7 +255,7 @@ $sidebarSection = 'about';
               <div class="content-card-header">
                 <h2 class="content-card-title"><i class="fa-solid fa-file-pdf"></i> Minutes Of Meetings</h2>
               </div>
-              <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1">
+              <div class="row row-cols-1 g-3 mt-1">
                 <div class="col">
                   <a class="pdf-card h-100" href="assets/images/pdf/E%26TC_SYB.Tech_2nd_BoS_MoM.pdf" rel="noopener"
                     target="_blank">

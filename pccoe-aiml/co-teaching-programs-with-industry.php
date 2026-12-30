@@ -117,7 +117,7 @@ $pageKeywords = 'Industry Co-Teaching, Quantiphi Analytics, Cognizant Credit Pro
             <!-- Detailed NLP & Cloud Computing Jan-Mar 2024 -->
             <div class="row g-3">
               <div class="col-md-6">
-                <div class="p-3 rounded border bg-white h-100">
+                <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 small lh-lg h-100 mb-0">
                   <h4 class="h6 fw-bold mb-2 text-navy-dark">&ldquo;Co-Teaching for Natural Language Processing by Team Quantiphi Analytics Solutions Pvt Ltd&rdquo;</h4>
                   <ul class="list-unstyled small mb-2">
                     <li><strong>Expert SME:</strong> Dr. Sarin CR, Corporate Trainer, Quantiphi Analytics Solution Pvt Ltd.</li>
@@ -132,7 +132,7 @@ $pageKeywords = 'Industry Co-Teaching, Quantiphi Analytics, Cognizant Credit Pro
                 </div>
               </div>
               <div class="col-md-6">
-                <div class="p-3 rounded border bg-white h-100">
+                <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 small lh-lg h-100 mb-0">
                   <h4 class="h6 fw-bold mb-2 text-navy-dark">&ldquo;Co-Teaching for Cloud Computing by Team Quantiphi Analytics Solutions Pvt Ltd&rdquo;</h4>
                   <ul class="list-unstyled small mb-2">
                     <li><strong>Expert SME:</strong> Dr. Sarin CR, Corporate Trainer, Quantiphi Analytics Solution Pvt Ltd.</li>
@@ -165,7 +165,6 @@ $pageKeywords = 'Industry Co-Teaching, Quantiphi Analytics, Cognizant Credit Pro
                 <img src="assets/images/Industry%20Interaction/Quantiphi/quantiphi-co-teaching-students.webp" alt="Co-Teaching Program Event Photo 1" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
-              <div class="aiml-gallery-caption">Co-Teaching Program Event Photo 1</div>
             </div>
             <div class="aiml-gallery-card" data-lightbox-src="assets/images/Industry%20Interaction/Quantiphi/quantiphi-co-teaching-talk.webp"
               data-lightbox-caption="Co-Teaching Program Event Photo 2">
@@ -173,7 +172,6 @@ $pageKeywords = 'Industry Co-Teaching, Quantiphi Analytics, Cognizant Credit Pro
                 <img src="assets/images/Industry%20Interaction/Quantiphi/quantiphi-co-teaching-talk.webp" alt="Co-Teaching Program Event Photo 2" loading="lazy">
                 <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
-              <div class="aiml-gallery-caption">Co-Teaching Program Event Photo 2</div>
             </div>
           </div>
         </section>
@@ -182,7 +180,7 @@ $pageKeywords = 'Industry Co-Teaching, Quantiphi Analytics, Cognizant Credit Pro
         <section class="content-card">
           <div class="content-card-header">
             <h2 class="content-card-title">
-              <i class="fa-solid fa-certificate" aria-hidden="true"></i> Cognizant Credit Program - Final Year B.Tech
+              Cognizant Credit Program - Final Year B.Tech
             </h2>
           </div>
           <ul class="program-features mb-0">

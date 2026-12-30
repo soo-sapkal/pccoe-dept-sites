@@ -514,7 +514,7 @@ $pageKeywords = 'student achievements, PCCOE AI ML, robotics competition, hackat
             "assets/images/Student%20Achievements/atharva-joshi-best-speaker-03.webp"
           ],
           html: `
-            <div class="ratio ratio-16x9 mb-3 w-100 mw-680 rounded overflow-hidden shadow-sm border">
+            <div class="ratio ratio-4x3 mb-3 w-100 ach-yt-embed rounded overflow-hidden shadow-sm border">
               <iframe src="https://www.youtube.com/embed/UntanPU7tfk" title="Best Speaker Prose and Code - Atharva Joshi"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy" class="border-0"></iframe>

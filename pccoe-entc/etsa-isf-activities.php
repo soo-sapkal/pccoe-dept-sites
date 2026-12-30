@@ -32,7 +32,7 @@ $sidebarSection  = 'student';
 <?php
 $renderIsfPhotos = static function (array $photos): void {
     if (!$photos) return;
-    $cols = count($photos) === 1 ? 'row-cols-1' : (count($photos) === 2 ? 'row-cols-1 row-cols-md-2' : 'row-cols-1 row-cols-sm-2 row-cols-md-4');
+    $cols = count($photos) === 1 ? 'row-cols-1' : 'row-cols-1 row-cols-md-2';
     echo '<div class="row ' . $cols . ' g-3">';
     foreach ($photos as $photo) {
         $src = htmlspecialchars($photo['src'], ENT_QUOTES, 'UTF-8');

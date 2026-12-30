@@ -31,21 +31,6 @@ $sidebarSection = 'portal';
                         <h2 class="content-card-title"><i class="fa-solid fa-download"></i> Academic &amp; Departmental
                             Downloads</h2>
                     </div>
-                    <div class="faculty-toolbar-card">
-                        <div class="faculty-search-row">
-                            <div class="faculty-search-box"><i aria-hidden="true"
-                                    class="fa-solid fa-magnifying-glass"></i><input class="faculty-search-input"
-                                    data-filter-input=".dl-filter-row"
-                                    placeholder="Filter calendars, annual reports, ETSA Connect..."
-                                    type="text" /><button aria-label="Clear search" class="faculty-search-clear"
-                                    type="button"><i class="fa-solid fa-xmark"></i></button></div>
-                        </div>
-                        <div class="faculty-results-bar">
-                            <div class="faculty-count-text">Showing <strong data-visible-count="">22</strong> of
-                                <strong>22</strong> downloads</div><button class="reset-filters-btn" type="button"><i
-                                    class="fa-solid fa-rotate-left"></i> Reset Filters</button>
-                        </div>
-                    </div>
                     <h3 class="h5 fw-bold mb-2 text-primary">Academic Downloads</h3>
                     <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1 mb-4"><div class="col">
               <a

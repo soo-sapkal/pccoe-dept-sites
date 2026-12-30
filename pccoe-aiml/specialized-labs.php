@@ -93,57 +93,42 @@ $pageKeywords = 'artificial intelligence laboratory, data science lab, embedded 
           </div>
 
           <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
-            <div class="aiml-gallery-card"
-              data-lightbox-src="assets/images/Research/Specialized%20Labs/artificial-intelligence-lab.webp"
-              data-lightbox-caption="Artificial Intelligence Laboratory">
+            <div class="aiml-gallery-card">
               <div class="aiml-gallery-thumb">
                 <img src="assets/images/Research/Specialized%20Labs/artificial-intelligence-lab.webp"
                   alt="Artificial Intelligence Laboratory" loading="lazy">
-                <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
               <div class="aiml-gallery-caption text-center">Artificial Intelligence Laboratory</div>
             </div>
 
-            <div class="aiml-gallery-card"
-              data-lightbox-src="assets/images/Research/Specialized%20Labs/programming-lab.webp"
-              data-lightbox-caption="Programming Laboratory">
+            <div class="aiml-gallery-card">
               <div class="aiml-gallery-thumb">
                 <img src="assets/images/Research/Specialized%20Labs/programming-lab.webp"
                   alt="Programming Laboratory" loading="lazy">
-                <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
               <div class="aiml-gallery-caption text-center">Programming Laboratory</div>
             </div>
 
-            <div class="aiml-gallery-card"
-              data-lightbox-src="assets/images/Research/Specialized%20Labs/embedded-ai-lab.webp"
-              data-lightbox-caption="Embedded AI Laboratory">
+            <div class="aiml-gallery-card">
               <div class="aiml-gallery-thumb">
                 <img src="assets/images/Research/Specialized%20Labs/embedded-ai-lab.webp"
                   alt="Embedded AI Laboratory" loading="lazy">
-                <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
               <div class="aiml-gallery-caption text-center">Embedded Al Laboratory</div>
             </div>
 
-            <div class="aiml-gallery-card"
-              data-lightbox-src="assets/images/Research/Specialized%20Labs/data-science-lab.webp"
-              data-lightbox-caption="Data Science Laboratory">
+            <div class="aiml-gallery-card">
               <div class="aiml-gallery-thumb">
                 <img src="assets/images/Research/Specialized%20Labs/data-science-lab.webp"
                   alt="Data Science Laboratory" loading="lazy">
-                <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
               <div class="aiml-gallery-caption text-center">Data Science Laboratory</div>
             </div>
 
-            <div class="aiml-gallery-card"
-              data-lightbox-src="assets/images/Research/Specialized%20Labs/algorithms-lab.webp"
-              data-lightbox-caption="Algorithm Laboratory">
+            <div class="aiml-gallery-card">
               <div class="aiml-gallery-thumb">
                 <img src="assets/images/Research/Specialized%20Labs/algorithms-lab.webp"
                   alt="Algorithm Laboratory" loading="lazy">
-                <span class="aiml-gallery-zoom"><i class="fa-solid fa-expand"></i></span>
               </div>
               <div class="aiml-gallery-caption text-center">Algorithm Laboratory</div>
             </div>

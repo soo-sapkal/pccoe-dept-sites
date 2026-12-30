@@ -87,9 +87,7 @@ $pageKeywords = 'GeeksforGeeks PCCOE, student chapter, coding culture, hackathon
               <div class="col">
               <figure class="aiml-gallery-card m-0 h-100 mb-0">
                 <img src="assets/images/GeeksforGeeks/geeksforgeeks-campus-body-logo.webp"
-                  alt="GeeksforGeeks Campus Body Logo"
-                  data-lightbox-src="assets/images/GeeksforGeeks/geeksforgeeks-campus-body-logo.webp"
-                  data-lightbox-caption="GeeksforGeeks Campus Body - PCCOE">
+                  alt="GeeksforGeeks Campus Body Logo">
                 <figcaption>GeeksforGeeks Campus Body</figcaption>
               </figure>
             </div>

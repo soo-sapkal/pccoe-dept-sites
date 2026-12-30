@@ -155,9 +155,7 @@ $pageKeywords = 'Abhyudaya E-Cell, PCCOE entrepreneurship, startup incubator, st
             <div class="col-lg-4 text-center">
               <figure class="aiml-gallery-card m-0">
                 <img src="assets/images/ecell/abhyudaya-e-cell-logo.webp"
-                  alt="AiMSA Abhyudaya E-Cell Logo"
-                  data-lightbox-src="assets/images/ecell/abhyudaya-e-cell-logo.webp"
-                  data-lightbox-caption="AiMSA's Abhyudaya E-Cell">
+                  alt="AiMSA Abhyudaya E-Cell Logo">
                 <figcaption>AiMSA's Abhyudaya E-Cell</figcaption>
               </figure>
             </div>

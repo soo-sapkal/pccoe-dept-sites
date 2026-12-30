@@ -46,7 +46,6 @@ $pageKeywords = 'research funding, AICTE grants, BCUD grants, research projects,
             <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg mb-0">
               <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
                 <span class="aiml-year-badge">2019-20 &bull; MSCW Grant</span>
-                <span class="badge bg-success-subtle text-success-emphasis border border-success-subtle px-3 py-1 rounded-pill fw-bold">Rs. 55,000/-</span>
               </div>
               <p class="mb-0">
                 Dr. Anuradha Thakare , Prof. Santwana Gudadhe , received MSCW Grant of Rs. 55,000/- from Maharashtra State
@@ -57,7 +56,6 @@ $pageKeywords = 'research funding, AICTE grants, BCUD grants, research projects,
             <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg mb-0">
               <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
                 <span class="aiml-year-badge">2018-19 &bull; AICTE AQIS Grant</span>
-                <span class="badge bg-success-subtle text-success-emphasis border border-success-subtle px-3 py-1 rounded-pill fw-bold">Rs. 3,32,000/-</span>
               </div>
               <p class="mb-0">
                 Dr. Anuradha Thakare , Dr. Sonal Gore , received AICTE AQIS Grant: Two weeks state level Faculty Development
@@ -68,7 +66,6 @@ $pageKeywords = 'research funding, AICTE grants, BCUD grants, research projects,
             <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg mb-0">
               <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
                 <span class="aiml-year-badge">2017-18 &bull; SPPU QIP Grant</span>
-                <span class="badge bg-success-subtle text-success-emphasis border border-success-subtle px-3 py-1 rounded-pill fw-bold">Rs. 1,00,000/-</span>
               </div>
               <p class="mb-0">
                 Dr. Anuradha Thakare received QIP Grant for Two Days State Level Workshop on &ldquo; Holistic Optimization for
@@ -80,7 +77,6 @@ $pageKeywords = 'research funding, AICTE grants, BCUD grants, research projects,
             <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg mb-0">
               <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
                 <span class="aiml-year-badge">2011 to 2013 &bull; BCUD, Pune University</span>
-                <span class="badge bg-success-subtle text-success-emphasis border border-success-subtle px-3 py-1 rounded-pill fw-bold">Rs. 1,20,000 /-</span>
               </div>
               <p class="mb-0">
                 Dr. Anuradha Thakare received Research Project Grant for &ldquo;Evolutionary Algorithms for Document Clustering
@@ -91,7 +87,6 @@ $pageKeywords = 'research funding, AICTE grants, BCUD grants, research projects,
             <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg mb-0">
               <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
                 <span class="aiml-year-badge">2018 &bull; ASPIRE, BCUD Pune</span>
-                <span class="badge bg-primary-subtle text-primary border border-primary-subtle px-3 py-1 rounded-pill fw-bold">Rs. 5,00,000/-</span>
               </div>
               <p class="mb-0">
                 Dr. Anuradha Thakare, Submitted Research Project Proposal to ASPIRE, BCUD Pune. Title: :IT Enabled Healthcare
@@ -102,7 +97,6 @@ $pageKeywords = 'research funding, AICTE grants, BCUD grants, research projects,
             <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg mb-0">
               <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
                 <span class="aiml-year-badge">2011-2013 &bull; BCUD, Pune University</span>
-                <span class="badge bg-success-subtle text-success-emphasis border border-success-subtle px-3 py-1 rounded-pill fw-bold">Rs. 80,000/-</span>
               </div>
               <p class="mb-0">
                 Dr. Sonal Gore received research project grant of rupees 80,000/- by BCUD, Pune University for project on
@@ -113,7 +107,6 @@ $pageKeywords = 'research funding, AICTE grants, BCUD grants, research projects,
             <div class="bg-navy-wash border border-start border-4 border-warning rounded-3 p-3 mb-3 small lh-lg mb-0">
               <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
                 <span class="aiml-year-badge">2018-19 &bull; AICTE MODROB Scheme</span>
-                <span class="badge bg-success-subtle text-success-emphasis border border-success-subtle px-3 py-1 rounded-pill fw-bold">Rs. 9,56,000/-</span>
               </div>
               <p class="mb-0">
                 Prof. Pallavi Dhade, received funding of Amount 9,56,000/- that has been sanctioned by AICTE under MODROB

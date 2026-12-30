@@ -41,7 +41,6 @@ $sidebarSection  = 'portal';
 <span class="facility-chip-num">01</span>
 <div>
 <div class="fw-bold small text-navy lh-sm">Xilinx - CoreEL FPGA Center of Excellence (VLSI Design Lab)</div>
-<span class="pccoe-pill-tag mt-1">FPGA &amp; VLSI</span>
 </div>
 </div>
 </div>
@@ -50,7 +49,6 @@ $sidebarSection  = 'portal';
 <span class="facility-chip-num">02</span>
 <div>
 <div class="fw-bold small text-navy lh-sm">Mentor Graphics - CoreEL VLSI Center of Excellence</div>
-<span class="pccoe-pill-tag mt-1">EDA &amp; VLSI</span>
 </div>
 </div>
 </div>
@@ -59,7 +57,6 @@ $sidebarSection  = 'portal';
 <span class="facility-chip-num">03</span>
 <div>
 <div class="fw-bold small text-navy lh-sm">KPIT Technology</div>
-<span class="pccoe-pill-tag mt-1">Automotive</span>
 </div>
 </div>
 </div>
@@ -68,7 +65,6 @@ $sidebarSection  = 'portal';
 <span class="facility-chip-num">04</span>
 <div>
 <div class="fw-bold small text-navy lh-sm">Engikart Labs Pvt. Ltd</div>
-<span class="pccoe-pill-tag mt-1">Embedded &amp; Robotics</span>
 </div>
 </div>
 </div>
@@ -77,7 +73,6 @@ $sidebarSection  = 'portal';
 <span class="facility-chip-num">05</span>
 <div>
 <div class="fw-bold small text-navy lh-sm">Eduvance</div>
-<span class="pccoe-pill-tag mt-1">ARM &amp; Microcontrollers</span>
 </div>
 </div>
 </div>
@@ -86,7 +81,6 @@ $sidebarSection  = 'portal';
 <span class="facility-chip-num">06</span>
 <div>
 <div class="fw-bold small text-navy lh-sm">Mahindra Trucks &amp; Buses Division</div>
-<span class="pccoe-pill-tag mt-1">Automotive R&amp;D</span>
 </div>
 </div>
 </div>
@@ -95,7 +89,6 @@ $sidebarSection  = 'portal';
 <span class="facility-chip-num">07</span>
 <div>
 <div class="fw-bold small text-navy lh-sm">Nayan Electronics</div>
-<span class="pccoe-pill-tag mt-1">Electronics Mfg</span>
 </div>
 </div>
 </div>
@@ -104,7 +97,6 @@ $sidebarSection  = 'portal';
 <span class="facility-chip-num">08</span>
 <div>
 <div class="fw-bold small text-navy lh-sm">AIC Pinnacle</div>
-<span class="pccoe-pill-tag mt-1">Incubation &amp; Innovation</span>
 </div>
 </div>
 </div>
@@ -113,7 +105,6 @@ $sidebarSection  = 'portal';
 <span class="facility-chip-num">09</span>
 <div>
 <div class="fw-bold small text-navy lh-sm">3DPLM</div>
-<span class="pccoe-pill-tag mt-1">PLM &amp; Simulation</span>
 </div>
 </div>
 </div>
@@ -122,7 +113,6 @@ $sidebarSection  = 'portal';
 <span class="facility-chip-num">10</span>
 <div>
 <div class="fw-bold small text-navy lh-sm">Masstrans Power Electronics</div>
-<span class="pccoe-pill-tag mt-1">Power Electronics</span>
 </div>
 </div>
 </div>
@@ -131,7 +121,6 @@ $sidebarSection  = 'portal';
 <span class="facility-chip-num">11</span>
 <div>
 <div class="fw-bold small text-navy lh-sm">Texas Instruments</div>
-<span class="pccoe-pill-tag mt-1">Semiconductors</span>
 </div>
 </div>
 </div>
@@ -140,7 +129,6 @@ $sidebarSection  = 'portal';
 <span class="facility-chip-num">12</span>
 <div>
 <div class="fw-bold small text-navy lh-sm">Infosys Campus Connect</div>
-<span class="pccoe-pill-tag mt-1">IT &amp; Software</span>
 </div>
 </div>
 </div>
@@ -149,7 +137,6 @@ $sidebarSection  = 'portal';
 <span class="facility-chip-num">13</span>
 <div>
 <div class="fw-bold small text-navy lh-sm">B &amp; R Industrial Automation Pvt Ltd.</div>
-<span class="pccoe-pill-tag mt-1">Industrial Automation</span>
 </div>
 </div>
 </div></div>
@@ -163,20 +150,20 @@ $sidebarSection  = 'portal';
 <div class="bos-table-wrap table-responsive">
 <table class="bos-table"><caption class="visually-hidden">Industry Visit / Training (Sr. No., Name of Faculty, Visit / Training, Industry Name)</caption>
 <thead><tr><th>Sr. No.</th><th>Name of Faculty</th><th>Visit / Training</th><th>Industry Name</th><th>Duration</th><th>Area / Topic</th></tr></thead>
-<tbody><tr><td>1</td><td>Mrs. Swati Jagtap</td><td><span class="badge bg-light text-dark border">Visit</span></td><td>Capgemini</td><td>28/05/19</td><td>Tech Fest - Computing</td></tr><tr><td>2</td><td>Mr A. B. Patil</td><td><span class="badge bg-light text-dark border">Training</span></td><td>Rotek Control System</td><td>01/11/18 to 03/11/18</td><td>PLC</td></tr><tr><td>3</td><td>Mrs. J. S. Kulkarni</td><td><span class="badge bg-light text-dark border">Visit</span></td><td>MRSAC, Pune</td><td>May 2019</td><td>Remote Sensing</td></tr><tr><td>4</td><td>Ashok Suryawanshi</td><td><span class="badge bg-light text-dark border">Visit</span></td><td>Innovation Solution Pvt. Ltd.</td><td>13/06/2019</td><td>Industrial Automation</td></tr><tr><td>5</td><td>Mr. U. R. Shirode</td><td><span class="badge bg-light text-dark border">Training</span></td><td>Innovation Solution Pvt. Ltd.</td><td>15/05/19 to 30/05/19</td><td>PLC</td></tr><tr><td>6</td><td>Mr. A. S. Gaadhe</td><td><span class="badge bg-light text-dark border">Training</span></td><td>Innovation Solution Pvt. Ltd.</td><td>15/05/19 to 30/05/19</td><td>PLC</td></tr><tr><td>7</td><td>Mr. P. R. Sonawane</td><td><span class="badge bg-light text-dark border">Training</span></td><td>Innovation Solution Pvt. Ltd.</td><td>15/05/19 to 30/05/19</td><td>PLC</td></tr><tr><td>8</td><td>Mrs. S. A. Patil</td><td><span class="badge bg-light text-dark border">Training</span></td><td>Rotek Control System</td><td>01/11/18 to 03/11/18</td><td>PLC</td></tr><tr><td>9</td><td>Mrs. A. V. Bhamare</td><td><span class="badge bg-light text-dark border">Training</span></td><td>Rotek Control System</td><td>01/11/18 to 03/11/18</td><td>PLC</td></tr><tr><td>10</td><td>Mrs. Deepti Khurge</td><td><span class="badge bg-light text-dark border">Visit</span></td><td>Dassault System</td><td>01/08/19</td><td>3D Software</td></tr><tr><td>11</td><td>Mrs. Swati Patil</td><td><span class="badge bg-light text-dark border">Visit</span></td><td>Polyelastica</td><td>05/04/19</td><td>Antenna</td></tr><tr><td>12</td><td>Mrs. Swati Jagtap</td><td><span class="badge bg-light text-dark border">FDP</span></td><td>Infostrech Pvt. Ltd.</td><td>-</td><td>Recent trends in Industry</td></tr></tbody>
+<tbody><tr><td>1</td><td>Mrs. Swati Jagtap</td><td>Visit</td><td>Capgemini</td><td>28/05/19</td><td>Tech Fest - Computing</td></tr><tr><td>2</td><td>Mr A. B. Patil</td><td>Training</td><td>Rotek Control System</td><td>01/11/18 to 03/11/18</td><td>PLC</td></tr><tr><td>3</td><td>Mrs. J. S. Kulkarni</td><td>Visit</td><td>MRSAC, Pune</td><td>May 2019</td><td>Remote Sensing</td></tr><tr><td>4</td><td>Ashok Suryawanshi</td><td>Visit</td><td>Innovation Solution Pvt. Ltd.</td><td>13/06/2019</td><td>Industrial Automation</td></tr><tr><td>5</td><td>Mr. U. R. Shirode</td><td>Training</td><td>Innovation Solution Pvt. Ltd.</td><td>15/05/19 to 30/05/19</td><td>PLC</td></tr><tr><td>6</td><td>Mr. A. S. Gaadhe</td><td>Training</td><td>Innovation Solution Pvt. Ltd.</td><td>15/05/19 to 30/05/19</td><td>PLC</td></tr><tr><td>7</td><td>Mr. P. R. Sonawane</td><td>Training</td><td>Innovation Solution Pvt. Ltd.</td><td>15/05/19 to 30/05/19</td><td>PLC</td></tr><tr><td>8</td><td>Mrs. S. A. Patil</td><td>Training</td><td>Rotek Control System</td><td>01/11/18 to 03/11/18</td><td>PLC</td></tr><tr><td>9</td><td>Mrs. A. V. Bhamare</td><td>Training</td><td>Rotek Control System</td><td>01/11/18 to 03/11/18</td><td>PLC</td></tr><tr><td>10</td><td>Mrs. Deepti Khurge</td><td>Visit</td><td>Dassault System</td><td>01/08/19</td><td>3D Software</td></tr><tr><td>11</td><td>Mrs. Swati Patil</td><td>Visit</td><td>Polyelastica</td><td>05/04/19</td><td>Antenna</td></tr><tr><td>12</td><td>Mrs. Swati Jagtap</td><td>FDP</td><td>Infostrech Pvt. Ltd.</td><td>-</td><td>Recent trends in Industry</td></tr></tbody>
 </table>
 </div>
 </section>
 <section class="content-card">
 <div class="content-card-header">
-<h2 class="content-card-title"><i class="fa-solid fa-briefcase"></i> Placements &amp; 2025 Batch Highlights</h2>
+<h2 class="content-card-title"><i class="fa-solid fa-briefcase"></i> Placement Summary &ndash; E&amp;TC 2025 Batch</h2>
 </div>
 <div class="row g-3 mb-4">
 <div class="col-md-4"><div class="metric-card accent-gold h-100"><div class="metric-icon-box"><i class="fa-solid fa-trophy"></i></div><div><div class="metric-number">₹12.25 LPA</div><div class="metric-label">Highest Package (2025 Batch - IBM)</div></div></div></div>
 <div class="col-md-4"><div class="metric-card h-100"><div class="metric-icon-box"><i class="fa-solid fa-building"></i></div><div><div class="metric-number">40+</div><div class="metric-label">Companies Participated (2025)</div></div></div></div>
 <div class="col-md-4"><div class="metric-card accent-sky h-100"><div class="metric-icon-box"><i class="fa-solid fa-user-check"></i></div><div><div class="metric-number">180+</div><div class="metric-label">Total Offers (2025 Batch)</div></div></div></div>
 </div>
-<div class="bos-table-wrap mb-4 table-responsive">
+<div class="bos-table-wrap table-responsive">
 <table class="bos-table">
 <thead>
 <tr>
@@ -240,8 +227,13 @@ $sidebarSection  = 'portal';
 </tbody>
 </table>
 </div>
+</section>
+<section class="content-card">
+<div class="content-card-header">
+<h2 class="content-card-title"><i class="fa-solid fa-chart-column"></i> Average Package (E&amp;TC) In Lakhs per annum</h2>
+</div>
 <div class="text-center">
-<img alt="Placement statistics" class="img-fluid rounded-3 border shadow-sm img-zoomable" data-lightbox-caption="Average Package (E&amp;TC) In Lakhs per annum" data-lightbox-src="assets/images/industry-placement-statistics.webp" decoding="async" loading="lazy" src="assets/images/industry-placement-statistics.webp"/>
+<img alt="Average Package (E&amp;TC) In Lakhs per annum" class="img-fluid rounded-3 border shadow-sm img-zoomable" data-lightbox-caption="Average Package (E&amp;TC) In Lakhs per annum" data-lightbox-src="assets/images/industry-placement-statistics.webp" decoding="async" loading="lazy" src="assets/images/industry-placement-statistics.webp"/>
 </div>
 </section>
 </main>
