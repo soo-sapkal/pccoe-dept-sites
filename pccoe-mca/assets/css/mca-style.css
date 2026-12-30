@@ -53,3 +53,52 @@
   object-fit: contain;
   border-radius: 4px;
 }
+
+/* --- MCA Homepage: Larger At a Glance Slider & Alumni Photos --- */
+.mca-glance-carousel {
+  max-width: 760px;
+  margin-inline: auto;
+}
+
+.mca-glance-carousel .mca-glance-slide {
+  --bs-aspect-ratio: 73.684%;
+}
+
+.mca-glance-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 14px;
+}
+
+@media (max-width: 767.98px) {
+  .mca-glance-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+.testi-avatar-frame {
+  width: 120px;
+  height: 120px;
+  padding: 3px;
+}
+
+/* --- Research: Smart City Project Title Readability --- */
+#project-head .outcome-card .outcome-tag {
+  font-size: 1rem;
+  line-height: 1.35;
+}
+
+/* --- PMA Student Chapter: Full-Height MoU Poster --- */
+.mca-poster-card > img {
+  height: auto;
+  max-height: 680px;
+  width: 100%;
+  object-fit: contain;
+  background: #ffffff;
+  padding: 8px;
+}
+
+/* --- Multi-Card 4-Up Carousel Thumbnails (Academics, T&P, Alumni) --- */
+.mca-multi-carousel-thumb {
+  aspect-ratio: 4 / 3;
+}

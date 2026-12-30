@@ -1069,71 +1069,60 @@
                         </div>
                     </div>
                     <div class="col-lg-4 col-md-4 footer-links">
-                        <h4 class="text-center">Important Links</h4>
+                        <h4 class="text-center">Important Links</h4><div class="links-container d-flex align-items-center justify-content-center">
 
-                        <div class="links-container d-flex align-items-center justify-content-center">
+            <ul>
+              <li><i class="bx bx-chevron-right"></i> <a href="http://www.pccoepune.com" target="_blank">PCCOE</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="http://pcet.org.in" target="_blank">PCET</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="http://www.unipune.ac.in" target="_blank">SPPU</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="https://www.aicte-india.org" target="_blank">AICTE</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="http://www.dtemaharashtra.gov.in/index.html" target="_blank">DTE</a></li>
 
-                            <ul>
-                                <li><i class="bx bx-chevron-right"></i> <a href="http://www.pccoepune.com"
-                                        target="_blank">PCCOE</a></li>
-                                <li><i class="bx bx-chevron-right"></i> <a href="http://pcet.org.in"
-                                        target="_blank">PCET</a></li>
-                                <li><i class="bx bx-chevron-right"></i> <a href="http://www.unipune.ac.in"
-                                        target="_blank">SPPU</a></li>
-                                <li><i class="bx bx-chevron-right"></i> <a href="https://www.aicte-india.org"
-                                        target="_blank">AICTE</a></li>
-                                <li><i class="bx bx-chevron-right"></i> <a
-                                        href="http://www.dtemaharashtra.gov.in/index.html" target="_blank">DTE</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-4 footer-links row d-flex align-items-center justify-content-center">
+          <div class="col-lg-6">
 
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="col-lg-4 col-md-4 footer-links row d-flex align-items-center justify-content-center">
-                        <div class="col-lg-6">
-
-                            <h4 class="text-center">Reach out to us:</h4>
-                            <p class="text-center">Follow us, share your thoughts and suggestions.</p>
-                            <div class="social-links mt-3 text-center">
-                                <a href="#" class="facebook"><i class="bx bxl-facebook"></i></a>
-                                <a href="#" class="instagram"><i class="bx bxl-instagram"></i></a>
-                                <a href="#" class="linkedin"><i class="bx bxl-linkedin"></i></a>
-                            </div>
-                        </div>
-                        <div class="col-lg-6 text-center">
-                            <h6 class="text-center">Visitors</h6>
-                            <!-- hitwebcounter Code START -->
-                            <img src="https://hitwebcounter.com/counter/counter.php?page=7913467&style=0025&nbdigits=6&type=ip&initCount=0"
-                                title="Free Counter" Alt="web counter" border="0" /></a>
-
-
-
-
-
-                        </div>
-
-                    </div>
-                </div>
+            <h4 class="text-center">Reach out to us:</h4>
+            <p class="text-center">Follow us, share your thoughts and suggestions.</p>
+            <div class="social-links mt-3 text-center">
+              <a href="#" class="facebook"><i class="bx bxl-facebook"></i></a>
+              <a href="#" class="instagram"><i class="bx bxl-instagram"></i></a>
+              <a href="#" class="linkedin"><i class="bx bxl-linkedin"></i></a>
             </div>
+          </div>
+          <div class="col-lg-6 text-center">
+            <h6 class="text-center">Visitors</h6>
+<!-- hitwebcounter Code START -->
+<img src="https://hitwebcounter.com/counter/counter.php?page=7913467&style=0025&nbdigits=6&type=ip&initCount=0" title="Free Counter" Alt="web counter"   border="0" /></a>                                    
+                                    
 
-            <div class="wmh-footer">
-                <div class="wmh-mlr-90">
-                    <div class="wmh-wdt-50">
-                        <div class="wmh-plr-15">
-                            <span align="left">Copyright @ 2026 Pimpri Chinchwad College of Engineering
-                                <b>(PCCOE)</b></span>
-                        </div>
-                    </div>
-                    <div class="wmh-wdt-50">
-                        <div class="wmh-plr-15">
-                            <div class="tright">
-                                <span>Designed & Developed by <a href="https://pcet.org.in/digital-marketing-team/"
-                                        target="_blank"><b>Digital Marketing Team, PCET</b></a></span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="wmh-cleardiv"></div>
-                </div>
-            </div> <!-- <div class="container-fluid py-1 d-flex align-items-end  justify-content-center">
+
+
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="wmh-footer">
+<div class="wmh-mlr-90">
+    <div class="wmh-wdt-50">
+        <div class="wmh-plr-15">
+            <span align="left">Copyright @ 2026 Pimpri Chinchwad College of Engineering <b>(PCCOE)</b></span>
+        </div>
+    </div>
+    <div class="wmh-wdt-50">
+        <div class="wmh-plr-15">
+            <div class="tright">
+                <span>Designed & Developed by <a href="https://pcet.org.in/digital-marketing-team/" target="_blank"><b>Digital Marketing Team, PCET</b></a></span>
+            </div>
+        </div>
+    </div> <div class="wmh-cleardiv"></div>	
+</div>
+</div>    <!-- <div class="container-fluid py-1 d-flex align-items-end  justify-content-center">
       <div class="copyright">
         <p class="m-0">
           &copy; Copyright 2021, <strong><span>MCA Department, PCCOE</span></strong>. All Rights Reserved
@@ -1147,48 +1136,48 @@
 
 
 
-    </footer><!-- End Footer -->
+</footer><!-- End Footer -->
     <div id="preloader"></div>
     <a href="#" class="back-to-top"><i class="icofont-simple-up"></i></a>
 
     <!-- JS Files -->
-
-    <!--Owl Carousel-->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"
-        integrity="sha512-bPs7Ae6pVvhOSiIcyUClR7/q2OAsRiovw4vAkX+zJbw3ShAeeqezq50RIIcIURq7Oa20rW2n2q+fyXBNcU9lrw=="
-        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"
-        integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ=="
-        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+      
+  <!--Owl Carousel-->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js" integrity="sha512-bPs7Ae6pVvhOSiIcyUClR7/q2OAsRiovw4vAkX+zJbw3ShAeeqezq50RIIcIURq7Oa20rW2n2q+fyXBNcU9lrw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 
 
-    <!-- Vendor JS Files -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.0.1/js/bootstrap.min.js"
-        integrity="sha512-EKWWs1ZcA2ZY9lbLISPz8aGR2+L7JVYqBAYTq5AXgBkSjRSuQEGqWx8R1zAX16KdXPaCjOCaKE8MCpU0wcHlHA=="
-        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <!-- Vendor JS Files -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.0.1/js/bootstrap.min.js"
+      integrity="sha512-EKWWs1ZcA2ZY9lbLISPz8aGR2+L7JVYqBAYTq5AXgBkSjRSuQEGqWx8R1zAX16KdXPaCjOCaKE8MCpU0wcHlHA=="
+      crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 
-    <script src="assets/vendor/jquery/jquery.min.js"></script>
-    <!-- <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script> -->
-    <script src="assets/vendor/jquery.easing/jquery.easing.min.js"></script>
-    <script src="assets/vendor/php-email-form/validate.js"></script>
-    <script src="assets/vendor/waypoints/jquery.waypoints.min.js"></script>
-    <script src="assets/vendor/counterup/counterup.min.js"></script>
-    <script src="assets/vendor/owl.carousel/owl.carousel.min.js"></script>
-    <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-    <script src="assets/vendor/venobox/venobox.min.js"></script>
-    <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/jquery/jquery.min.js"></script>
+  <!-- <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script> -->
+  <script src="assets/vendor/jquery.easing/jquery.easing.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/waypoints/jquery.waypoints.min.js"></script>
+  <script src="assets/vendor/counterup/counterup.min.js"></script>
+  <script src="assets/vendor/owl.carousel/owl.carousel.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/venobox/venobox.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
 
 
-    <!-- Template Main JS File 
+  <!-- Template Main JS File 
 -->
-    <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js"></script>
 
-    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
-        integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
-        crossorigin="anonymous"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/js/bootstrap.min.js"
-        integrity="sha384-oesi62hOLfzrys4LxRF63OJCXdXDipiYWBnvTl9Y9/TRlw5xlKIEHpNyvvDShgf/"
-        crossorigin="anonymous"></script>
+  <script
+      src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
+      integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/js/bootstrap.min.js"
+      integrity="sha384-oesi62hOLfzrys4LxRF63OJCXdXDipiYWBnvTl9Y9/TRlw5xlKIEHpNyvvDShgf/"
+      crossorigin="anonymous"
+    ></script>
 </body>
 
 </html>

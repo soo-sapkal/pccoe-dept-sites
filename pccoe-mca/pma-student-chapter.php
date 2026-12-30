@@ -129,9 +129,9 @@ $ogUrl = 'https://mca.pccoepune.com/pma-student-chapter.php';
             </figure>
             </div>
           </div>
-          <div class="col">
-              <figure class="mca-gallery-card mb-0 h-100 mb-0" data-lightbox-src="assets/images/pma-mou-signing-2025-poster.webp" data-lightbox-caption="PMA MoU Signing Day Poster">
-            <img src="assets/images/pma-mou-signing-2025-poster.webp" alt="PMA MoU Signing Day Poster" style="max-height:460px; object-fit:contain;">
+          <div class="col mt-3">
+              <figure class="mca-gallery-card mca-poster-card mb-0 h-100" data-lightbox-src="assets/images/pma-mou-signing-2025-poster.webp" data-lightbox-caption="PMA MoU Signing Day Poster">
+            <img src="assets/images/pma-mou-signing-2025-poster.webp" alt="PMA MoU Signing Day Poster">
             <figcaption>PMA Student Chapter MoU Signing Day Poster</figcaption>
           </figure>
             </div>

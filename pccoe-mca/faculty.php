@@ -34,7 +34,7 @@ $ogUrl = 'https://mca.pccoepune.com/faculty.php';
       <article id="article-start" tabindex="-1" class="col-12 page-article">
 
         <!-- Staff Metrics -->
-        <div class="row row-cols-2 row-cols-md-4 g-3 mb-4">
+        <div class="row row-cols-1 row-cols-sm-2 g-3 mb-4">
           <div class="col">
             <div class="card shadow-sm border-0 h-100 p-3 text-center" style="background: linear-gradient(135deg, #f0f8ff 0%, #ffffff 100%); border-left: 4px solid var(--pccoe-navy) !important;">
               <i class="fa-solid fa-chalkboard-user fs-3 text-primary mb-2"></i>
@@ -47,20 +47,6 @@ $ogUrl = 'https://mca.pccoepune.com/faculty.php';
               <i class="fa-solid fa-users-gear fs-3 mb-2 text-gold-dark"></i>
               <div class="h3 fw-bold mb-0 text-gold-dark">3</div>
               <span class="text-muted small text-uppercase fw-semibold">Admin Staff</span>
-            </div>
-          </div>
-          <div class="col">
-            <div class="card shadow-sm border-0 h-100 p-3 text-center" style="background: linear-gradient(135deg, #e0f2fe 0%, #ffffff 100%); border-left: 4px solid var(--pccoe-navy-royal) !important;">
-              <i class="fa-solid fa-graduation-cap fs-3 text-info mb-2"></i>
-              <div class="h3 fw-bold mb-0" style="color: var(--pccoe-navy-royal);">6</div>
-              <span class="text-muted small text-uppercase fw-semibold">Ph.D. / Pursuing</span>
-            </div>
-          </div>
-          <div class="col">
-            <div class="card shadow-sm border-0 h-100 p-3 text-center" style="background: linear-gradient(135deg, #f1f5f9 0%, #ffffff 100%); border-left: 4px solid #64748b !important;">
-              <i class="fa-solid fa-clock-rotate-left fs-3 text-secondary mb-2"></i>
-              <div class="h3 fw-bold mb-0 text-secondary">20+ Yrs</div>
-              <span class="text-muted small text-uppercase fw-semibold">Max Experience</span>
             </div>
           </div>
         </div>
@@ -91,8 +77,7 @@ $ogUrl = 'https://mca.pccoepune.com/faculty.php';
                 </div>
               </div>
             </div>
-            <div class="faculty-results-bar">
-              <div class="faculty-count-text">Showing <strong id="visibleCount">10</strong> of <strong>10</strong> members</div>
+            <div class="faculty-results-bar justify-content-end" id="facultyResultsBar" style="display: none;">
               <button class="reset-filters-btn" id="resetFacultyFilters" type="button" style="display: none;">
                 <i class="fa-solid fa-rotate-left"></i> Reset Filters
               </button>
@@ -365,7 +350,7 @@ $ogUrl = 'https://mca.pccoepune.com/faculty.php';
     const pills = document.querySelectorAll('#categoryFilterWrap .filter-pill');
     const resetBtn = document.getElementById('resetFacultyFilters');
     const cards = document.querySelectorAll('.faculty-filter-item');
-    const visibleCount = document.getElementById('visibleCount');
+    const resultsBar = document.getElementById('facultyResultsBar');
     const notFound = document.getElementById('facultyNotFound');
 
     let activeCategory = 'all';
@@ -380,10 +365,11 @@ $ogUrl = 'https://mca.pccoepune.com/faculty.php';
         el.style.display = show ? '' : 'none';
         if (show) matched++;
       });
-      if (visibleCount) visibleCount.textContent = String(matched);
+      const hasActiveFilter = Boolean(query || activeCategory !== 'all');
       if (notFound) notFound.style.display = matched === 0 ? 'block' : 'none';
       if (clearBtn) clearBtn.classList.toggle('visible', query.length > 0);
-      if (resetBtn) resetBtn.style.display = (query || activeCategory !== 'all') ? 'inline-flex' : 'none';
+      if (resultsBar) resultsBar.style.display = hasActiveFilter ? 'flex' : 'none';
+      if (resetBtn) resetBtn.style.display = hasActiveFilter ? 'inline-flex' : 'none';
     }
 
     if (searchInput) {

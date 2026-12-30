@@ -14,11 +14,6 @@ $sidePage = basename($_SERVER['SCRIPT_NAME']);
       <a href="https://www.pceterp.in" target="_blank" rel="noopener noreferrer">Faculty Login</a>
       <a href="https://learner.pceterp.in" target="_blank" rel="noopener noreferrer">Student Login</a>
       -->
-      <a href="infrastructure.php"
-        class="important-link-item">
-        <span>Infrastructure</span>
-        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-      </a>
       <a href="assets/pdf/academics-download/MCA-R%26R%202023.pdf" target="_blank"
         rel="noopener noreferrer" class="important-link-item">
         <span>MCA Rules &amp; Regulations (2023-24)</span>
@@ -38,11 +33,6 @@ $sidePage = basename($_SERVER['SCRIPT_NAME']);
         class="important-link-item">
         <span>Downloads</span>
         <i class="fa-solid fa-download" aria-hidden="true"></i>
-      </a>
-      <a href="newsandmedia.php"
-        class="important-link-item">
-        <span>News and Media</span>
-        <i class="fa-solid fa-newspaper" aria-hidden="true"></i>
       </a>
       <a href="assets/pdf/MCA%20Brochure%202023-24.pdf" target="_blank"
         rel="noopener noreferrer" class="important-link-item">

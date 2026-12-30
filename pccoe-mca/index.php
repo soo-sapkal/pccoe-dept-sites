@@ -104,15 +104,15 @@ $ogUrl = 'https://mca.pccoepune.com/';
           </div>
           <div class="block-body">
             <div class="row g-4 align-items-start">
-              <div class="col-lg-6">
-                <div id="mcaGlanceCarousel" class="carousel slide rounded-3 overflow-hidden border shadow-sm" data-bs-ride="carousel">
+              <div class="col-12">
+                <div id="mcaGlanceCarousel" class="carousel slide rounded-3 overflow-hidden border shadow-sm mca-glance-carousel" data-bs-ride="carousel">
                   <div class="carousel-indicators">
                     <button type="button" data-bs-target="#mcaGlanceCarousel" data-bs-slide-to="0" class="active" aria-label="MCA Department"></button><button type="button" data-bs-target="#mcaGlanceCarousel" data-bs-slide-to="1" class="" aria-label="Insperia — State Level Event"></button><button type="button" data-bs-target="#mcaGlanceCarousel" data-bs-slide-to="2" class="" aria-label="Our Students"></button><button type="button" data-bs-target="#mcaGlanceCarousel" data-bs-slide-to="3" class="" aria-label="Industry Visit"></button><button type="button" data-bs-target="#mcaGlanceCarousel" data-bs-slide-to="4" class="" aria-label="Our Staff"></button><button type="button" data-bs-target="#mcaGlanceCarousel" data-bs-slide-to="5" class="" aria-label="Felicitation of Achievers"></button>
                   </div>
                   <div class="carousel-inner">
                     
                   <div class="carousel-item active">
-                    <div class="mca-gallery-card ratio ratio-16x9 border-0 rounded-0" data-lightbox-src="assets/images/home-department-at-a-glance.webp" data-lightbox-caption="MCA Department">
+                    <div class="mca-gallery-card ratio mca-glance-slide border-0 rounded-0" data-lightbox-src="assets/images/home-department-at-a-glance.webp" data-lightbox-caption="MCA Department">
                       <img src="assets/images/home-department-at-a-glance.webp" class="d-block w-100 h-100 object-fit-cover" alt="MCA Department">
                     </div>
                     <div class="carousel-caption d-block bg-dark bg-opacity-75 rounded px-3 py-2 mb-2">
@@ -120,7 +120,7 @@ $ogUrl = 'https://mca.pccoepune.com/';
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div class="mca-gallery-card ratio ratio-16x9 border-0 rounded-0" data-lightbox-src="assets/images/home-insperia-state-level-event.webp" data-lightbox-caption="Insperia — State Level Event">
+                    <div class="mca-gallery-card ratio mca-glance-slide border-0 rounded-0" data-lightbox-src="assets/images/home-insperia-state-level-event.webp" data-lightbox-caption="Insperia — State Level Event">
                       <img src="assets/images/home-insperia-state-level-event.webp" class="d-block w-100 h-100 object-fit-cover" alt="Insperia — State Level Event">
                     </div>
                     <div class="carousel-caption d-block bg-dark bg-opacity-75 rounded px-3 py-2 mb-2">
@@ -128,7 +128,7 @@ $ogUrl = 'https://mca.pccoepune.com/';
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div class="mca-gallery-card ratio ratio-16x9 border-0 rounded-0" data-lightbox-src="assets/images/home-mca-students.webp" data-lightbox-caption="Our Students">
+                    <div class="mca-gallery-card ratio mca-glance-slide border-0 rounded-0" data-lightbox-src="assets/images/home-mca-students.webp" data-lightbox-caption="Our Students">
                       <img src="assets/images/home-mca-students.webp" class="d-block w-100 h-100 object-fit-cover" alt="Our Students">
                     </div>
                     <div class="carousel-caption d-block bg-dark bg-opacity-75 rounded px-3 py-2 mb-2">
@@ -136,7 +136,7 @@ $ogUrl = 'https://mca.pccoepune.com/';
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div class="mca-gallery-card ratio ratio-16x9 border-0 rounded-0" data-lightbox-src="assets/images/home-industry-visit.webp" data-lightbox-caption="Industry Visit">
+                    <div class="mca-gallery-card ratio mca-glance-slide border-0 rounded-0" data-lightbox-src="assets/images/home-industry-visit.webp" data-lightbox-caption="Industry Visit">
                       <img src="assets/images/home-industry-visit.webp" class="d-block w-100 h-100 object-fit-cover" alt="Industry Visit">
                     </div>
                     <div class="carousel-caption d-block bg-dark bg-opacity-75 rounded px-3 py-2 mb-2">
@@ -144,7 +144,7 @@ $ogUrl = 'https://mca.pccoepune.com/';
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div class="mca-gallery-card ratio ratio-16x9 border-0 rounded-0" data-lightbox-src="assets/images/home-mca-faculty.webp" data-lightbox-caption="Our Staff">
+                    <div class="mca-gallery-card ratio mca-glance-slide border-0 rounded-0" data-lightbox-src="assets/images/home-mca-faculty.webp" data-lightbox-caption="Our Staff">
                       <img src="assets/images/home-mca-faculty.webp" class="d-block w-100 h-100 object-fit-cover" alt="Our Staff">
                     </div>
                     <div class="carousel-caption d-block bg-dark bg-opacity-75 rounded px-3 py-2 mb-2">
@@ -152,7 +152,7 @@ $ogUrl = 'https://mca.pccoepune.com/';
                     </div>
                   </div>
                   <div class="carousel-item">
-                    <div class="mca-gallery-card ratio ratio-16x9 border-0 rounded-0" data-lightbox-src="assets/images/home-felicitation-of-achievers.webp" data-lightbox-caption="Felicitation of Achievers">
+                    <div class="mca-gallery-card ratio mca-glance-slide border-0 rounded-0" data-lightbox-src="assets/images/home-felicitation-of-achievers.webp" data-lightbox-caption="Felicitation of Achievers">
                       <img src="assets/images/home-felicitation-of-achievers.webp" class="d-block w-100 h-100 object-fit-cover" alt="Felicitation of Achievers">
                     </div>
                     <div class="carousel-caption d-block bg-dark bg-opacity-75 rounded px-3 py-2 mb-2">
@@ -170,8 +170,8 @@ $ogUrl = 'https://mca.pccoepune.com/';
                   </button>
                 </div>
               </div>
-              <div class="col-lg-6">
-                <ul class="spec-list">
+              <div class="col-12">
+                <ul class="spec-list mca-glance-list">
                   <li class="spec-item"><i class="fa-solid fa-circle-check"></i><span>Best Placements among top MCA Colleges</span></li>
 <li class="spec-item"><i class="fa-solid fa-circle-check"></i><span>Active Cell for Entrepreneurship Skill Development and Support for Students to become Entrepreneur</span></li>
 <li class="spec-item"><i class="fa-solid fa-circle-check"></i><span>Best Result among top MCA Colleges in Savitribai Phule Pune University</span></li>

@@ -84,8 +84,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <span class="breadcrumb-sep">/</span>
         <span class="breadcrumb-current">Contact Us</span>
       </nav>
-      <h1 class="page-title">Contact Us</h1>
+      <h1 class="page-title">Welcome to PCCOE MCA | Contact Us</h1>
       <p class="page-subtitle">NAAC Accredited. Autonomous. DTE Code - 6175</p>
+      <a href="https://www.youtube.com/watch?v=MI1fzta6abA" target="_blank" rel="noopener noreferrer" class="btn btn-warning btn-sm rounded-pill px-3 mt-2 fw-semibold">
+        <i class="fa-solid fa-circle-play me-1" aria-hidden="true"></i> Campus Tour
+      </a>
     </div>
   </section>
 
@@ -108,73 +111,62 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             </div>
           </section>
 
-          <!-- Contact Details + Message Form -->
+          <!-- Contact Details + Message Form (Exact Legacy Column Split & Field Order) -->
           <div class="row g-4">
-            <div class="col-md-5">
+            <div class="col-lg-4">
               <section class="content-card h-100 mb-0">
-                <div class="content-card-header">
-                  <h2 class="content-card-title"><i class="fa-solid fa-address-book"></i> Get in Touch</h2>
-                </div>
-                <div class="pccoe-contact-list mt-3">
+                <div class="pccoe-contact-list mt-1">
                   <div class="pccoe-contact-item">
                     <span class="pccoe-contact-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span>
                     <div>
-                      <h3 class="h6 fw-bold text-navy-dark mb-1">Address</h3>
+                      <h3 class="h6 fw-bold text-navy-dark mb-1">Address:</h3>
                       <p class="small text-secondary mb-0">
-                        Pimpri Chinchwad Education Trust's<br>
-                        Pimpri Chinchwad College Of Engineering,<br>
-                        Sector - 26, Pradhikaran, Nigdi, Near Akurdi Railway Station, Pune - 411 044.
+                        Pimpri Chinchwad Education Trust's
+                        Pimpri Chinchwad College Of Engineering
+                        Sector -26, Pradhikaran, Nigdi,
+                        Near Akurdi Railway Station,
+                        Pune - 411 044.
                       </p>
-                    </div>
-                  </div>
-                  <div class="pccoe-contact-item">
-                    <span class="pccoe-contact-icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></span>
-                    <div>
-                      <h3 class="h6 fw-bold text-navy-dark mb-1">Phone</h3>
-                      <p class="small mb-0"><a href="tel:02027653168" class="fw-semibold text-decoration-none">020-27653168</a></p>
                     </div>
                   </div>
                   <div class="pccoe-contact-item">
                     <span class="pccoe-contact-icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></span>
                     <div>
-                      <h3 class="h6 fw-bold text-navy-dark mb-1">Email</h3>
+                      <h3 class="h6 fw-bold text-navy-dark mb-1">Email:</h3>
                       <p class="small mb-0"><a href="mailto:mcadept@pccoepune.org" class="fw-semibold text-decoration-none">mcadept@pccoepune.org</a></p>
                     </div>
                   </div>
-                  <a href="https://www.youtube.com/watch?v=MI1fzta6abA" target="_blank" rel="noopener" class="pccoe-pill-pdf align-self-start mt-1">
-                    <i class="fa-brands fa-youtube" aria-hidden="true"></i> Watch PCCOE Campus Tour
-                  </a>
+                  <div class="pccoe-contact-item">
+                    <span class="pccoe-contact-icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></span>
+                    <div>
+                      <h3 class="h6 fw-bold text-navy-dark mb-1">Call:</h3>
+                      <p class="small mb-0"><a href="tel:02027653168" class="fw-semibold text-decoration-none">020-27653168</a></p>
+                    </div>
+                  </div>
                 </div>
               </section>
             </div>
 
-            <div class="col-md-7">
+            <div class="col-lg-8">
               <section class="content-card h-100 mb-0">
-                <div class="content-card-header">
-                  <h2 class="content-card-title"><i class="fa-solid fa-paper-plane"></i> Send Us a Message</h2>
-                </div>
-                <form id="contact-form" action="contact-us.php" method="post" data-php-submit="true" role="form" class="mt-3">
+                <form id="contact-form" action="contact-us.php" method="post" data-php-submit="true" role="form" class="mt-1">
                   <input type="hidden" name="csrf_token" value="<?php echo htmlspecialchars($_SESSION['mca_contact_csrf'], ENT_QUOTES, 'UTF-8'); ?>">
                   <div class="row g-3">
                     <div class="col-md-6">
-                      <label for="name" class="form-label small fw-semibold">Your Name <span class="text-danger">*</span></label>
-                      <input type="text" name="name" id="name" class="form-control" placeholder="Your Name" value="<?php echo htmlspecialchars($contactName, ENT_QUOTES, 'UTF-8'); ?>" required>
+                      <input type="text" name="name" id="name" class="form-control" placeholder="Your Name" aria-label="Your Name" value="<?php echo htmlspecialchars($contactName, ENT_QUOTES, 'UTF-8'); ?>" required>
                     </div>
                     <div class="col-md-6">
-                      <label for="email" class="form-label small fw-semibold">Your Email <span class="text-danger">*</span></label>
-                      <input type="email" name="email" id="email" class="form-control" placeholder="Your Email" value="<?php echo htmlspecialchars($contactEmail, ENT_QUOTES, 'UTF-8'); ?>" required>
+                      <input type="email" name="email" id="email" class="form-control" placeholder="Your Email" aria-label="Your Email" value="<?php echo htmlspecialchars($contactEmail, ENT_QUOTES, 'UTF-8'); ?>" required>
                     </div>
                     <div class="col-12">
-                      <label for="subject" class="form-label small fw-semibold">Subject <span class="text-danger">*</span></label>
-                      <input type="text" name="subject" id="subject" class="form-control" placeholder="Subject" minlength="4" value="<?php echo htmlspecialchars($contactSubject, ENT_QUOTES, 'UTF-8'); ?>" required>
+                      <input type="text" name="subject" id="subject" class="form-control" placeholder="Subject" aria-label="Subject" minlength="4" value="<?php echo htmlspecialchars($contactSubject, ENT_QUOTES, 'UTF-8'); ?>" required>
                     </div>
                     <div class="col-12">
-                      <label for="message" class="form-label small fw-semibold">Message <span class="text-danger">*</span></label>
-                      <textarea name="message" id="message" rows="5" class="form-control" placeholder="Message" required><?php echo htmlspecialchars($contactMessage, ENT_QUOTES, 'UTF-8'); ?></textarea>
+                      <textarea name="message" id="message" rows="5" class="form-control" placeholder="Message" aria-label="Message" required><?php echo htmlspecialchars($contactMessage, ENT_QUOTES, 'UTF-8'); ?></textarea>
                     </div>
-                    <div class="col-12">
+                    <div class="col-12 text-center">
                       <button type="submit" name="submit" class="btn btn-primary rounded-pill px-4">
-                        <i class="fa-solid fa-paper-plane me-1"></i> Send Message
+                        Send Message
                       </button>
                     </div>
                   </div>
