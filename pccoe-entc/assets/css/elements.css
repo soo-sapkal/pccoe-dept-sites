@@ -3621,24 +3621,105 @@ html.nav-drawer-open body {
 /* ==========================================================================
    98. Accessibility: Dark Grayscale High Contrast (html.contrast-high)
    ========================================================================== */
-html.contrast-high :is(.table, .table th, .table td) {
+html.contrast-high :is(table, .table, .table > :not(caption) > * > *, .table th, .table td,
+  .bos-table, .bos-table th, .bos-table td, .bos-table tbody tr, .bos-table tbody tr:nth-child(even)) {
   --bs-table-bg: #0f0f0f;
   --bs-table-striped-bg: #171717;
+  --bs-table-accent-bg: #0f0f0f;
   --bs-table-color: #f9fafb;
   background-color: #0f0f0f !important;
+  background-image: none !important;
   color: #f9fafb !important;
   border-color: #525252 !important;
 }
 
-html.contrast-high :is(h1, h2, h3, h4, h5, h6, p, li, span:not(.badge), small, label, strong,
-  .text-muted, .text-secondary, .text-primary, .text-navy-dark,
-  .college-name, .dept-highlight-name, .metric-number, .metric-label,
-  .faculty-card-name, .faculty-name, .faculty-card-desig, .pdf-title,
-  .glance-title, .glance-text, .highlight-title, .pccoe-outcome-code,
-  .pccoe-outcome-body) {
+html.contrast-high :is(.form-control, .form-select, .input-group-text) {
+  background-color: #141414 !important;
+  color: #ffffff !important;
+  border-color: #737373 !important;
+}
+
+html.contrast-high .form-control::placeholder {
+  color: #d1d5db !important;
+}
+
+html.contrast-high .accordion-button::after {
+  filter: invert(1) grayscale(1) contrast(2) !important;
+}
+
+html.contrast-high :is(h1, h2, h3, h4, h5, h6, p, li, span:not(.badge), small, label, strong, b, code,
+  figcaption, .aiml-gallery-caption, .mca-gallery-caption, .gallery-caption,
+  .text-muted, .text-secondary, .text-primary, .text-navy, .text-navy-dark,
+  .text-dark, .text-black, .text-body, .text-info, .text-warning, .text-success, .text-danger,
+  .college-name, .dept-highlight-name, .metric-number, .metric-label, .metric-subtext,
+  .faculty-card-name, .faculty-name, .faculty-card-desig, .faculty-designation,
+  .faculty-card-email, .faculty-degree, .faculty-card-qual, .faculty-card-exp,
+  .faculty-accordion-header, .faculty-accordion-header *,
+  .pdf-title, .glance-title, .glance-text, .highlight-title, .pccoe-outcome-code,
+  .pccoe-outcome-body, .outcome-tag, .outcome-desc, .testi-name, .testi-role, .testi-quote,
+  .spotlight-badge, .research-spotlight-box, .research-spotlight-box *) {
   color: #f3f4f6 !important;
 }
 
-html.contrast-high a:not(.btn):not(.nav-link-btn):not(.list-group-item.active) {
+html.contrast-high code {
+  background-color: #1a1a1a !important;
+  padding: 1px 4px;
+  border-radius: 3px;
+}
+
+html.contrast-high :is(.badge, .badge.bg-primary, .badge.bg-info, .badge.bg-warning,
+  .badge.bg-info-subtle, .badge.bg-primary-subtle, .badge.bg-warning-subtle,
+  .badge.bg-success-subtle, .badge.bg-secondary-subtle) {
+  background: #262626 !important;
+  background-color: #262626 !important;
+  color: #ffffff !important;
+  border: 1px solid #737373 !important;
+}
+
+html.contrast-high :where(a:not(.btn):not(.nav-link-btn):not(.list-group-item.active)) {
   color: #e5e7eb !important;
+}
+
+html.contrast-high :is(.btn-outline-primary, .btn-outline-secondary, .faculty-btn.outline, .pccoe-pill-pdf, .filter-pill, .pccoe-tabs .nav-link) {
+  background: #1a1a1a !important;
+  background-color: #1a1a1a !important;
+  color: #ffffff !important;
+  border-color: #d4d4d8 !important;
+}
+
+html.contrast-high :is(
+  .btn-primary, .btn-warning, .glance-btn, .faculty-btn.primary, .faculty-btn-bio, .faculty-btn-icon, .top-enquiry-link,
+  .sitemap-sublink.active, .sitemap-sublink[aria-current="page"],
+  .sitemap-direct-link.active, .sitemap-direct-link[aria-current="page"],
+  .sitemap-group.active > .sitemap-group-btn,
+  .sidebar-top-link.active, .sidebar-top-link[aria-current="page"],
+  .sidebar-acc-group.active > .sidebar-acc-trigger,
+  .filter-pill.active, .access-btn.active, .pccoe-tabs .nav-link.active,
+  .nav-link-btn.active, .dropdown-item-link.active
+) {
+  background: #e5e7eb !important;
+  background-color: #e5e7eb !important;
+  background-image: none !important;
+  color: #000000 !important;
+  border-color: #ffffff !important;
+}
+
+html.contrast-high :is(
+  .btn-primary, .btn-warning, .glance-btn, .faculty-btn.primary, .faculty-btn-bio, .faculty-btn-icon, .top-enquiry-link,
+  .sitemap-sublink.active, .sitemap-sublink[aria-current="page"],
+  .sitemap-direct-link.active, .sitemap-direct-link[aria-current="page"],
+  .sitemap-group.active > .sitemap-group-btn,
+  .sidebar-top-link.active, .sidebar-top-link[aria-current="page"],
+  .sidebar-acc-group.active > .sidebar-acc-trigger,
+  .filter-pill.active, .access-btn.active, .pccoe-tabs .nav-link.active,
+  .nav-link-btn.active, .dropdown-item-link.active
+) * {
+  color: #000000 !important;
+}
+
+html.contrast-high .filter-pill.active .pill-count {
+  background: #171717 !important;
+  background-color: #171717 !important;
+  color: #ffffff !important;
+  border-color: #525252 !important;
 }

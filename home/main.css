@@ -617,8 +617,7 @@ a:hover {
 }
 
 .site-navigation :focus-visible,
-.sidebar-wrapper :focus-visible,
-.ticker-control:focus-visible {
+.sidebar-wrapper :focus-visible {
   outline: 3px solid #d99d00;
   outline-offset: -3px;
 }
@@ -710,15 +709,6 @@ a:hover {
 .spotlight-badge i {
   color: var(--pccoe-gold-primary);
   font-size: 0.85rem;
-}
-
-.ticker-control {
-  flex: 0 0 40px;
-  height: 40px;
-  margin-inline: 4px;
-  border-radius: 50%;
-  color: var(--pccoe-navy);
-  background: var(--pccoe-navy-wash);
 }
 
 .spotlight-marquee {
@@ -2044,7 +2034,7 @@ a:hover {
     .spotlight-marquee {
       transition: none !important;
     }
-  .spotlight-wrapper:not(:has(.ticker-control)) .spotlight-marquee,
+  .spotlight-marquee,
   .marquee-track {
       animation: none !important;
     }

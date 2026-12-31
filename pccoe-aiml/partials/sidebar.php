@@ -92,7 +92,8 @@ $sideEscape = static function ($value) {
             <?php foreach ($sideTarget as $child): ?>
               <li class="sidebar-nav-item">
                 <a class="sitemap-sublink" href="<?= $sideEscape($child[1]) ?>"<?= $sidePage === $child[1] ? ' aria-current="page"' : '' ?><?= !empty($child[2]) ? ' target="_blank" rel="noopener noreferrer"' : '' ?>>
-                  <i class="fa-solid fa-angle-right" aria-hidden="true"></i> <?= $sideEscape($child[0]) ?>
+                  <span><?= $sideEscape($child[0]) ?></span>
+                  <i class="fa-solid fa-angle-right" aria-hidden="true"></i>
                 </a>
               </li>
             <?php endforeach; ?>

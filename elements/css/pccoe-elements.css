@@ -204,7 +204,7 @@ body {
 .sitemap-group.open > .sitemap-group-btn .sitemap-chevron { transform: rotate(180deg); }
 .sitemap-sublist { display: none; list-style: none; margin: 0; padding: 4px 0 6px; background: #f8fbff; border-top: 1px solid #e6eef7; }
 .sitemap-group.open > .sitemap-sublist { display: block; }
-.sitemap-sublink { display: flex; align-items: center; gap: 8px; padding: 7px 14px 7px 26px; font-size: 0.8rem; font-weight: 500; color: var(--text-secondary); border-left: 3px solid transparent; text-decoration: none; }
+.sitemap-sublink { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 7px 14px 7px 26px; font-size: 0.8rem; font-weight: 500; color: var(--text-secondary); border-left: 3px solid transparent; text-decoration: none; }
 .sitemap-sublink:hover { background: #e8f3fc; color: var(--pccoe-navy-darkest); }
 .sitemap-sublink.active { background: var(--pccoe-gold-soft); color: var(--pccoe-navy-darkest); font-weight: 700; border-left-color: var(--pccoe-gold-primary); }
 

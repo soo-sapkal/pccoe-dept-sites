@@ -4,7 +4,7 @@
    adjustments so shared stylesheets stay untouched.
    ========================================================================== */
 
-/* 1. Homepage Hero Slider: preserve full image aspect without cropping */
+/* 1. Homepage Hero Slider: constant container size, full-bleed centered fill */
 .broad-hero-section .hero-slider {
   aspect-ratio: 16 / 7;
   max-height: 540px;
@@ -14,7 +14,7 @@
 .broad-hero-section .broad-slide-img {
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  object-fit: cover;
   object-position: center;
 }
 
@@ -84,6 +84,7 @@
   0% {
     transform: translateY(0);
   }
+
   100% {
     transform: translateY(-50%);
   }
@@ -93,9 +94,11 @@
   .vertical-marquee-viewport {
     overflow-y: auto;
   }
+
   .vertical-marquee-track {
     animation: none;
   }
+
   .vertical-marquee-group[aria-hidden="true"] {
     display: none;
   }
