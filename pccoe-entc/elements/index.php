@@ -205,7 +205,7 @@
     }
 
     .entry-status-badge {
-      font-size: 0.72rem;
+      font-size: 0.75rem;
       font-weight: 800;
       color: #166534;
       background: #dcfce7;
@@ -272,7 +272,7 @@
     }
 
     .entry-file-type {
-      font-size: 0.68rem;
+      font-size: 0.75rem;
       font-weight: 700;
       color: var(--text-muted);
       text-transform: uppercase;

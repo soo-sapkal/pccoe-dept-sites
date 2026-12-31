@@ -44,7 +44,7 @@
       font-weight: 800;
       padding: 2px 8px;
       border-radius: 4px;
-      font-size: 0.7rem;
+      font-size: 0.75rem;
       text-transform: uppercase;
     }
     .preview-intro {
@@ -92,7 +92,7 @@
             <div class="col-lg-3 col-md-6 footer-col footer-col-contact">
               <div class="footer-counter-wrap">
                 <span class="footer-counter-label"><i class="fa-solid fa-eye"></i> Portal Visitors</span>
-                <img src="https://hitwebcounter.com/counter/counter.php?page=11425126&style=0006&nbdigits=6&type=page&initCount=14250"
+                <img onerror="this.replaceWith(document.createTextNode(this.alt || 'Image unavailable'))" src="https://hitwebcounter.com/counter/counter.php?page=11425126&style=0006&nbdigits=6&type=page&initCount=14250"
                   title="Portal Live Counter" alt="Live Visitors Count" class="footer-counter-img">
               </div>
 

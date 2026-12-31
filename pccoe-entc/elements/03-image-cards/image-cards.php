@@ -42,7 +42,7 @@
       font-weight: 800;
       padding: 2px 8px;
       border-radius: 4px;
-      font-size: 0.7rem;
+      font-size: 0.75rem;
       text-transform: uppercase;
     }
     .demo-hero-intro {
@@ -92,7 +92,7 @@
         <article class="glance-card card h-100 shadow-sm border-0">
           <div class="glance-media-box">
             <span class="glance-badge-tag"><i class="fa-solid fa-crown"></i> Leadership</span>
-            <img src="https://computer.pccoepune.com/assets/images/faculty/Sonali_Patil.webp" alt="Dr. Sonali D. Patil" class="glance-img">
+            <img onerror="this.replaceWith(document.createTextNode(this.alt || 'Image unavailable'))" src="https://computer.pccoepune.com/assets/images/faculty/Sonali_Patil.webp" alt="Dr. Sonali D. Patil" class="glance-img">
           </div>
           <div class="glance-content card-body d-flex flex-column">
             <h4 class="glance-title">Head of Department Desk</h4>
@@ -107,7 +107,7 @@
         <article class="glance-card card h-100 shadow-sm border-0">
           <div class="glance-media-box">
             <span class="glance-badge-tag"><i class="fa-solid fa-briefcase"></i> Placements</span>
-            <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=600&auto=format&fit=crop&q=80" alt="Placements Highlights" class="glance-img">
+            <img onerror="this.replaceWith(document.createTextNode(this.alt || 'Image unavailable'))" src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=600&auto=format&fit=crop&q=80" alt="Placements Highlights" class="glance-img">
           </div>
           <div class="glance-content card-body d-flex flex-column">
             <h4 class="glance-title">Industry Placements 2026</h4>
@@ -122,7 +122,7 @@
         <article class="glance-card card h-100 shadow-sm border-0">
           <div class="glance-media-box">
             <span class="glance-badge-tag"><i class="fa-solid fa-microchip"></i> Computing</span>
-            <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=600&auto=format&fit=crop&q=80" alt="Advanced Computing Labs" class="glance-img">
+            <img onerror="this.replaceWith(document.createTextNode(this.alt || 'Image unavailable'))" src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=600&auto=format&fit=crop&q=80" alt="Advanced Computing Labs" class="glance-img">
           </div>
           <div class="glance-content card-body d-flex flex-column">
             <h4 class="glance-title">AI & High-Performance Labs</h4>
@@ -205,7 +205,7 @@
       <div class="col">
         <article class="faculty-card card h-100 shadow-sm border-0">
           <div class="faculty-avatar-wrap">
-            <img src="https://computer.pccoepune.com/assets/images/faculty/Sonali_Patil.webp" alt="Dr. Sonali D. Patil" class="faculty-avatar-img">
+            <img onerror="this.replaceWith(document.createTextNode(this.alt || 'Image unavailable'))" src="https://computer.pccoepune.com/assets/images/faculty/Sonali_Patil.webp" alt="Dr. Sonali D. Patil" class="faculty-avatar-img">
           </div>
           <h4 class="faculty-name">Dr. Sonali D. Patil</h4>
           <div class="faculty-designation">Professor & Head of Department</div>
@@ -225,7 +225,7 @@
       <div class="col">
         <article class="faculty-card card h-100 shadow-sm border-0">
           <div class="faculty-avatar-wrap">
-            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&auto=format&fit=crop&q=80" alt="Dr. K. Rajeswari" class="faculty-avatar-img">
+            <img onerror="this.replaceWith(document.createTextNode(this.alt || 'Image unavailable'))" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&auto=format&fit=crop&q=80" alt="Dr. K. Rajeswari" class="faculty-avatar-img">
           </div>
           <h4 class="faculty-name">Dr. K. Rajeswari</h4>
           <div class="faculty-designation">Professor & Dean Academic</div>
@@ -244,7 +244,7 @@
       <div class="col">
         <article class="faculty-card card h-100 shadow-sm border-0">
           <div class="faculty-avatar-wrap">
-            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300&auto=format&fit=crop&q=80" alt="Prof. S. R. Shinde" class="faculty-avatar-img">
+            <img onerror="this.replaceWith(document.createTextNode(this.alt || 'Image unavailable'))" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300&auto=format&fit=crop&q=80" alt="Prof. S. R. Shinde" class="faculty-avatar-img">
           </div>
           <h4 class="faculty-name">Dr. S. R. Shinde</h4>
           <div class="faculty-designation">Associate Professor & Research Chair</div>
@@ -272,7 +272,7 @@
         <article class="lab-card card h-100 shadow-sm border-0">
           <div class="lab-media">
             <span class="lab-badge">Lab 402</span>
-            <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=600&auto=format&fit=crop&q=80" alt="AI Research Center" class="lab-img">
+            <img onerror="this.replaceWith(document.createTextNode(this.alt || 'Image unavailable'))" src="https://images.unsplash.com/photo-1562774053-701939374585?w=600&auto=format&fit=crop&q=80" alt="AI Research Center" class="lab-img">
           </div>
           <div class="lab-body card-body d-flex flex-column">
             <h4 class="lab-title">Advanced AI & Deep Learning Center</h4>
@@ -290,7 +290,7 @@
         <article class="lab-card card h-100 shadow-sm border-0">
           <div class="lab-media">
             <span class="lab-badge">Lab 405</span>
-            <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600&auto=format&fit=crop&q=80" alt="Cyber Security Lab" class="lab-img">
+            <img onerror="this.replaceWith(document.createTextNode(this.alt || 'Image unavailable'))" src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600&auto=format&fit=crop&q=80" alt="Cyber Security Lab" class="lab-img">
           </div>
           <div class="lab-body card-body d-flex flex-column">
             <h4 class="lab-title">Cyber Security & Forensics Lab</h4>

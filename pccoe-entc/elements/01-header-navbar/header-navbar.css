@@ -187,7 +187,7 @@
 
 .strip-divider {
   color: rgba(255, 255, 255, 0.18);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
 }
 
 .access-tools {
@@ -205,7 +205,7 @@
   border: 1px solid rgba(255, 255, 255, 0.14);
   border-radius: 3px;
   padding: 1px 6px;
-  font-size: 0.65rem;
+  font-size: 0.75rem;
   font-weight: 700;
   line-height: 1.2;
   cursor: pointer;
@@ -386,7 +386,7 @@
 }
 
 .dropdown-chevron {
-  font-size: 0.65rem;
+  font-size: 0.75rem;
   color: var(--pccoe-gold-primary);
   transition: transform var(--transition-fast);
   opacity: 0.9;
@@ -604,4 +604,25 @@
   .main-logo-img, .trust-logo-img {
     width: 65px;
   }
+}
+
+@media (max-width: 1199.98px) {
+  .top-strip, .top-strip-inner { height: auto; line-height: 1.5; }
+  .top-strip-inner, .top-links, .top-contact-info, .access-tools,
+  .accreditation-ribbon, .dept-title-text {
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 100%;
+    gap: 6px;
+  }
+  .top-strip-inner { padding: 6px 12px; }
+  .top-strip a, .access-btn { min-width: 24px; min-height: 24px; }
+  .brand-header-grid { grid-template-columns: auto minmax(0, 1fr) auto; }
+  .brand-text-center { min-width: 0; overflow-wrap: anywhere; }
+}
+@media (max-width: 575.98px) {
+  .brand-header-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .brand-text-center { grid-column: 1 / -1; grid-row: 2; }
+  .brand-logo-left, .brand-logo-right { justify-content: center; }
+  .dept-title-text, .accreditation-item { white-space: normal; }
 }

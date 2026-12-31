@@ -55,14 +55,14 @@ $pageKeywords = 'research opportunities, AI research, ML research, faculty profi
                 <div class="coordinator-contact-row">
                   <i class="fa-solid fa-envelope" aria-hidden="true"></i>
                   <div>
-                    <div class="text-muted" style="font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.04em;">Email</div>
+                    <div class="text-muted" style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em;">Email</div>
                     <a href="mailto:jyoti.kulkarni@pccoepune.org">jyoti.kulkarni@pccoepune.org</a>
                   </div>
                 </div>
                 <div class="coordinator-contact-row">
                   <i class="fa-solid fa-phone" aria-hidden="true"></i>
                   <div>
-                    <div class="text-muted" style="font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.04em;">Contact</div>
+                    <div class="text-muted" style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em;">Contact</div>
                     <a href="tel:9637313174">+91 96373 13174</a>
                   </div>
                 </div>

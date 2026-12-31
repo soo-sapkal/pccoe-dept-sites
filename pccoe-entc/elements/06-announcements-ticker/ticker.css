@@ -104,7 +104,7 @@
   background: var(--pccoe-navy-subtle);
   color: var(--pccoe-navy-mid);
   border: 1px solid rgba(37, 99, 235, 0.2);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 800;
   padding: 2px 7px;
   border-radius: 4px;
@@ -142,4 +142,8 @@
   .spotlight-ticker-viewport {
     margin-left: 0;
   }
+}
+
+@media (max-width: 1024px) {
+  .ticker-item a { min-height: 24px; line-height: max(24px, 1.4em); }
 }

@@ -14,7 +14,7 @@
           <div class="footer-counter-wrap mb-2">
             <img
               src="https://hitwebcounter.com/counter/counter.php?page=7871008&style=0025&nbdigits=4&type=ip&initCount=400"
-              alt="Visitor Counter" class="footer-counter-img" loading="lazy">
+              alt="Visitor Counter" class="footer-counter-img" onerror="this.replaceWith(document.createTextNode('Count unavailable'))" loading="lazy">
           </div>
           <ul class="footer-contact-list">
             <li class="footer-contact-item">

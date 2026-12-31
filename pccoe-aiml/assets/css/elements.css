@@ -318,7 +318,7 @@
 }
 
 .breadcrumbs-nav i {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   opacity: 0.75;
 }
 
@@ -1096,7 +1096,7 @@ main .syllabus-batch-table tbody tr:nth-child(even) {
 }
 
 .faculty-card-email {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   line-height: 1.35;
 }
 
@@ -1110,7 +1110,7 @@ main .syllabus-batch-table tbody tr:nth-child(even) {
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  font-size: 0.725rem;
+  font-size: 0.75rem;
   font-weight: 700;
   color: var(--pccoe-gold-dark);
   background: #fffbeb;
@@ -1133,7 +1133,7 @@ main .syllabus-batch-table tbody tr:nth-child(even) {
 .faculty-domain-tag {
   background: #f1f5f9;
   color: var(--text-secondary);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 600;
   line-height: 1.35;
   padding: 4px 8px;
@@ -1324,7 +1324,7 @@ main .syllabus-batch-table tbody tr:nth-child(even) {
 }
 
 .faculty-designation {
-  font-size: 0.74rem;
+  font-size: 0.75rem;
   font-weight: 700;
   color: var(--pccoe-gold-dark);
   text-transform: uppercase;
@@ -1417,7 +1417,7 @@ main .syllabus-batch-table tbody tr:nth-child(even) {
 
 .faculty-card-metrics .metric-lbl {
   color: var(--text-muted);
-  font-size: 0.675rem;
+  font-size: 0.75rem;
   text-transform: uppercase;
 }
 
@@ -1425,7 +1425,7 @@ main .syllabus-batch-table tbody tr:nth-child(even) {
   position: absolute;
   top: 12px;
   right: 12px;
-  font-size: 0.65rem;
+  font-size: 0.75rem;
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.04em;
@@ -2871,7 +2871,7 @@ th .pccoe-pill-tag {
 .filter-pill .pill-count {
   background: rgba(255, 255, 255, 0.25);
   color: inherit;
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   padding: 1px 6px;
   border-radius: 10px;
 }
@@ -3257,7 +3257,7 @@ th .pccoe-pill-tag {
 .faculty-tag {
   background: var(--pccoe-navy-subtle);
   color: var(--pccoe-navy);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 700;
   padding: 3px 9px;
   border-radius: var(--radius-sm);
@@ -3404,11 +3404,11 @@ html.nav-drawer-open body {
     .syllabus-batch-table thead th,
     .entc-table thead th {
       padding: 0.6rem 0.52rem;
-      font-size: 0.74rem;
+      font-size: 0.75rem;
     }
   .workshops-table thead th {
       padding: 0.48rem 0.34rem;
-      font-size: 0.68rem;
+      font-size: 0.75rem;
     }
 }
 
@@ -3521,7 +3521,7 @@ html.nav-drawer-open body {
       overflow-wrap: anywhere;
     }
   .metric-label {
-      font-size: 0.64rem;
+      font-size: 0.75rem;
       letter-spacing: 0.015em;
       line-height: 1.25;
       overflow-wrap: break-word;
@@ -3554,7 +3554,7 @@ html.nav-drawer-open body {
     .syllabus-batch-table thead th,
     .entc-table thead th {
       padding: 0.5rem 0.45rem;
-      font-size: 0.71rem;
+      font-size: 0.75rem;
     }
   #bosTable .badge {
       white-space: normal;
@@ -3600,7 +3600,7 @@ html.nav-drawer-open body {
       font-size: 1.25rem;
     }
   .metric-label {
-      font-size: 0.65rem;
+      font-size: 0.75rem;
       letter-spacing: 0.02em;
       overflow-wrap: anywhere;
     }

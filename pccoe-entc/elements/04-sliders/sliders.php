@@ -42,7 +42,7 @@
       font-weight: 800;
       padding: 2px 8px;
       border-radius: 4px;
-      font-size: 0.7rem;
+      font-size: 0.75rem;
       text-transform: uppercase;
     }
     .preview-intro {
@@ -96,7 +96,7 @@
 
           <!-- Slide 1 -->
           <div class="slide-item active">
-            <img src="https://computer.pccoepune.com/assets/images/slider/1.webp" alt="PCCOE Computer Department Campus" class="broad-slide-img">
+            <img onerror="this.replaceWith(document.createTextNode(this.alt || 'Image unavailable'))" src="https://computer.pccoepune.com/assets/images/slider/1.webp" alt="PCCOE Computer Department Campus" class="broad-slide-img">
             <div class="slide-caption-overlay">
               <span class="slide-caption-tag"><i class="fa-solid fa-award"></i> Autonomous Center of Excellence</span>
               <h2 class="slide-caption-title">Empowering Next-Gen Software Engineers & AI Innovators</h2>
@@ -106,7 +106,7 @@
 
           <!-- Slide 2 -->
           <div class="slide-item">
-            <img src="https://computer.pccoepune.com/assets/images/slider/2.webp" alt="High-Tech Research Facilities" class="broad-slide-img">
+            <img onerror="this.replaceWith(document.createTextNode(this.alt || 'Image unavailable'))" src="https://computer.pccoepune.com/assets/images/slider/2.webp" alt="High-Tech Research Facilities" class="broad-slide-img">
             <div class="slide-caption-overlay">
               <span class="slide-caption-tag"><i class="fa-solid fa-microchip"></i> Cutting-Edge Infrastructure</span>
               <h2 class="slide-caption-title">High-Performance NVIDIA GPU Computing & Research Labs</h2>
@@ -116,7 +116,7 @@
 
           <!-- Slide 3 -->
           <div class="slide-item">
-            <img src="https://computer.pccoepune.com/assets/images/slider/3.webp" alt="Industry Placements & Conclaves" class="broad-slide-img">
+            <img onerror="this.replaceWith(document.createTextNode(this.alt || 'Image unavailable'))" src="https://computer.pccoepune.com/assets/images/slider/3.webp" alt="Industry Placements & Conclaves" class="broad-slide-img">
             <div class="slide-caption-overlay">
               <span class="slide-caption-tag"><i class="fa-solid fa-briefcase"></i> Industry Placements 2026</span>
               <h2 class="slide-caption-title">Over 90% Placements Across Global Fortune 500 Leaders</h2>
@@ -192,7 +192,7 @@
                 
                 <div class="testimonial-modern-card">
                   <div class="testi-avatar-frame">
-                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=300&auto=format&fit=crop&q=80" alt="Ananya Joshi" class="testi-avatar-img">
+                    <img onerror="this.replaceWith(document.createTextNode(this.alt || 'Image unavailable'))" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=300&auto=format&fit=crop&q=80" alt="Ananya Joshi" class="testi-avatar-img">
                   </div>
                   <h5 class="testi-name">Ananya Joshi</h5>
                   <div class="testi-role">Software Engineer @ Microsoft (CTC 44 LPA)</div>
@@ -202,7 +202,7 @@
 
                 <div class="testimonial-modern-card">
                   <div class="testi-avatar-frame">
-                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&auto=format&fit=crop&q=80" alt="Rohan Deshmukh" class="testi-avatar-img">
+                    <img onerror="this.replaceWith(document.createTextNode(this.alt || 'Image unavailable'))" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&auto=format&fit=crop&q=80" alt="Rohan Deshmukh" class="testi-avatar-img">
                   </div>
                   <h5 class="testi-name">Rohan Deshmukh</h5>
                   <div class="testi-role">Cloud Engineer @ Veritas (CTC 22 LPA)</div>
@@ -212,7 +212,7 @@
 
                 <div class="testimonial-modern-card">
                   <div class="testi-avatar-frame">
-                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=300&auto=format&fit=crop&q=80" alt="Sneha Kulkarni" class="testi-avatar-img">
+                    <img onerror="this.replaceWith(document.createTextNode(this.alt || 'Image unavailable'))" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=300&auto=format&fit=crop&q=80" alt="Sneha Kulkarni" class="testi-avatar-img">
                   </div>
                   <h5 class="testi-name">Sneha Kulkarni</h5>
                   <div class="testi-role">Systems Architect @ BMC Software</div>
@@ -227,7 +227,7 @@
                 
                 <div class="testimonial-modern-card">
                   <div class="testi-avatar-frame">
-                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300&auto=format&fit=crop&q=80" alt="Aditya Shinde" class="testi-avatar-img">
+                    <img onerror="this.replaceWith(document.createTextNode(this.alt || 'Image unavailable'))" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300&auto=format&fit=crop&q=80" alt="Aditya Shinde" class="testi-avatar-img">
                   </div>
                   <h5 class="testi-name">Aditya Shinde</h5>
                   <div class="testi-role">AI Researcher @ Persistent Systems</div>
@@ -237,7 +237,7 @@
 
                 <div class="testimonial-modern-card">
                   <div class="testi-avatar-frame">
-                    <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=300&auto=format&fit=crop&q=80" alt="Pooja Nair" class="testi-avatar-img">
+                    <img onerror="this.replaceWith(document.createTextNode(this.alt || 'Image unavailable'))" src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=300&auto=format&fit=crop&q=80" alt="Pooja Nair" class="testi-avatar-img">
                   </div>
                   <h5 class="testi-name">Pooja Nair</h5>
                   <div class="testi-role">Security Analyst @ Barclays (CTC 18 LPA)</div>
@@ -247,7 +247,7 @@
 
                 <div class="testimonial-modern-card">
                   <div class="testi-avatar-frame">
-                    <img src="https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?w=300&auto=format&fit=crop&q=80" alt="Vikram Malhotra" class="testi-avatar-img">
+                    <img onerror="this.replaceWith(document.createTextNode(this.alt || 'Image unavailable'))" src="https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?w=300&auto=format&fit=crop&q=80" alt="Vikram Malhotra" class="testi-avatar-img">
                   </div>
                   <h5 class="testi-name">Vikram Malhotra</h5>
                   <div class="testi-role">Founder @ TechStart Innovation Labs</div>

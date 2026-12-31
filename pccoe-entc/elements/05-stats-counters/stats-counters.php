@@ -42,7 +42,7 @@
       font-weight: 800;
       padding: 2px 8px;
       border-radius: 4px;
-      font-size: 0.7rem;
+      font-size: 0.75rem;
       text-transform: uppercase;
     }
     .preview-intro {

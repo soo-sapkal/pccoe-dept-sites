@@ -86,7 +86,7 @@
 }
 
 .footer-counter-label {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: var(--pccoe-gold-bright);
@@ -160,7 +160,7 @@
 }
 
 .footer-nav-menu li a i {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   color: var(--pccoe-gold-primary);
   opacity: 0.8;
 }
@@ -273,4 +273,8 @@
     flex-direction: column;
     text-align: center;
   }
+}
+
+@media (max-width: 1024px) {
+  .footer-nav-menu a { min-height: 24px; line-height: max(24px, 1.4em); }
 }

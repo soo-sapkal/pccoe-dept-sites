@@ -59,9 +59,9 @@
   --font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-display: 'Outfit', 'Plus Jakarta Sans', sans-serif;
   --fs-label-lg: 0.8125rem;
-  --fs-label: 0.72rem;
-  --fs-label-sm: 0.66rem;
-  --fs-label-xs: 0.64rem;
+  --fs-label: 0.75rem;
+  --fs-label-sm: 0.75rem;
+  --fs-label-xs: 0.75rem;
   --bg-muted: #f1f5f9;
   --text-inverse: #ffffff;
 }
@@ -242,7 +242,7 @@ a:hover {
 
 .strip-divider {
   color: rgba(255, 255, 255, 0.18);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
 }
 
 .access-btn {
@@ -251,7 +251,7 @@ a:hover {
   border: 1px solid rgba(255, 255, 255, 0.14);
   border-radius: 3px;
   padding: 1px 6px;
-  font-size: 0.65rem;
+  font-size: 0.75rem;
   font-weight: 700;
   line-height: 1.2;
   transition: all var(--transition-fast);
@@ -511,7 +511,7 @@ a:hover {
 }
 
 .dropdown-chevron {
-  font-size: 0.65rem;
+  font-size: 0.75rem;
   color: var(--pccoe-gold-primary);
   transition: transform var(--transition-fast);
   opacity: 0.9;
@@ -748,7 +748,7 @@ a:hover {
   background: var(--pccoe-navy-subtle);
   color: var(--pccoe-navy-mid);
   border: 1px solid rgba(37, 99, 235, 0.2);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 800;
   padding: 2px 7px;
   border-radius: 4px;
@@ -971,7 +971,7 @@ a:hover {
 }
 
 .sitemap-chevron {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   transition: transform var(--transition-fast);
   flex-shrink: 0;
 }
@@ -1007,7 +1007,7 @@ a:hover {
 }
 
 .sitemap-sublink i {
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   color: var(--pccoe-navy-mid);
   flex-shrink: 0;
 }
@@ -1060,7 +1060,7 @@ a:hover {
 }
 
 .important-link-item i {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   color: var(--pccoe-navy-mid);
   flex-shrink: 0;
 }
@@ -1145,7 +1145,7 @@ a:hover {
 
 .sitemap-chevron,
 .sitemap-chevron-direct {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   transition: transform var(--transition-fast);
   flex-shrink: 0;
   margin-left: auto;
@@ -1577,7 +1577,7 @@ a:hover {
 
 @media (min-width: 1200px) and (max-width: 1399.98px) {
   .nav-link-btn {
-      font-size: 0.72rem;
+      font-size: 0.75rem;
       padding: 0 7px;
       gap: 4px;
       letter-spacing: 0.015em;
@@ -1735,7 +1735,7 @@ a:hover {
   .mobile-quick-link {
       flex: 0 0 auto;
       color: rgba(255, 255, 255, 0.94);
-      font-size: 0.74rem;
+      font-size: 0.75rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.02em;
@@ -1765,7 +1765,7 @@ a:hover {
   .mobile-quick-link {
       flex: 0 0 auto;
       color: rgba(255, 255, 255, 0.94);
-      font-size: 0.74rem;
+      font-size: 0.75rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.02em;
@@ -1786,7 +1786,7 @@ a:hover {
   .top-contact-item a,
   .top-enquiry-link,
   .top-nav-link {
-      font-size: 0.7rem;
+      font-size: 0.75rem;
     }
   .top-enquiry-link {
       padding: 2px 6px;
@@ -1882,11 +1882,11 @@ a:hover {
       width: 56px;
     }
   .trust-title {
-      font-size: 0.72rem;
+      font-size: 0.75rem;
       letter-spacing: 0.08em;
     }
   .accreditation-ribbon {
-      font-size: 0.73rem;
+      font-size: 0.75rem;
       gap: 4px 8px;
     }
   .footer-bottom-inner {
@@ -1913,7 +1913,7 @@ a:hover {
       text-align: center;
     }
   .trust-title {
-      font-size: 0.68rem;
+      font-size: 0.75rem;
       letter-spacing: 0.08em;
     }
   .college-name {
@@ -1925,7 +1925,7 @@ a:hover {
     }
   .accreditation-ribbon {
       justify-content: center;
-      font-size: 0.72rem;
+      font-size: 0.75rem;
       gap: 4px 8px;
     }
   .spotlight-container {
@@ -1943,7 +1943,7 @@ a:hover {
       text-align: center;
     }
   .spotlight-badge {
-      font-size: 0.72rem;
+      font-size: 0.75rem;
       padding-right: 10px;
     }
   .spotlight-ticker-viewport {
@@ -1993,7 +1993,7 @@ a:hover {
       padding: 0.34rem 0.75rem;
     }
   .spotlight-badge {
-      font-size: 0.66rem;
+      font-size: 0.75rem;
       padding-right: 8px;
       gap: 5px;
     }
@@ -2020,12 +2020,12 @@ a:hover {
       gap: 0;
     }
   .trust-title {
-      font-size: 0.68rem;
+      font-size: 0.75rem;
       letter-spacing: 0.05em;
     }
   .accreditation-ribbon {
       justify-content: center;
-      font-size: 0.72rem;
+      font-size: 0.75rem;
       gap: 4px 8px;
     }
 }
@@ -2177,4 +2177,51 @@ html.contrast-high :is(.sitemap-sublink.active, .sitemap-sublink[aria-current="p
   background-image: none !important;
   color: #000000 !important;
   border-color: #ffffff !important;
+}
+
+/* Keep text and controls usable when compact layouts wrap. */
+.badge, .btn .badge, .small small, small.small {
+  font-size: max(0.75rem, 0.75em);
+}
+@media (max-width: 1024px) {
+  .top-contact-item a, .top-nav-link, .top-enquiry-link, .top-social-link,
+  .access-btn, .ticker-item a, .aiml-video-link, .mobile-quick-link {
+    min-height: 24px;
+    min-width: 24px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .access-tools, .top-links, .top-contact-info { flex-wrap: wrap; }
+}
+
+.small, small { font-size: max(0.75rem, 0.875em); }
+@media (max-width: 1024px) {
+  .breadcrumbs-nav a, .footer-contact-item a, .program-footer-link,
+  .glance-btn, .notice-link, .reset-filters-btn {
+    min-height: 24px;
+    line-height: max(1.4em, 24px);
+  }
+  .carousel-indicators {
+    flex-wrap: wrap;
+    margin-inline: 5%;
+  }
+  .carousel-indicators [data-bs-target] {
+    box-sizing: border-box;
+    flex: 0 0 24px;
+    width: 24px;
+    height: 25px;
+    margin-inline: 1px;
+    padding-inline: 4px;
+    background-clip: content-box;
+    border-block: 11px solid transparent;
+  }
+}
+
+/* Keep desktop article text readable on wide monitors. */
+@media (min-width: 1440px) {
+  :where(main, article, .main-content-stream, .content-block-card) p {
+    max-width: 900px;
+  }
+  :where(main, article) p.text-center { margin-inline: auto; }
 }

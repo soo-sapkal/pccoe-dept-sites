@@ -17,7 +17,7 @@ $pageTitle = $pageTitle ?? 'Department of CSE (AI & ML) | PCCOE Pune';
 $pageDescription = $pageDescription ?? '';
 $pageKeywords = $pageKeywords ?? '';
 $pageAuthor = $pageAuthor ?? 'PCCOE Department of CSE (AI & ML)';
-$assetVersion = '20261231c';
+$assetVersion = '20261231d';
 $canonicalPage = basename($_SERVER['SCRIPT_NAME']);
 ?>
 <head>

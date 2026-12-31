@@ -215,7 +215,7 @@ $mtechFaculty = [
       </div>
       <div class="mt-auto d-flex flex-wrap gap-1 justify-content-center">
         <?php foreach ($fac['links'] as $label => $url): ?>
-          <a class="badge bg-light text-primary border text-decoration-none py-1 px-2" href="<?= e(trim($url)) ?>" rel="noopener noreferrer" target="_blank"><?= e($label) ?></a>
+          <a class="badge bg-light text-primary border text-decoration-none py-2 px-2" href="<?= e(trim($url)) ?>" rel="noopener noreferrer" target="_blank"><?= e($label) ?></a>
         <?php endforeach; ?>
       </div>
     </article>

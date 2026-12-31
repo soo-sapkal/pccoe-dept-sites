@@ -28,7 +28,7 @@
           <div class="footer-counter-wrap mt-3">
             <img
               src="https://hitwebcounter.com/counter/counter.php?page=7913467&style=0025&nbdigits=6&type=ip&initCount=0"
-              alt="Visitors Counter" title="Free Counter" class="footer-counter-img" loading="lazy">
+              alt="Visitors Counter" title="Free Counter" class="footer-counter-img" onerror="this.replaceWith(document.createTextNode('Count unavailable'))" loading="lazy">
           </div>
         </div>
 

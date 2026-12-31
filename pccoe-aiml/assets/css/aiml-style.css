@@ -223,3 +223,7 @@
 .ach-yt-embed {
   max-width: 560px;
 }
+.coordinator-contact-row a {
+  line-height: max(24px, 1.4em);
+  overflow-wrap: anywhere;
+}

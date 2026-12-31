@@ -55,14 +55,14 @@ $pageKeywords = 'Academic Coordinator AI ML, Prof. Santwana Gudadhe, PCCOE CSE A
                 <div class="coordinator-contact-row">
                   <i class="fa-solid fa-envelope" aria-hidden="true"></i>
                   <div>
-                    <div class="text-muted" style="font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.04em;">Email</div>
+                    <div class="text-muted" style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em;">Email</div>
                     <a href="mailto:santwana.gudadhe@pccoepune.org">santwana.gudadhe@pccoepune.org</a>
                   </div>
                 </div>
                 <div class="coordinator-contact-row">
                   <i class="fa-solid fa-phone" aria-hidden="true"></i>
                   <div>
-                    <div class="text-muted" style="font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.04em;">Contact</div>
+                    <div class="text-muted" style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em;">Contact</div>
                     <a href="tel:8380095194">+91 83800 95194</a>
                   </div>
                 </div>
