@@ -55,37 +55,37 @@ $pageKeywords = 'Teaching Learning AI ML, MDM Generative AI, Open Elective AI fo
             </div>
             <div class="carousel-inner">
               <div class="carousel-item active">
-                <img src="assets/images/academics/teaching-learning/ai-ml-engineering-skills.webp" alt="Skills required for AI &amp; ML Engineers">
+                <img src="assets/images/Academics/teaching-learning/ai-ml-engineering-skills.webp" alt="Skills required for AI &amp; ML Engineers">
                 <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded py-1 px-3">
                   <p class="mb-0 small fw-bold">Skills required for AI &amp; ML Engineers</p>
                 </div>
               </div>
               <div class="carousel-item">
-                <img src="assets/images/academics/teaching-learning/learning-centred-pedagogy.webp" alt="Learning Centred Pedagogy for AI &amp; ML">
+                <img src="assets/images/Academics/teaching-learning/learning-centred-pedagogy.webp" alt="Learning Centred Pedagogy for AI &amp; ML">
                 <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded py-1 px-3">
                   <p class="mb-0 small fw-bold">Learning Centred Pedagogy for AI &amp; ML</p>
                 </div>
               </div>
               <div class="carousel-item">
-                <img src="assets/images/academics/teaching-learning/ai-ml-career-prospects.webp" alt="Career Prospects">
+                <img src="assets/images/Academics/teaching-learning/ai-ml-career-prospects.webp" alt="Career Prospects">
                 <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded py-1 px-3">
                   <p class="mb-0 small fw-bold">Career Prospects</p>
                 </div>
               </div>
               <div class="carousel-item">
-                <img src="assets/images/academics/teaching-learning/curriculum-coverage-01.webp" alt="Curriculum Coverage">
+                <img src="assets/images/Academics/teaching-learning/curriculum-coverage-01.webp" alt="Curriculum Coverage">
                 <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded py-1 px-3">
                   <p class="mb-0 small fw-bold">Curriculum Coverage</p>
                 </div>
               </div>
               <div class="carousel-item">
-                <img src="assets/images/academics/teaching-learning/curriculum-coverage-02.webp" alt="Curriculum Coverage">
+                <img src="assets/images/Academics/teaching-learning/curriculum-coverage-02.webp" alt="Curriculum Coverage">
                 <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded py-1 px-3">
                   <p class="mb-0 small fw-bold">Curriculum Coverage</p>
                 </div>
               </div>
               <div class="carousel-item">
-                <img src="assets/images/academics/teaching-learning/curriculum-highlights.webp" alt="Highlights of Curriculum">
+                <img src="assets/images/Academics/teaching-learning/curriculum-highlights.webp" alt="Highlights of Curriculum">
                 <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded py-1 px-3">
                   <p class="mb-0 small fw-bold">Highlights of Curriculum</p>
                 </div>

@@ -37,7 +37,7 @@ $ogUrl = 'https://mca.pccoepune.com/event-calendar.php';
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-calendar-days"></i> Event Calendar SYMCA - Semester I - AY 2025 - 2026</h2>
           </div>
-          <div class="bos-table-wrap">
+          <div class="bos-table-wrap table-responsive">
             <table class="bos-table" id="eventCalendarTable">
               <thead>
                 <tr>

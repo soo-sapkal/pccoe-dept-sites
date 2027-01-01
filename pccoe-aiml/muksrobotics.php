@@ -99,34 +99,28 @@ $pageKeywords = 'Muks Robotics AI, AI Robotics Lab PCCOE, robotics internships, 
             </ul>
           </div>
 
-          <div class="row g-4 mb-4">
-            <div class="col-12">
-              <figure class="aiml-gallery-card mw-680 mx-auto">
-                <img src="assets/images/industry-interaction/industry-associations/muksrobotics/3.webp" alt="Inauguration Function 27th August 2024"
-                  class="mh-420 object-fit-contain"
-                  data-lightbox-src="assets/images/industry-interaction/industry-associations/muksrobotics/3.webp"
-                  data-lightbox-caption="Inauguration Function with Muks Robotics (27th August 2024)">
-                <figcaption>Inauguration Function (27th Aug 2024)</figcaption>
-              </figure>
-            </div>
-            <div class="col-12">
-              <figure class="aiml-gallery-card mw-680 mx-auto">
-                <img src="assets/images/industry-interaction/industry-associations/muksrobotics/4.webp" alt="Hardware awarded by Muks Robotics"
-                  class="mh-420 object-fit-contain"
-                  data-lightbox-src="assets/images/industry-interaction/industry-associations/muksrobotics/4.webp"
-                  data-lightbox-caption="Hardware awarded by Muks Robotics (Rs 51,224/-)">
-                <figcaption>Hardware Awarded by Muks (Rs 51,224/-)</figcaption>
-              </figure>
-            </div>
-            <div class="col-12">
-              <figure class="aiml-gallery-card mw-680 mx-auto">
-                <img src="assets/images/industry-interaction/industry-associations/muksrobotics/5.webp" alt="Our interns with Muks Team"
-                  class="mh-420 object-fit-contain"
-                  data-lightbox-src="assets/images/industry-interaction/industry-associations/muksrobotics/5.webp"
-                  data-lightbox-caption="Our Interns with Muks Robotics Team">
-                <figcaption>Our Interns with Muks Team</figcaption>
-              </figure>
-            </div>
+          <div class="d-flex flex-column gap-4 mb-4">
+            <figure class="aiml-gallery-card w-100 mb-0">
+              <img src="assets/images/industry-interaction/industry-associations/muksrobotics/3.webp" alt="Inauguration Function 27th August 2024"
+                class="w-100 h-auto"
+                data-lightbox-src="assets/images/industry-interaction/industry-associations/muksrobotics/3.webp"
+                data-lightbox-caption="Inauguration Function with Muks Robotics (27th August 2024)">
+              <figcaption>Inauguration Function (27th Aug 2024)</figcaption>
+            </figure>
+            <figure class="aiml-gallery-card w-100 mb-0">
+              <img src="assets/images/industry-interaction/industry-associations/muksrobotics/4.webp" alt="Hardware awarded by Muks Robotics"
+                class="w-100 h-auto"
+                data-lightbox-src="assets/images/industry-interaction/industry-associations/muksrobotics/4.webp"
+                data-lightbox-caption="Hardware awarded by Muks Robotics (Rs 51,224/-)">
+              <figcaption>Hardware Awarded by Muks (Rs 51,224/-)</figcaption>
+            </figure>
+            <figure class="aiml-gallery-card w-100 mb-0">
+              <img src="assets/images/industry-interaction/industry-associations/muksrobotics/5.webp" alt="Our interns with Muks Team"
+                class="w-100 h-auto"
+                data-lightbox-src="assets/images/industry-interaction/industry-associations/muksrobotics/5.webp"
+                data-lightbox-caption="Our Interns with Muks Robotics Team">
+              <figcaption>Our Interns with Muks Team</figcaption>
+            </figure>
           </div>
 
           <a href="industry-associations.php" class="btn btn-outline-primary btn-sm">

@@ -117,11 +117,6 @@ $ogImage = 'assets/images/shared/multiple-pages/team-matru-seva-koita-health-a-t
             </h3>
           </div>
           <div class="block-body">
-            <!-- <div class="col-md-4">
-              <center>
-                <img src="assets/images/unused-images/computerlogo.webp" class="img-fluid" style="height:250px;width: 250px;" align="center">
-              </center>
-            </div> -->
             <p class="about-dept-intro">
               The Department of <strong>Computer Science &amp; Engineering (Artificial Intelligence and Machine
                 Learning)</strong> at PCCOE aim to be one of the leading

@@ -39,7 +39,7 @@ $ogUrl = 'https://mca.pccoepune.com/academics-nep.php';
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-book-open"></i> Course Abbreviations</h2>
           </div>
-          <div class="bos-table-wrap">
+          <div class="bos-table-wrap table-responsive">
             <table class="bos-table" aria-label="Course Abbreviations">
               <thead>
                 <tr><th scope="col">Sr. No.</th><th scope="col">Abbreviation</th><th scope="col">Type of Course</th></tr>
@@ -62,7 +62,7 @@ $ogUrl = 'https://mca.pccoepune.com/academics-nep.php';
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-book-open"></i> Course-wise Credit Distribution</h2>
           </div>
-          <div class="bos-table-wrap">
+          <div class="bos-table-wrap table-responsive">
             <table class="bos-table" aria-label="Course-wise Credit Distribution">
               <thead>
                 <tr><th scope="col">Sr. No.</th><th scope="col">Type of Course</th><th scope="col">No. of Courses</th><th colspan="2" scope="colgroup">Credits</th></tr>

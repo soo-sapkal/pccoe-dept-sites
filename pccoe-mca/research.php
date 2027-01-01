@@ -434,7 +434,7 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-certificate"></i> Patents</h2>
           </div>
-          <div class="bos-table-wrap">
+          <div class="bos-table-wrap table-responsive">
             <table class="bos-table" id="patentTable">
               <thead>
                 <tr>
@@ -458,7 +458,7 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
           <h3 class="h6 fw-bold text-uppercase mb-3 text-navy-dark">
             Software Project Development (Developed by Department)
           </h3>
-          <div class="bos-table-wrap mb-4">
+          <div class="bos-table-wrap table-responsive mb-4">
             <table class="bos-table" id="swProjectTable">
               <thead>
                 <tr>
@@ -478,7 +478,7 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
           <h3 class="h6 fw-bold text-uppercase mb-3 text-navy-dark">
             List of Projects Selected for Zonal Level and University Level in Avishkar State Level Project Competition
           </h3>
-          <div class="bos-table-wrap mb-4">
+          <div class="bos-table-wrap table-responsive mb-4">
             <table class="bos-table" id="avishkarTable">
               <thead>
                 <tr>
@@ -599,7 +599,7 @@ $ogUrl = 'https://mca.pccoepune.com/research.php';
           </p>
 
           <h3 class="h6 fw-bold text-uppercase mb-3 text-navy-dark">SIG Committee</h3>
-          <div class="bos-table-wrap mb-4">
+          <div class="bos-table-wrap table-responsive mb-4">
             <table class="bos-table" id="sigCommitteeTable">
               <thead>
                 <tr>

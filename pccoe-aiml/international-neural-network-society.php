@@ -149,11 +149,6 @@ $pageKeywords = 'International Neural Network Society, INNS PCCOE, neural networ
             </div>
           </div>
 
-          <!-- Preserved commented photo from source inns:
-          <div class="m-2">
-            <img class="rounded-md" src="assets/images/unused-images/inns/inns-event-3.webp" width="300px" alt="">
-          </div>
-          -->
         </section>
 
         <!-- Student Coordinators 2026-2027 -->

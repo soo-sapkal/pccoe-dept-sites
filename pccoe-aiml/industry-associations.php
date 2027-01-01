@@ -248,8 +248,7 @@ $pageKeywords = 'industry collaborations, NVIDIA partnership, Quantiphi analytic
           </div>
 
           <!-- Preserved commented-out blocks from source industry-association:
-          1. Commented card: Industrial Visit (href="industry-visit", img="assets/images/unused-images/Industry%20Interaction/robotics_2.webp")
-          2. Commented card: Association with NVIDIA Graphics Pvt. Limited
+          Commented card: Association with NVIDIA Graphics Pvt. Limited
              "Our department has received an award of a few NVIDIA Jetson Nano Developer kits for developing “NVIDIA® AI/DL Embedded Lab”. And we are putting in planned efforts for collaborative engagement to realize the goals of this lab. The laboratory is set up with the primary goal to solve real-time problems by developing various projects using state-of-the-art NVIDIA technologies."
           -->
         </section>

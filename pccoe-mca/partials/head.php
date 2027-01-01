@@ -19,7 +19,7 @@ $pageKeywords = $pageKeywords ?? '';
 $pageAuthor = $pageAuthor ?? 'Pimpri Chinchwad College of Engineering - Department of MCA';
 $ogUrl = $ogUrl ?? '';
 $ogImage = $ogImage ?? 'https://mca.pccoepune.com/assets/images/shared/branding/pccoe-logo-social.webp';
-$assetVersion = '20261231d';
+$assetVersion = '20270101n';
 $canonicalPage = basename($_SERVER['SCRIPT_NAME']);
 ?>
 <head>

@@ -39,7 +39,7 @@ $ogUrl = 'https://mca.pccoepune.com/academics-administration.php';
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-users"></i> Programme Assessment Committee (PAC) Members</h2>
           </div>
-          <div class="bos-table-wrap">
+          <div class="bos-table-wrap table-responsive">
             <table class="bos-table" aria-label="Programme Assessment Committee (PAC) Members">
               <thead>
                 <tr><th scope="col">Sr. No.</th><th scope="col">Staff Name</th><th scope="col">Designation</th></tr>
@@ -62,7 +62,7 @@ $ogUrl = 'https://mca.pccoepune.com/academics-administration.php';
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-users"></i> Module Coordinators</h2>
           </div>
-          <div class="bos-table-wrap">
+          <div class="bos-table-wrap table-responsive">
             <table class="bos-table" aria-label="Module Coordinators">
               <thead>
                 <tr><th scope="col">Sr. No.</th><th scope="col">Staff Name</th><th scope="col">Module</th></tr>

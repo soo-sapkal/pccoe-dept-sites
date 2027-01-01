@@ -50,10 +50,10 @@ $extraHead = '<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>';
               </span>
             </div>
             <div class="position-relative p-3 bg-white text-center" role="button" tabindex="0"
-              data-lightbox-src="assets/images/academics/academic-results/academic-results-last-4-years.webp"
+              data-lightbox-src="assets/images/Academics/academic-results/academic-results-last-4-years.webp"
               data-lightbox-caption="Academic Results - Last 4 Years"
               aria-label="Open Academic Results Summary in image preview modal">
-              <img src="assets/images/academics/academic-results/academic-results-last-4-years.webp"
+              <img src="assets/images/Academics/academic-results/academic-results-last-4-years.webp"
                 alt="Academic Results - Last 4 Years" class="img-fluid rounded mx-auto" style="cursor: pointer;">
             </div>
           </div>

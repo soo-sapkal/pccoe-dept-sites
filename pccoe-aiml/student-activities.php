@@ -87,9 +87,6 @@ $pageKeywords = 'student activities, ARTIMAS, AiMSA, GeeksforGeeks chapter, tech
               <span class="aiml-year-badge"><i class="fa-solid fa-users"></i> Total number of Registrations - 1800+</span>
             </div>
             <div class="col-lg-5 text-center">
-              <!-- Preserved commented poster from source stud-activities:
-              <img src="assets/images/unused-images/AiMSA/ARTIMAS%202024/POSTERMAIN.webp" width="300px" alt="ARTIMAS">
-              -->
               <div class="ratio ratio-16x9 rounded-3 overflow-hidden border bg-dark">
                 <video class="w-100 h-100 object-fit-contain" controls muted playsinline>
                   <source src="https://aiml.pccoepune.com/assets/images/AiMSA/ARTIMAS%202024/trailer.mkv" type="video/mp4">
@@ -443,9 +440,6 @@ $pageKeywords = 'student activities, ARTIMAS, AiMSA, GeeksforGeeks chapter, tech
 
       const ARTIMAS_2023_EXTRA = `
         <div class="text-center mb-3">
-          <!-- Preserved commented poster from source ARTIMAS 2023:
-          <img src="assets/images/unused-images/AiMSA/ARTIMAS%202024/POSTERMAIN.webp" width="300px" alt="ARTIMAS">
-          -->
           <div class="ratio ratio-16x9 rounded-3 overflow-hidden border bg-dark mw-680 mx-auto">
             <video class="w-100 h-100 object-fit-contain" controls muted playsinline>
               <source src="${BASE}assets/images/AiMSA/ARTIMAS/final%20bts.mp4" type="video/mp4">

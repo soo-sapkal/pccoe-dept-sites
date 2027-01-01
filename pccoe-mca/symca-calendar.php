@@ -39,7 +39,7 @@ $ogUrl = 'https://mca.pccoepune.com/symca-calendar.php';
           <div class="content-card-header">
             <h2 class="content-card-title"><i class="fa-solid fa-calendar-days"></i> Semester II · 2025–26</h2>
           </div>
-          <div class="bos-table-wrap">
+          <div class="bos-table-wrap table-responsive">
             <table class="bos-table" aria-label="SYMCA Academic Calendar">
               <thead>
                 <tr><th scope="col">Sr. No.</th><th scope="col">Activity</th><th scope="col">Date</th></tr>

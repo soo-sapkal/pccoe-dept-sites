@@ -72,7 +72,7 @@ $ogUrl = 'https://mca.pccoepune.com/governance.php';
           <p class="lead-paragraph">
             The Board of Studies of Pimpri Chinchwad College of Engineering (PCCoE) has been constituted for a term of three years commencing from 2023-2024 and 2025-2026 as per UGC Guidelines for Autonomous Colleges.
           </p>
-          <div class="bos-table-wrap">
+          <div class="bos-table-wrap table-responsive">
             <table class="bos-table" id="bosGovernanceTable">
               <thead>
                 <tr>

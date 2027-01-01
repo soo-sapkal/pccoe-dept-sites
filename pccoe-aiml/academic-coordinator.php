@@ -45,7 +45,7 @@ $pageKeywords = 'Academic Coordinator AI ML, Prof. Santwana Gudadhe, PCCOE CSE A
           <div class="hod-profile-layout">
             <article class="faculty-card coordinator-profile-card text-center">
               <div class="profile-photo-wrap mb-3">
-                <img class="profile-photo" src="assets/images/academics/academic-coordinator/santwana-gudadhe-academic-coordinator.webp"
+                <img class="profile-photo" src="assets/images/Academics/academic-coordinator/santwana-gudadhe-academic-coordinator.webp"
                   alt="Prof. Santwana Gudadhe - Academic Coordinator">
               </div>
               <h3 class="faculty-card-name">Prof. Santwana Gudadhe</h3>

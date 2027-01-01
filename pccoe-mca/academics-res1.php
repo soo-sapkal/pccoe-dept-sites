@@ -40,7 +40,7 @@ $ogUrl = 'https://mca.pccoepune.com/academics-res1.php';
             <h2 class="content-card-title"><i class="fa-solid fa-award"></i> FYMCA · Batch 2024-26</h2>
           </div>
           <p><strong>Class size</strong> 69 students</p>
-          <div class="bos-table-wrap">
+          <div class="bos-table-wrap table-responsive">
             <table class="bos-table" aria-label="FYMCA top five students">
               <thead>
                 <tr><th scope="col">Sr. No.</th><th scope="col">Name</th><th scope="col">SGP Average</th></tr>
@@ -61,7 +61,7 @@ $ogUrl = 'https://mca.pccoepune.com/academics-res1.php';
             <h2 class="content-card-title"><i class="fa-solid fa-award"></i> FYMCA · Batch 2023-25</h2>
           </div>
           <p><strong>Class size</strong> 67 students</p>
-          <div class="bos-table-wrap">
+          <div class="bos-table-wrap table-responsive">
             <table class="bos-table" aria-label="FYMCA top five students">
               <thead>
                 <tr><th scope="col">Sr. No.</th><th scope="col">Name</th><th scope="col">SGP Average</th></tr>
@@ -82,7 +82,7 @@ $ogUrl = 'https://mca.pccoepune.com/academics-res1.php';
             <h2 class="content-card-title"><i class="fa-solid fa-award"></i> SYMCA · Batch 2023-25</h2>
           </div>
           <p><strong>Class size</strong> 65 students</p>
-          <div class="bos-table-wrap">
+          <div class="bos-table-wrap table-responsive">
             <table class="bos-table" aria-label="SYMCA top five students">
               <thead>
                 <tr><th scope="col">Sr. No.</th><th scope="col">Name</th><th scope="col">SGP Average</th></tr>

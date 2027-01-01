@@ -180,6 +180,19 @@ $sidebarSection = 'portal';
                         <div class="col-12">
                             <h3 class="h5 fw-bold mb-2 text-primary">Department Annual Reports</h3>
                             <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3 mt-1"><div class="col">
+              <a aria-label="Open PDF: E&amp;Tc Report 2025-26"
+                                    class="pdf-card h-100 pdf-download-card pdf-compact-card dl-filter-row"
+                                    href="assets/pdf/downloads/Annual_Report_2025-2026.pdf" rel="noopener noreferrer"
+                                    target="_blank">
+                                    <div class="pdf-card-left">
+                                        <div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i>
+                                        </div>
+                                        <div class="pdf-info"><span class="pdf-title">E&amp;Tc Report
+                                                2025-26</span>                                        </div>
+                                    </div><span class="pdf-download-btn" title="Open or download PDF"><i
+                                            aria-hidden="true" class="fa-solid fa-arrow-down"></i></span>
+                                </a>
+            </div><div class="col">
               <a aria-label="Open PDF: E&amp;Tc Report 2024-25"
                                     class="pdf-card h-100 pdf-download-card pdf-compact-card dl-filter-row"
                                     href="assets/pdf/downloads/Annual_Report_2024-2025.pdf" rel="noopener noreferrer"
